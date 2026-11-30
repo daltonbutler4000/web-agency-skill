@@ -236,6 +236,25 @@
       "website": null,
       "source": "https://www.webtenerife.co.uk/plan-trip/tourist-service-companies/activity-companies/bike-point-tenerife",
       "note": "Rental centre since 2006 that organises guided road, MTB and e-bike tours; shops in Las Américas, El Médano (and Callao Salvaje per GoBik). A Strava club named Bike Point Tenerife shows ~1,093 members per search snippet."
+    },
+    {
+      "name": "Canaryrun",
+      "sport": "multi",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://canarianweekly.com/posts/The-Blue-Challenge-makes-a-splash-in-its-inaugural-edition",
+      "note": "Club that organised The Blue Challenge open-water swim between Los Cristianos and El Palm-Mar."
     }
   ],
   "beaches": [
@@ -249,6 +268,36 @@
       "wikipediaTitle": null,
       "note": "Wide sweep of golden sand between Los Cristianos and Las Américas; described as an artificial beach (Wikipedia's Las Teresitas article contrasts artificial Las Vistas with natural El Médano), and one guide says its sand was imported.",
       "source": "https://news.yahoo.com/8-best-beaches-tenerife-110306749.html"
+    },
+    {
+      "name": "Playa de Los Cristianos",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "The town's own beach, a broad sweep of pale golden sand beside the harbour.",
+      "source": "https://www.worldtravelguide.net/guides/europe/spain/canary-islands/tenerife/los-cristianos-beaches/"
+    },
+    {
+      "name": "Playa del Camisón",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Small bay of fine pale sand enclosed by artificial breakwaters, towards Playa de Las Américas.",
+      "source": "https://www.worldbeachguide.com/spain/playa-del-camison.htm"
+    },
+    {
+      "name": "Playa de Los Tarajales",
+      "sand": "mixed",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Mixed sand-and-stone shoreline on the eastern side of town.",
+      "source": "https://www.beachatlas.com/los-cristianos"
     }
   ],
   "property": {
@@ -355,6 +404,14 @@
     "transport": {
       "value": 6,
       "rationale": "Frequent buses along the coast and to the South Airport and a direct motorway bus to Santa Cruz, but bus-only, with no central station and thin service inland and to the north."
+    },
+    "hiking": {
+      "value": 7,
+      "rationale": "A coastal mountain loop starts in town and Roque del Conde and Teide are close, but the arid southern terrain has fewer waymarked options than the north and is hot in summer."
+    },
+    "swimming": {
+      "value": 8,
+      "rationale": "Calm breakwater-protected bays, a sea near 19 °C in winter, open-water races and 50 m pools nearby beat Palma, though the municipal pool details are unverified and no regular swim group was found."
     }
   },
   "communities": [
@@ -517,6 +574,27 @@
       "note": "Elite World Triathlon continental-cup event listed for Tenerife in 2026; venue town and date not visible in the result.",
       "url": "https://triathlon.org/events/2026-europe-triathlon-cup-tenerife",
       "source": "https://triathlon.org/events/2026-europe-triathlon-cup-tenerife"
+    },
+    {
+      "name": "The Blue Challenge (Los Cristianos – El Palm-Mar)",
+      "month": null,
+      "note": "Open-water swim with 5 km and 1.5 km races plus junior events, organised by the Canaryrun club.",
+      "url": "https://springhoteles.com/en/the-blue-challenge-a-new-open-water-journey/",
+      "source": "https://canarianweekly.com/posts/The-Blue-Challenge-makes-a-splash-in-its-inaugural-edition"
+    },
+    {
+      "name": "Travesía South West Landmar (Las Vistas – Playa de la Arena)",
+      "month": null,
+      "note": "60 participants. First edition had 60 swimmers covering 30 km from Las Vistas to Playa de la Arena; date not given in results.",
+      "url": null,
+      "source": "https://rtvc.es/la-travesia-south-west-landmar-celebra-su-primera-edicion-en-tenerife/"
+    },
+    {
+      "name": "Tenerife Walking Festival",
+      "month": "May",
+      "note": "Annual guided-walk festival held each May; walks are split into a Spanish-speaking group and an English-speaking group; check current dates.",
+      "url": null,
+      "source": "https://www.active-traveller.com/travel/tenerife-going-with-the-volcanic-flow"
     }
   ],
   "sceneSummary": "Physically well served — Free Motion, Bike Point (Las Américas) and Canary Bike Tours — and the start of the most-ridden Teide climb, so visiting cyclists are everywhere in winter. But the scene is commercial: no local club, run crew, Facebook group or Meetup specific to Los Cristianos/Arona was found.",
@@ -540,5 +618,99 @@
       "https://findit.city/es/spain/arona/transport/bus/483",
       "https://titsa.com/index.php/en/tenerife-by-bus/getting-to-the-airport/tenerife-south-airport/linea-711"
     ]
+  },
+  "hiking": {
+    "overview": "Montaña de Guaza rises directly behind the town (a 10.4 km loop starts in Los Cristianos), and Roque del Conde and Roque Imoque above Arona are a short drive inland. The Barranco del Infierno in Adeje and Teide National Park are further options. The south is dry and sunny, so winter is the prime hiking season and the exposed low-level trails are hot in summer; Teide's upper paths need permits and can close for snow and ice.",
+    "routes": [
+      {
+        "name": "Los Cristianos Bay viewpoint – Montaña de Guaza loop",
+        "distanceKm": 10.4,
+        "note": "Moderate 10.4 km (6.5 mile) loop starting in Los Cristianos itself.",
+        "url": null,
+        "source": "https://blog.komoot.nl/guide/1542328/hiking-around-arona",
+        "ascentM": null
+      },
+      {
+        "name": "Roque del Conde loop from Arona",
+        "distanceKm": 7.49,
+        "note": "Moderate Komoot loop from Arona village above the town, about 3 h 09 min.",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/1542332/mountain-hikes-around-arona",
+        "ascentM": 410
+      },
+      {
+        "name": "Roque Imoque – Roque del Conde loop from Arona",
+        "distanceKm": 7.72,
+        "note": "Demanding loop of about 7.7 km from Arona taking in both peaks.",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/1542332/mountain-hikes-around-arona",
+        "ascentM": 390
+      },
+      {
+        "name": "Barranco del Infierno (Adeje)",
+        "distanceKm": null,
+        "note": "Paid-entry ravine walk in a special nature reserve; visitors get a briefing and a helmet; official length not found in results.",
+        "url": "https://www.visorando.com/en/walk-barranco-del-infierno-3/",
+        "source": "https://www.visorando.com/en/walk-barranco-del-infierno-3/",
+        "ascentM": null
+      },
+      {
+        "name": "Teide: PNT 07 Montaña Blanca – La Rambleta (+ Telesforo Bravo to the summit)",
+        "distanceKm": null,
+        "note": "Permit-only ascent from km 40 of the TF-21 via Refugio Altavista to La Rambleta (3,555 m); winter ice and snow closures.",
+        "url": null,
+        "source": "https://www.webtenerife.co.uk/-/media/files/que-visitar/parque-nacional-del-teide/relateddocument/nuevaregulacionaccesoteidewebdocxen.pdf",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "The town's sheltered bays (Playa de Los Cristianos and Playa de Las Vistas) are the main sea-swimming venues, and the Blue Challenge open-water race links Los Cristianos and El Palm-Mar. A gym directory lists a 50 m 'Piscina Municipal' at Av. de Chayofita 6, Arona, and the municipal Complejo Polideportivo Jesús Domínguez 'El Grillo' also has a pool; neither length nor current timetable was confirmed by an official source. The T3 50 m pool is in nearby La Caleta de Adeje. Sea temperature averages about 19.4 °C in February and 23.1 °C in August.",
+    "pools": [
+      {
+        "name": "Piscina Municipal (Av. de Chayofita 6, Arona)",
+        "distanceKm": null,
+        "note": "Listed by a gym directory as a public municipal 50 m pool; length and opening not confirmed by an official source; indoor/outdoor not stated.",
+        "url": null,
+        "source": "https://gymnavigator.com/gyms/625731077/piscina-municipal-public-swiming-pool-50-meters",
+        "lengthM": 50
+      },
+      {
+        "name": "Complejo Polideportivo Jesús Domínguez 'El Grillo' (Arona)",
+        "distanceKm": null,
+        "note": "Municipal sports complex with a pool; adult fee listed at EUR 1.50 per hour as of July 2018; pool length not stated.",
+        "url": "https://www.swimmersguide.com/locations/18237",
+        "source": "https://www.swimmersguide.com/locations/18237",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Playa de Las Vistas",
+        "distanceKm": null,
+        "note": "Long sheltered sandy bay; start of the 30 km South West Landmar relay-style crossing towards Playa de la Arena.",
+        "url": null,
+        "source": "https://rtvc.es/la-travesia-south-west-landmar-celebra-su-primera-edicion-en-tenerife/"
+      },
+      {
+        "name": "Los Cristianos – El Palm-Mar coast",
+        "distanceKm": null,
+        "note": "Course of The Blue Challenge open-water race (5 km and 1.5 km plus junior events) organised by the Canaryrun club.",
+        "url": "https://springhoteles.com/en/the-blue-challenge-a-new-open-water-journey/",
+        "source": "https://canarianweekly.com/posts/The-Blue-Challenge-makes-a-splash-in-its-inaugural-edition"
+      },
+      {
+        "name": "Playa del Camisón",
+        "distanceKm": null,
+        "note": "Small bay enclosed by artificial breakwaters, giving calm water.",
+        "url": null,
+        "source": "https://www.worldbeachguide.com/spain/playa-del-camison.htm"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 19.4,
+      "summerC": 23.1,
+      "source": "https://www.seatemperatu.re/europe/santa-cruz-de-tenerife/los-cristianos/when.html"
+    }
   }
 }

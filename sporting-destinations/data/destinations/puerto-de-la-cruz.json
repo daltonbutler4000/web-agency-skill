@@ -269,6 +269,25 @@
       "website": null,
       "source": "https://www.yumping.com/btt/bike-base-tenerife--e19637128",
       "note": "Rental business that also advertises routes and training; no fixed ride timetable found."
+    },
+    {
+      "name": "Club Natación Martiánez",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.wikipedia.org/wiki/Sport_in_Tenerife",
+      "note": "Swimming club named in a general overview of Tenerife sport; no details on sessions or open-water activity found."
     }
   ],
   "beaches": [
@@ -282,6 +301,36 @@
       "wikipediaTitle": null,
       "note": "Dark/black-sand town beach laid out with gardens and walkways.",
       "source": "https://www.lonelyplanet.com/articles/best-beaches-in-tenerife"
+    },
+    {
+      "name": "Playa de Martiánez",
+      "sand": "black-volcanic",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Town beach at the eastern end next to Lago Martiánez; black basalt sand with large stones, a jetty that filters the swell, and a surf-learning spot.",
+      "source": "https://www.lonelyplanet.com/spain/puerto-de-la-cruz/attractions/playa-martianez/a/poi-sig/1511081/355117"
+    },
+    {
+      "name": "Playa de San Telmo",
+      "sand": "black-volcanic",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Small, protected town-centre cove of coarse black sand close to Lago Martiánez; the cove is recommended for swimming.",
+      "source": "https://canarias-lovers.com/en/best-beaches-puerto-de-la-cruz-tenerife/"
+    },
+    {
+      "name": "Playa El Bollullo",
+      "sand": "black-volcanic",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Wild black volcanic sand beach east of town below cliffs, reached via narrow lanes through banana plantations; unprotected, with strong currents and powerful waves.",
+      "source": "https://www.jet2holidays.com/things-to-do/tenerife/play-bollullo"
     }
   ],
   "property": {
@@ -393,6 +442,14 @@
     "transport": {
       "value": 6,
       "rationale": "Good bus links to La Laguna, Santa Cruz and the North Airport from a proper bus station, but no rail and the south and its airport are a long, infrequent bus ride away."
+    },
+    "hiking": {
+      "value": 8,
+      "rationale": "Coastal paths leave from the town itself and Teide and the Orotava valley rise directly behind it, with Anaga a day trip away; landslide closures and wetter northern winters keep it short of top marks."
+    },
+    "swimming": {
+      "value": 7,
+      "rationale": "Warm sea, the Lago Martiánez seawater pools and a new 50 m aquatics centre match Palma, but the exposed north coast offers few calm swim spots and public access to the 50 m pool is unconfirmed."
     }
   },
   "communities": [
@@ -564,6 +621,20 @@
       "note": "2.8 km open-water swimming and 10.7 km running alternated; listed 13 Dec 2025.",
       "url": "https://www.ahotu.com/acara/swimrun-tenerife",
       "source": "https://www.ahotu.com/acara/swimrun-tenerife"
+    },
+    {
+      "name": "Travesía a nado Playa El Socorro (Los Realejos)",
+      "month": "August",
+      "note": "Listed for August 2025 (4th edition was August 2023); beach is in the neighbouring municipality.",
+      "url": "https://hellocanaryislands.com/events/tenerife/travesia-a-nado-playa-el-socorro",
+      "source": "https://hellocanaryislands.com/events/tenerife/travesia-a-nado-playa-el-socorro"
+    },
+    {
+      "name": "Tenerife Walking Festival",
+      "month": "May",
+      "note": "Annual guided-walk festival held each May; walks are split into a Spanish-speaking group and an English-speaking group; check current dates.",
+      "url": null,
+      "source": "https://www.active-traveller.com/travel/tenerife-going-with-the-volcanic-flow"
     }
   ],
   "sceneSummary": "Thin online footprint: one local athletics club (Atletas 97) with a 900-runner town race, a Los Realejos cycling club on Facebook, one rental shop and an undated Meetup social 5K. Nothing English-speaking was confirmed and no cycling café, specialist shop or sizeable online group specific to the town was found.",
@@ -586,5 +657,107 @@
       "https://www.teneriffa-news.com/en/news/tenerife-airport-bus-new-routes_1464775.html",
       "https://www.teneriffa-news.com/en/news/bus-public-transport_1464721.html"
     ]
+  },
+  "hiking": {
+    "overview": "Coastal walking starts in town: the promenade west to the Mirador de San Pedro and the Rambla de Castro path (about 4 km between the San Pedro and El Burgado viewpoints) in neighbouring Los Realejos, plus a 7 km walk linking La Orotava and Puerto de la Cruz. Teide National Park and the Orotava valley forests are above the town, and Anaga is reachable for day trips. One hiker reported the section from the Rambla de Castro towards Puerto de la Cruz closed by landslides, so check conditions; the north is the wetter side of the island in winter and Teide's upper trails can close for snow and ice.",
+    "routes": [
+      {
+        "name": "Rambla de Castro trail (Mirador de San Pedro – El Burgado)",
+        "distanceKm": 4,
+        "note": "Low-difficulty north-coast path of roughly 4 km in Los Realejos, just west of town.",
+        "url": "https://tenerifeon.es/en/routes/hiking/rambla-de-castro-2",
+        "source": "https://tenerifeon.es/en/routes/hiking/rambla-de-castro-2",
+        "ascentM": null
+      },
+      {
+        "name": "Los Roques loop from Puerto de la Cruz (Rambla de Castro, Playa de Los Roques, Mirador de San Pedro)",
+        "distanceKm": 12.2,
+        "note": "Komoot loop starting in town, about 12.2 km with 340 m of climb.",
+        "url": "https://blog.komoot.de/smarttour/e1019340208/rambla-de-castro-beach-of-los-roques-and-san-pedro-viewpoint",
+        "source": "https://blog.komoot.it/guide/1536531/hiking-around-puerto-de-la-cruz",
+        "ascentM": 340
+      },
+      {
+        "name": "Coastal promenade Puerto de la Cruz – Mirador de San Pedro",
+        "distanceKm": 5,
+        "note": "Popular coastal walk from town, about 5 km by one user's estimate; easy but 'not just a walk'.",
+        "url": null,
+        "source": "https://blog.komoot.it/guide/1536531/hiking-around-puerto-de-la-cruz",
+        "ascentM": null
+      },
+      {
+        "name": "La Orotava – Puerto de la Cruz walk",
+        "distanceKm": 7,
+        "note": "7 km walk linking La Orotava with the town, listed on Komoot.",
+        "url": null,
+        "source": "https://blog.komoot.it/guide/1536531/hiking-around-puerto-de-la-cruz",
+        "ascentM": null
+      },
+      {
+        "name": "Teide: PNT 07 Montaña Blanca – La Rambleta (+ Telesforo Bravo to the summit)",
+        "distanceKm": null,
+        "note": "Permit-only ascent from km 40 of the TF-21 via Refugio Altavista (3,260 m) to La Rambleta (3,555 m); winter ice and snow closures.",
+        "url": null,
+        "source": "https://www.webtenerife.co.uk/-/media/files/que-visitar/parque-nacional-del-teide/relateddocument/nuevaregulacionaccesoteidewebdocxen.pdf",
+        "ascentM": null
+      },
+      {
+        "name": "PR-TF 10 Cruz del Carmen – Punta del Hidalgo (Anaga)",
+        "distanceKm": 10.4,
+        "note": "Anaga classic reachable as a day trip from the north coast; about 4 h, medium difficulty.",
+        "url": "https://www.webtenerife.co.uk/what-to-do/nature/hiking/trails/cruzdelcarmenpuntadelhidalgo/",
+        "source": "https://www.webtenerife.co.uk/what-to-do/nature/hiking/trails/cruzdelcarmenpuntadelhidalgo/",
+        "ascentM": 421
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Lago Martiánez (Complejo Costa Martiánez) is a municipally owned open-air seawater pool complex on the seafront, and the small San Telmo cove next to it is the usual in-town sea-swimming spot. The old municipal pool closed in 2015 and has been replaced on the same site by the island's Centro de Deportes Acuáticos (CDAT) with a 50 m pool, scheduled to host the 2026 Women's Junior Water Polo World Championship; public lane-swimming access was not confirmed in the results. No Puerto de la Cruz August figure was found; island-wide averages are about 18 °C in February and 23 °C in August, and the north coast is more exposed to swell than the south.",
+    "pools": [
+      {
+        "name": "Centro de Deportes Acuáticos de Tenerife (CDAT)",
+        "distanceKm": null,
+        "note": "New island-run aquatics centre on the former municipal pool site; sources describe a 50 m pool plus a second pool (25 m or 20 m depending on source) and seating for about 500; due to host the Women's Junior Water Polo World Championship on 16-23 August 2026; public opening and timetable not confirmed.",
+        "url": null,
+        "source": "https://www3.gobiernodecanarias.org/noticias/el-centro-de-deportes-acuaticos-de-tenerife-acogera-el-mundial-junior-femenino-de-waterpolo/",
+        "lengthM": 50
+      },
+      {
+        "name": "Lago Martiánez (Complejo Costa Martiánez)",
+        "distanceKm": null,
+        "note": "Outdoor municipally owned seawater pool complex by César Manrique along the Martiánez coast; leisure lido, not a lane pool.",
+        "url": "https://www.hellocanaryislands.com/leisure-centers-and-tourist-attractions/tenerife/lago-martianez/",
+        "source": "https://www.wikiwand.com/en/Lago_Marti%C3%A1nez",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Playa de San Telmo",
+        "distanceKm": null,
+        "note": "Sheltered town-centre cove next to Lago Martiánez; its cove area is recommended for swimming.",
+        "url": null,
+        "source": "https://canarias-lovers.com/en/best-beaches-puerto-de-la-cruz-tenerife/"
+      },
+      {
+        "name": "Playa de Martiánez",
+        "distanceKm": null,
+        "note": "A large jetty filters the Atlantic swell at this black-sand and stone beach at the eastern end of town.",
+        "url": "https://www.webtenerife.co.uk/what-see/beaches/martianez/",
+        "source": "https://www.lonelyplanet.com/spain/puerto-de-la-cruz/attractions/playa-martianez/a/poi-sig/1511081/355117"
+      },
+      {
+        "name": "Playa El Socorro (Los Realejos)",
+        "distanceKm": null,
+        "note": "Neighbouring beach that hosts the Travesía a nado Playa El Socorro open-water race.",
+        "url": "https://hellocanaryislands.com/events/tenerife/travesia-a-nado-playa-el-socorro",
+        "source": "https://hellocanaryislands.com/events/tenerife/travesia-a-nado-playa-el-socorro"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 18,
+      "summerC": 23,
+      "source": "https://en.tripmydream.com/spain/santa-cruz-de-tenerife/sea-temperature"
+    }
   }
 }

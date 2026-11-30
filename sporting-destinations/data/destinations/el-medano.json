@@ -348,6 +348,14 @@
     "transport": {
       "value": 4,
       "rationale": "Only a couple of local bus lines and no direct fast link to Santa Cruz from the town itself; fine for daily life in the village, limiting for the rest of the island."
+    },
+    "hiking": {
+      "value": 5,
+      "rationale": "Only short volcanic-cone and coastal walks start from town and proper mountain trails need a drive, though Teide and the southern peaks are within reach."
+    },
+    "swimming": {
+      "value": 6,
+      "rationale": "The sea is warm year-round and the bay is partly sheltered, but no pool, swim group or race was found in the town itself and the nearest confirmed 50 m pools are a drive away."
     }
   },
   "communities": [
@@ -517,6 +525,27 @@
       "note": "Elite World Triathlon continental-cup event listed for Tenerife in 2026; venue town and date not visible in the result.",
       "url": "https://triathlon.org/events/2026-europe-triathlon-cup-tenerife",
       "source": "https://triathlon.org/events/2026-europe-triathlon-cup-tenerife"
+    },
+    {
+      "name": "XXIV Travesía a Nado Blue Arico (El Porís de Abona)",
+      "month": "October",
+      "note": "10 October 2026, 10:00 start, entry from EUR 10; Arico is the next municipality up the coast.",
+      "url": "https://www.webtenerife.co.uk/events/2026/10/xxiv-travesia-a-nado-blue-arico/",
+      "source": "https://www.webtenerife.co.uk/events/2026/10/xxiv-travesia-a-nado-blue-arico/"
+    },
+    {
+      "name": "Güímar Open Water Swim (Puertito de Güímar)",
+      "month": "October",
+      "note": "Listed for October 2026 on the east coast between Santa Cruz and the south.",
+      "url": "https://www.hellocanaryislands.com/events/tenerife/guimar-open-water-swim",
+      "source": "https://www.hellocanaryislands.com/events/tenerife/guimar-open-water-swim"
+    },
+    {
+      "name": "Tenerife Walking Festival",
+      "month": "May",
+      "note": "Annual guided-walk festival held each May; walks are split into a Spanish-speaking group and an English-speaking group; check current dates.",
+      "url": null,
+      "source": "https://www.active-traveller.com/travel/tenerife-going-with-the-volcanic-flow"
     }
   ],
   "sceneSummary": "Small but real: Bike Point's El Médano base (its Strava club shows ~1,093 members) and the Trimedano triathlon club, on a quieter Teide approach. No running club, Meetup, specialist running shop or confirmed English-speaking group was found.",
@@ -539,5 +568,84 @@
       "https://unchartedlens.com/routes/spain/tenerife-south-airport-tfs-to-el-medano-transport-guide/",
       "https://en.wikipedia.org/wiki/Intercambiador_Tenerife"
     ]
+  },
+  "hiking": {
+    "overview": "Walking from town is short and coastal: the Montaña Roja volcanic cone (about 45 minutes up from El Médano, with a 7.41 km loop) and the protected Montaña Pelada tuff cone (a 13.1 km loop). Bigger days mean driving to Roque del Conde, the Barranco del Infierno or Teide National Park. The area is dry, exposed and windy; winter is the comfortable season and Teide's upper trails need permits and can close for snow and ice.",
+    "routes": [
+      {
+        "name": "El Médano Beach – Montaña Roja loop",
+        "distanceKm": 7.41,
+        "note": "Moderate Komoot loop from town; a reviewer puts the climb from El Médano at about 45 minutes.",
+        "url": null,
+        "source": "https://www.komoot.com/highlight/347600",
+        "ascentM": null
+      },
+      {
+        "name": "Montaña Pelada loop",
+        "distanceKm": 13.1,
+        "note": "Moderate 13.1 km loop with an ascent of Montaña Pelada, a protected area east of town; a 30.2 km hard variant also exists.",
+        "url": null,
+        "source": "https://www.komoot.com/smarttour/43403151",
+        "ascentM": null
+      },
+      {
+        "name": "Roque del Conde loop from Arona",
+        "distanceKm": 7.49,
+        "note": "Moderate mountain loop inland from the south coast, a drive from El Médano.",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/1542332/mountain-hikes-around-arona",
+        "ascentM": 410
+      },
+      {
+        "name": "Teide: PNT 07 Montaña Blanca – La Rambleta (+ Telesforo Bravo to the summit)",
+        "distanceKm": null,
+        "note": "Permit-only ascent from km 40 of the TF-21 via Refugio Altavista to La Rambleta (3,555 m); winter ice and snow closures.",
+        "url": null,
+        "source": "https://www.webtenerife.co.uk/-/media/files/que-visitar/parque-nacional-del-teide/relateddocument/nuevaregulacionaccesoteidewebdocxen.pdf",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "The half-moon bay of Playa de El Médano lies between the El Médano point, whose artificial pier calms the sea, and Montaña Roja. No pool was found in El Médano itself; the municipality of Granadilla de Abona has municipal sports centres with pools (Centro Municipal Deportivo La Granadilla, and centres at La Jurada and Los Hinojeros run by a concession operator as of 2018), lengths not stated. No open-water group or race was found in the town; the nearest listed race is the Travesía a Nado Blue Arico at El Porís de Abona. Island-wide sea averages are about 18 °C in February and 23 °C in August.",
+    "pools": [
+      {
+        "name": "Centro Municipal Deportivo La Granadilla",
+        "distanceKm": null,
+        "note": "Municipal sports centre pool in Granadilla de Abona; adult entry listed at EUR 3.50 as of January 2018; length not stated.",
+        "url": "https://www.swimmersguide.com/locations/13912",
+        "source": "https://www.swimmersguide.com/locations/13912",
+        "lengthM": null
+      },
+      {
+        "name": "Centros deportivos La Jurada and Los Hinojeros (Granadilla de Abona)",
+        "distanceKm": null,
+        "note": "Municipal sports centres reported in 2018 as run by Aqualia; pool details not stated in results.",
+        "url": null,
+        "source": "https://www.que.es/2018/11/25/tenerife-el-consistorio-adjudica-la-prestacion-de-servicios-del-centro-deportivo-dacil-cabrera/",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Playa de El Médano",
+        "distanceKm": null,
+        "note": "Half-moon bay between the El Médano point, whose artificial pier calms the sea, and Montaña Roja.",
+        "url": null,
+        "source": "https://www.spain.info/pl/plaza/medano-granadilla-abona"
+      },
+      {
+        "name": "El Porís de Abona (Arico)",
+        "distanceKm": null,
+        "note": "Venue of the XXIV Travesía a Nado Blue Arico open-water race further up the south-east coast.",
+        "url": "https://www.webtenerife.co.uk/events/2026/10/xxiv-travesia-a-nado-blue-arico/",
+        "source": "https://www.webtenerife.co.uk/events/2026/10/xxiv-travesia-a-nado-blue-arico/"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 18,
+      "summerC": 23,
+      "source": "https://en.tripmydream.com/spain/santa-cruz-de-tenerife/sea-temperature"
+    }
   }
 }

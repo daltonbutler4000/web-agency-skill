@@ -385,6 +385,44 @@
       "website": null,
       "source": "https://gotrail.run/es/carrera/cross-popular-finca-don-leandro",
       "note": "Club that organises the Cross Popular Finca de Don Leandro at La Esperanza (6th edition 1 Nov 2026), above La Laguna. Training sessions not found."
+    },
+    {
+      "name": "Grupo Montañero de Tenerife",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://tenerifeweekly.com/2023/10/12/the-pioneers-of-mountaineering-on-the-island-turn-60",
+      "note": "The island's pioneering mountaineering club, 60 years old in 2023; organises trips across the Canary Islands and an exchange with an Italian Alpine club in Pisa; outing calendar and base town not confirmed in results."
+    },
+    {
+      "name": "Free hiking, outdoor fitness and social activities (Meetup group)",
+      "sport": "hiking",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "free",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.meetup.com/free-hiking-outdoor-fitness-and-social-activities/",
+      "source": "https://www.meetup.com/free-hiking-outdoor-fitness-and-social-activities/events/310635554",
+      "note": "Meetup group listing hiking events in Santa Cruz de Tenerife; name taken from the Meetup URL; frequency and language not stated in results."
     }
   ],
   "beaches": [
@@ -398,6 +436,36 @@
       "wikipediaTitle": "Playa de Las Teresitas",
       "note": "Artificial beach at San Andrés: golden sand imported from Africa (Sahara) in the 1970s over what was a small black-sand strip; sheltered by a breakwater. Hosts an open-water swim event.",
       "source": "https://www.wikipedia.org/wiki/Playa_de_Las_Teresitas"
+    },
+    {
+      "name": "Playa de Las Gaviotas",
+      "sand": "black-volcanic",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Dark-sand cove beneath cliffs very close to Las Teresitas, with a naturist section.",
+      "source": "https://airial.travel/attractions/spain/playa-de-las-gaviotas-liNOCGHn"
+    },
+    {
+      "name": "Playa de Almáciga",
+      "sand": "black-volcanic",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Black-sand beach on the Anaga north coast, directly accessible from the road and popular with surf schools.",
+      "source": "https://canarias-lovers.com/es/mejores-playas-tenerife/"
+    },
+    {
+      "name": "Playa de Benijo",
+      "sand": "black-volcanic",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Wild beach in the Anaga Rural Park facing the Roques de Anaga, about 300 m long; fine black sand at low tide, pebbles at high tide, strong surf and currents, and one guide reports access to the sand closed.",
+      "source": "https://www.barcelo.com/guia-turismo/es/espana/tenerife/que-ver/playa-de-benijo/"
     }
   ],
   "property": {
@@ -509,6 +577,14 @@
     "transport": {
       "value": 8,
       "rationale": "Island-wide bus hub plus a frequent tram to La Laguna and direct buses to both airports, but no island rail network like Palma's and cross-island trips are motorway buses only."
+    },
+    "hiking": {
+      "value": 8,
+      "rationale": "Anaga's waymarked laurel-forest and coastal trails are closer to the city than the Tramuntana is to Palma and walkable all year, with Teide as a bonus, though not literally from the door and subject to trail closures."
+    },
+    "swimming": {
+      "value": 8,
+      "rationale": "A 50 m municipal pool, a sheltered city beach, club-run open-water races and a sea about 5 °C warmer than Palma's in winter beat the benchmark, tempered by ongoing pool works."
     }
   },
   "communities": [
@@ -713,6 +789,27 @@
       "note": null,
       "url": "https://www.hellocanaryislands.com/events/tenerife/open-water-swim-las-teresitas",
       "source": "https://www.hellocanaryislands.com/events/tenerife/open-water-swim-las-teresitas"
+    },
+    {
+      "name": "Travesía a Nado del Real Club Náutico de Tenerife (CNT Open Water Swim)",
+      "month": null,
+      "note": "Fifth edition in 2026 is a 2,000 m race scoring for the Copa Canaria Open de Aguas Abiertas 2025-26; the 2025 edition had 1 km and 2 km races.",
+      "url": "https://www.hellocanaryislands.com/events/tenerife/cnt-open-water-swim/",
+      "source": "https://www.hellocanaryislands.com/events/tenerife/cnt-open-water-swim/"
+    },
+    {
+      "name": "Güímar Open Water Swim (Puertito de Güímar)",
+      "month": "October",
+      "note": "Listed for October 2026 on the east coast between Santa Cruz and the south.",
+      "url": "https://www.hellocanaryislands.com/events/tenerife/guimar-open-water-swim",
+      "source": "https://www.hellocanaryislands.com/events/tenerife/guimar-open-water-swim"
+    },
+    {
+      "name": "Tenerife Walking Festival",
+      "month": "May",
+      "note": "Annual guided-walk festival held each May; walks are split into a Spanish-speaking group and an English-speaking group; check current dates.",
+      "url": null,
+      "source": "https://www.active-traveller.com/travel/tenerife-going-with-the-volcanic-flow"
     }
   ],
   "sceneSummary": "The largest genuinely local scene: island-wide Strava clubs in the thousands, a busy Anaga trail and triathlon calendar (Ocean Lava, Santa Cruz Extreme, K42 Anaga), a small Instagram run crew (Banana Run Club, ~25) and local teams such as Pelotón de Tenerife. Everything found is Spanish-language; no English-speaking club, specialist running shop or cycling café was found.",
@@ -741,5 +838,100 @@
       "https://EN.wikipedia.com/wiki/Tenerife_Tram",
       "https://metrotenerife.com/wp-content/uploads/2023/09/NP-MOVILIDAD-MEJORA-FRECUENCIA-TRANVIA.pdf"
     ]
+  },
+  "hiking": {
+    "overview": "The Anaga Rural Park (laurel forest and steep coastal ridges, a biosphere reserve) starts on the city's north-east edge, with waymarked PR-TF paths around Cruz del Carmen, Taganana, Afur and Igueste de San Andrés; Igueste is about 16 km by road from the centre. Teide National Park is a longer drive for high-mountain days. Anaga is walkable all year, but access to individual trails changes because of landslides and works, so the Cruz del Carmen visitor centre should be checked first; in winter Teide's upper trails can close for snow and ice.",
+    "routes": [
+      {
+        "name": "PR-TF 10 Cruz del Carmen – Chinamada – Punta del Hidalgo",
+        "distanceKm": 10.4,
+        "note": "Classic Anaga descent through laurel forest to the coast; official guide gives 10.4 km, webtenerife lists about 4 h, max height 949 m and 420.64 m cumulative ascent, medium difficulty.",
+        "url": "https://www.webtenerife.co.uk/what-to-do/nature/hiking/trails/cruzdelcarmenpuntadelhidalgo/",
+        "source": "https://reservabiosfera.tenerife.es/wp-content/uploads/2020/08/ruta_autoguiada_cruzdelcarmen_puntadelhidalgo_porchinamada_EN.pdf",
+        "ascentM": 421
+      },
+      {
+        "name": "Cruz del Carmen – Punta del Hidalgo loop (PR-TF 10 + PR-TF 11)",
+        "distanceKm": 18.3,
+        "note": "Komoot lists this hard loop at 18.3 km, 1,080 m of elevation and about 7 h 25 min.",
+        "url": "https://blog.komoot.de/smarttour/e2019171228/cruz-del-carmen-to-punta-hidalgo-loop-pr-tf-10-pr-tf-11",
+        "source": "https://blog.komoot.de/smarttour/e2019171228/cruz-del-carmen-to-punta-hidalgo-loop-pr-tf-10-pr-tf-11",
+        "ascentM": 1080
+      },
+      {
+        "name": "PR-TF 8 Afur – Taganana",
+        "distanceKm": null,
+        "note": "Medium-difficulty Anaga coastal circuit; bus 946 serves Taganana; no distance found in results.",
+        "url": "https://tenerifeon.es/en/routes/hiking/pr-tf-08-afur-taganana",
+        "source": "https://tenerifeon.es/en/routes/hiking/pr-tf-08-afur-taganana",
+        "ascentM": null
+      },
+      {
+        "name": "PR-TF 5 Igueste de San Andrés – Chamorga",
+        "distanceKm": null,
+        "note": "Starts in Igueste, about 16 km by road from Santa Cruz centre; trail length not stated in results.",
+        "url": "https://tenerifeon.es/en/routes/hiking/pr-tf-05-igueste-de-san-andres-chamorga",
+        "source": "https://tenerifeon.es/en/routes/hiking/pr-tf-05-igueste-de-san-andres-chamorga",
+        "ascentM": null
+      },
+      {
+        "name": "PR-TF 4 El Bailadero – Taganana",
+        "distanceKm": null,
+        "note": "Waymarked Anaga path listed by Tenerife ON; no figures in results.",
+        "url": "https://www.tenerifeon.es/en/routes/hiking/pr-tf-04-el-bailadero-taganana",
+        "source": "https://www.tenerifeon.es/en/routes/hiking/pr-tf-04-el-bailadero-taganana",
+        "ascentM": null
+      },
+      {
+        "name": "Teide: PNT 07 Montaña Blanca – La Rambleta (+ Telesforo Bravo to the summit)",
+        "distanceKm": null,
+        "note": "Starts at the km 40 car park on the TF-21, climbs via Refugio Altavista (3,260 m) to La Rambleta (3,555 m); both this trail and the Telesforo Bravo summit path (to 3,718 m) need permits, and ice, snow or wind can close them in winter.",
+        "url": null,
+        "source": "https://www.webtenerife.co.uk/-/media/files/que-visitar/parque-nacional-del-teide/relateddocument/nuevaregulacionaccesoteidewebdocxen.pdf",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "The city has a 50 m municipal pool (Acidalio Lorenzo, 10 lanes) and the seawater pools of the Parque Marítimo César Manrique; improvement works at Acidalio Lorenzo were reported in February 2026 ahead of a full remodelling, so current opening should be checked. Sea swimming centres on Las Teresitas, where an open-water race is listed, and the Real Club Náutico runs a 2,000 m crossing. Sea temperature is listed at about 19 °C in February and 23 °C in August.",
+    "pools": [
+      {
+        "name": "Piscina Municipal Acidalio Lorenzo",
+        "distanceKm": null,
+        "note": "Municipal 50 m pool rebuilt to 25 m width (10 lanes, or 20 lanes across at 25 m) plus a third 25 x 4.5 m pool; adult entry listed at EUR 3 (March 2024); improvement works reported in February 2026 with completion planned for July 2026 before a full remodelling. Indoor/outdoor not stated.",
+        "url": "https://www.swimmersguide.com/locations/9826",
+        "source": "https://diariodeavisos.elespanol.com/2017/01/recuperando-esplendor-perdido/",
+        "lengthM": 50
+      },
+      {
+        "name": "Parque Marítimo César Manrique",
+        "distanceKm": null,
+        "note": "Outdoor seawater pool complex (about 6,500 m2 of pools, main pool up to 2.20 m deep, 340 m2 children's pool); leisure lido rather than lane pool.",
+        "url": null,
+        "source": "https://www.barcelo.com/guia-turismo/es/espana/tenerife/que-ver/parque-maritimo-cesar-manrique/",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Playa de Las Teresitas",
+        "distanceKm": null,
+        "note": "City beach used for the listed 'Open Water Swim Las Teresitas' race.",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/open-water-swim-las-teresitas",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/open-water-swim-las-teresitas"
+      },
+      {
+        "name": "Real Club Náutico de Tenerife waterfront",
+        "distanceKm": null,
+        "note": "Venue of the club's open-water crossing (2,000 m, plus 1 km and 2 km races in the 2025 edition) on the Canary open-water circuit.",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/cnt-open-water-swim/",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/cnt-open-water-swim/"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 19,
+      "summerC": 23,
+      "source": "https://www.weather2travel.com/tenerife/santa-cruz-de-tenerife/climate/?Units=1"
+    }
   }
 }

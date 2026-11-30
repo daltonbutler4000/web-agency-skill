@@ -408,6 +408,25 @@
       "website": null,
       "source": "https://www.strava.com/clubs/266382?hl=en-GB",
       "note": "Road-bike rental shop and guided-tours business near Playa de las Américas, listed in Costa Adeje; ~97 members on its Strava club per search snippet."
+    },
+    {
+      "name": "Isora Swim Club",
+      "sport": "swimming",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.hellocanaryislands.com/events/tenerife/alcaravan-open-water-swim-0",
+      "note": "Organises the Alcaraván Open Water Swim at Playa San Juan (Guía de Isora), up the coast from Costa Adeje."
     }
   ],
   "beaches": [
@@ -549,6 +568,14 @@
     "transport": {
       "value": 6,
       "rationale": "A real bus station with direct motorway buses to Santa Cruz and a half-hourly airport bus, but bus-only and the spread-out resort and hill villages are awkward without a car."
+    },
+    "hiking": {
+      "value": 7,
+      "rationale": "The Barranco del Infierno is on the doorstep and Roque del Conde and Teide are near, but the signature ravine is fee- and quota-controlled and the dry south has less variety than Anaga or the Tramuntana."
+    },
+    "swimming": {
+      "value": 8,
+      "rationale": "A world-class 50 m training pool, a municipal pool, calm protected beaches, a local open-water race and a sea near 19 °C in winter put it above Palma, limited by unconfirmed public access to T3."
     }
   },
   "communities": [
@@ -748,6 +775,48 @@
       "note": "Organised by Isora Swim Club: 1,000 m, 3,000 m and 9,000 m; up the coast from Costa Adeje.",
       "url": "https://www.hellocanaryislands.com/events/tenerife/alcaravan-open-water-swim-0",
       "source": "https://www.hellocanaryislands.com/events/tenerife/alcaravan-open-water-swim-0"
+    },
+    {
+      "name": "Travesía South West Landmar (Las Vistas – Playa de la Arena)",
+      "month": null,
+      "note": "60 participants. First edition had 60 swimmers covering 30 km from Las Vistas to Playa de la Arena; date not given in results.",
+      "url": null,
+      "source": "https://rtvc.es/la-travesia-south-west-landmar-celebra-su-primera-edicion-en-tenerife/"
+    },
+    {
+      "name": "Travesía South West Tenerife (Adeje)",
+      "month": "May",
+      "note": "Listed for 2 May 2026 in Adeje.",
+      "url": "https://www.hellocanaryislands.com/events/tenerife/travesia-south-west-tenerife",
+      "source": "https://www.hellocanaryislands.com/events/tenerife/travesia-south-west-tenerife"
+    },
+    {
+      "name": "Alcaraván Open Water Swim (Playa San Juan)",
+      "month": "May",
+      "note": "1,000 m, 3,000 m and 9,000 m distances, organised by Isora Swim Club; listed for May 2026.",
+      "url": "https://www.hellocanaryislands.com/events/tenerife/alcaravan-open-water-swim-0",
+      "source": "https://www.hellocanaryislands.com/events/tenerife/alcaravan-open-water-swim-0"
+    },
+    {
+      "name": "Travesía a Nado Murallas del Infierno (Los Gigantes)",
+      "month": "June",
+      "note": "Open-water race beneath the Los Gigantes cliffs, mid-June.",
+      "url": "https://hellocanaryislands.com/events/tenerife/travesia-a-nado-murallas-del-infierno",
+      "source": "https://hellocanaryislands.com/events/tenerife/travesia-a-nado-murallas-del-infierno"
+    },
+    {
+      "name": "Travesía a Nado Playa de La Arena (Santiago del Teide Swim Crossing)",
+      "month": "July",
+      "note": "26th edition; from La Arena beach to Puerto de Santiago beach.",
+      "url": "https://www.hellocanaryislands.com/events/xxvi-travesia-a-nado-playa-de-la-arena",
+      "source": "https://www.hellocanaryislands.com/events/xxvi-travesia-a-nado-playa-de-la-arena"
+    },
+    {
+      "name": "Tenerife Walking Festival",
+      "month": "May",
+      "note": "Annual guided-walk festival held each May; walks are split into a Spanish-speaking group and an English-speaking group; check current dates.",
+      "url": null,
+      "source": "https://www.active-traveller.com/travel/tenerife-going-with-the-volcanic-flow"
     }
   ],
   "sceneSummary": "The island's hub for paid sporting services: Tenerife Top Training, Free Motion camps, Cycling in Tenerife, Bike Experience, TeideBike and UK/Irish cycling-holiday packages, several with English confirmed. What was not found is a free, resident club or weekly social ride/run — the international scene here is transient and operator-led.",
@@ -771,5 +840,91 @@
       "https://www.teneriffa-news.com/en/news/tenerife-airport-bus-new-routes_1464775.html",
       "https://titsa.com/index.php/en/tenerife-by-bus/getting-to-the-airport/tenerife-south-airport/linea-711"
     ]
+  },
+  "hiking": {
+    "overview": "The Barranco del Infierno special nature reserve starts in Adeje town just above the resort (paid, controlled entry with helmets), and Roque del Conde and Roque Imoque are close by above Arona. Teide National Park is the high-mountain option. As elsewhere in the dry south, winter is the best season and low-level trails are hot and exposed in summer; Teide's upper trails need permits and can close for ice and snow.",
+    "routes": [
+      {
+        "name": "Barranco del Infierno (Adeje)",
+        "distanceKm": null,
+        "note": "Paid-entry ravine walk in a special nature reserve above Adeje; briefing and helmet provided; official length not found in results.",
+        "url": "https://www.visorando.com/en/walk-barranco-del-infierno-3/",
+        "source": "https://www.visorando.com/en/walk-barranco-del-infierno-3/",
+        "ascentM": null
+      },
+      {
+        "name": "Roque del Conde loop from Arona",
+        "distanceKm": 7.49,
+        "note": "Moderate loop of about 3 h 09 min from Arona village.",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/1542332/mountain-hikes-around-arona",
+        "ascentM": 410
+      },
+      {
+        "name": "Roque Imoque – Roque del Conde loop from Arona",
+        "distanceKm": 7.72,
+        "note": "Demanding loop of about 7.7 km over both peaks.",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/1542332/mountain-hikes-around-arona",
+        "ascentM": 390
+      },
+      {
+        "name": "Teide: PNT 07 Montaña Blanca – La Rambleta (+ Telesforo Bravo to the summit)",
+        "distanceKm": null,
+        "note": "Permit-only ascent from km 40 of the TF-21 via Refugio Altavista to La Rambleta (3,555 m); winter ice and snow closures.",
+        "url": null,
+        "source": "https://www.webtenerife.co.uk/-/media/files/que-visitar/parque-nacional-del-teide/relateddocument/nuevaregulacionaccesoteidewebdocxen.pdf",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Tenerife Top Training (T3) in La Caleta de Adeje has a FINA-approved 50 m, 10-lane pool and a 25 m, 6-lane pool, used mainly by teams and camps; no public day-pass or timetable was found. Adeje's municipal Piscina El Galeón (operated as Nexsport Club El Galeón) is the public option. Sea swimming is on the resort's breakwater-protected beaches and at La Caleta and El Puertito, and the Travesía South West Tenerife open-water race is held in Adeje; nearby Los Cristianos averages about 19.4 °C in February and 23.1 °C in August.",
+    "pools": [
+      {
+        "name": "Tenerife Top Training (T3), La Caleta de Adeje",
+        "distanceKm": null,
+        "note": "Outdoor FINA-approved 50 m pool with 10 lanes plus a 25 m, 6-lane pool; mainly organised camps and teams; individual public access not confirmed.",
+        "url": "https://tenerifetoptraining.com/campus-t3-en/",
+        "source": "https://www.webtenerife.co.uk/plan-trip/tourist-service-companies/sports-facilities/sports-centres/t3-tenerife-top-training",
+        "lengthM": 50
+      },
+      {
+        "name": "Piscina Municipal El Galeón / Nexsport Club El Galeón (Adeje)",
+        "distanceKm": null,
+        "note": "Municipal pool at Av. Palo Mayor 7 listed in the island pool plan; adult one-hour fee listed at EUR 3.50 as of July 2018; length not stated.",
+        "url": "https://www.swimmersguide.com/locations/18814",
+        "source": "https://www.swimmersguide.com/locations/18814",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Adeje coast (Travesía South West Tenerife course)",
+        "distanceKm": null,
+        "note": "Venue of the Travesía South West Tenerife open-water swim, listed for 2 May 2026 in Adeje; an earlier edition used Playa de Troya.",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/travesia-south-west-tenerife",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/travesia-south-west-tenerife"
+      },
+      {
+        "name": "El Puertito de Adeje",
+        "distanceKm": null,
+        "note": "Small cove reopened for swimming in June 2025 after water-quality tests; check for current notices.",
+        "url": null,
+        "source": "https://www.canarianweekly.com/posts/El-Puertito-Beach-in-Adeje-reopened-to-the-public-after-water-quality-deemed-safe"
+      },
+      {
+        "name": "La Caleta",
+        "distanceKm": null,
+        "note": "Fishing-village cove used as a base for guided snorkelling and diving; no organised swim programme found.",
+        "url": null,
+        "source": "https://www.manawa.com/en-GB/activity/canary-islands/costa-adeje-tenerife/snorkelling/snorkelling-by-boat-from-costa-adeje-to-la-caleta-tenerife/25443"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 19.4,
+      "summerC": 23.1,
+      "source": "https://www.seatemperatu.re/europe/santa-cruz-de-tenerife/los-cristianos/when.html"
+    }
   }
 }
