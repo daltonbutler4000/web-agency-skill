@@ -131,6 +131,15 @@
         "lon": null,
         "url": null,
         "source": "https://www.komoot.com/highlight/362079"
+      },
+      {
+        "name": "Bike4youtenerife",
+        "type": "rental",
+        "note": "Road-bike rental shop with guided tours near Playa de las Américas (Strava club lists Costa Adeje).",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/bike4youtenerife/",
+        "source": "https://www.strava.com/clubs/266382?hl=en-GB"
       }
     ],
     "groupRides": [
@@ -161,6 +170,13 @@
         "note": "Non-competitive long-distance single-stage event circling Mount Teide (listed 11 April 2026); discipline details not visible in the search snippet.",
         "url": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/",
         "source": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/"
+      },
+      {
+        "name": "Cicloturista por el Oro (La Laguna)",
+        "month": null,
+        "note": "Non-competitive ride in La Laguna listed by TrainerDay; details not visible.",
+        "url": null,
+        "source": "https://trainerday.com/events/es/santa-cruz-de-tenerife"
       }
     ]
   },
@@ -344,20 +360,58 @@
       "facebook": null,
       "website": null,
       "source": "https://www.strava.com/clubs/LetsGoMetabolic",
-      "note": "Strava club listed in Adeje, tied to a coaching business and referencing Ironman 70.3 preparation; page appears to date from 2022 — may be inactive."
+      "note": "Strava club listed in Adeje (~92 members per search snippet), tied to a coaching business with weekly swim/bike/run training; page text references 2022 Ironman 70.3 — may be dated."
+    },
+    {
+      "name": "C.D. Espíritu Triabona Adeje",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://eldigitalsur.com/deportes/page/48/",
+      "note": "Adeje triathlon club mentioned in local press (2025 team photo and new kit). Training details not found."
+    },
+    {
+      "name": "Bike4youtenerife",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/266382",
+      "instagram": null,
+      "facebook": "https://www.facebook.com/bike4youtenerife/",
+      "website": null,
+      "source": "https://www.strava.com/clubs/266382?hl=en-GB",
+      "note": "Road-bike rental shop and guided-tours business near Playa de las Américas, listed in Costa Adeje; ~97 members on its Strava club per search snippet."
     }
   ],
   "beaches": [
     {
       "name": "Playa del Duque",
-      "sand": "unknown",
+      "sand": "golden",
       "origin": "unknown",
       "distanceKm": 1,
       "lat": 28.092,
       "lon": -16.741,
       "wikipediaTitle": null,
-      "note": "Costa Adeje's smartest resort beach, noted for its setting, shops and restaurants; sand type/origin not stated in the sources found.",
-      "source": "https://www.lonelyplanet.com/articles/best-beaches-in-tenerife"
+      "note": "Costa Adeje's smartest resort beach; guides describe the sand variously as fine golden or fine white. Origin not stated in the sources found.",
+      "source": "https://www.travelsupermarket.com/en-gb/blog/destinations/spain/canary-islands/tenerife/best-beaches-tenerife/"
     },
     {
       "name": "Playa de Fañabé",
@@ -367,8 +421,19 @@
       "lat": 28.085,
       "lon": -16.736,
       "wikipediaTitle": null,
-      "note": "Main Costa Adeje resort beach, noted for watersports; sand type/origin not stated in the sources found.",
+      "note": "Main Costa Adeje resort beach, noted for watersports; sand type and origin not stated in any source found.",
       "source": "https://www.lonelyplanet.com/articles/best-beaches-in-tenerife"
+    },
+    {
+      "name": "Playa de Las Vistas (Los Cristianos / Las Américas)",
+      "sand": "golden",
+      "origin": "artificial",
+      "distanceKm": 5,
+      "lat": 28.05,
+      "lon": -16.722,
+      "wikipediaTitle": null,
+      "note": "Golden-sand artificial beach a few km south along the promenade.",
+      "source": "https://www.wikipedia.org/wiki/Playa_de_Las_Teresitas"
     }
   ],
   "property": {
@@ -424,10 +489,16 @@
     "cosmopolitan": "A purpose-built, upmarket international resort area (hotels, shopping centres, beach clubs) rather than a town with its own civic life; the old town of Adeje sits inland. Character note is general knowledge.",
     "internationalCommunity": "Very international by population and visitors; in sport this means English-capable commercial operators (training centre, guided rides, UK/Irish cycling holidays) rather than resident clubs.",
     "dining": null,
-    "coworking": [],
+    "coworking": [
+      {
+        "name": "Regus Costa Adeje",
+        "url": "https://www.regus.com/en/es/canary-islands/coworking",
+        "source": "https://www.regus.com/en/es/canary-islands/coworking"
+      }
+    ],
     "seasonality": "year-round",
     "seasonalityNote": "Open all year; winter is high season.",
-    "remoteWork": null,
+    "remoteWork": "Described by one guide as among the most popular bases for digital nomads on the island; Regus lists a Costa Adeje coworking office.",
     "pros": [
       "Densest cluster of cycling/triathlon services on the island",
       "Confirmed English-capable operators (Tenerife Top Training, Cycling in Tenerife, UK/Irish packages)",
@@ -456,7 +527,7 @@
     },
     "beach": {
       "value": 6,
-      "rationale": "Well-kept resort beaches within walking distance; sand type/origin not confirmed by sources in this research."
+      "rationale": "Well-kept resort beaches in walking distance (Playa del Duque described as golden/white sand), plus artificial golden Las Vistas nearby; origin of the Adeje beaches not confirmed."
     },
     "townLife": {
       "value": 5,

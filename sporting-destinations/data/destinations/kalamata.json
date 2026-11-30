@@ -4,5 +4,537 @@
   "region": "Peloponnese",
   "country": "Greece",
   "lat": 37.0389,
-  "lon": 22.1142
+  "lon": 22.1142,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Kalamata",
+  "summary": "A working mainland city of about 59,000 with a 2-2.5 km seafront and the Taygetos pass - a 32 km, 1,400 m climb - starting at the edge of town. It has a real local scene (Kalamata Running Project, the Messinia runners' association, the mountaineering club, several bike shops) but nothing confirmed as English-speaking. The city beach is mostly pebble and the small airport has only seasonal UK flights.",
+  "population": {
+    "value": 58816,
+    "year": 2021,
+    "source": "https://en.wikipedia.org/wiki/Kalamata",
+    "note": null
+  },
+  "airport": {
+    "name": "Kalamata International Airport",
+    "code": "KLX",
+    "distanceKm": 9,
+    "driveMinutes": 15,
+    "ukFlights": "seasonal direct",
+    "source": "https://www.youroverseashome.com/greece/articles/greece-flights-in-2026/",
+    "note": "Distance/drive time are approximate general knowledge. Jet2 flew up to twice weekly from May to early November 2026 and British Airways moves its summer service to Gatwick; no winter UK direct flights were found. Being on the mainland, Athens airport is reachable by road in winter (journey time not source-verified)."
+  },
+  "cycling": {
+    "overview": "The strongest road riding of the four for sustained climbing: Climbfinder lists the Taygetos Pass from Kalamata via Artemisia at 32.3 km, 1,409 m and 4.4% (17 hairpins, summit about 1,313 m), with a second approach via Ladas and the descent to Sparta. Komoot has a 97.6 km / 2,590 m loop from Kalamata, Edelweiss lists about 40 road routes (best March-June and September-October), and Cycling Weekly has run a Messenia feature. Kalamata also has urban bike lanes used by city tours. No road-cycling club was confirmed; a bike shop (Basement) runs a race team and MTB tours.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Taygetos Pass from Kalamata via Artemisia",
+        "distanceKm": 32.3,
+        "elevationGainM": 1409,
+        "avgGradientPct": 4.4,
+        "summitM": 1313,
+        "distanceFromTownKm": 0,
+        "lat": null,
+        "lon": null,
+        "note": "Steepest stretch about 8.9%, 17 hairpins. Main road to Sparta (Langada pass road).",
+        "source": "https://climbfinder.com/en/climbs/taygetos-pass-kalamata-artemisia"
+      },
+      {
+        "name": "Taygetos Pass from Kalamata via Ladas",
+        "distanceKm": 31.9,
+        "elevationGainM": 1447,
+        "avgGradientPct": 4.5,
+        "summitM": 1313,
+        "distanceFromTownKm": 0,
+        "lat": null,
+        "lon": null,
+        "note": "Alternative Kalamata-side approach.",
+        "source": "https://climbfinder.com/en/climbs/taygetos-pass-kalamata-ladas"
+      },
+      {
+        "name": "Taygetos Pass from Sparta",
+        "distanceKm": 22.2,
+        "elevationGainM": 1096,
+        "avgGradientPct": 4.9,
+        "summitM": 1311,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Far side of the pass - the return leg of an out-and-back or a big loop.",
+        "source": "https://climbfinder.com/en/climbs/taygetos-pass-sparta"
+      }
+    ],
+    "places": [
+      {
+        "name": "Bike - Park",
+        "type": "shop",
+        "note": "Bicycle shop at Aristomenous 121, Kalamata.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/bikeparkkalamata/",
+        "source": "https://www.facebook.com/bikeparkkalamata/"
+      },
+      {
+        "name": "Basement street & bike Shop",
+        "type": "shop",
+        "note": "Service, sales, bike rental, MTB tours and a race team.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/basementstreetshop/",
+        "source": "https://www.facebook.com/basementstreetshop/"
+      },
+      {
+        "name": "Bike & Run Expert",
+        "type": "shop",
+        "note": "Seen as a Facebook page name only; presumed bike/running retailer - not otherwise confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/BikeRunExpert/",
+        "source": "https://www.facebook.com/BikeRunExpert/"
+      },
+      {
+        "name": "Rent a bike Kalamata",
+        "type": "rental",
+        "note": "Bike rental aimed at visitors riding around the city.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/rentabikekalamata/",
+        "source": "https://www.facebook.com/rentabikekalamata/"
+      }
+    ],
+    "groupRides": [],
+    "events": []
+  },
+  "running": {
+    "overview": "The best running structure of the four: an amateur club (Kalamata Running Project, 8 years old), the Messinia runners' association (S.D.Y. Messinias) which organises the Kalamata Half Marathon with the municipality, and the mountaineering club's Kalamata Mountain Run on Mount Kalathi. The seafront along Navarinou runs the length of the 2-2.5 km beach, and a 5 km race is held on the port promenade. Bigger events are elsewhere in Messinia (Messinia Challenge, Ironman 70.3 Costa Navarino, Taygetos Challenge at Kardamili).",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Navarinou seafront",
+        "distanceKm": 2.5,
+        "note": "Coastal road and promenade running the length of the 2-2.5 km city beach; distance is the beach length, the promenade itself was not measured in sources.",
+        "source": "https://www.themediterraneantraveller.com/kalamata-guide/"
+      }
+    ],
+    "trail": "Mount Kalathi and the Taygetos range rise directly behind the city: Kalamata Mountain Run (25 km / 9 km, September) and the Taygetos Challenge / Taygetos Marathon 40 km from Kardamili (March).",
+    "tracks": [],
+    "events": [
+      {
+        "name": "Kalamata Half Marathon",
+        "month": null,
+        "distances": "21k",
+        "url": null,
+        "source": "https://runnermagazine.gr/wp-content/uploads/2025/10/Kalamata-half-2025.pdf"
+      },
+      {
+        "name": "Kalamata Mountain Run",
+        "month": "September",
+        "distances": "25k/9k",
+        "url": "https://events.kalamata.gr/en/event/kalamata-mountain-run-2/",
+        "source": "https://gotrail.run/el/event/kalamata-mountain-run"
+      },
+      {
+        "name": "Taygetos Challenge (Kardamili)",
+        "month": "March",
+        "distances": "40k mountain marathon (other distances not confirmed)",
+        "url": "https://itra.run/Races/RaceDetails/15th.Taygetos.Challenge.Taygetos.Marathon.40Km/2026/114980",
+        "source": "https://itra.run/Races/RaceDetails/15th.Taygetos.Challenge.Taygetos.Marathon.40Km/2026/114980"
+      },
+      {
+        "name": "Messinia Challenge (formerly Navarino Challenge)",
+        "month": "May",
+        "distances": "21k/10k/5k/1k",
+        "url": "https://visitgreece.gr/events/sports/messinia-challenge-2026/",
+        "source": "https://visitgreece.gr/events/sports/messinia-challenge-2026/"
+      },
+      {
+        "name": "Kalamata port promenade 5 km run",
+        "month": "August",
+        "note": "Aggregator listing for 5 Aug 2026; name of the race not shown.",
+        "url": null,
+        "source": "https://www.trainerday.com/events/greece/kalamata-gr"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Kalamata Running Project",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/KalamataRunningProject/",
+      "website": "https://kalamatarunningproject.gr",
+      "source": "https://www.facebook.com/KalamataRunningProject/",
+      "note": "Amateur running club, about 2,241 Facebook likes as shown; recently marked its 8th anniversary. Meeting times and language not shown."
+    },
+    {
+      "name": "S.D.Y. Messinias (Messinia runners' association)",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://runnermagazine.gr/wp-content/uploads/2025/10/Kalamata-half-2025.pdf",
+      "note": "Organiser of the Kalamata Half Marathon with the Municipality of Kalamata. Seen as an abbreviation (Σ.Δ.Υ. Μεσσηνίας) in the race document; no contact details seen."
+    },
+    {
+      "name": "EOS Kalamatas (Kalamata Mountaineering Club)",
+      "sport": "trail",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/oreibatikos.kalamatas/",
+      "website": null,
+      "source": "https://www.facebook.com/oreibatikos.kalamatas/",
+      "note": "Hiking and mountaineering club; organises the Kalamata Mountain Run on Mount Kalathi."
+    },
+    {
+      "name": "Basement street & bike Shop race team",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/basementstreetshop/",
+      "website": null,
+      "source": "https://www.facebook.com/basementstreetshop/",
+      "note": "Bike shop that lists MTB tours and a race team; whether it runs open group rides is not stated."
+    },
+    {
+      "name": "Explore Messinia",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": {
+        "name": "Explore Messinia office, Kalamata city centre",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.discovergreece.com/activities-tours/e-mountain-bike-tour-kalamata-olive-routes",
+      "note": "Guided e-MTB \"olive routes\" tours starting from its city-centre office."
+    },
+    {
+      "name": "ClimbUp Outdoor Activities",
+      "sport": "other",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/ClimbUpOutdoorActivities/",
+      "website": null,
+      "source": "https://www.facebook.com/ClimbUpOutdoorActivities/",
+      "note": "Outdoor activities company in Kalamata; activities not detailed in the result."
+    },
+    {
+      "name": "Navarino Outdoors (Costa Navarino)",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://cyclingweekly.com/news/ride-greece-messin-in-messenia-5556",
+      "note": "Cycle hire and guided rides for novices to experts at the Costa Navarino resort in western Messinia - a drive from Kalamata, not a city club."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Kalamata city beach (Navarinou)",
+      "sand": "pebble",
+      "origin": "natural",
+      "distanceKm": 1.5,
+      "lat": 37.022,
+      "lon": 22.125,
+      "wikipediaTitle": null,
+      "note": "About 2-2.5 km long; smooth grey pebbles in parts and coarse sand with small pebbles in others. Distance from the centre is approximate.",
+      "source": "https://www.themediterraneantraveller.com/kalamata-guide/"
+    },
+    {
+      "name": "Verga / Almyros",
+      "sand": "pebble",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Eastern extension of the city beach with beach bars and clubs; Almyros and Mikri Mantineia are mostly pebbly.",
+      "source": "https://www.discovergreece.com/travel-ideas/best-of/13-best-beaches-near-kalamata"
+    },
+    {
+      "name": "Santova",
+      "sand": "mixed",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "South-east of the city on the Mani road; described as having finer sand than neighbouring pebbly beaches.",
+      "source": "https://www.discovergreece.com/travel-ideas/best-of/13-best-beaches-near-kalamata"
+    },
+    {
+      "name": "Bouka (Messini)",
+      "sand": "golden",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "About 3.5 km of coarse yellow sand west of Kalamata near Messini; exact distance not confirmed by the source.",
+      "source": "https://www.discovergreece.com/travel-ideas/best-of/13-best-beaches-near-kalamata"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 2593,
+      "period": "Jun 2026",
+      "status": "estimate",
+      "note": "Indomio asking price for Kalamata \"Kentro\" (centre) zone, +4.98% y/y. The municipality-wide figure found is older: EUR 2,461/m² in Aug 2025 (zones EUR 718-3,231/m²).",
+      "source": "https://www.indomio.gr/agora-akiniton/peloponnisos/kalamata/kentro/"
+    },
+    "rentPerSqmEur": {
+      "value": 9.43,
+      "period": "Jun 2026",
+      "status": "estimate",
+      "note": "Indomio asking rent for the Kentro zone, +11.07% y/y. Municipality-wide: EUR 8.50/m² in Aug 2025.",
+      "source": "https://www.indomio.gr/agora-akiniton/peloponnisos/kalamata/kentro/"
+    },
+    "twoBedEur": {
+      "low": 165000,
+      "high": 225000,
+      "status": "estimate",
+      "note": "derived from the €/m² asking figure x 75 m², +/-15%",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 230000,
+      "high": 315000,
+      "status": "estimate",
+      "note": "derived from the €/m² asking figure x 105 m², +/-15%",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 600,
+      "high": 810,
+      "status": "estimate",
+      "note": "2-bed (75 m²) per month, derived from the €/m²/month asking rent, +/-15%",
+      "source": null
+    },
+    "roomRentEur": {
+      "low": 280,
+      "high": 390,
+      "status": "estimate",
+      "note": "rough guess at 40-55% of a 2-bed rent; no room-rent source found",
+      "source": null
+    },
+    "budget180kGbp": "Estimate: about EUR 205,000 is roughly 80 m² at central asking prices - a 2-bed apartment in the centre or near the seafront, or something larger in outer districts where zone averages are far lower.",
+    "listingLinks": [
+      {
+        "label": "Indomio - Kalamata price trends",
+        "url": "https://www.indomio.gr/en/agora-akiniton/peloponnisos/kalamata/"
+      },
+      {
+        "label": "Indomio - Kalamata centre price trends",
+        "url": "https://www.indomio.gr/agora-akiniton/peloponnisos/kalamata/kentro/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A genuine Greek regional city rather than a resort, with urban bike lanes and a long seafront; Greek-speaking in daily life.",
+    "internationalCommunity": "A Facebook page targeting expats and digital nomads in Kalamata exists, but no expat sports group or English-speaking club was found.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "year-round",
+    "seasonalityNote": "As a mainland city of about 59,000 it functions all year; the beach-bar strip at Verga and resort operations elsewhere in Messinia (Costa Navarino) are summer-weighted, and UK flights stop in early November.",
+    "remoteWork": "Looks workable as a year-round base at lower cost than the islands; no coworking space was found in searches and winter international travel means going via Athens.",
+    "pros": [
+      "32 km / 1,400 m Taygetos climb from the door",
+      "Year-round mainland city with real local running clubs and several bike shops",
+      "Lowest rents of the mainland/large-town options found (about EUR 8.5-9.4/m²)",
+      "Mountain trails directly behind the city"
+    ],
+    "cons": [
+      "City beach is mostly pebble",
+      "No confirmed English-speaking club",
+      "UK flights May-early November only",
+      "No Strava club for the city turned up in search"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 7,
+      "rationale": "Long Taygetos pass climbs from town and about 40 mapped road routes, but no road club or cyclist services comparable to Mallorca were found."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Two running organisations, a half marathon, a seafront and mountain races, though no track or specialist shop was confirmed."
+    },
+    "community": {
+      "value": 3,
+      "rationale": "Active local clubs exist but their openness to English speakers is unknown; no international group found."
+    },
+    "beach": {
+      "value": 4,
+      "rationale": "Long city beach but mostly pebble/coarse sand; proper sand is at Bouka or Santova outside town."
+    },
+    "townLife": {
+      "value": 7,
+      "rationale": "Year-round working city of about 59,000 with a seafront, less cosmopolitan than Palma."
+    },
+    "accessibility": {
+      "value": 4,
+      "rationale": "Small airport close by with seasonal UK flights; winter means a road transfer or flight via Athens."
+    }
+  },
+  "communities": [
+    {
+      "name": "Kalamata Running Project",
+      "platform": "facebook",
+      "topic": "running",
+      "members": 2241,
+      "membersAsOf": "page likes, search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/KalamataRunningProject/",
+      "source": "https://www.facebook.com/KalamataRunningProject/",
+      "note": "Amateur running club, 8 years old; website kalamatarunningproject.gr."
+    },
+    {
+      "name": "EOS Kalamatas (mountaineering club)",
+      "platform": "facebook",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/oreibatikos.kalamatas/",
+      "source": "https://www.facebook.com/oreibatikos.kalamatas/",
+      "note": "Organises the Kalamata Mountain Run."
+    },
+    {
+      "name": "Kalamata Greece accommodation & experiences for expats, digital nomads",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/p/Kalamata-Greece-accommodation-experiences-for-expats-digital-nomads-100085644597756/",
+      "source": "https://www.facebook.com/p/Kalamata-Greece-accommodation-experiences-for-expats-digital-nomads-100085644597756/",
+      "note": "English-titled page aimed at expats/nomads; activity level unknown."
+    },
+    {
+      "name": "Neilson Cycling",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/283527",
+      "source": "https://www.strava.com/clubs/283527?hl=en-GB",
+      "note": "UK holiday company club; result showed a member located at Messini/Buca near Kalamata, where Neilson operates a beach club - seasonal guests, not residents."
+    },
+    {
+      "name": "iCycling.gr",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 329,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/icycling-gr-1672",
+      "source": "https://www.strava.com/clubs/icycling-gr-1672",
+      "note": "Greece-wide cycling club, not town-specific."
+    },
+    {
+      "name": "GrCycling",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/242914",
+      "source": "https://www.strava.com/clubs/242914",
+      "note": "Greece-wide club; not town-specific."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Climbfinder lists the Taygetos Pass from Kalamata via Artemisia at 32.3 km, 1,409 m and 4.4%, and a Swiss airline destination guide lists about 40 road-cycling routes around Kalamata.",
+      "source": "https://climbfinder.com/en/climbs/taygetos-pass-kalamata-artemisia"
+    },
+    {
+      "text": "UK holiday operator Neilson runs road and mountain biking from its Messinia beach club and publishes Peloponnese cycle routes; Costa Navarino has a cycling centre with rentals at the Westin resort.",
+      "source": "https://neilson.co.uk/beach/activities/mountain-and-road-biking/articles/four-cycle-routes-peloponnese"
+    },
+    {
+      "text": "No winter 2026/27 direct UK flights were found for any of the four airports; UK services found run roughly March/May to October/early November.",
+      "source": "https://www.youroverseashome.com/greece/articles/greece-flights-in-2026/"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "IRONMAN 70.3 Costa Navarino",
+      "month": "October",
+      "note": "Listed for 25 October 2026 at Costa Navarino, western Messinia - same regional unit, a drive from Kalamata.",
+      "url": "https://running.life/el/event/ironman-703-costa-navarino",
+      "source": "https://running.life/el/event/ironman-703-costa-navarino"
+    }
+  ],
+  "sceneSummary": "A genuinely local scene: Kalamata Running Project (about 2,200 Facebook likes), the Messinia runners' association, the mountaineering club and three or four bike shops, with international sport concentrated at Costa Navarino and Neilson's resort rather than in the city. Not found: any Kalamata Strava club, a road-cycling club, English-speaking groups, or cycling cafes."
 }

@@ -7,11 +7,11 @@
   "lon": -16.537,
   "researched": "2026-11-30",
   "wikipediaTitle": "El Médano",
-  "summary": "El Médano (municipality of Granadilla de Abona) is a small, windy, laid-back surf-and-kite town five minutes from Tenerife South airport, with long natural beaches and a quieter Teide ascent (38 km, ~2,290 m to the park sign) straight out of town. It is the cheapest of the three southern options (~3,000 €/m² at municipality level), has a Bike Point rental/guided-ride base and a local triathlon club (Trimedano), but the scene is small and no English-speaking club was confirmed.",
+  "summary": "El Médano (municipality of Granadilla de Abona) is a small (about 8,500 residents), windy, laid-back surf-and-kite town five minutes from Tenerife South airport, with long natural beaches and a quieter Teide ascent (38 km, ~2,290 m to the park sign) straight out of town. It is the cheapest of the three southern options (~3,000 €/m² at municipality level), has a Bike Point rental/guided-ride base and a local triathlon club (Trimedano), but the scene is small and no English-speaking club was confirmed.",
   "population": {
-    "value": 54942,
-    "year": null,
-    "source": "https://diariodeavisos.elespanol.com/2024/06/sur-de-tenerife-municipios-con-mas-poblacion/",
+    "value": 8537,
+    "year": 2022,
+    "source": "https://es.hispanopedia.com/wiki/El_M%C3%A9dano",
     "note": null
   },
   "airport": {
@@ -100,6 +100,13 @@
         "note": "Non-competitive long-distance single-stage event circling Mount Teide (listed 11 April 2026); discipline details not visible in the search snippet.",
         "url": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/",
         "source": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/"
+      },
+      {
+        "name": "Cicloturista por el Oro (La Laguna)",
+        "month": null,
+        "note": "Non-competitive ride in La Laguna listed by TrainerDay; details not visible.",
+        "url": null,
+        "source": "https://trainerday.com/events/es/santa-cruz-de-tenerife"
       }
     ]
   },
@@ -162,6 +169,25 @@
       "website": null,
       "source": "https://www.webtenerife.co.uk/plan-trip/tourist-service-companies/activity-companies/bike-point-tenerife",
       "note": "Rental centre since 2006 organising guided road, MTB and e-bike tours; one source names a Flemish owner. A Strava club named Bike Point Tenerife shows ~1,093 members per search snippet. Guide languages not confirmed."
+    },
+    {
+      "name": "C.D. Guaimán Atletismo (Granadilla de Abona)",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.planomato.com/es/adeje/n/carrera-popular-inclusiva",
+      "note": "Athletics club from Granadilla de Abona, started in 2014 with about 60 members; co-organised an inclusive popular race with the town council. Training times/place not found."
     }
   ],
   "beaches": [
@@ -173,19 +199,19 @@
       "lat": 28.045,
       "lon": -16.537,
       "wikipediaTitle": null,
-      "note": "Long natural, windy town beach, popular for windsurfing and kitesurfing; sand colour not stated in the source found.",
-      "source": "https://news.yahoo.com/8-best-beaches-tenerife-110306749.html"
+      "note": "Long, windy town beach, popular for windsurfing and kitesurfing; described as entirely natural (unlike the island's imported-sand beaches). Sand colour not stated in the sources found.",
+      "source": "https://www.wikipedia.org/wiki/Playa_de_Las_Teresitas"
     },
     {
       "name": "Playa de La Tejita",
-      "sand": "unknown",
+      "sand": "golden",
       "origin": "unknown",
       "distanceKm": 2.5,
       "lat": 28.032,
       "lon": -16.556,
       "wikipediaTitle": null,
-      "note": "Long beach on the far side of Montaña Roja; named in beach lists but sand type/origin not stated in the sources found.",
-      "source": "https://news.yahoo.com/8-best-beaches-tenerife-110306749.html"
+      "note": "Long beach beyond Montaña Roja; one guide describes golden sand and red volcanic formations. \"Natural\" was implied but not explicitly stated in the sources found.",
+      "source": "https://www.travelsupermarket.com/en-gb/blog/destinations/spain/canary-islands/tenerife/best-beaches-tenerife/"
     }
   ],
   "property": {
@@ -244,7 +270,7 @@
     "coworking": [],
     "seasonality": "year-round",
     "seasonalityNote": "Year-round sun; persistent strong wind is the defining feature.",
-    "remoteWork": null,
+    "remoteWork": "No coworking space was found in El Médano; guides describe it as a bohemian, windy surf-and-kite town — a lifestyle base rather than a coworking hub.",
     "pros": [
       "Quieter Teide ascent from the door",
       "Long natural beaches",
@@ -273,7 +299,7 @@
     },
     "beach": {
       "value": 6,
-      "rationale": "Long natural sand beaches on the doorstep, though windy and sand colour was not confirmed by sources."
+      "rationale": "Long natural beaches on the doorstep (La Tejita described as golden), but exposed and very windy."
     },
     "townLife": {
       "value": 5,

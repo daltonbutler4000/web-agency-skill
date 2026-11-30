@@ -4,5 +4,586 @@
   "region": "Corfu",
   "country": "Greece",
   "lat": 39.6243,
-  "lon": 19.9217
+  "lon": 19.9217,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Corfu (city)",
+  "summary": "An elegant Venetian-era town of about 31,000 with the airport on its doorstep, a long-standing British community and a visible cycling-advocacy scene (Corfu Loves Bicycles, The Cycling Route shop, a 191-member Strava club). Pantokrator gives a 15-17 km climb and the trail-running calendar is strong, but no confirmed English-speaking sports club was found and UK flights run roughly March-October.",
+  "population": {
+    "value": 30737,
+    "year": 2021,
+    "source": "https://en.wikipedia.org/wiki/List_of_cities_and_towns_in_Greece",
+    "note": null
+  },
+  "airport": {
+    "name": "Corfu International Airport \"Ioannis Kapodistrias\"",
+    "code": "CFU",
+    "distanceKm": 3,
+    "driveMinutes": 10,
+    "ukFlights": "seasonal direct",
+    "source": "https://www.newcastleairport.com/media/wlwl3nna/flight-guide.pdf",
+    "note": "Distance/drive time are approximate general knowledge. An airport flight guide shows easyJet to Corfu March-October and Jet2 April-October; no winter 2026/27 UK direct service was found, so winter travel means connecting via Athens."
+  },
+  "cycling": {
+    "overview": "The headline climb is Mount Pantokrator: Bikeclimbs lists the north side at 15.2 km / 770 m / 5.1% and the south side (Faixas to the summit) at 17.1 km / about 790 m / 4.6% with ramps to 16%, finishing with a very steep final kilometre. Komoot and Bikemap have plenty of loops (Bikemap lists 93 routes near Corfu). The local scene is more visible than on Kefalonia: The Cycling Route (workshop, bike fitting, rentals, \"cycling community\"), the NGO-run Corfu Loves Bicycles page with events in Greek and English, and a Corfu cycling club on Strava with 191 members. Road quality and traffic were not covered by sources.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Pantokrator from the north (\"Pantokrator North - to the line\")",
+        "distanceKm": 15.19,
+        "elevationGainM": 770,
+        "avgGradientPct": 5.1,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": 39.748,
+        "lon": 19.872,
+        "note": "Coordinates are the approximate summit. Komoot notes the northern side is the steeper/more challenging one.",
+        "source": "https://bikeclimbs.com/climb/greece/peloponnese-western-greece-and-the-ionian/corfu-regional-unit/lafki/pantokrator-north---to-the-line"
+      },
+      {
+        "name": "Pantokrator from the south (Faixas to summit)",
+        "distanceKm": 17.1,
+        "elevationGainM": 790,
+        "avgGradientPct": 4.6,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": 39.748,
+        "lon": 19.872,
+        "note": "Maximum gradient 16.2%; elevation gain is approximate as quoted.",
+        "source": "https://bikeclimbs.com/climb/greece/peloponnese-western-greece-and-the-ionian/corfu-regional-unit/kato-agios-markos/faixas-to-pantokrator-summit"
+      },
+      {
+        "name": "Pantokrator summit ramp",
+        "distanceKm": 1.06,
+        "elevationGainM": 116,
+        "avgGradientPct": 11,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Final section only; maximum gradient quoted as 36.3% (likely GPS noise).",
+        "source": "https://bikeclimbs.com/climb/greece/peloponnese-western-greece-and-the-ionian/corfu-regional-unit/kassopaia-municipal-unit/pantokrator-summit"
+      },
+      {
+        "name": "Klimatia - Zygos to Strinilas junction",
+        "distanceKm": 9.3,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Tops out around 423 m; maximum gradient 13.1%; average not shown.",
+        "source": "https://bikeclimbs.com/climb/greece/peloponnese-western-greece-and-the-ionian/corfu-regional-unit/kiprianades/pantokrator-klimatia---zygos-to-strinilas-junction"
+      }
+    ],
+    "places": [
+      {
+        "name": "The Cycling Route",
+        "type": "shop",
+        "note": "Bike workshop, cycling apparel, bike fitting, rentals, cycling holidays and a \"cycling community\"; a TrainerRoad forum user also recommends its Instagram account corfu_cycling_routes for route advice and rentals.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/CorfuCyclingRoutes/",
+        "source": "https://www.facebook.com/CorfuCyclingRoutes/"
+      },
+      {
+        "name": "GEO bicycling & more (Dassia)",
+        "type": "rental",
+        "note": "Bike rental and guided rides at Dassia, north of Corfu Town.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/GEO.bicycling.Dassia.CORFU.GR/",
+        "source": "https://www.facebook.com/GEO.bicycling.Dassia.CORFU.GR/"
+      },
+      {
+        "name": "Ride The Town Corfu",
+        "type": "rental",
+        "note": "Bike rental / guided town rides.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/RideTheTownCorfu/",
+        "source": "https://www.facebook.com/RideTheTownCorfu/"
+      }
+    ],
+    "groupRides": [],
+    "events": []
+  },
+  "running": {
+    "overview": "Corfu has the strongest trail calendar of the four: the Corfu Mountain Trail (14th edition, 2-3 May 2026, distances from about 12 km up to a 100 km-plus ultra over Pantokrator) and the Corfu Old Town Trail, a town race since 2013 with around 500 runners. Clubs found are local - APS Runners of Corfu \"Archilochos\", Runners of Southern Corfu (Lefkimmi) and the Russian-language Corfu Sea Runners - plus commercial running tours by Sole of Corfu and Trail Travellers. The Corfu Half Marathon only appears in 2021 listings (cancelled) and was not confirmed as current.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Corfu Town seafront (Great Runs guide)",
+        "distanceKm": null,
+        "note": "Great Runs has a Corfu guide; route specifics were not shown in search results.",
+        "source": "https://greatruns.com/greek-islands-corfu/"
+      }
+    ],
+    "trail": "Corfu Mountain Trail over Pantokrator (May), Arkoudilas Trail in the south, mountain races near Acharavi, and the 220 km Corfu Trail long-distance path.",
+    "tracks": [],
+    "events": [
+      {
+        "name": "Corfu Mountain Trail",
+        "month": "May",
+        "distances": "approx. 104k/45k/25k/12k (4 races; ITRA lists a 43.8 km \"Rain Trail\" and 12.1 km \"Quick Trail\")",
+        "url": "https://itra.run/Races/RaceDetails/Corfu.Mountain.Trail.CORFU.MOUNTAIN.TRAIL.ULTRA/2026/105833",
+        "source": "https://www.strava.com/clubs/189767?hl=en-GB"
+      },
+      {
+        "name": "Corfu Old Town Trail",
+        "month": "September",
+        "distances": null,
+        "url": "https://trainerday.com/events/gr/corfu-old-town-trail-2026",
+        "source": "https://trainerday.com/events/gr/corfu-old-town-trail-2026"
+      },
+      {
+        "name": "Lefkimmi Run / Arkoudilas Trail (south Corfu)",
+        "month": null,
+        "distances": null,
+        "url": "https://mykerkyra.com/en/?p=42456",
+        "source": "https://mykerkyra.com/en/?p=42456"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Corfu cycling club on Strava (club 189767; name not shown in result)",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/189767",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/189767?hl=en-GB",
+      "note": "191 members as shown in search result (Nov 2026); the club page promotes the Corfu Mountain Trail."
+    },
+    {
+      "name": "Corfu Loves Bicycles (NGO Orthopetalia)",
+      "sport": "cycling",
+      "community": "mixed",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "Greek",
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/corfulovesbicycles/",
+      "website": null,
+      "source": "https://www.facebook.com/corfulovesbicycles/",
+      "note": "Page created by the NGO Orthopetalia to promote cycling in Corfu; description in English and events listed in Greek and English. Advocacy/community rides rather than a road-racing club; schedule not shown."
+    },
+    {
+      "name": "The Cycling Route (shop community)",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/CorfuCyclingRoutes/",
+      "website": null,
+      "source": "https://www.facebook.com/CorfuCyclingRoutes/",
+      "note": "Shop page lists a \"cycling community\" alongside workshop, bike fitting, rentals and cycling holidays; group-ride details not shown. Instagram handle corfu_cycling_routes mentioned by a forum user (URL not seen)."
+    },
+    {
+      "name": "APS Runners of Corfu \"Archilochos\"",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://mykerkyra.com/en/?p=42456",
+      "note": "Athletic club that co-organises mountain running races with the SEVAS \"O Viktor\" association."
+    },
+    {
+      "name": "Runners of Southern Corfu",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://southcorfurunners.com",
+      "source": "https://mykerkyra.com/en/?p=42456",
+      "note": "Founded 2018; organises the Lefkimmi Run and Arkoudilas Trail. Based in the south of the island, well away from Corfu Town."
+    },
+    {
+      "name": "Corfu Sea Runners (CSR)",
+      "sport": "running",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Russian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/corfusearunners/",
+      "website": null,
+      "source": "https://www.facebook.com/corfusearunners/",
+      "note": "Running group whose page is written mostly in Russian."
+    },
+    {
+      "name": "Sole of Corfu",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://visit.corfu.gr/el/mi-katigoriopoihmeno/sole-of-corfu/",
+      "note": "Running tours, day tours and personal coaching; recommended (with Trail Travellers) by the Great Runs guide as a local group offering running tours."
+    },
+    {
+      "name": "Walk The Corfu Trail",
+      "sport": "other",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/WalkTheCorfuTrail/",
+      "website": null,
+      "source": "https://www.facebook.com/WalkTheCorfuTrail/",
+      "note": "Hiking on the 220 km Corfu Trail."
+    },
+    {
+      "name": "Corfu Outdoor & Leisure Activities",
+      "sport": "multi",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/CorfuOutdoor.LeisureActivities/",
+      "website": null,
+      "source": "https://www.facebook.com/CorfuOutdoor.LeisureActivities/",
+      "note": "Hiking, cycling and kayak/SUP trips."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Mon Repos",
+      "sand": "mixed",
+      "origin": "natural",
+      "distanceKm": 3,
+      "lat": 39.606,
+      "lon": 19.927,
+      "wikipediaTitle": null,
+      "note": "Small town beach about 3 km south of the centre with coarse sand, shallow water, loungers and a beach bar.",
+      "source": "https://greeka.com/ionian/corfu/beaches"
+    },
+    {
+      "name": "Dassia",
+      "sand": "mixed",
+      "origin": "natural",
+      "distanceKm": 12.5,
+      "lat": 39.683,
+      "lon": 19.838,
+      "wikipediaTitle": null,
+      "note": "Resort beach 12-13 km north (city bus 7); sand type not stated in sources.",
+      "source": "https://www.jet2holidays.com/things-to-do/corfu/nearby-beaches"
+    },
+    {
+      "name": "Glyfada",
+      "sand": "golden",
+      "origin": "natural",
+      "distanceKm": 15.5,
+      "lat": 39.586,
+      "lon": 19.817,
+      "wikipediaTitle": null,
+      "note": "Soft golden sand, organised, Blue Flag; 15-16 km across the island on the west coast.",
+      "source": "https://atcorfu.com/best-corfu-beaches"
+    },
+    {
+      "name": "Ermones",
+      "sand": "mixed",
+      "origin": "natural",
+      "distanceKm": 15,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Quieter west-coast cove with a mix of sand and pebble.",
+      "source": "https://visit.corfu.gr/beaches/ermones-beach/"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 2966,
+      "period": "Jul 2026",
+      "status": "estimate",
+      "note": "Indomio asking price for Corfu (island/municipality level), +12.48% y/y; Kassiopi is the dearest zone at EUR 4,698/m². A Corfu-Town-only sale figure was not shown.",
+      "source": "https://www.indomio.gr/en/agora-akiniton/nisia-ioniou/kerkyra/"
+    },
+    "rentPerSqmEur": {
+      "value": 11.23,
+      "period": "Jul 2026",
+      "status": "verified",
+      "note": "Indomio asking rent for Corfu town (highest rental zone on the island); island average EUR 10.08/m².",
+      "source": "https://www.indomio.gr/en/agora-akiniton/nisia-ioniou/kerkyra/"
+    },
+    "twoBedEur": {
+      "low": 190000,
+      "high": 255000,
+      "status": "estimate",
+      "note": "derived from the €/m² asking figure x 75 m², +/-15%",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 265000,
+      "high": 360000,
+      "status": "estimate",
+      "note": "derived from the €/m² asking figure x 105 m², +/-15%",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 720,
+      "high": 970,
+      "status": "estimate",
+      "note": "2-bed (75 m²) per month, derived from the €/m²/month asking rent, +/-15%",
+      "source": null
+    },
+    "roomRentEur": {
+      "low": 340,
+      "high": 460,
+      "status": "estimate",
+      "note": "rough guess at 40-55% of a 2-bed rent; no room-rent source found",
+      "source": null
+    },
+    "budget180kGbp": "Estimate: about EUR 205,000 is roughly 65-70 m² at the island average asking price - a small 2-bed or 1-bed apartment in or near Corfu Town; old-town and sea-view property is likely well above the average.",
+    "listingLinks": [
+      {
+        "label": "Indomio - Corfu price trends",
+        "url": "https://www.indomio.gr/en/agora-akiniton/nisia-ioniou/kerkyra/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A UNESCO-listed Venetian old town with a university and a long British connection (the British Vice Consulate is at 18 Mantzarou Street); more outward-looking than its size suggests.",
+    "internationalCommunity": "A dated (2007) press article put British residents on the island at over 10,000; expat guides name a Corfu Expats Club and a Corfu International Women's Club. No English-language sports club was confirmed, and the one clearly international running group found is Russian-speaking.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "mixed",
+    "seasonalityNote": "One expat guide says Corfu keeps a lively community year-round, and the town itself is a working capital, but UK flights run roughly March-October and resort areas (Dassia, Ipsos, Glyfada) are seasonal. Specific winter closures were not confirmed.",
+    "remoteWork": "Reasonable for a town of its size thanks to the resident foreign community and the airport 3 km away, but no coworking space was found and winter travel is via Athens.",
+    "pros": [
+      "Largest established British/expat community of the four",
+      "Airport about 3 km from town",
+      "Pantokrator climb and strong trail-running calendar",
+      "Bilingual cycling advocacy group and a specialist bike shop with fitting"
+    ],
+    "cons": [
+      "No confirmed English-speaking sports club despite the expat population",
+      "Best golden-sand beaches are 15+ km away on the west coast",
+      "No winter direct UK flights found",
+      "Dearest of the four to buy (about EUR 2,970/m² asking)"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 6,
+      "rationale": "One worthwhile 15-17 km mountain and many mapped loops with a specialist shop, but limited climbing variety; traffic and surfaces unverified."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Good trail events and several local clubs; no track, specialist shop or confirmed current road half marathon."
+    },
+    "community": {
+      "value": 5,
+      "rationale": "Large British community and a bilingual cycling group, but no confirmed English-speaking run or ride club."
+    },
+    "beach": {
+      "value": 5,
+      "rationale": "Only a small coarse-sand beach near town; golden sand at Glyfada is about 15 km away."
+    },
+    "townLife": {
+      "value": 7,
+      "rationale": "Characterful town with year-round residents and expats, though small and quieter in winter."
+    },
+    "accessibility": {
+      "value": 5,
+      "rationale": "Airport is 3 km from town, but UK directs are March-October only."
+    }
+  },
+  "communities": [
+    {
+      "name": "Corfu cycling club (Strava club 189767)",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 191,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/189767",
+      "source": "https://www.strava.com/clubs/189767",
+      "note": "Club name not shown in the result; listed location Corfu; page promotes the Corfu Mountain Trail."
+    },
+    {
+      "name": "Corfu Loves Bicycles",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/corfulovesbicycles/",
+      "source": "https://www.facebook.com/corfulovesbicycles/",
+      "note": "Run by NGO Orthopetalia to promote cycling; events in Greek and English."
+    },
+    {
+      "name": "The Cycling Route",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/CorfuCyclingRoutes/",
+      "source": "https://www.facebook.com/CorfuCyclingRoutes/",
+      "note": "Bike shop page listing a cycling community, fitting and rentals."
+    },
+    {
+      "name": "Corfu Sea Runners",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/corfusearunners/",
+      "source": "https://www.facebook.com/corfusearunners/",
+      "note": "Running group; page mostly in Russian."
+    },
+    {
+      "name": "Walk The Corfu Trail",
+      "platform": "facebook",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/WalkTheCorfuTrail/",
+      "source": "https://www.facebook.com/WalkTheCorfuTrail/",
+      "note": "English-language page about hiking the 220 km Corfu Trail."
+    },
+    {
+      "name": "Cycle 2 Corfu",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/cycle2corfu/",
+      "source": "https://www.facebook.com/cycle2corfu/",
+      "note": "Seen by page name only."
+    },
+    {
+      "name": "Corfu Expats Club / Corfu International Women's Club",
+      "platform": "other",
+      "topic": "expat",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.expatexchange.com/ctryguide/16188/47/Greece/Living-in-Corfu-7-Tips-for-Living-in-Corfu",
+      "note": "Named in an Expat Exchange guide as organisations holding regular events; own URLs not seen."
+    },
+    {
+      "name": "iCycling.gr",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 329,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/icycling-gr-1672",
+      "source": "https://www.strava.com/clubs/icycling-gr-1672",
+      "note": "Greece-wide cycling club, not town-specific."
+    },
+    {
+      "name": "GrCycling",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/242914",
+      "source": "https://www.strava.com/clubs/242914",
+      "note": "Greece-wide club; not town-specific."
+    }
+  ],
+  "signals": [
+    {
+      "text": "A (dated, 2007) press article put the number of British residents on Corfu at over 10,000, and the UK maintains a Vice Consulate in Corfu Town.",
+      "source": "https://www.gov.uk/world/organisations/british-vice-consulate-corfu"
+    },
+    {
+      "text": "The Corfu Mountain Trail ultra (about 103-104 km over Pantokrator) is described as part of the UTMB circuit.",
+      "source": "https://itra.run/Races/RaceDetails/Corfu.Mountain.Trail.CORFU.MOUNTAIN.TRAIL.ULTRA/2026/105833"
+    },
+    {
+      "text": "No winter 2026/27 direct UK flights were found for any of the four airports; UK services found run roughly March/May to October/early November.",
+      "source": "https://www.youroverseashome.com/greece/articles/greece-flights-in-2026/"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "Mid-sized and mixed: a 191-member Strava cycling club, the bilingual Corfu Loves Bicycles advocacy page, The Cycling Route shop community, three local running clubs (one Russian-speaking) and a strong trail calendar. Despite the large British community, no English-speaking run/ride club, hash, Meetup group or triathlon club was found."
 }

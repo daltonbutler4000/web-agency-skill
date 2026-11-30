@@ -54,6 +54,9 @@ Every figure carries one of these, and a source link plus the date it was checke
 
 ## Honest state of the initial data (researched 30 November 2026)
 
+- **35 destinations**: the original 26 plus five on Tenerife and four in Greece (Argostoli, Rhodes Town, Kalamata, Corfu Town). The nine later ones have no stored climate or photo yet.
+- **A second pass added popularity signals**: Strava clubs, Facebook and Meetup groups, specialist shops, cycling cafés and events. Member counts are as shown in search snippets. Reddit and InterNations could not be searched.
+
 - **Climate** – Open-Meteo Historical Weather API (ERA5 reanalysis), monthly means for 2015–2024 at each town's
   own coordinates, so north and south Gran Canaria differ. It is modelled grid data (cells of roughly 10 km), not
   station records. **Only 7 of 26 towns are baked into the JSON** (Alcúdia, Alghero, Almería, Arguineguín, Avola,

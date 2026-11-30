@@ -8,7 +8,12 @@
   "researched": "2026-11-30",
   "wikipediaTitle": "Puerto de la Cruz",
   "summary": "Puerto de la Cruz is the old-established resort town of the green north coast, sitting at the foot of the Orotava valley with the longest continuous road ascent of Teide (about 47 km, ~2,400 m) starting at the seafront. It is more of a real town than the southern resorts, but its beaches are black volcanic sand, the weather is cloudier, and the only sporting bodies found are local Spanish-speaking ones (Atletas 97 athletics club, a Los Realejos cycling club) plus one rental shop.",
-  "population": null,
+  "population": {
+    "value": 31377,
+    "year": 2024,
+    "source": "https://www.foro-ciudad.com/tenerife/puerto-de-la-cruz/habitantes.html",
+    "note": null
+  },
   "airport": {
     "name": "Tenerife North–Ciudad de La Laguna Airport",
     "code": "TFN",
@@ -95,6 +100,13 @@
         "note": "Non-competitive long-distance single-stage event circling Mount Teide (listed 11 April 2026); discipline details not visible in the search snippet.",
         "url": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/",
         "source": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/"
+      },
+      {
+        "name": "Cicloturista por el Oro (La Laguna)",
+        "month": null,
+        "note": "Non-competitive ride in La Laguna listed by TrainerDay; details not visible.",
+        "url": null,
+        "source": "https://trainerday.com/events/es/santa-cruz-de-tenerife"
       }
     ]
   },
@@ -271,10 +283,21 @@
     "cosmopolitan": "The island's oldest resort, with a real old town and resident population alongside long-stay (largely older, often German- and Spanish-speaking) visitors — character note is general knowledge, not from a fetched source.",
     "internationalCommunity": "Meetup shows outdoor listings for Puerto de la Cruz (a Saturday social 5K, multi-day mountain trips) but no dated, confirmed English-speaking sports group was found.",
     "dining": null,
-    "coworking": [],
+    "coworking": [
+      {
+        "name": "Coworking in the Sun",
+        "url": null,
+        "source": "https://esim.holafly.com/digital-nomad/coworking-tenerife/"
+      },
+      {
+        "name": "Taoro Co-living (co-living with on-site coworking)",
+        "url": null,
+        "source": "https://esim.holafly.com/digital-nomad/coworking-tenerife/"
+      }
+    ],
     "seasonality": "year-round",
     "seasonalityNote": "Operates year-round; the north coast is noticeably cloudier and wetter than the south, especially in winter.",
-    "remoteWork": null,
+    "remoteWork": "Has a small remote-work scene: the German-run Coworking in the Sun and Taoro Co-living with on-site coworking.",
     "pros": [
       "Longest Teide ascent (~47 km, ~2,400 m) from the seafront",
       "More of a real town than the southern resorts",

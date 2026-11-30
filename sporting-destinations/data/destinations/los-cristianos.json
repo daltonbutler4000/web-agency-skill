@@ -7,11 +7,11 @@
   "lon": -16.717,
   "researched": "2026-11-30",
   "wikipediaTitle": "Los Cristianos",
-  "summary": "Los Cristianos (municipality of Arona) is a former fishing port turned year-round resort on the sunny south-west coast, and the classic start of the most-ridden Teide ascent (33 km and ~2,100 m to the park sign). It has golden-sand Las Vistas beach, the airport 14-18 km away with year-round UK flights, and a cluster of bike-rental shops — but the organised scene is commercial (rental and guided tours) rather than open clubs, and no English-speaking run crew was found.",
+  "summary": "Los Cristianos (municipality of Arona, ~86,600 residents — figure is for the whole municipality) is a former fishing port turned year-round resort on the sunny south-west coast, and the classic start of the most-ridden Teide ascent (33 km and ~2,100 m to the park sign). It has golden-sand Las Vistas beach, the airport 14-18 km away with year-round UK flights, and a cluster of bike-rental shops — but the organised scene is commercial (rental and guided tours) rather than open clubs, and no English-speaking run crew was found.",
   "population": {
-    "value": 85249,
-    "year": null,
-    "source": "https://diariodeavisos.elespanol.com/2024/06/sur-de-tenerife-municipios-con-mas-poblacion/",
+    "value": 86624,
+    "year": 2024,
+    "source": "https://www.foro-ciudad.com/tenerife/arona/habitantes.html",
     "note": null
   },
   "airport": {
@@ -130,6 +130,13 @@
         "note": "Non-competitive long-distance single-stage event circling Mount Teide (listed 11 April 2026); discipline details not visible in the search snippet.",
         "url": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/",
         "source": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/"
+      },
+      {
+        "name": "Cicloturista por el Oro (La Laguna)",
+        "month": null,
+        "note": "Non-competitive ride in La Laguna listed by TrainerDay; details not visible.",
+        "url": null,
+        "source": "https://trainerday.com/events/es/santa-cruz-de-tenerife"
       }
     ]
   },
@@ -235,12 +242,12 @@
     {
       "name": "Playa de Las Vistas",
       "sand": "golden",
-      "origin": "unknown",
+      "origin": "artificial",
       "distanceKm": 0.5,
       "lat": 28.05,
       "lon": -16.722,
       "wikipediaTitle": null,
-      "note": "Wide sweep of golden sand between Los Cristianos and Las Américas — an exception to the island's black sands; origin not stated in the source found.",
+      "note": "Wide sweep of golden sand between Los Cristianos and Las Américas; described as an artificial beach (Wikipedia's Las Teresitas article contrasts artificial Las Vistas with natural El Médano), and one guide says its sand was imported.",
       "source": "https://news.yahoo.com/8-best-beaches-tenerife-110306749.html"
     }
   ],
@@ -297,10 +304,16 @@
     "cosmopolitan": "A year-round international resort with a working ferry port (La Gomera) and more of a town core than neighbouring Las Américas; character note is general knowledge.",
     "internationalCommunity": "Large foreign resident and long-stay visitor population across Arona/Adeje, but in sport this shows up as rental shops and tour operators rather than open clubs; no English-speaking run club was found.",
     "dining": null,
-    "coworking": [],
+    "coworking": [
+      {
+        "name": "DeskHub Tenerife",
+        "url": null,
+        "source": "https://www.coworkingcafe.com/coworking-space/es/tenerife"
+      }
+    ],
     "seasonality": "year-round",
     "seasonalityNote": "The south is busy all year, with winter the peak season for northern Europeans and for cyclists.",
-    "remoteWork": null,
+    "remoteWork": "Nomad guides describe Los Cristianos as a place where many of Tenerife's digital nomads live; a directory lists DeskHub Tenerife (desks from about €20/day).",
     "pros": [
       "Classic Teide climb from the door; winter-sun riding",
       "Golden-sand Las Vistas beach",

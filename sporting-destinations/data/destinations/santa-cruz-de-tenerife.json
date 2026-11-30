@@ -29,6 +29,42 @@
     "traffic": "City and TF-5/TF-1 corridors are busy; quieter once into Anaga or above La Esperanza (general characterisation — no source with measured data).",
     "climbs": [
       {
+        "name": "Pico del Inglés from San Andrés (Anaga, TF-12)",
+        "distanceKm": 22.8,
+        "elevationGainM": 960,
+        "avgGradientPct": 4.2,
+        "summitM": null,
+        "distanceFromTownKm": 8,
+        "lat": null,
+        "lon": null,
+        "note": "Cyclefiesta figures; it calls this one of the most scenic rides in Spain. PJAMM lists a north-coast version from Roque de las Bodegas: 19.4 km, 1,104 m, 5%. San Andrés is the village beside Las Teresitas beach.",
+        "source": "https://cyclefiesta.com/multimedia/climbs/tenerife/pico-del-ingles-san-andres.htm"
+      },
+      {
+        "name": "El Bailadero from San Andrés (Anaga)",
+        "distanceKm": 11.1,
+        "elevationGainM": null,
+        "avgGradientPct": 6,
+        "summitM": null,
+        "distanceFromTownKm": 8,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder: 6.9 miles at ~6%, steepest section 8.6%; no water on the route.",
+        "source": "https://climbfinder.com/us/climbs/el-bailadero-san-andres"
+      },
+      {
+        "name": "Pico del Inglés from La Laguna (TF-13 / TF-113 / TF-12)",
+        "distanceKm": 9.2,
+        "elevationGainM": 414,
+        "avgGradientPct": 4.5,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Cyclefiesta figures; starts in La Laguna and enters the Anaga park — pleasant but less spectacular than the San Andrés side.",
+        "source": "https://cyclefiesta.com/multimedia/climbs/tenerife/pico-del-ingles.htm"
+      },
+      {
         "name": "Mount Teide from Santa Cruz (via La Laguna / La Esperanza ridge road)",
         "distanceKm": null,
         "elevationGainM": null,
@@ -86,6 +122,15 @@
         "lon": null,
         "url": "https://www.facebook.com/TriCiclosCanarias/",
         "source": "https://www.facebook.com/TriCiclosCanarias/"
+      },
+      {
+        "name": "Road-bike rental in La Laguna (Picuco listing)",
+        "type": "rental",
+        "note": "Marketplace listing for road-bike hire in San Cristóbal de La Laguna with Anaga routes; operating company not named.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.picuco.com/es-es/activities/alquiler-bici-carretera-tenerife-la-laguna-explora",
+        "source": "https://www.picuco.com/es-es/activities/alquiler-bici-carretera-tenerife-la-laguna-explora"
       }
     ],
     "groupRides": [],
@@ -103,17 +148,53 @@
         "note": "Non-competitive long-distance single-stage event circling Mount Teide (listed 11 April 2026); discipline details not visible in the search snippet.",
         "url": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/",
         "source": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/"
+      },
+      {
+        "name": "Cicloturista por el Oro (La Laguna)",
+        "month": null,
+        "note": "Non-competitive ride in La Laguna listed by TrainerDay; details not visible.",
+        "url": null,
+        "source": "https://trainerday.com/events/es/santa-cruz-de-tenerife"
       }
     ]
   },
   "running": {
-    "overview": "The strongest running calendar on the island is here: Anaga trail races (Santa Cruz Extreme, K42 Canarias Anaga Marathon, Anaga Trail Solidaria), La Laguna events such as Trail Las Fuentes, and the Ocean Lava triathlon in March. Komoot lists 130+ running routes around the city. Social running exists but is small and local — the Banana Run Club (founded Nov 2023, ~25 members) is the one crew found with a stated weekly run.",
-    "shops": [],
+    "overview": "The strongest running scene on the island is here. The flat, RFEA-certified Media Maratón Internacional (12th edition, 15 Nov 2026, with an 8 km) drew 4,200+ athletes of 55 nationalities; Anaga hosts trail races (Santa Cruz Extreme, K42 Canarias Anaga Marathon, Anaga Trail Solidaria) and La Laguna has Trail Las Fuentes. There are specialist shops (BIKILA, open since 2014; Old Peak). Social running exists but is small — Banana Run Club (founded Nov 2023, ~25 members) runs every Wednesday at 19:00.",
+    "shops": [
+      {
+        "name": "BIKILA Canarias (Santa Cruz de Tenerife)",
+        "url": "https://bikila.com/en/pages/bikila-canarias-santa-cruz-de-tenerife",
+        "lat": null,
+        "lon": null,
+        "source": "https://bikila.com/en/pages/bikila-canarias-santa-cruz-de-tenerife"
+      },
+      {
+        "name": "Old Peak Running Store (On Running dealer, Calle Garcilaso de la Vega 2 per directory; another directory places Old Peak in La Laguna)",
+        "url": null,
+        "lat": null,
+        "lon": null,
+        "source": "https://mystore411.com/store/view/1113240426/Spain/On-Running-Shoes-STA.-CRUZ.-TENERIFE"
+      }
+    ],
     "parkruns": [],
     "coastalRoutes": [],
     "trail": "Anaga Rural Park starts at the edge of the city: steep laurel-forest trails used by Santa Cruz Extreme, the K42 Canarias Anaga Marathon and Anaga Trail Solidaria; cooler months (Oct-May) are preferred for the harder mountain runs.",
     "tracks": [],
     "events": [
+      {
+        "name": "Media Maratón Internacional de Santa Cruz de Tenerife",
+        "month": "November",
+        "distances": "21.1k / 8k",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/media-maraton-santa-cruz-de-tenerife",
+        "source": "https://rtvc.es/xii-media-maraton-santa-cruz-supera-4-200-atletas-10-noviembre-2026/"
+      },
+      {
+        "name": "Maratón de Santa Cruz de Tenerife Naviera Armas",
+        "month": null,
+        "distances": null,
+        "url": "https://worldsmarathons.com/es/marathon/maraton-de-santa-cruz-de-tenerife-naviera-armas",
+        "source": "https://worldsmarathons.com/es/marathon/maraton-de-santa-cruz-de-tenerife-naviera-armas"
+      },
       {
         "name": "Santa Cruz Extreme",
         "month": null,
@@ -160,20 +241,20 @@
       "languages": [],
       "visitorsWelcome": null,
       "cost": "unknown",
-      "meetings": "Wed 19:00 (per runningcrews.com blog; the crew listing page itself shows no current weekly run info)",
+      "meetings": "Wed 19:00",
       "meetingPoint": {
         "name": "Catrina Grill House, Santa Cruz de Tenerife",
         "lat": null,
         "lon": null
       },
-      "distancePace": null,
+      "distancePace": "5 km+ community run",
       "social": "Finishes with beers and margaritas",
       "strava": null,
       "instagram": "https://www.instagram.com/banana_runclub/",
       "facebook": null,
       "website": null,
       "source": "https://runningcrews.com/blog/banana-run-club-santa-cruz-de-tenerife",
-      "note": "Founded November 2023, ~25 members. Instagram handle banana_runclub given by the source (URL built from the handle). Language of runs not confirmed."
+      "note": "Founded November 2023, ~25 members (runningcrews.com). Its Instagram profile advertises a community run every Wednesday at 19:00, 5 km+. Profile text is in Spanish; language of runs not confirmed."
     },
     {
       "name": "Pelotón de Tenerife",
@@ -318,10 +399,21 @@
     "cosmopolitan": "A genuine Spanish provincial capital and port rather than a resort: administration, shopping, museums/auditorium and a famous carnival; neighbouring La Laguna adds a university and a historic centre.",
     "internationalCommunity": "Island-wide Meetup groups (Tenerife Tribe 2,000+ members, Tenerife Nature and Fun ~1,965) exist, but no English-speaking sports club specific to Santa Cruz was found; daily life here is in Spanish.",
     "dining": null,
-    "coworking": [],
+    "coworking": [
+      {
+        "name": "Workeamos",
+        "url": null,
+        "source": "https://esim.holafly.com/digital-nomad/coworking-tenerife/"
+      },
+      {
+        "name": "Coworking Nomad (address conflicts between sources: Calle Santiago, Santa Cruz vs Avenida Colón, Costa Adeje)",
+        "url": null,
+        "source": "https://www.coworkingcafe.com/coworking-space/es/tenerife"
+      }
+    ],
     "seasonality": "year-round",
     "seasonalityNote": "Not a seasonal resort — a working city all year. The north-east is cloudier and wetter than the south, especially in winter and up at La Laguna.",
-    "remoteWork": null,
+    "remoteWork": "The island's main coworking hub by number of spaces (guides name Workeamos and Coworking Nomad); a normal Spanish city for services and connectivity.",
     "pros": [
       "Real year-round city life, least resort-like of the five",
       "Lowest €/m² of the five towns (idealista Oct 2026)",
@@ -342,7 +434,7 @@
     },
     "running": {
       "value": 7,
-      "rationale": "Excellent Anaga trail running and the island's busiest race calendar; seafront/promenade routes and tracks were not confirmed in this research."
+      "rationale": "A 4,200-runner international half marathon, Anaga trail races, two specialist shops and a weekly social crew; seafront routes and tracks were not confirmed in this research."
     },
     "community": {
       "value": 4,
