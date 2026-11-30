@@ -54,6 +54,24 @@
         "lon": null,
         "url": "https://www.facebook.com/triathlonpoint.store/",
         "source": "https://www.facebook.com/triathlonpoint.store/"
+      },
+      {
+        "name": "Sos Bici",
+        "type": "repair",
+        "note": "Bicycle repair service at Viale Colombo 173, Quartu Sant'Elena; rated 4.3/5 from 33 reviews on Cylex.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.cylex-italia.it/quartu-sant-elena/sos-bici-16037192.html"
+      },
+      {
+        "name": "Autoricambi Bici e Accessori",
+        "type": "shop",
+        "note": "Car parts, bikes and accessories store at Via S. Benedetto 81, Quartu Sant'Elena; directory categories include bicycle sales and repair.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.cylex-italia.it/quartu-sant-elena/autoricambi-bici-e-accessori-13383046.html"
       }
     ],
     "groupRides": [],
@@ -332,6 +350,10 @@
     "accessibility": {
       "value": 7,
       "rationale": "Cagliari airport is across the metropolitan area, roughly 25 minutes by car."
+    },
+    "transport": {
+      "value": 6,
+      "rationale": "Good urban bus link into Cagliari but no rail, last buses around 22:00-23:00, reported waits of 25+ minutes on line 30, and every longer trip requires a change in Cagliari."
     }
   },
   "photo": {
@@ -415,5 +437,29 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "Quartu shares Cagliari's scene rather than having its own: the only Quartu-specific finds were ASD Sardinia Bike School on Strava, Seguimi ASD's 2024 bike festival at Molentargius, and a Triathlonpoint store page. No running club, Facebook sport group, specialist bike shop with confirmed address, or any English-speaking group was found for Quartu itself."
+  "sceneSummary": "Quartu shares Cagliari's scene rather than having its own: the only Quartu-specific finds were ASD Sardinia Bike School on Strava, Seguimi ASD's 2024 bike festival at Molentargius, and a Triathlonpoint store page. No running club, Facebook sport group, specialist bike shop with confirmed address, or any English-speaking group was found for Quartu itself.",
+  "transport": {
+    "summary": "Quartu is part of the Cagliari CTM urban network: the QEX (Quartu Express) rapid line links it to Piazza Matteotti in Cagliari in about 25 minutes with 20 intermediate stops, and lines 30, PF and PQ serve the town, Poetto and the coast. There is no train or tram in Quartu itself, so regional and airport trips go via Cagliari; cross-suburb trips (e.g. to Monserrato) need a change and take about an hour.",
+    "busHub": null,
+    "operators": [
+      {
+        "name": "CTM",
+        "url": null
+      },
+      {
+        "name": "ARST",
+        "url": "https://www.arstsardegna.it"
+      }
+    ],
+    "rail": null,
+    "airportLink": "No direct link found: CTM bus (QEX, about 25 minutes) to Piazza Matteotti in Cagliari, then the Trenitalia train to Elmas Aeroporto (about 5-7 minutes).",
+    "carFree": "possible",
+    "sources": [
+      "https://www.unionesarda.it/en/sardinia/cagliari-quartu-in-25-minutes-ctm39-s-new-express-line-is-underway-p0f27idk",
+      "https://sustainable-bus.com/trolleybus-tramway/qex-the-new-trolleybus-line-in-cagliari",
+      "https://www.unionesarda.it/caraunione/cagliari-disagi-e-disservizi-sulla-linea-30-del-ctm-wjzdzfd3",
+      "https://www.unionesarda.it/news-sardegna/provincia-cagliari/estate-a-quartu-arrivano-i-bus-notturni-vp04wvi9",
+      "https://www.rome2rio.com/s/Quartu-Sant-Elena/Monserrato"
+    ]
+  }
 }

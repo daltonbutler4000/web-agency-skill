@@ -107,6 +107,33 @@
         "lon": null,
         "url": "https://cctbikerental.com/",
         "source": "https://cctbikerental.com/all-rentals/page/162"
+      },
+      {
+        "name": "Tactical Corner",
+        "type": "outdoor-shop",
+        "note": "Small, well-equipped outdoor and hunting gear shop at Skalidi Street 30 (guide entry dated 2021-2024).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.discoveronfoot.com/blog/629872_walking-shoes-hiking-gear-on-crete"
+      },
+      {
+        "name": "Leonidas Bouchlis (Oreivatika.gr)",
+        "type": "outdoor-shop",
+        "note": "Outdoor and hunting gear shop at Peridou Street 13.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.discoveronfoot.com/blog/629872_walking-shoes-hiking-gear-on-crete"
+      },
+      {
+        "name": "Olympic Bike (Kreta Bike, olympicbike.com)",
+        "type": "rental",
+        "note": "Named in a BikeRadar thread on Chania road-bike hire; a car.gr listing shows it running Scott Speedster road bikes with its own mechanic - exact location not stated in results.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://forum.bikeradar.com/discussion/comment/18955867/"
       }
     ],
     "groupRides": [
@@ -567,6 +594,10 @@
     "accessibility": {
       "value": 5,
       "rationale": "Airport ~14 km away, but direct UK flights are seasonal; winter travel generally means connecting via Athens."
+    },
+    "transport": {
+      "value": 6,
+      "rationale": "Central station, decent city buses and a regular airport bus, but coach-only, seasonal and thin to villages and mountain areas compared with Palma's TIB network and trains."
     }
   },
   "photo": {
@@ -732,5 +763,28 @@
       "source": "https://www.facebook.com/ChaniAthlon/"
     }
   ],
-  "sceneSummary": "The online scene is small but real: a 772-member Cannondale Strava club located in Chania, the island-wide Cretan riders club (556), English-language Facebook pages for Hermes Running Club and Arkalos trail runners, and a marathon that drew a record 3,800 registrants in April 2026. It looks mostly local and Greek-run, with visitors served by commercial operators rather than open group rides. Not found: any Strava running club, a scheduled English-speaking group ride or run, a named expat Facebook group, a Meetup group, a cycling cafe, or a confirmed specialist road-bike shop (only an On dealer listing and an outdoor/lifestyle shop)."
+  "sceneSummary": "The online scene is small but real: a 772-member Cannondale Strava club located in Chania, the island-wide Cretan riders club (556), English-language Facebook pages for Hermes Running Club and Arkalos trail runners, and a marathon that drew a record 3,800 registrants in April 2026. It looks mostly local and Greek-run, with visitors served by commercial operators rather than open group rides. Not found: any Strava running club, a scheduled English-speaking group ride or run, a named expat Facebook group, a Meetup group, a cycling cafe, or a confirmed specialist road-bike shop (only an On dealer listing and an outdoor/lifestyle shop).",
+  "transport": {
+    "summary": "The KTEL bus station is in the city centre a short walk from the Old Town, with coaches to Rethymno (about 75 min), Heraklion and western Crete destinations. City buses to the port and beaches leave mostly from Platia 1866 next to it. No rail on Crete; timetables are seasonal.",
+    "busHub": "Chania KTEL Central Bus Station (city buses from Platia 1866)",
+    "operators": [
+      {
+        "name": "KTEL Chania-Rethymno",
+        "url": "https://e-ktel.com"
+      },
+      {
+        "name": "Chania city buses (urban KTEL)",
+        "url": null
+      }
+    ],
+    "rail": null,
+    "airportLink": "KTEL bus from outside arrivals to the central bus station roughly every 30-60 min, about 05:00-23:45, timed around flights; fare about EUR 2.30-2.50. Sources disagree on evening service.",
+    "carFree": "possible",
+    "sources": [
+      "https://www.greeka.com/crete/chania/car-bus/",
+      "https://www.themediterraneantraveller.com/chania-bus-guide/",
+      "https://greeka.com/crete/chania/airport",
+      "https://airmundo.com/en/chania-airport/public-transport/"
+    ]
+  }
 }

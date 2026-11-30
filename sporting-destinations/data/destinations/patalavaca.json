@@ -479,6 +479,10 @@
     "accessibility": {
       "value": 7,
       "rationale": "About 47 km / under 40 min from the airport; buses on the coast road."
+    },
+    "transport": {
+      "value": 4,
+      "rationale": "Roadside stops on a single bus corridor with hourly fast service and little in the evening; workable only with Arguineguín next door."
     }
   },
   "photo": {
@@ -644,5 +648,25 @@
       "source": "https://diariodeavisos.elespanol.com/2025/09/rodriguez-y-munoz-brillan-en-gran-canaria-al-conquistar-el-nacional-de-swimrun-en-anfi-mogan/"
     }
   ],
-  "sceneSummary": "Patalavaca has no scene of its own in the results; it relies on neighbouring Arguineguín and Anfi (Challenge Mogán triathlon, Bike Sensations rental, Veredas Atauro club) and on Playa del Inglés for guided rides. The nearest well-rated cyclists' café stop is at the Soria dam. Not found: any club, shop, café or online community named for Patalavaca."
+  "sceneSummary": "Patalavaca has no scene of its own in the results; it relies on neighbouring Arguineguín and Anfi (Challenge Mogán triathlon, Bike Sensations rental, Veredas Atauro club) and on Playa del Inglés for guided rides. The nearest well-rated cyclists' café stop is at the Soria dam. Not found: any club, shop, café or online community named for Patalavaca.",
+  "transport": {
+    "summary": "Patalavaca is a stop on the Global coast corridor rather than a hub: line 91 calls here between Arguineguín and Puerto Rico on its way between Puerto de Mogán, the airport and Las Palmas, alongside the slow line 1. Las Palmas is roughly an hour or a little more away by bus (derived from about 25-30 min to the airport plus about 35 min onward; no direct figure found). Daily errands mean walking or a short bus ride to Arguineguín.",
+    "busHub": null,
+    "operators": [
+      {
+        "name": "Global (Salcai-Utinsa)",
+        "url": "https://www.guaguasglobal.com"
+      }
+    ],
+    "rail": "None.",
+    "airportLink": "Global line 91 direct to the airport, about 25-30 minutes and hourly per Rome2rio; an unofficial timetable gives the last line 91 departure as 21:35.",
+    "carFree": "hard",
+    "sources": [
+      "https://www.rome2rio.com/Bus/Patalavaca/Telde",
+      "https://sites.google.com/view/lpabus",
+      "https://canaryforum.com/2/bus-services",
+      "https://gran-canaria-info.com/en/content/resorts-places/arguineguin/bus-travel-to-and-from-arguineguin",
+      "https://www.grancanaria.com/turismo/en/create-your-own-holiday/around-the-island/acabas-de-llegar"
+    ]
+  }
 }

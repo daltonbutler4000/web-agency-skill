@@ -155,6 +155,24 @@
         "lon": null,
         "url": null,
         "source": "https://www.komoot.com/highlight/417038"
+      },
+      {
+        "name": "Green Bike",
+        "type": "rental",
+        "note": "Bike rental shop at Calle Gomera 1, 35008 Las Palmas, right on the coastal bike path; bike types (road or not) not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.trip.com//travel-guide/attraction/las-palmas/green-bike-55996769/"
+      },
+      {
+        "name": "Cycle Gran Canaria",
+        "type": "rental",
+        "note": "Listed on Yumping as a cycling business in Las Palmas de Gran Canaria; address and road-bike offer not confirmed by search results.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/es-MX/deportes-terrestres/cycle-gran-canaria--e19695395"
       }
     ],
     "groupRides": [],
@@ -648,6 +666,10 @@
     "accessibility": {
       "value": 9,
       "rationale": "Airport ~20 km / 25 min with year-round UK flights (4+ hour flight) and island bus hub."
+    },
+    "transport": {
+      "value": 7,
+      "rationale": "Dense city bus network, the island's interurban hub and a half-hourly airport bus, but bus-only with no rail and no single intermodal station on the scale of Palma's."
     }
   },
   "photo": {
@@ -886,5 +908,31 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "The city has the island's broadest local scene: several independent bike shops with workshops (Tri-Ciclos, Napa, Bicicletas Canarias, Bici Guiniguada), Spanish-language coached triathlon groups and island-wide Strava clubs of about 2,200 runners and 2,400 cyclists. The clearly English-speaking layer is hiking Meetups (roughly 800-3,000 members) plus the already-known Running Society; cycling clubs found are small and Spanish-language. Not found: a confirmed specialist running store address, a cyclists' café in the city, a subreddit (Reddit not searchable) or participant numbers for city road races."
+  "sceneSummary": "The city has the island's broadest local scene: several independent bike shops with workshops (Tri-Ciclos, Napa, Bicicletas Canarias, Bici Guiniguada), Spanish-language coached triathlon groups and island-wide Strava clubs of about 2,200 runners and 2,400 cyclists. The clearly English-speaking layer is hiking Meetups (roughly 800-3,000 members) plus the already-known Running Society; cycling clubs found are small and Spanish-language. Not found: a confirmed specialist running store address, a cyclists' café in the city, a subreddit (Reddit not searchable) or participant numbers for city road races.",
+  "transport": {
+    "summary": "The city is covered by the Guaguas Municipales urban bus network (46-48 lines, roughly 06:00-23:00), and Global's interurban buses fan out across the island from the San Telmo and Santa Catalina stations. Buses to the southern resorts run about every 20 minutes (around 55 min to Faro de Maspalomas) and there is a night line 5 to the airport and Maspalomas. There is no metro, tram or train.",
+    "busHub": "Estación de Guaguas de San Telmo (second station at Parque Santa Catalina)",
+    "operators": [
+      {
+        "name": "Guaguas Municipales",
+        "url": "https://www.guaguas.com"
+      },
+      {
+        "name": "Global (Salcai-Utinsa)",
+        "url": "https://www.guaguasglobal.com"
+      }
+    ],
+    "rail": "None. A 57 km Las Palmas–Meloneras railway is planned (environmental impact statement obtained April 2026) but construction had not started as of mid-2026 and there is no opening date.",
+    "airportLink": "Global line 60 runs direct between the airport and San Telmo / Santa Catalina about twice an hour (first 06:15, last 23:15 from the airport per one guide); the airport is roughly 35 minutes from Las Palmas by bus. Night line 5 (San Telmo-airport-Faro de Maspalomas) covers the small hours.",
+    "carFree": "easy",
+    "sources": [
+      "https://lpavisit.com/en/?p=19199",
+      "https://moovitapp.com/index/en/public_transit-lines-Gran_Canaria-2782-851882",
+      "https://www.alsa.com/en/airports/gran-canaria",
+      "https://www.aena.es/en/gran-canaria/getting-there/bus.html",
+      "https://www.rome2rio.com/s/C-C-Las-Arenas/Faro-de-Maspalomas",
+      "https://www.grancanaria.com/turismo/en/create-your-own-holiday/around-the-island/acabas-de-llegar",
+      "https://canarianweekly.com/posts/Gran-Canaria-train-project-takes-a-major-step-forward"
+    ]
+  }
 }

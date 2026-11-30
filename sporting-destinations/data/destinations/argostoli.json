@@ -104,6 +104,33 @@
         "lon": null,
         "url": "https://www.facebook.com/AlphaCyclingHolidays/",
         "source": "https://www.tui.co.uk/things-to-do/kefalonia/argostoli-highlights-bike-tour-447846/"
+      },
+      {
+        "name": "Ainos Bikes",
+        "type": "rental",
+        "note": "Bicycle and scooter hire since summer 2013, Sitemporon 61-63, Argostoli (tel. 26710 26874); service not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://tripaligner.com/countries/greece-2/destinations/argostoli-1319/places/ainos-bikes-4942059"
+      },
+      {
+        "name": "Podilatis 2008",
+        "type": "rental",
+        "note": "Vrisko directory bicycle-rental listing at Lithostroto 13, Argostoli (tel. 26710 25029); results are inconsistent on whether this address belongs to it or to Ainos Bikes.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.vrisko.gr/en/dir/bicycle-rental/kefalonia/"
+      },
+      {
+        "name": "Fiora Bikes",
+        "type": "rental",
+        "note": "Bicycle rental with a wide variety of bikes, listed at Trapezaki 28100 (south of Argostoli).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://tripaligner.com/countries/greece-2/destinations/argostoli-1319/places/fiora-bikes-10529368"
       }
     ],
     "groupRides": [],
@@ -441,6 +468,10 @@
     "accessibility": {
       "value": 3,
       "rationale": "Airport is minutes away but UK flights are May-October only; winter means connecting through Athens."
+    },
+    "transport": {
+      "value": 3,
+      "rationale": "Town itself is walkable but island buses are infrequent and seasonal, the airport link is unreliable and getting off the island needs a bus plus ferry."
     }
   },
   "communities": [
@@ -522,5 +553,34 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "Very small and mostly commercial: bike-tour/holiday operators (several UK- or Dutch-facing) and rental shops, one local runners club and trail races on Ainos. No Strava club, no Meetup, no expat sports group and no specialist road or running shop were found."
+  "sceneSummary": "Very small and mostly commercial: bike-tour/holiday operators (several UK- or Dutch-facing) and rental shops, one local runners club and trail races on Ainos. No Strava club, no Meetup, no expat sports group and no specialist road or running shop were found.",
+  "transport": {
+    "summary": "Argostoli is the main KTEL Kefalonia depot, but services are sparse: Sami and Poros (the ferry ports) get daily buses, a few a day at best, and most villages one or two. A short car ferry (about 30 min, reported hourly) links Argostoli to Lixouri. Leaving the island means a bus to Poros for the Kyllini ferry (2-4 a day in winter, 3-5 in summer) or to Sami for Ithaca/Patras; a through KTEL bus via Kyllini is listed about 3 times daily.",
+    "busHub": "KTEL Kefalonia bus station, Argostoli",
+    "operators": [
+      {
+        "name": "KTEL Kefalonias",
+        "url": "https://ktelkefalonias.gr"
+      },
+      {
+        "name": "Ionian Sea Ferries (Argostoli-Lixouri)",
+        "url": null
+      },
+      {
+        "name": "Levante Ferries (Poros-Kyllini)",
+        "url": null
+      }
+    ],
+    "rail": null,
+    "airportLink": "No reliable scheduled airport bus confirmed: one guide lists a stop on the Lakithra route on Tuesdays and Thursdays only, an aggregator claims hourly (unverified). Plan on a taxi.",
+    "carFree": "hard",
+    "sources": [
+      "https://www.greeka.com/ionian/kefalonia/car-bus/",
+      "https://www.greeka.com/ionian/kefalonia/transportations/",
+      "https://www.greeka.com/ionian/kefalonia/ports/",
+      "https://www.fodors.com/world/europe/greece/kefalonia/travel-tips/getting-here-and-around-314373990",
+      "https://www.rome2rio.com/s/Argostoli/Lixouri",
+      "https://www.rome2rio.com/s/Kastro-Kyllini/Argostoli"
+    ]
+  }
 }

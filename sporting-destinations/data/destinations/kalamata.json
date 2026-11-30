@@ -101,6 +101,15 @@
         "lon": null,
         "url": "https://www.facebook.com/rentabikekalamata/",
         "source": "https://www.facebook.com/rentabikekalamata/"
+      },
+      {
+        "name": "Huerzeler cycling centre (Costa Navarino)",
+        "type": "rental",
+        "note": "Cycling centre with road-bike rental, storage, wash station and boutique at the Westin Resort Costa Navarino, about an hour's drive from Kalamata; current status unverified.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.flyedelweiss.com/gb/en/destinations/tips/road-cycling/kalamata.html"
       }
     ],
     "groupRides": [],
@@ -443,6 +452,10 @@
     "accessibility": {
       "value": 4,
       "rationale": "Small airport close by with seasonal UK flights; winter means a road transfer or flight via Athens."
+    },
+    "transport": {
+      "value": 5,
+      "rationale": "Compact walkable city with a real mainland coach link to Athens, but no rail, modest local buses and thin service to the Mani and Messinian coast."
     }
   },
   "communities": [
@@ -536,5 +549,24 @@
       "source": "https://running.life/el/event/ironman-703-costa-navarino"
     }
   ],
-  "sceneSummary": "A genuinely local scene: Kalamata Running Project (about 2,200 Facebook likes), the Messinia runners' association, the mountaineering club and three or four bike shops, with international sport concentrated at Costa Navarino and Neilson's resort rather than in the city. Not found: any Kalamata Strava club, a road-cycling club, English-speaking groups, or cycling cafes."
+  "sceneSummary": "A genuinely local scene: Kalamata Running Project (about 2,200 Facebook likes), the Messinia runners' association, the mountaineering club and three or four bike shops, with international sport concentrated at Costa Navarino and Neilson's resort rather than in the city. Not found: any Kalamata Strava club, a road-cycling club, English-speaking groups, or cycling cafes.",
+  "transport": {
+    "summary": "The KTEL Messinias station sits slightly north of the centre (about 700 m) with coaches to Athens Kifissos (about 3 h 15 min, every 2-3 hours), Patras and Messinian villages. The city is compact and has local buses, and one expat guide says daily life without a car is manageable. No passenger train service turned up in the results.",
+    "busHub": "KTEL Messinias bus station, Kalamata",
+    "operators": [
+      {
+        "name": "KTEL Messinias",
+        "url": "https://ktelmessinias.gr"
+      }
+    ],
+    "rail": null,
+    "airportLink": "Bus between Kalamata airport (about 11-12 km) and the bus station, one guide says about every 30 min in the daytime with few morning services; tickets on board. Verify the timetable.",
+    "carFree": "possible",
+    "sources": [
+      "https://www.expatexchange.com/ctryguide/23463/47/Greece/Living-in-Kalamata-Public-Transportation-in-Kalamata",
+      "https://getbybus.com/en/bus-from-kalamata",
+      "https://www.welcomepickups.com/kalamata/airport-transfer-to-city/",
+      "https://www.rome2rio.com/s/Kalamata/Athens"
+    ]
+  }
 }

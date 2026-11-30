@@ -131,6 +131,15 @@
         "lon": null,
         "url": "https://cyclesierranevada.squarespace.com/granada/bike-rental",
         "source": "https://cyclesierranevada.squarespace.com/granada/bike-rental"
+      },
+      {
+        "name": "Ride Nerja",
+        "type": "rental",
+        "note": "Bike rental pick-up and return hub at Calle Velázquez 5, 29780 Nerja (directory shows 5.0 rating from 123 reviews); bike types not stated.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://planmarbella-9fm.pages.dev/directory/nerja/bicycle-rental-service/ridenerja-com/"
       }
     ],
     "groupRides": [
@@ -550,6 +559,10 @@
     "accessibility": {
       "value": 6,
       "rationale": "Roughly 70 km / 50 minutes by road to Málaga airport with year-round UK flights; no train (distance and flights from general knowledge, not verified this session)."
+    },
+    "transport": {
+      "value": 5,
+      "rationale": "Frequent coaches to Málaga and a walkable town, but a single operator, no rail and a slow, mostly indirect airport link."
     }
   },
   "photo": {
@@ -721,5 +734,29 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "Modest but more international than the Almería coast: a local cycling club (C.C. Narixa), a shop team (BikeStore Nerja), an Axarquía-wide endurance Strava club of about 45, English-language hiking guides and expat social clubs, and the Almijara Trail race. No social run crew, open-water swim group, running shop, cycling café or Facebook group member counts were found."
+  "sceneSummary": "Modest but more international than the Almería coast: a local cycling club (C.C. Narixa), a shop team (BikeStore Nerja), an Axarquía-wide endurance Strava club of about 45, English-language hiking guides and expat social clubs, and the Almijara Trail race. No social run crew, open-water swim group, running shop, cycling café or Facebook group member counts were found.",
+  "transport": {
+    "summary": "Nerja is compact and walkable, with a municipal bus linking the centre, beach areas and the Nerja caves. ALSA coaches along the coast are the lifeline: ALSA states 24 departures a day to Málaga (first 06:30, last 21:45), taking about 1h10-1h25, plus frequent hops to Torrox Costa and Torre del Mar. There is no train; the airport needs a change in Málaga or one of the few direct coaches.",
+    "busHub": "Nerja ALSA bus stop/station on Avenida de Pescia (one aggregator gives Calle El Chaparil 2A)",
+    "operators": [
+      {
+        "name": "ALSA",
+        "url": "https://www.alsa.com/en/destination/nerja"
+      },
+      {
+        "name": "Nerja municipal urban bus",
+        "url": null
+      }
+    ],
+    "rail": null,
+    "airportLink": "Aggregators list a small number of direct ALSA coaches to Málaga airport (about 2 hours, one source says 2 a day); otherwise ALSA to Málaga then the airport train or bus. ALSA's own page says the airport may require a transfer.",
+    "carFree": "possible",
+    "sources": [
+      "https://alsa.com/ruta/nerja-malaga",
+      "https://www.alsa.com/en/destination/nerja",
+      "https://www.omio.com/buses/nerja/malaga-airport-moec3",
+      "https://www.busbud.com/en-ca/bus-nerja-malaga-agp-airport/i/eyt1pf-eysb9s7",
+      "https://www.alsa.com/pt/destino/nerja"
+    ]
+  }
 }

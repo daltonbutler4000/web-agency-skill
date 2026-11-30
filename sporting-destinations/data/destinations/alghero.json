@@ -194,6 +194,24 @@
         "lon": null,
         "url": "https://www.lokki.rent/en/rental-point/raggi-di-sardegna-rent-a-bike-and-tours",
         "source": "https://www.lokki.rent/en/rental-point/raggi-di-sardegna-rent-a-bike-and-tours"
+      },
+      {
+        "name": "Mobility-e di Canalis Giacinto",
+        "type": "repair",
+        "note": "Alghero business classified as a bicycle repair shop in the D&B directory; no street address shown.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.dnb.com/business-directory/company-profiles.mobility-e_di_canalis_giacinto.020f8e43feae0a43d48c15f4e79ceacc.html"
+      },
+      {
+        "name": "Escursì (e-bike rental)",
+        "type": "rental",
+        "note": "E-bike rental with pickup at Via Rodolfo Morandi 14, Alghero, about 36 EUR per adult; e-bikes only, no road bikes.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.expedia.com/things-to-do/alghero-electric-bike-rental.a46721987.activity-details"
       }
     ],
     "groupRides": [],
@@ -563,6 +581,10 @@
     "accessibility": {
       "value": 5,
       "rationale": "Airport very close, but UK flights are seasonal and Ryanair reduced the winter 2026/27 programme."
+    },
+    "transport": {
+      "value": 5,
+      "rationale": "Hourly airport bus and a branch train to Sassari cover the basics, but there is no real interchange station, frequencies are low and the wider island needs a change in Sassari."
     }
   },
   "photo": {
@@ -698,5 +720,25 @@
       "source": "https://triathlon.org/events/wtcs/alghero"
     }
   ],
-  "sceneSummary": "Event profile is far bigger than the resident club scene: WTCS and a sold-out IRONMAN 70.3 (about 3,000 athletes from 91 countries, returning May 2027), a September half marathon, and several English-language road-cycling tour operators using Alghero as a start point. Locally only ASD Alghero Bike, a downhill team and trekking/outdoor ASDs surfaced, all in Italian. No road-cycling or running Strava club, no run crew, no specialist road-bike shop or confirmed road-bike rental, no cycling cafe and no sporting expat group were found."
+  "sceneSummary": "Event profile is far bigger than the resident club scene: WTCS and a sold-out IRONMAN 70.3 (about 3,000 athletes from 91 countries, returning May 2027), a September half marathon, and several English-language road-cycling tour operators using Alghero as a start point. Locally only ASD Alghero Bike, a downhill team and trekking/outdoor ASDs surfaced, all in Italian. No road-cycling or running Strava club, no run crew, no specialist road-bike shop or confirmed road-bike rental, no cycling cafe and no sporting expat group were found.",
+  "transport": {
+    "summary": "Alghero is compact and walkable, with ARST buses leaving from Via Catalogna for Sassari and the airport, and a small station with regional trains only to Olmedo and Sassari (about 40 minutes, roughly every two hours). Reaching the rest of Sardinia means changing in Sassari or taking a long-distance coach to Cagliari, and service thins out on Sundays and holidays.",
+    "busHub": "Via Catalogna (ARST stops)",
+    "operators": [
+      {
+        "name": "ARST",
+        "url": "https://www.arstsardegna.it"
+      }
+    ],
+    "rail": "Small Alghero station with regional trains to Olmedo and Sassari only; about 40-42 minutes to Sassari, roughly every 2 hours (third-party planner figures).",
+    "airportLink": "ARST 'AL.FA' bus (line 9373) Alghero Via Catalogna - Fertilia airport, about 25 minutes, roughly hourly, from about 1 EUR; limited on Sundays and holidays. ARST line 760 links the airport with Sassari (30-40 minutes).",
+    "carFree": "possible",
+    "sources": [
+      "https://aeroportodialghero.it/en/buses.html",
+      "https://www.blualghero-sardinia.com/en/travel/bus-transfer-alghero-olbia-cagliari-airport/",
+      "https://www.blualghero-sardinia.com/it/exploring/bus-navetta-alghero-aeroporto-e-altre-linee/",
+      "https://www.rome2rio.com/s/Alghero/Sassari",
+      "https://www.omio.it/viaggi/alghero/cagliari"
+    ]
+  }
 }

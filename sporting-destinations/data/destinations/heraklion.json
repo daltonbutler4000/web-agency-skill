@@ -107,6 +107,24 @@
         "lon": null,
         "url": null,
         "source": "https://mystore411.com/store/view/1113238389/Greece/On-Running-Shoes-Heraklion"
+      },
+      {
+        "name": "Freerider",
+        "type": "outdoor-shop",
+        "note": "Outdoor clothing, footwear and equipment (mountaineering, climbing, camping) with a running and cycling selection; 36A Ifigenias Street, larger store since 2018.",
+        "lat": null,
+        "lon": null,
+        "url": "https://company.freerider.gr/en",
+        "source": "https://company.freerider.gr/en"
+      },
+      {
+        "name": "Block 62",
+        "type": "running-shop",
+        "note": "On Running dealer listing trail and running gear, Leoforos Martiron 146.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mystore411.com/store/view/1113236916/Greece/On-Running-Shoes-Heraklion"
       }
     ],
     "groupRides": [],
@@ -578,6 +596,10 @@
     "accessibility": {
       "value": 6,
       "rationale": "Crete's main airport is minutes from the centre with many summer UK routes, but year-round direct UK service was not confirmed."
+    },
+    "transport": {
+      "value": 7,
+      "rationale": "Largest Cretan hub with frequent city and airport buses and island-wide coaches, but split across two stations and with no rail."
     }
   },
   "photo": {
@@ -753,5 +775,29 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "Heraklion has more Strava presence than Chania by count (cyclingcreta team 2,282, Crete MTB 219, health runners 88, plus the Kastrinoi Koursaroi road group), but the big number belongs to a tour operator's customer club and the local groups are Greek-language. Events are solid for runners (Crete Half Marathon reported 6,000+ from 54 countries, Run Greece, Minoikos Athlos). Not found: any confirmed English-speaking local club, expat sport group, Meetup or Instagram run crew, a cycling cafe, or a clearly road-specialist bike shop or dedicated running store in the city (only an outdoor shop, general bike retailers and On dealers)."
+  "sceneSummary": "Heraklion has more Strava presence than Chania by count (cyclingcreta team 2,282, Crete MTB 219, health runners 88, plus the Kastrinoi Koursaroi road group), but the big number belongs to a tour operator's customer club and the local groups are Greek-language. Events are solid for runners (Crete Half Marathon reported 6,000+ from 54 countries, Run Greece, Minoikos Athlos). Not found: any confirmed English-speaking local club, expat sport group, Meetup or Instagram run crew, a cycling cafe, or a clearly road-specialist bike shop or dedicated running store in the city (only an outdoor shop, general bike retailers and On dealers).",
+  "transport": {
+    "summary": "Heraklion has two intercity KTEL stations: Station A in the Old Town by the port and Station B west of the Old Town, between them covering the rest of Crete. A separate urban bus network covers the city and suburbs, including very frequent airport buses. No rail.",
+    "busHub": "KTEL Bus Station A (near the port); Station B for other routes",
+    "operators": [
+      {
+        "name": "KTEL Heraklion-Lasithi",
+        "url": "https://ktelherlas.gr"
+      },
+      {
+        "name": "Heraklion urban buses",
+        "url": null
+      }
+    ],
+    "rail": null,
+    "airportLink": "Urban buses (lines 6, 11, 12 among others) from just outside the terminal to the centre in about 15 min; sources give every 6-20 min, roughly 06:00-23:00.",
+    "carFree": "possible",
+    "sources": [
+      "https://www.greeka.com/crete/heraklion/car-bus/",
+      "https://getbybus.com/en/blog/airport-heraklion/",
+      "https://www.heraklion-airport.info/bus.html",
+      "https://santorinidave.com/crete-bus",
+      "https://www.welcomepickups.com/crete/heraklion-airport/"
+    ]
+  }
 }

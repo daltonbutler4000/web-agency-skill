@@ -171,6 +171,15 @@
         "lon": null,
         "url": null,
         "source": "https://www.komoot.com/highlight/417038"
+      },
+      {
+        "name": "Rent Bike Playa Meloneras",
+        "type": "rental",
+        "note": "Road, racing, mountain, e- and city bike rental with repair workshop, cycling clothing and bike wash; Calle Mar Blanco, C.C. Playa Meloneras, Local 112, 35100 Meloneras.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://tripaligner.com/countries/spain-39/destinations/aguimes-10972/places/rent-bike-playa-meloneras-12823098"
       }
     ],
     "groupRides": [
@@ -595,6 +604,10 @@
     "accessibility": {
       "value": 8,
       "rationale": "About 35 km / under 30 min from the airport; bus links via Maspalomas."
+    },
+    "transport": {
+      "value": 5,
+      "rationale": "Relies on the nearby Faro de Maspalomas terminus; good trunk links to Las Palmas and the airport but a resort area with limited local and late service."
     }
   },
   "photo": {
@@ -772,5 +785,25 @@
       "source": "https://diariodeavisos.elespanol.com/2026/09/maspalomas-open-water-2026-reune-a-mas-de-500-nadadores-en-su-15a-edicion/"
     }
   ],
-  "sceneSummary": "Meloneras shares Maspalomas's operators and events and hosts the Transgrancanaria expo at ExpoMeloneras, but nothing based in Meloneras itself was found. Expect to use Playa del Inglés shops and guided rides; cyclists' coffee stops are inland (San Bartolomé de Tirajana, Santa Lucía, Soria). Not found: any club, crew, shop or online group specific to Meloneras."
+  "sceneSummary": "Meloneras shares Maspalomas's operators and events and hosts the Transgrancanaria expo at ExpoMeloneras, but nothing based in Meloneras itself was found. Expect to use Playa del Inglés shops and guided rides; cyclists' coffee stops are inland (San Bartolomé de Tirajana, Santa Lucía, Soria). Not found: any club, crew, shop or online group specific to Meloneras.",
+  "transport": {
+    "summary": "Meloneras sits beside the Faro de Maspalomas bus terminus, so it shares Maspalomas's Global services: line 30 to Las Palmas, lines 32/33 west along the coast, and line 66 to the airport. Las Palmas is about 55 minutes away by bus from Faro de Maspalomas, plus the walk or a local hop to the stop. Within Meloneras itself service is thinner than in Playa del Inglés or San Fernando.",
+    "busHub": "Faro de Maspalomas (adjacent to Meloneras)",
+    "operators": [
+      {
+        "name": "Global (Salcai-Utinsa)",
+        "url": "https://www.guaguasglobal.com"
+      }
+    ],
+    "rail": "None. A 57 km Las Palmas–Meloneras railway is planned (environmental impact statement obtained April 2026) but construction had not started as of mid-2026 and there is no opening date.",
+    "airportLink": "Global line 66 from Faro de Maspalomas (next to Meloneras) hourly, about 06:20-19:20 towards the airport; line 90 hourly; night line 5 overnight. Roughly 25-40 minutes.",
+    "carFree": "possible",
+    "sources": [
+      "https://www.rome2rio.com/s/C-C-Las-Arenas/Faro-de-Maspalomas",
+      "https://www.grancanaria.com/turismo/en/create-your-own-holiday/around-the-island/acabas-de-llegar",
+      "https://www.alsa.com/en/airports/gran-canaria",
+      "https://www.aena.es/en/gran-canaria/getting-there/bus.html",
+      "https://sites.google.com/view/lpabus"
+    ]
+  }
 }

@@ -602,6 +602,10 @@
     "accessibility": {
       "value": 7,
       "rationale": "Roughly 45 km / 35 min to an airport with year-round UK flights; frequent south-coast buses."
+    },
+    "transport": {
+      "value": 5,
+      "rationale": "A real working town with a direct hourly-ish bus to the airport and capital, but one corridor, bus-only, and the fast line stops around 21:30."
     }
   },
   "photo": {
@@ -767,5 +771,26 @@
       "source": "https://diariodeavisos.elespanol.com/2025/09/rodriguez-y-munoz-brillan-en-gran-canaria-al-conquistar-el-nacional-de-swimrun-en-anfi-mogan/"
     }
   ],
-  "sceneSummary": "Physical signals are modest but real: the Anfi Challenge Mogán triathlon (about 500 athletes, 27 nationalities, sold out in 2026), a national swimrun at Anfi, the local hiking/trail club Veredas Atauro and road-bike rental at Bike Sensations in Anfi Tauro. Online, nothing Arguineguín-specific turned up on Strava or Meetup, and Running GC's Facebook page (already in the data) showed its latest post from 2019. Not found: any cycling club, Norwegian/Scandinavian sport group pages, or a specialist running shop."
+  "sceneSummary": "Physical signals are modest but real: the Anfi Challenge Mogán triathlon (about 500 athletes, 27 nationalities, sold out in 2026), a national swimrun at Anfi, the local hiking/trail club Veredas Atauro and road-bike rental at Bike Sensations in Anfi Tauro. Online, nothing Arguineguín-specific turned up on Strava or Meetup, and Running GC's Facebook page (already in the data) showed its latest post from 2019. Not found: any cycling club, Norwegian/Scandinavian sport group pages, or a specialist running shop.",
+  "transport": {
+    "summary": "Global buses only: the semi-fast line 91 (Las Palmas-airport-Arguineguín-Puerto Rico-Puerto de Mogán) is the practical link, with the slow all-stops line 1 running almost round the clock and lines 32/33 to Playa del Inglés and Maspalomas. Las Palmas is roughly an hour or a little more away on line 91 (no direct figure found; about 25-30 min to the airport plus about 35 min on to the capital). An unofficial timetable shows line 91 running 06:35-21:35.",
+    "busHub": null,
+    "operators": [
+      {
+        "name": "Global (Salcai-Utinsa)",
+        "url": "https://www.guaguasglobal.com"
+      }
+    ],
+    "rail": "None; the planned Las Palmas-Meloneras railway would not reach Arguineguín.",
+    "airportLink": "Global line 91 (and slower line 1) direct to the airport; Rome2rio gives about 25-30 minutes from neighbouring Patalavaca, running hourly.",
+    "carFree": "possible",
+    "sources": [
+      "https://gran-canaria-info.com/en/content/resorts-places/arguineguin/bus-travel-to-and-from-arguineguin",
+      "https://sites.google.com/view/lpabus",
+      "https://www.rome2rio.com/Bus/Patalavaca/Telde",
+      "https://www.grancanaria.com/turismo/en/create-your-own-holiday/around-the-island/acabas-de-llegar",
+      "https://canaryforum.com/2/bus-services",
+      "https://www.alsa.com/en/airports/gran-canaria"
+    ]
+  }
 }

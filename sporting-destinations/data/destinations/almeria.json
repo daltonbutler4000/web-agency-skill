@@ -310,6 +310,33 @@
         "lon": null,
         "url": "https://www.facebook.com/juanbicimecanico/",
         "source": "https://www.facebook.com/juanbicimecanico/"
+      },
+      {
+        "name": "Bicimoto",
+        "type": "shop",
+        "note": "Directory-listed bike/moto shop with two premises at Avenida Blas Infante 1 and 2, Almería; current status and road-bike range not verified.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://qdq.com/deportes-galyver-1061747"
+      },
+      {
+        "name": "Rutas por Almería",
+        "type": "rental",
+        "note": "Guided routes with bike loan, Avenida Santa Isabel 88, Almería (Yumping listing).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/multiaventura/rutas-por-almeria--e19672749"
+      },
+      {
+        "name": "Bicicletas MR, S.L.",
+        "type": "shop",
+        "note": "Bike shop at Calle Osiris 13, Roquetas de Mar (about 20 km west of Almería city); workshop/road focus not verified.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.qdq.com/bicicletas-mr-sl-211674"
       }
     ],
     "groupRides": [],
@@ -728,6 +755,10 @@
     "accessibility": {
       "value": 5,
       "rationale": "Airport is about 15 minutes away but UK routes were not verified and are believed limited; Málaga is a long drive."
+    },
+    "transport": {
+      "value": 6,
+      "rationale": "Proper intermodal bus/rail hub, city bus network and a direct airport bus, but far fewer trains and regional links than Palma and a reported 2026 bus strike."
     }
   },
   "photo": {
@@ -922,5 +953,32 @@
       "source": "https://www.strava.com/clubs/199134"
     }
   ],
-  "sceneSummary": "A real but almost wholly Spanish-speaking scene: multiple triathlon clubs, a peña ciclista, at least two Instagram run crews (Almería Run Club has a fixed Thursday 20:00 social run) and a decent set of independent bike and running shops. No member counts were visible for any Strava club and no English-language sports group, Meetup or cycling café was found; the only English communities are general expat Facebook pages."
+  "sceneSummary": "A real but almost wholly Spanish-speaking scene: multiple triathlon clubs, a peña ciclista, at least two Instagram run crews (Almería Run Club has a fixed Thursday 20:00 social run) and a decent set of independent bike and running shops. No member counts were visible for any Strava club and no English-language sports group, Meetup or cycling café was found; the only English communities are general expat Facebook pages.",
+  "transport": {
+    "summary": "Almería is a provincial capital with a combined bus and rail station (Estación Intermodal) a short way from the centre, Surbus city buses across the urban area, and ALSA coaches to Granada, Málaga, Madrid and along the coast. Rail is thin: one direct Alvia to Madrid a day and about five trains a day to Granada. Daily life without a car is realistic in the city, but trips into the province (Cabo de Gata, Mojácar) are slow or sparse, and one source reports an indefinite city-bus strike from 20 October 2026 that should be checked.",
+    "busHub": "Estación Intermodal de Almería (bus and rail station, open about 05:30 to midnight)",
+    "operators": [
+      {
+        "name": "Surbus (Almería city buses)",
+        "url": null
+      },
+      {
+        "name": "ALSA",
+        "url": "https://www.alsa.com/en/web/bus/bus-stations/almeria-station"
+      },
+      {
+        "name": "Renfe",
+        "url": null
+      }
+    ],
+    "rail": "Renfe Media and Larga Distancia from the Estación Intermodal: one direct Alvia to Madrid per day and about five trains a day each way to Granada (onward to Seville) per an October 2026 listing; no tram or metro. Rail integration works and a new intermodal station were in their final phase in August 2026.",
+    "airportLink": "Surbus line L30 links the Estación Intermodal with Almería airport in about 25-30 minutes, running daily (frequency not stated in sources).",
+    "carFree": "possible",
+    "sources": [
+      "https://www.alsa.com/en/web/bus/bus-stations/almeria-station",
+      "https://www.movelia.es/es/estaciones/estacion-de-autobuses-de-almeria",
+      "https://everyrail.com/es/espana/almeria/",
+      "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/paginas/2026/110826-puente-visita-obras-ave-almeria.aspx"
+    ]
+  }
 }

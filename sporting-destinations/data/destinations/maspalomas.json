@@ -176,6 +176,24 @@
         "lon": null,
         "url": null,
         "source": "https://www.komoot.com/highlight/417038"
+      },
+      {
+        "name": "Rent Bike Playa Meloneras",
+        "type": "rental",
+        "note": "Road, racing, mountain, e- and city bike rental with repair workshop, cycling clothing and bike wash; Calle Mar Blanco, C.C. Playa Meloneras, Local 112, 35100 Meloneras.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://tripaligner.com/countries/spain-39/destinations/aguimes-10972/places/rent-bike-playa-meloneras-12823098"
+      },
+      {
+        "name": "BM Bike",
+        "type": "rental",
+        "note": "Maspalomas-area rental of off-road bicycles (and motorbikes), also plain bicycle hire for getting around; MTB-focused, not a road-bike specialist.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/en/mountain-biking/bmbike--e19702922"
       }
     ],
     "groupRides": [
@@ -602,6 +620,10 @@
     "accessibility": {
       "value": 8,
       "rationale": "~32 km / 25 min from an airport with year-round UK flights; buses along the GC-1."
+    },
+    "transport": {
+      "value": 6,
+      "rationale": "Frequent buses to the capital and an hourly direct airport bus, but everything is Global buses, journeys to Las Palmas take about an hour and evening service thins out."
     }
   },
   "photo": {
@@ -779,5 +801,27 @@
       "source": "https://diariodeavisos.elespanol.com/2026/09/maspalomas-open-water-2026-reune-a-mas-de-500-nadadores-en-su-15a-edicion/"
     }
   ],
-  "sceneSummary": "The scene here is commercial and visitor-driven rather than club-based: rental/guided-ride operators (Free Motion, Life On 2 Wheels, Gran Canaria Cycling, Bike 10Mil) and big international events (Transgrancanaria 6,000+ runners, Epic Gran Canaria 680 riders from 28 countries, Maspalomas Open Water 500+ swimmers). The only resident group found is ItalyTeam-Gran Canaria, an Italian amateur cycling group. Not found: any local run club or crew, a specialist running shop nearer than Vecindario, or a self-declared cycling café in the resort."
+  "sceneSummary": "The scene here is commercial and visitor-driven rather than club-based: rental/guided-ride operators (Free Motion, Life On 2 Wheels, Gran Canaria Cycling, Bike 10Mil) and big international events (Transgrancanaria 6,000+ runners, Epic Gran Canaria 680 riders from 28 countries, Maspalomas Open Water 500+ swimmers). The only resident group found is ItalyTeam-Gran Canaria, an Italian amateur cycling group. Not found: any local run club or crew, a specialist running shop nearer than Vecindario, or a self-declared cycling café in the resort.",
+  "transport": {
+    "summary": "Global buses are the only public transport: line 30 links Faro de Maspalomas with Las Palmas (San Telmo / Santa Catalina) and an aggregator gives a bus about every 20 minutes, while lines 32/33 run west to Arguineguín, Puerto Rico and Puerto de Mogán. Las Palmas is about 55 minutes away by bus. The fast line 50 stops early (last 18:05 from Maspalomas in an undated guide); night line 5 runs Faro-airport-San Telmo overnight.",
+    "busHub": "Faro de Maspalomas (terminus of Global lines 30, 50, 66, 90, 5)",
+    "operators": [
+      {
+        "name": "Global (Salcai-Utinsa)",
+        "url": "https://www.guaguasglobal.com"
+      }
+    ],
+    "rail": "None. A 57 km Las Palmas–Meloneras railway is planned (environmental impact statement obtained April 2026) but construction had not started as of mid-2026 and there is no opening date.",
+    "airportLink": "Global line 66 Faro de Maspalomas-airport hourly (about 06:20-19:20 towards the airport, 07:20-20:20 back); line 90 (Telde-Faro) also calls at the airport hourly; night line 5 overnight. Guides put resort-airport buses at 25-40 minutes.",
+    "carFree": "possible",
+    "sources": [
+      "https://www.rome2rio.com/s/C-C-Las-Arenas/Faro-de-Maspalomas",
+      "https://www.grancanaria.com/turismo/en/create-your-own-holiday/around-the-island/acabas-de-llegar",
+      "https://gran-canaria-beaches.com/maspalomas-to-las-palmas-bus.html",
+      "https://www.alsa.com/en/airports/gran-canaria",
+      "https://www.aena.es/en/gran-canaria/getting-there/bus.html",
+      "https://sites.google.com/view/lpabus",
+      "https://moovitapp.com/index/en/public_transit-lines-Gran_Canaria-2782-859390"
+    ]
+  }
 }

@@ -71,6 +71,33 @@
         "lon": null,
         "url": "https://cyclefiesta.com/cycling-holidays/cabo-de-gata.htm",
         "source": "https://cyclefiesta.com/cycling-holidays/cabo-de-gata.htm"
+      },
+      {
+        "name": "Weekend Sport (Vera Playa)",
+        "type": "shop",
+        "note": "Bike store with sales, repairs and service (road, MTB, hybrid, e-bikes) at Ctra. Garrucha-Villaricos, Ronda de las Buganvillas 46-47, Vera Playa; only source is a 2014 article, so confirm it still trades.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.euroweeklynews.com/2014/12/23/weekend-sport-new-for-almeria/"
+      },
+      {
+        "name": "Bicistar SL (Vera)",
+        "type": "shop",
+        "note": "Company registered at Calle Diego Caparrós s/n, Vera, with stated activity of sale, rental and repair of bicycles and e-bikes; company-registry entry only, not a confirmed open shop.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.iberinform.es/empresa/3672621/bicistar"
+      },
+      {
+        "name": "Desert Springs Resort mountain-bike hire",
+        "type": "rental",
+        "note": "Resort near Cuevas del Almanzora renting front-suspension MTBs (price sheet lists 18 EUR for 09:00-18:00); MTB only, no road bikes; price sheet is from an archived 2022 page.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://old.desertspringsresort.es/wp-content/uploads/2022/01/Tarifas-de-Bicicletas-de-Montana.pdf"
       }
     ],
     "groupRides": [
@@ -422,6 +449,10 @@
     "accessibility": {
       "value": 3,
       "rationale": "Roughly an hour's drive to Almería airport, whose UK connectivity was not verified."
+    },
+    "transport": {
+      "value": 3,
+      "rationale": "Local buses to Vera and Garrucha exist, but no rail, no airport bus and only sparse coaches to Almería."
     }
   },
   "photo": {
@@ -546,5 +577,29 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "Small scene: a 79-member Strava cycling club, a local Spanish cycling club, Garrucha's road/MTB club and an English-speaking walking group, plus general Almería expat pages. No running club, no specialist bike shop or road-bike rental, no cycling café and no training-camp operator were found; the biggest signal is Titan Desert basing 570 riders there in October 2026."
+  "sceneSummary": "Small scene: a 79-member Strava cycling club, a local Spanish cycling club, Garrucha's road/MTB club and an English-speaking walking group, plus general Almería expat pages. No running club, no specialist bike shop or road-bike rental, no cycling café and no training-camp operator were found; the biggest signal is Titan Desert basing 570 riders there in October 2026.",
+  "transport": {
+    "summary": "Mojácar has no station, only bus stops (ALSA names the stop at the Parque Comercial on the beach strip). Baraza buses run short hops to Garrucha and Vera (aggregators quote roughly 24-27 a day, unverified), an urban bus links the playa with the hilltop pueblo, and ALSA runs to Almería in about an hour or more with few departures. There is no direct airport bus, so living here without a car is hard.",
+    "busHub": "Mojácar Parque Comercial stop (Mojácar Playa)",
+    "operators": [
+      {
+        "name": "ALSA",
+        "url": "https://www.alsa.com/en/destination/mojacar"
+      },
+      {
+        "name": "Autocares Baraza",
+        "url": null
+      }
+    ],
+    "rail": null,
+    "airportLink": "No direct bus from Almería airport; aggregators route via Vera or Almería city with a change, around 2 hours or more. Taxi or pre-booked transfer is the practical option.",
+    "carFree": "hard",
+    "sources": [
+      "https://www.alsa.com/en/destination/mojacar",
+      "https://www.omio.co.uk/coaches/garrucha/mojacar-tkt5m",
+      "https://omio.com/buses/vera/mojacar-eugkl",
+      "https://www.checkmybus.com/almeria-airport/mojacar",
+      "https://www.omio.co.uk/coaches/mojacar/almeria-p1yhq"
+    ]
+  }
 }

@@ -215,6 +215,51 @@
         "lon": null,
         "url": null,
         "source": "https://www.world-tourism.org/road-trekking-or-e-bike-bike-rental-in-cagliari/"
+      },
+      {
+        "name": "Ciclofficina Sella del Diavolo",
+        "type": "repair",
+        "note": "Community cycle workshop in Cagliari focused on sustainable mobility; listing describes quick, cheap repairs.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://wanderlog.com/place/details/1837384/ciclofficina-sella-del-diavolo"
+      },
+      {
+        "name": "BC di Cannas Luca",
+        "type": "shop",
+        "note": "Listed as a Trek retailer for Cagliari on Trek's Italian store finder; no address shown in results.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.trekbikes.com/gb/en_GB/store-finder/retailer/IT/3/"
+      },
+      {
+        "name": "IchnusaBike",
+        "type": "rental",
+        "note": "Bike rental in Cagliari with positive Trip.com reviews (accommodating owner, bikes in good condition); bike types not stated.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://au.trip.com/travel-guide/attraction/cagliari/ichnusabike-61772176/"
+      },
+      {
+        "name": "CarBusTec",
+        "type": "rental",
+        "note": "Vehicle rental office at Molo Sant'Agostino 25 (by the ARST bus station) that also rents bicycles; not a road-bike specialist.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://eyca.org/discounts/c18020250310093207337272"
+      },
+      {
+        "name": "Stile Alpino",
+        "type": "outdoor-shop",
+        "note": "Specialist trekking, mountaineering and climbing equipment shop, via I. Newton 1; tel +39 070 481 8191.",
+        "lat": null,
+        "lon": null,
+        "url": "https://stilealpino.net",
+        "source": "https://www.arrivalguides.com/en/Travelguide/CAGLIARI/shopping/stile-alpino-121455"
       }
     ],
     "groupRides": [],
@@ -670,6 +715,10 @@
     "accessibility": {
       "value": 8,
       "rationale": "Airport roughly 15 minutes away with direct London services (BA Gatwick, Ryanair Stansted) listed in 2026; winter UK schedule not confirmed."
+    },
+    "transport": {
+      "value": 8,
+      "rationale": "Co-located bus and train stations, urban bus/trolleybus network, a light-rail line and a 5-7 minute airport train come close to Palma, but the island rail network and tram are thinner."
     }
   },
   "photo": {
@@ -841,5 +890,34 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "The largest scene of the four: a sizeable, findable but Italian-language running community (Isolarun about 535 on Strava, Cagliari Marathon Club, GS Runners, a 2,300-runner December half marathon) and small amateur cycling clubs (Extreme Bike 67 on Strava) plus urban-cycling advocacy groups. English-speaking contact points are generic expat pages (Cagliari Expats, English Meetings Cagliari), not sport groups; NUR Running Club has an English bio but its city was not confirmed. No large road-cycling Strava club, no cycling cafe, no Meetup sport group and no Reddit data were found; specialist shops exist (The Runaway, Bike Green) but are thinly documented."
+  "sceneSummary": "The largest scene of the four: a sizeable, findable but Italian-language running community (Isolarun about 535 on Strava, Cagliari Marathon Club, GS Runners, a 2,300-runner December half marathon) and small amateur cycling clubs (Extreme Bike 67 on Strava) plus urban-cycling advocacy groups. English-speaking contact points are generic expat pages (Cagliari Expats, English Meetings Cagliari), not sport groups; NUR Running Club has an English bio but its city was not confirmed. No large road-cycling Strava club, no cycling cafe, no Meetup sport group and no Reddit data were found; specialist shops exist (The Runaway, Bike Green) but are thinly documented.",
+  "transport": {
+    "summary": "Cagliari is the island's transport hub: CTM urban buses and trolleybuses cover the city and its suburbs from Piazza Matteotti, the ARST regional bus station and the Trenitalia station sit side by side at the port, and the Metrocagliari light rail runs from Piazza Repubblica towards Monserrato and the Policlinico. The airport is one short train stop away, so daily life and island trips without a car are realistic.",
+    "busHub": "Piazza Matteotti (CTM urban hub) with the ARST Autostazione on Via Molo Sant'Agostino next to it",
+    "operators": [
+      {
+        "name": "CTM",
+        "url": null
+      },
+      {
+        "name": "ARST",
+        "url": "https://www.arstsardegna.it"
+      },
+      {
+        "name": "Trenitalia",
+        "url": null
+      }
+    ],
+    "rail": "Trenitalia regional trains from Cagliari station (airport, and the main line north); Metrocagliari light rail (run by ARST) line 1 Repubblica - San Gottardo/Monserrato with the Policlinico branch, about every 20 minutes per a journey planner (unverified).",
+    "airportLink": "Trenitalia train Cagliari - Elmas Aeroporto in about 5-7 minutes; station is a 5-minute walk from the terminal. Sources disagree on frequency (from about 25 to 60+ trains a day, up to four an hour, roughly 05:00-23:00). An ARST bus also runs airport - bus station 05:20-22:30 (4 EUR, 5 EUR on board).",
+    "carFree": "easy",
+    "sources": [
+      "https://www.thetrainline.com/en/train-times/cagliari-to-elmas-airport",
+      "https://www.sogaer.it/en/node/57",
+      "https://www.inyourpocket.com/Italy/Cagliari/venues/Cagliari-Elmas-Airport",
+      "https://www.unionesarda.it/en/sardinia/cagliari-the-san-gottardo-repubblica-line-restarts-the-connection-to-the-policlinico-will-resume-on-monday-m8v8ff56",
+      "https://en.wikipedia.com/wiki/Cagliari_light_rail",
+      "https://www.rome2rio.com/s/Cagliari/Monserrato"
+    ]
+  }
 }

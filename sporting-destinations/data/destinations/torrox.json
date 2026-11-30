@@ -122,6 +122,15 @@
         "lon": null,
         "url": "https://cyclesierranevada.squarespace.com/granada/bike-rental",
         "source": "https://cyclesierranevada.squarespace.com/granada/bike-rental"
+      },
+      {
+        "name": "JML Bicicletas y accesorios",
+        "type": "shop",
+        "note": "Bike sales and repair listed at Calle Rabitilla 2, 29770 Torrox; directory listings only, opening hours and current status not verified.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.qdq.com/jml-640825"
       }
     ],
     "groupRides": [
@@ -425,6 +434,10 @@
     "accessibility": {
       "value": 6,
       "rationale": "About 60 km / 45 minutes by road to Málaga airport with year-round UK flights; no train (from general knowledge, not verified this session)."
+    },
+    "transport": {
+      "value": 4,
+      "rationale": "Good coach frequency on the coast road, but the pueblo-costa split relies on a small urban bus, with no rail and no direct airport link."
     }
   },
   "photo": {
@@ -523,5 +536,29 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "Essentially shares Nerja's scene; nothing sporting was found that is based in Torrox itself apart from two town-hall road races (night 8 km in September, a certified 10K in March). No Torrox club, shop, Strava club or expat sports group surfaced."
+  "sceneSummary": "Essentially shares Nerja's scene; nothing sporting was found that is based in Torrox itself apart from two town-hall road races (night 8 km in September, a certified 10K in March). No Torrox club, shop, Strava club or expat sports group surfaced.",
+  "transport": {
+    "summary": "Torrox is split between the hill pueblo and Torrox Costa; two urban bus lines start in Torrox Pueblo (L1 to El Morche via Torrox Costa, L2 to Torrox Park via El Morche). ALSA coastal coaches stop at Torrox Costa on the Málaga-Nerja corridor, about an hour to Málaga and 10-16 minutes to Nerja, with aggregators quoting anything from 17 to 44 services a day. No train, and the airport needs a change in Málaga.",
+    "busHub": "Torrox Costa ALSA stop (no bus station identified in sources)",
+    "operators": [
+      {
+        "name": "ALSA",
+        "url": "https://www.alsa.com"
+      },
+      {
+        "name": "Autobuses Urbanos de Torrox",
+        "url": null
+      }
+    ],
+    "rail": null,
+    "airportLink": "No direct airport service found; ALSA to Málaga (about 1 hour) then the airport train or bus.",
+    "carFree": "possible",
+    "sources": [
+      "https://www.omio.co.uk/coaches/torrox/malaga-ra1so",
+      "https://www.omio.co.uk/coaches/torrox-costa/nerja-upzzu",
+      "https://www.checkmybus.com/nerja/torrox",
+      "https://www.rome2rio.com/Bus/Torrox/Torrox-Costa",
+      "https://es.hispanopedia.com/wiki/Autobuses_Urbanos_de_Torrox"
+    ]
+  }
 }

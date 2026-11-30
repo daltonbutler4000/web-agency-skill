@@ -104,6 +104,42 @@
         "lon": null,
         "url": "https://www.facebook.com/RideTheTownCorfu/",
         "source": "https://www.facebook.com/RideTheTownCorfu/"
+      },
+      {
+        "name": "S-Bikes Cycle Corfu",
+        "type": "shop",
+        "note": "Official Specialized dealer on the Roda-Acharavi road (north Corfu): rentals incl. Cube and Lapierre road bikes, maintenance, tours, delivery.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://wanderlog.com/place/details/350124/s-bikes--cycle-corfu"
+      },
+      {
+        "name": "Kontokali Bicycles",
+        "type": "rental",
+        "note": "Bike hire in Kontokali just north of Corfu town; reviewers report well-maintained road bikes and e-bikes with quick replacement service.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.trip.com/travel-guide/attraction/kontokali/kontokali-bicycles-corfu-61869679/"
+      },
+      {
+        "name": "Corfu Mountainbike Shop (Giant)",
+        "type": "shop",
+        "note": "Giant MTB shop in Dassia with Park Tool workshop, rentals (incl. touring bikes) and guided tours to Mount Pantokrator.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://greencorfu.com/?p=4109"
+      },
+      {
+        "name": "Corfu Fat Bikes",
+        "type": "rental",
+        "note": "Electric fat-bike rentals and self-guided tours based in Acharavi.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.expedia.com/things-to-do/self-guided-electric-fat-bike-tours-and-rentals.a48091424.activity-details"
       }
     ],
     "groupRides": [],
@@ -467,6 +503,10 @@
     "accessibility": {
       "value": 5,
       "rationale": "Airport is 3 km from town, but UK directs are March-October only."
+    },
+    "transport": {
+      "value": 6,
+      "rationale": "Workable city bus network, an airport bus and frequent mainland ferries, but split hubs, seasonal island buses and no rail."
     }
   },
   "communities": [
@@ -585,5 +625,34 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "Mid-sized and mixed: a 191-member Strava cycling club, the bilingual Corfu Loves Bicycles advocacy page, The Cycling Route shop community, three local running clubs (one Russian-speaking) and a strong trail calendar. Despite the large British community, no English-speaking run/ride club, hash, Meetup group or triathlon club was found."
+  "sceneSummary": "Mid-sized and mixed: a 191-member Strava cycling club, the bilingual Corfu Loves Bicycles advocacy page, The Cycling Route shop community, three local running clubs (one Russian-speaking) and a strong trail calendar. Despite the large British community, no English-speaking run/ride club, hash, Meetup group or triathlon club was found.",
+  "transport": {
+    "summary": "Blue city buses radiate from San Rocco Square to the suburbs and nearby resorts (Kanoni, Benitses, Dassia/Ipsos, Achilleion); Green KTEL buses from the intercity station serve the rest of the island and mainland Greece, with more services in summer. Ferries to Igoumenitsa run daily from early morning to evening (about 1 h 10-1 h 30 min, several operators) for onward mainland travel.",
+    "busHub": "San Rocco Square (Blue city buses); Green Bus intercity station",
+    "operators": [
+      {
+        "name": "Corfu City Bus (Blue Bus)",
+        "url": null
+      },
+      {
+        "name": "KTEL Kerkyras (Green Bus)",
+        "url": null
+      },
+      {
+        "name": "Kerkyra Lines / Kerkyra Seaways (ferries to Igoumenitsa)",
+        "url": null
+      }
+    ],
+    "rail": null,
+    "airportLink": "Blue bus line 15 links airport, Green Bus station, centre/San Rocco and port; every 30-60 min depending on source, roughly 07:00-22:45, fare about EUR 1.20. The airport is very close to town.",
+    "carFree": "possible",
+    "sources": [
+      "https://greeka.com/ionian/corfu/car-bus",
+      "https://www.themediterraneantraveller.com/corfu-bus-guide/",
+      "https://atcorfu.com/corfu-blue-bus-routes",
+      "https://www.corfu-airport.com/corfu-airport-bus/",
+      "https://ferryhopper.com/en/ferry-routes/direct/corfu-igoumenitsa",
+      "https://www.gtp.gr/ferries/corfuisland/igoumenitsaport"
+    ]
+  }
 }

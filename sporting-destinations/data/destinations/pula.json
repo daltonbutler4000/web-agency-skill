@@ -302,6 +302,10 @@
     "accessibility": {
       "value": 6,
       "rationale": "About 35 km from Cagliari airport; UK winter schedule and public transport not confirmed."
+    },
+    "transport": {
+      "value": 4,
+      "rationale": "A single roughly hourly bus line to Cagliari with no rail and no local network makes it a long way short of Palma."
     }
   },
   "photo": {
@@ -371,5 +375,24 @@
       "source": "https://www.k226.com/events/eventitem.aspx?id=2109"
     }
   ],
-  "sceneSummary": "Very thin local scene: one unnamed-size Strava cycling club (Team Picci), one trekking/MTB guide page and one rental/guiding shop (Pro Bike Pula). The sporting activity is resort- and event-driven - Forte Village academies, the Challenge Forte Village triathlon in October, Nora Mountain Trail in April and Chia21/ChiaTri nearby - and is international but only for visitors. No running club, no Facebook sport group, no English-speaking community, no specialist running or road-bike shop and no cycling cafe were found."
+  "sceneSummary": "Very thin local scene: one unnamed-size Strava cycling club (Team Picci), one trekking/MTB guide page and one rental/guiding shop (Pro Bike Pula). The sporting activity is resort- and event-driven - Forte Village academies, the Challenge Forte Village triathlon in October, Nora Mountain Trail in April and Chia21/ChiaTri nearby - and is international but only for visitors. No running club, no Facebook sport group, no English-speaking community, no specialist running or road-bike shop and no cycling cafe were found.",
+  "transport": {
+    "summary": "Pula's only public transport is the ARST regional bus (line 129) to the Cagliari bus station: about 52 minutes, listed as roughly hourly by an aggregator, plus a few weekday runs to the Is Molas area. There is no train or tram, and the beaches, Nora and resorts are spread out, so most residents rely on a car.",
+    "busHub": "Pula Via Corinaldi (ARST stop)",
+    "operators": [
+      {
+        "name": "ARST",
+        "url": "https://www.arstsardegna.it"
+      }
+    ],
+    "rail": null,
+    "airportLink": "No direct public link confirmed: ARST bus to the Cagliari Autostazione (about 52 minutes), then the train to Elmas Aeroporto (about 5-7 minutes). A coach-booking site lists airport - Pula transfers of roughly 37-60 minutes.",
+    "carFree": "hard",
+    "sources": [
+      "https://www.rome2rio.com/s/Pula/Cagliari",
+      "https://www.rome2rio.com/Bus/Cagliari/Is-Molas",
+      "https://moovitapp.com/index/en/dir/Pula-city_14262-city_14385-1262",
+      "https://getbybus.com/en/bus-cagliari-airport-to-pula"
+    ]
+  }
 }

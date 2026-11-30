@@ -421,6 +421,10 @@
     "accessibility": {
       "value": 6,
       "rationale": "Around 50 km / 45 min from the airport at the end of the GC-1; buses are slower."
+    },
+    "transport": {
+      "value": 4,
+      "rationale": "Direct but long bus rides to the airport (about 55 min) and capital (about 1.5 h), roughly hourly, with the fast service ending around 21:30."
     }
   },
   "photo": {
@@ -586,5 +590,26 @@
       "source": "https://diariodeavisos.elespanol.com/2025/09/rodriguez-y-munoz-brillan-en-gran-canaria-al-conquistar-el-nacional-de-swimrun-en-anfi-mogan/"
     }
   ],
-  "sceneSummary": "No bike shop, club or online group based in Puerto de Mogán itself was found; the nearest rentals are in Anfi Tauro and Puerto Rico, and the municipality's main events are the Anfi Challenge Mogán triathlon and swimrun. Strava shows popular routes through Mogán but no local clubs. Not found: a run crew, cycling café in the village, or any English-speaking sport community specific to it."
+  "sceneSummary": "No bike shop, club or online group based in Puerto de Mogán itself was found; the nearest rentals are in Anfi Tauro and Puerto Rico, and the municipality's main events are the Anfi Challenge Mogán triathlon and swimrun. Strava shows popular routes through Mogán but no local clubs. Not found: a run crew, cycling café in the village, or any English-speaking sport community specific to it.",
+  "transport": {
+    "summary": "The end of the line: Global line 91 runs to Las Palmas via Puerto Rico, Arguineguín, Playa del Inglés and the airport, lines 32 (motorway) and 33 (old coast road) go to Playa del Inglés / Maspalomas, and line 1 is the slow all-stops service to the capital. Las Palmas is about 1 h 30 away on line 91 (about 55 min to the airport, then about 35 min). Last line 91 departures are reported at 21:15-21:35, so evenings out of town are difficult.",
+    "busHub": null,
+    "operators": [
+      {
+        "name": "Global (Salcai-Utinsa)",
+        "url": "https://www.guaguasglobal.com"
+      }
+    ],
+    "rail": "None.",
+    "airportLink": "Global line 91 direct, reaching the airport about 55 minutes after leaving Puerto de Mogán; fare about EUR 6.80 per one guide. Line 1 also runs via the airport, much more slowly.",
+    "carFree": "hard",
+    "sources": [
+      "https://gran-canaria-info.com/en/news/bus-travel-from-puerto-de-mogan",
+      "https://rtvc.es/la-linea-91-mogan-las-palmas-amplia-su-horario-para-facilitar-el-desplazamiento-a-empleados-turisticos/",
+      "https://sites.google.com/view/lpabus",
+      "https://www.grancanaria.com/turismo/en/create-your-own-holiday/around-the-island/acabas-de-llegar",
+      "https://canaryforum.com/2/bus-services",
+      "https://www.aena.es/en/gran-canaria/getting-there/bus.html"
+    ]
+  }
 }
