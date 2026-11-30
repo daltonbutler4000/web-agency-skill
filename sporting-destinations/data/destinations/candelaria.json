@@ -11,5 +11,476 @@
     "minutes": 20,
     "cityLife": null,
     "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  },
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Candelaria, Tenerife",
+  "summary": "Candelaria is a seaside commuter and pilgrimage town of about 29,000 on the dry east coast, a short motorway bus ride south of Santa Cruz (line 122 runs from 06:00 until after 01:00). It is sunnier than La Laguna or the north but windier, small and quiet in the evenings, with a seafront promenade, small black-sand beaches and a basilica that fills the town twice a year. Sporting life is modest and local: an athletics club, a cycling club with a youth school, a San Silvestre and some trail races, and the municipal pool has been closed for years while a new 25 m indoor pool is built.",
+  "population": {
+    "value": 28485,
+    "year": 2024,
+    "source": "https://ninos.kiddle.co/Candelaria_(Tenerife)",
+    "note": "Municipality. citypopulation.de shows 28,992 as its latest figure; local press says the municipal register now exceeds 31,000."
+  },
+  "airport": {
+    "name": "Tenerife North–Ciudad de La Laguna Airport",
+    "code": "TFN",
+    "distanceKm": null,
+    "driveMinutes": null,
+    "ukFlights": null,
+    "source": "https://www.rome2rio.com/s/Santa-Cruz-de-Tenerife/Candelaria-Canary-Islands-Spain",
+    "note": "Candelaria sits between the two airports on the TF-1; roughly 20 km from Tenerife North and about 45 km from Tenerife South (editorial estimates, not sourced figures). Year-round UK flights use Tenerife South. By bus both are reached via Santa Cruz or the motorway line 111."
+  },
+  "cycling": {
+    "overview": "The riding from Candelaria is the east side of the island: the old coast road and village lanes of the Güímar valley, a gentle 9.3 km climb to Güímar, and from nearby Puertito de Güímar the longest and, by Climbfinder's score, hardest Teide ascent (54.6 km at 4.9%). The Arafo–La Cumbre road (TF-523) climbs to the ridge behind the town. It is drier than the north but exposed to the trade wind, and the coastal strip is squeezed beside the TF-1 motorway. Komoot lists a 51.6 km / 860 m loop from Punta Larga. No road-bike shop, workshop or rental was found in the town itself; Santa Cruz and La Laguna are the nearest.",
+    "roadQuality": null,
+    "traffic": "The TF-1 motorway takes the through traffic, but the built-up coast between Las Caletillas and Candelaria is busy at commuting times (editorial assessment).",
+    "climbs": [
+      {
+        "name": "Güímar from Candelaria",
+        "distanceKm": 9.3,
+        "elevationGainM": 276,
+        "avgGradientPct": 3,
+        "summitM": 275,
+        "distanceFromTownKm": 0,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder: 4th-category, steepest section 10.8%, 8 hairpins.",
+        "source": "https://climbfinder.com/en/climbs/guimar-candelaria"
+      },
+      {
+        "name": "Mount Teide from Puertito de Güímar (east side)",
+        "distanceKm": 54.6,
+        "elevationGainM": null,
+        "avgGradientPct": 4.9,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder rates this the toughest ascent on the island by its difficulty score; elevation gain not shown. Puertito de Güímar is the next coastal village south of Candelaria.",
+        "source": "https://climbfinder.com/en/regions/tenerife"
+      },
+      {
+        "name": "Arafo to La Cumbre (TF-523)",
+        "distanceKm": null,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Ridge climb behind the town listed on BikeClimbs under Candelaria; no figures visible in the search result.",
+        "source": "https://bikeclimbs.com/climb/spain/canary-islands/candelaria/carretera-de-arafo-a-la-cumbre/tf-523-climb"
+      }
+    ],
+    "places": [],
+    "groupRides": [],
+    "events": [
+      {
+        "name": "Vuelta al Teide",
+        "month": "May",
+        "note": "Island cicloturista / cycling tour; listed for 16 May 2026. Participant numbers not found. (Island-wide event, reused from the Santa Cruz research.)",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/vuelta-al-teide/",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/vuelta-al-teide/"
+      },
+      {
+        "name": "Tenerife Teide 360",
+        "month": "April",
+        "note": "Non-competitive long-distance single-stage event circling Mount Teide (listed 11 April 2026); discipline details not visible in the search snippet. (Island-wide event, reused from the Santa Cruz research.)",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/"
+      }
+    ]
+  },
+  "running": {
+    "overview": "The useful running here is the Avenida Marítima seafront between the basilica, Punta Larga and Las Caletillas, flat and on the sunny side of the island; its length was not found. The town has an athletics club (Trotamundos de Candelaria), a San Silvestre run along the seafront, and it is the finish of the 28 km Ofrenda Floral Atlética pilgrimage run from Santa Cruz. No specialist running shop or track was found.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Avenida Marítima (Candelaria – Punta Larga – Las Caletillas)",
+        "distanceKm": null,
+        "note": "Seafront promenade used for the San Silvestre de Candelaria; length not stated in any result.",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/san-silvestre-charity-run"
+      }
+    ],
+    "trail": "Steep paths climb straight from the coast to the ridge: the gotrail calendar lists a 23 km / 13 km trail race in Candelaria (3 Oct 2026) and the Vertical Ascent to the Mesa de Candelaria (21 Nov 2026).",
+    "tracks": [],
+    "events": [
+      {
+        "name": "San Silvestre de Candelaria",
+        "month": "December",
+        "distances": null,
+        "url": "https://www.facebook.com/sansilvestrecandelaria/",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/san-silvestre-charity-run"
+      },
+      {
+        "name": "Ofrenda Floral Atlética a la Virgen de Candelaria",
+        "month": "August",
+        "distances": "28k (Santa Cruz to the Basilica of Candelaria)",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/athletic-floral-offering-to-the-virgin-of-candelaria",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/athletic-floral-offering-to-the-virgin-of-candelaria"
+      },
+      {
+        "name": "Tenerife Bluetrail by UTMB",
+        "month": "March",
+        "distances": "ultra / trail / marathon / half marathon / vertical (about a dozen formats)",
+        "url": "https://www.spain.info/en/calendar/tenerife-bluetrail",
+        "source": "https://rtvc.es/llega-la-tenerife-blutrail-que-arrancara-con-la-vertical-el-proximo-jueves-16-marzo-2026/"
+      },
+      {
+        "name": "Subida Vertical a la Mesa de Candelaria",
+        "month": "November",
+        "note": "Vertical mountain race from Plaza El Lagar, 21 Nov 2026.",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/the-vertical-ascent-to-the-mesa-de-candelaria/",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/the-vertical-ascent-to-the-mesa-de-candelaria/"
+      },
+      {
+        "name": "Trail race in Candelaria (gotrail calendar)",
+        "month": "October",
+        "note": "23 km and 13 km routes, 3 Oct 2026; race name not visible in the result.",
+        "url": null,
+        "source": "https://gotrail.run/calendario-montana/espana/canarias/candelaria"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Club Atletismo Trotamundos de Candelaria",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/trotamundoscandelaria/",
+      "website": null,
+      "source": "https://www.facebook.com/trotamundoscandelaria/",
+      "note": "Athletics club based in Candelaria; its Facebook page gives the Instagram handle @trotamundoscandelaria. Training times not found."
+    },
+    {
+      "name": "Club Ciclista Ballester y Escuela de Ciclismo de Candelaria",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/ClubCiclistaBallester/",
+      "website": null,
+      "source": "https://www.facebook.com/ClubCiclistaBallester/",
+      "note": "Cycling club and youth cycling school in Candelaria with an MTB circuit at Punta Larga; adult road rides not confirmed."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Playa de la Arena (Candelaria)",
+      "sand": "black-volcanic",
+      "origin": "unknown",
+      "distanceKm": 0,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Small town beach, about 75 m long and 20 m wide, black volcanic sand with gravel, reached from the promenade.",
+      "source": "https://www.webtenerife.co.uk/what-see/beaches/playa-arena-candelaria/"
+    },
+    {
+      "name": "Playa de Punta Larga",
+      "sand": "black-volcanic",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Group of small dark-sand beaches behind breakwaters north of the centre; sources give lengths from about 230 m to 660 m.",
+      "source": "https://www.webtenerife.co.uk/what-see/beaches/playa-punta-larga/"
+    },
+    {
+      "name": "Playa de Las Caletillas",
+      "sand": "black-volcanic",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Urban beach about 60 m long and 17 m wide with cafes and restaurants beside it.",
+      "source": "https://wanderlog.com/place/details/1102467/playa-caletillas"
+    },
+    {
+      "name": "Playa de Olegario",
+      "sand": "mixed",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "About 90 m of dark sand, pebbles and boulders.",
+      "source": "https://beachatlas.com/candelaria"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 2837,
+      "period": "Oct 2026",
+      "status": "verified",
+      "note": "idealista price report, MUNICIPALITY of Candelaria (asking prices), +11.1% year-on-year. idealista valuation page showed 2,744 €/m² in May 2026; Indomio 2,670 €/m² (Aug 2026).",
+      "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/canarias/santa-cruz-de-tenerife-provincia/"
+    },
+    "rentPerSqmEur": null,
+    "twoBedEur": {
+      "low": 180000,
+      "high": 250000,
+      "status": "estimate",
+      "note": "Derived from 2,837 €/m² × ~75 m², ±15%.",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 255000,
+      "high": 345000,
+      "status": "estimate",
+      "note": "Derived from 2,837 €/m² × ~105 m², ±15%.",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 900,
+      "high": 1200,
+      "status": "estimate",
+      "note": "No €/m² rent figure found; range based on Enalquiler's all-sizes average of about 1,093 €/month for Candelaria in July 2026 (a volatile series).",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "About €205,000 buys roughly 72 m² at the municipal average: a 2-bed flat in Candelaria or Las Caletillas, probably not sea-front. An estimate only.",
+    "listingLinks": [
+      {
+        "label": "Idealista — homes for sale in Candelaria",
+        "url": "https://www.idealista.com/en/venta-viviendas/candelaria-santa-cruz-de-tenerife/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "Not cosmopolitan: a Canarian residential town built around the Basilica of the Virgin of Candelaria, with a seafront of cafes and a largely commuter population. Calm in the evenings; packed during the pilgrimages in early February and mid-August.",
+    "internationalCommunity": "No international or English-speaking sporting community was found; the town's population is growing fast with island commuters.",
+    "dining": "Seafront cafes and restaurants around the basilica square and Las Caletillas (not researched in detail).",
+    "coworking": [],
+    "seasonality": "year-round",
+    "seasonalityNote": "Residential town that works all year; pilgrimage peaks on 2 February and 14–15 August.",
+    "remoteWork": "Workable as a quiet, sunny base with a frequent bus into Santa Cruz, but no coworking space was found in the town.",
+    "pros": [
+      "Sunnier and drier than La Laguna and the north",
+      "Frequent bus to Santa Cruz from early morning to after 01:00",
+      "Flat seafront promenade for running",
+      "Sale prices below the island average",
+      "Between both airports on the motorway"
+    ],
+    "cons": [
+      "Small, quiet town with little going on outside the pilgrimage dates",
+      "Only small black-sand beaches",
+      "Municipal pool closed for about four years; new 25 m indoor pool still under construction in 2026",
+      "No bike shop, running shop or coworking found",
+      "Morning buses to Santa Cruz reported overcrowded",
+      "Windy east coast and a motorway corridor"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 6,
+      "rationale": "Quiet Güímar-valley roads and the hardest Teide side nearby, but a wind-exposed motorway corridor with no bike services in town."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Flat sunny seafront, a local athletics club and a handful of races; no track, shop or social crew confirmed."
+    },
+    "community": {
+      "value": 2,
+      "rationale": "Two local Spanish-language clubs found and nothing international; openness to visitors unknown."
+    },
+    "beach": {
+      "value": 2,
+      "rationale": "Only small black volcanic sand and pebble town beaches."
+    },
+    "townLife": {
+      "value": 5,
+      "rationale": "Pleasant, lived-in seaside town of about 29,000 that works year-round but is quiet, with Santa Cruz a short bus ride away for anything more."
+    },
+    "accessibility": {
+      "value": 6,
+      "rationale": "Between the two airports and on a frequent bus corridor, but a change in Santa Cruz or a motorway stop is needed for either airport."
+    },
+    "transport": {
+      "value": 6,
+      "rationale": "One frequent, long-hours bus corridor into Santa Cruz makes commuting workable, but it is bus-only, crowded at peak times and both airports need a change or a motorway stop."
+    },
+    "hiking": {
+      "value": 5,
+      "rationale": "A historic pilgrimage path, a short coastal walk and steep dry hill paths from town, but little waymarked variety without driving to Anaga or Teide."
+    },
+    "swimming": {
+      "value": 5,
+      "rationale": "Warm sea and small sheltered beaches, but no working public pool until the new 25 m one opens and no swim club or local race found."
+    }
+  },
+  "communities": [
+    {
+      "name": "Club Atletismo Trotamundos de Candelaria",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/trotamundoscandelaria/",
+      "source": "https://www.facebook.com/trotamundoscandelaria/",
+      "note": "Athletics club page; also on Instagram as @trotamundoscandelaria."
+    },
+    {
+      "name": "Club Ciclista Ballester",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/ClubCiclistaBallester/",
+      "source": "https://www.facebook.com/ClubCiclistaBallester/",
+      "note": "Club and youth cycling school in Candelaria with an MTB circuit at Punta Larga."
+    },
+    {
+      "name": "San Silvestre Candelaria",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/sansilvestrecandelaria/",
+      "source": "https://www.facebook.com/sansilvestrecandelaria/",
+      "note": "Official page of the town's New Year's Eve race."
+    }
+  ],
+  "signals": [
+    {
+      "text": "No Strava club based in Candelaria surfaced; the only local signals are two club Facebook pages and a race page.",
+      "source": "https://www.facebook.com/trotamundoscandelaria/"
+    },
+    {
+      "text": "The gotrail calendar lists a 23 km / 13 km trail race in Candelaria on 3 Oct 2026 and the Vertical Ascent to the Mesa de Candelaria on 21 Nov 2026.",
+      "source": "https://gotrail.run/calendario-montana/espana/canarias/candelaria"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "Güímar Open Water Swim (Puertito de Güímar)",
+      "month": "October",
+      "note": "In the neighbouring municipality; listed for October 2026.",
+      "url": "https://www.hellocanaryislands.com/events/tenerife/guimar-open-water-swim",
+      "source": "https://www.hellocanaryislands.com/events/tenerife/guimar-open-water-swim"
+    }
+  ],
+  "sceneSummary": "Small and local: one athletics club and one cycling club with a youth school, each with a Facebook page, plus a San Silvestre and a couple of trail races. No Strava club, triathlon or swim club, specialist shop or anything international was found.",
+  "transport": {
+    "summary": "TITSA line 122 is the commuter link: Candelaria – Las Caletillas – Santa Cruz Intercambiador, about 33 minutes (Moovit), running roughly 06:00–01:15 on weekdays and 06:30–01:30 at weekends; no fixed headway is published in the results, TITSA adds trips by demand, and passengers reported overcrowded morning buses in 2023. Rome2rio also shows the motorway line 111 covering Santa Cruz – Candelaria in about 17 minutes every 30 minutes (page data is old; check the stop). There is no tram or rail, and the town itself is small enough to walk.",
+    "busHub": null,
+    "operators": [
+      {
+        "name": "TITSA",
+        "url": "https://titsa.com"
+      }
+    ],
+    "rail": null,
+    "airportLink": "No direct airport bus was confirmed. Tenerife South (TFS): motorway line 111 (Santa Cruz – TFS – Costa Adeje) if boarding at the Candelaria motorway stop, otherwise via Santa Cruz. Tenerife North (TFN): line 122 to Santa Cruz, then line 20 (about 20 minutes).",
+    "carFree": "possible",
+    "sources": [
+      "https://findit.city/en/spain/tenerife/transport/bus/122",
+      "https://moovitapp.com/index/en/public_transit-line-122-Tenerife-1422-11388-469297-0",
+      "https://diariodeavisos.elespanol.com/2023/09/la-guagua-122-una-pesadilla-a-primera-hora-de-la-manana-llevamos-un-ano-en-esta-situacion/",
+      "https://www.rome2rio.com/s/Santa-Cruz-de-Tenerife/Candelaria-Canary-Islands-Spain",
+      "https://diariodeavisos.elespanol.com/2023/09/candelaria-exige-reforzar-la-linea-122-de-titsa-por-su-saturacion/"
+    ]
+  },
+  "hiking": {
+    "overview": "Modest but real: the Camino Viejo de Candelaria, the old pilgrimage route from La Laguna, descends to the town via Llano del Moro and Igueste de Candelaria, a short coastal path runs south from the basilica square to Samarines and La Viuda coves, and steep paths climb to the ridge behind. The slopes are dry and sunny, so winter is the best season and summer walks are hot and exposed; Anaga and Teide are each under an hour away by car.",
+    "routes": [
+      {
+        "name": "Camino Viejo de Candelaria (Llano del Moro – Igueste de Candelaria section)",
+        "distanceKm": null,
+        "note": "Medium-difficulty stretch of the pilgrimage route via the Barranco de Siete Fuentes and the Igueste viewpoint; the listing flagged a works closure, so check status. Distance not shown.",
+        "url": "https://www.tenerifeon.es/en/routes/hiking/camino-viejo-candelaria-llano-del-moro-igueste-de-candelaria",
+        "source": "https://www.tenerifeon.es/en/routes/hiking/camino-viejo-candelaria-llano-del-moro-igueste-de-candelaria",
+        "ascentM": null
+      },
+      {
+        "name": "Samarines coastal walk (Plaza de la Patrona – Playa de Samarines – La Viuda)",
+        "distanceKm": null,
+        "note": "About two hours as a guided walk from the basilica square along the coast; distance not stated.",
+        "url": "https://www.picuco.com/en-es/activities/coastal-hike-pirate-legend-candelaria-tenerife",
+        "source": "https://www.picuco.com/en-es/activities/coastal-hike-pirate-legend-candelaria-tenerife",
+        "ascentM": null
+      },
+      {
+        "name": "El camino de Los Brezos",
+        "distanceKm": 8.32,
+        "note": "Moderate Komoot route in the Candelaria hills, about 3 h 10 min.",
+        "url": "https://www.komoot.com/es-es/guide/1538452/rutas-de-senderismo-en-candelaria",
+        "source": "https://www.komoot.com/es-es/guide/1538452/rutas-de-senderismo-en-candelaria",
+        "ascentM": 590
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Currently poor for pool swimmers: the old seafront municipal pool at La Hornilla has been closed for about four years over a Coastal Law dispute, and the replacement indoor pool on Rambla de Los Menceyes (a 25 x 12.5 m main pool plus a teaching pool) was still under construction in August 2026. Sea swimming is from the small breakwater-protected beaches at Punta Larga, Las Caletillas and the town beach on the leeward east coast; no swim club or Candelaria open-water race was found, the nearest being the Güímar Open Water Swim at Puertito de Güímar.",
+    "pools": [
+      {
+        "name": "Piscina Municipal Cubierta de Candelaria (under construction)",
+        "distanceKm": null,
+        "note": "New indoor municipal pool on Rambla de Los Menceyes: main pool 25 x 12.5 m plus a 10.25 x 12.5 m teaching pool; works under way in August 2026, opening date not found.",
+        "url": null,
+        "source": "https://rtvc.es/obras-construccion-futura-piscina-municipal-cubierta-candelaria-avanzan-tras-iniciarse-hace-varias-semanas-3-agosto-2026/",
+        "lengthM": 25
+      },
+      {
+        "name": "Piscina Municipal de Candelaria (La Hornilla) — closed",
+        "distanceKm": null,
+        "note": "Outdoor seafront pool closed for about four years after the coastal authority refused to renew its concession.",
+        "url": null,
+        "source": "https://rtvc.es/piscinas-publicas-tenerife-enfrentan-cierres-ley-costas-20-agosto-2026/",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Playa de Punta Larga",
+        "distanceKm": null,
+        "note": "Small dark-sand beaches behind breakwaters north of the centre.",
+        "url": "https://www.webtenerife.co.uk/what-see/beaches/playa-punta-larga/",
+        "source": "https://www.webtenerife.co.uk/what-see/beaches/playa-punta-larga/"
+      },
+      {
+        "name": "Playa de Las Caletillas",
+        "distanceKm": null,
+        "note": "Small urban beach (about 60 m) beside cafes.",
+        "url": null,
+        "source": "https://wanderlog.com/place/details/1102467/playa-caletillas"
+      },
+      {
+        "name": "Puertito de Güímar (Güímar Open Water Swim)",
+        "distanceKm": null,
+        "note": "Next harbour village south; venue of an open-water race listed for October 2026.",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/guimar-open-water-swim",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/guimar-open-water-swim"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 19,
+      "summerC": 23,
+      "source": "https://www.weather2travel.com/tenerife/santa-cruz-de-tenerife/climate/?Units=1"
+    }
   }
 }

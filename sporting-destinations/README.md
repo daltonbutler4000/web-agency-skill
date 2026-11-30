@@ -55,7 +55,7 @@ Every figure carries one of these, and a source link plus the date it was checke
 
 ## Honest state of the initial data (researched 30 November 2026)
 
-- **36 destinations**: the original 26 plus five on Tenerife, four in Greece (Argostoli, Rhodes Town, Kalamata, Corfu Town) and Santa Ponsa. The ten later ones have no stored climate or photo yet.
+- **44 destinations**: the original 26 plus nine on Tenerife, four more on Gran Canaria, four in Greece (Argostoli, Rhodes Town, Kalamata, Corfu Town) and Santa Ponsa. The eighteen later ones have no stored climate or photo yet.
 - **Later passes added** public transport, hiking, swimming, more shops and more beaches. Beach quality is calculated from the beach list where two or more beaches are listed (`beachScore` in `lib/scoring.ts`).
 - **A second pass added popularity signals**: Strava clubs, Facebook and Meetup groups, specialist shops, cycling cafés and events. Member counts are as shown in search snippets. Reddit and InterNations could not be searched.
 
