@@ -23,7 +23,11 @@ for (const f of files) {
     try {
       const res = await fetch(url, { signal: AbortSignal.timeout(60000) });
       if (res.ok) j = await res.json();
-      else console.error(d.id, res.status, "retrying");
+      else {
+        const body = await res.text();
+        if (/Daily API request limit/.test(body)) { console.error("Open-Meteo daily limit reached — stop and try again tomorrow."); process.exit(2); }
+        console.error(d.id, res.status, "retrying");
+      }
     } catch (e) { console.error(d.id, e.cause?.code ?? e.message, "retrying"); }
     if (!j) await new Promise((r) => setTimeout(r, 65000));
   }

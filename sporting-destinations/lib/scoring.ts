@@ -1,6 +1,6 @@
 import type { Destination, RatingKey } from "./types";
 
-/** The ten ranking categories that the sliders control. */
+/** The eleven ranking categories that the sliders control. */
 export const CATEGORIES = [
   { key: "cycling", label: "Road cycling", short: "Cycling", basis: "subjective" },
   { key: "running", label: "Running", short: "Running", basis: "subjective" },
@@ -12,6 +12,7 @@ export const CATEGORIES = [
   { key: "rentalAffordability", label: "Rental affordability", short: "Rent price", basis: "computed" },
   { key: "townLife", label: "Town and city life", short: "Town life", basis: "subjective" },
   { key: "accessibility", label: "Accessibility", short: "Access", basis: "subjective" },
+  { key: "transport", label: "Public transport", short: "Transport", basis: "subjective" },
 ] as const;
 
 export type CategoryKey = (typeof CATEGORIES)[number]["key"];
@@ -27,6 +28,7 @@ const RATING_FOR: Partial<Record<CategoryKey, RatingKey>> = {
   beaches: "beach",
   townLife: "townLife",
   accessibility: "accessibility",
+  transport: "transport",
 };
 
 const clamp01 = (n: number) => Math.max(0, Math.min(1, n));
@@ -94,6 +96,7 @@ export function getScores(d: Destination, mine?: MyRatings): Scores {
     rentalAffordability: rentalScore(d),
     townLife: rated("townLife"),
     accessibility: rated("accessibility"),
+    transport: rated("transport"),
   };
 }
 
@@ -172,14 +175,14 @@ export interface Profile {
   builtin?: boolean;
 }
 
-const W = (cycling: number, running: number, community: number, winterSun: number, summerClimate: number, beaches: number, propertyAffordability: number, rentalAffordability: number, townLife: number, accessibility: number): Weights => ({
-  cycling, running, community, winterSun, summerClimate, beaches, propertyAffordability, rentalAffordability, townLife, accessibility,
+const W = (cycling: number, running: number, community: number, winterSun: number, summerClimate: number, beaches: number, propertyAffordability: number, rentalAffordability: number, townLife: number, accessibility: number, transport: number): Weights => ({
+  cycling, running, community, winterSun, summerClimate, beaches, propertyAffordability, rentalAffordability, townLife, accessibility, transport,
 });
 
 export const PRESETS: Profile[] = [
-  { id: "relocation", name: "Permanent relocation", description: "Year-round living: community, town life and purchase price matter most.", builtin: true, weights: W(8, 7, 9, 7, 7, 6, 9, 4, 9, 7) },
-  { id: "winter", name: "Winter escape", description: "A few months from November to March: warmth, riding and a fair rent.", builtin: true, weights: W(8, 6, 7, 10, 0, 5, 0, 8, 6, 7) },
-  { id: "holiday", name: "Sporting holiday", description: "A week or two of riding and running with people to join.", builtin: true, weights: W(10, 8, 9, 6, 4, 6, 0, 3, 5, 8) },
+  { id: "relocation", name: "Permanent relocation", description: "Year-round living: community, town life and purchase price matter most.", builtin: true, weights: W(8, 7, 9, 7, 7, 6, 9, 4, 9, 7, 6) },
+  { id: "winter", name: "Winter escape", description: "A few months from November to March: warmth, riding and a fair rent.", builtin: true, weights: W(8, 6, 7, 10, 0, 5, 0, 8, 6, 7, 5) },
+  { id: "holiday", name: "Sporting holiday", description: "A week or two of riding and running with people to join.", builtin: true, weights: W(10, 8, 9, 6, 4, 6, 0, 3, 5, 8, 3) },
 ];
 
 /** Club counts shown on cards. Only researched (sourced) clubs count; my own additions are shown separately. */

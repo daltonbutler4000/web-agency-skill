@@ -147,7 +147,18 @@ export interface Rating {
   rationale: string;
 }
 
-export type RatingKey = "cycling" | "running" | "community" | "beach" | "townLife" | "accessibility";
+export type RatingKey = "cycling" | "running" | "community" | "beach" | "townLife" | "accessibility" | "transport";
+
+export interface Transport {
+  summary: string | null;
+  busHub: string | null;
+  operators: { name: string; url: string | null }[];
+  rail: string | null;
+  airportLink: string | null;
+  /** How realistic daily life is without a car. */
+  carFree: "easy" | "possible" | "hard" | null;
+  sources: string[];
+}
 
 export interface Destination {
   id: string;
@@ -215,6 +226,8 @@ export interface Destination {
     pros: string[];
     cons: string[];
   };
+  /** Public transport and living without a car. */
+  transport?: Transport | null;
   /** Editorial 0–10 ratings. Always labelled "subjective" in the UI. */
   ratings?: Partial<Record<RatingKey, Rating | null>>;
   /** OpenStreetMap points written by scripts/fetch-pois.mjs. */

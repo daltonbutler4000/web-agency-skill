@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo } from "react";
-import { ArrowLeft, Check, ExternalLink, Minus, Plane, Plus } from "lucide-react";
+import { ArrowLeft, Bus, Check, ExternalLink, Minus, Plane, Plus } from "lucide-react";
 import type { Beach, Destination, NamedItem, Place, Range } from "@/lib/types";
 import { CATEGORIES, MONTHS } from "@/lib/scoring";
 import { liveClimateAvailable, useWithClimate } from "@/lib/climate";
@@ -418,6 +418,21 @@ export function Profile({ destination, others }: { destination: Destination; oth
                   </>
                 ) : <StatusBadge status="missing" />}
                 <div className="mt-3"><RatingNote value={d.ratings?.accessibility?.value} rationale={d.ratings?.accessibility?.rationale} mine={n.myRatings.accessibility} /></div>
+              </div>
+              <div className="rounded-2xl border border-[var(--hairline)] bg-card p-5">
+                <p className="eyebrow mb-2 flex items-center gap-1.5"><Bus className="size-3" /> Getting around without a car</p>
+                {d.transport ? (
+                  <div className="space-y-2 text-sm leading-relaxed">
+                    {d.transport.carFree && <p><span className="rounded-full bg-muted px-2 py-0.5 text-xs font-medium">Car-free living: {d.transport.carFree}</span></p>}
+                    {d.transport.summary && <p>{d.transport.summary}</p>}
+                    {d.transport.busHub && <p><span className="text-muted-foreground">Bus hub:</span> {d.transport.busHub}</p>}
+                    {d.transport.operators.length > 0 && <p><span className="text-muted-foreground">Operators:</span> {d.transport.operators.map((o, i) => <span key={i}>{i > 0 && ", "}{o.url ? <a href={o.url} target="_blank" rel="noreferrer" className="underline decoration-dotted underline-offset-2">{o.name}</a> : o.name}</span>)}</p>}
+                    <p><span className="text-muted-foreground">Rail, tram or metro:</span> {d.transport.rail ?? "none found"}</p>
+                    {d.transport.airportLink && <p><span className="text-muted-foreground">To the airport:</span> {d.transport.airportLink}</p>}
+                    <div className="flex flex-wrap gap-x-3 gap-y-1">{d.transport.sources.slice(0, 4).map((u) => <SourceLink key={u} url={u} verified={v} />)}</div>
+                  </div>
+                ) : <StatusBadge status="missing" />}
+                <div className="mt-3"><RatingNote value={d.ratings?.transport?.value} rationale={d.ratings?.transport?.rationale} mine={n.myRatings.transport} /></div>
               </div>
               <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
                 <div className="rounded-2xl border border-[var(--hairline)] bg-card p-5">

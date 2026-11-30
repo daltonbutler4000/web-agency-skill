@@ -71,7 +71,12 @@ function load() {
   loaded = true;
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) state = { ...DEFAULT, ...JSON.parse(raw) };
+    if (raw) {
+      state = { ...DEFAULT, ...JSON.parse(raw) };
+      // Categories added after a profile was saved (e.g. public transport) take the preset's default weight.
+      const fill = (w: Weights, id: string): Weights => ({ ...(PRESETS.find((p) => p.id === id) ?? PRESETS[0]).weights, ...w });
+      state = { ...state, weights: fill(state.weights, state.activeProfileId), profiles: state.profiles.map((p) => ({ ...p, weights: fill(p.weights, p.id) })) };
+    }
     else state = { ...DEFAULT, month: new Date().getMonth() };
   } catch {
     /* storage unavailable: keep defaults */
