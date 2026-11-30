@@ -215,13 +215,22 @@
       "value": 4,
       "rationale": "Nothing specific found; you would run local roads and drive to Siracusa for track or company."
     },
-    "community": null,
-    "beach": null,
+    "community": {
+      "value": 2,
+      "rationale": "A summer resort with no clubs of its own; the nearest scene is in Syracuse. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
+    "beach": {
+      "value": 8,
+      "rationale": "A sheltered bay of pale sand that gives the place its name. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
     "townLife": {
       "value": 2,
       "rationale": "Holiday settlement with little year-round life."
     },
-    "accessibility": null
+    "accessibility": {
+      "value": 5,
+      "rationale": "About an hour from Catania airport; winter UK flights were not confirmed. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    }
   },
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Siracusa_fontane_bianche.jpg",

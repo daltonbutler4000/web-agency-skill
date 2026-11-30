@@ -317,7 +317,10 @@
       "value": 6,
       "rationale": "Poetto seafront and canal paths; events and clubs are in Cagliari."
     },
-    "community": null,
+    "community": {
+      "value": 3,
+      "rationale": "Shares the Cagliari scene next door; nothing international was found in Quartu itself. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
     "beach": {
       "value": 8,
       "rationale": "Shares the long Poetto sand beach; coves further east are mostly pebble and rock."

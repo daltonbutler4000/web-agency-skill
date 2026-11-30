@@ -238,9 +238,10 @@ export function Profile({ destination, others }: { destination: Destination; oth
               ) : <Empty>No climbs researched for this town yet.</Empty>}
             </Sub>
             <div className="grid gap-6 lg:grid-cols-2">
-              <Sub title="Cycling shops" count={byType(["shop"]).length}><ItemList items={byType(["shop"])} verified={v} empty="No cycling shops sourced yet." /></Sub>
-              <Sub title="Bike rental" count={byType(["rental"]).length}><ItemList items={byType(["rental"])} verified={v} empty="No rental shops sourced yet." /></Sub>
-              <Sub title="Bike repair" count={byType(["repair"]).length}><ItemList items={byType(["repair"])} verified={v} empty="No repair workshops sourced yet (many shops also repair)." /></Sub>
+              <Sub title="Cycling shops, hire and repair" count={byType(["shop", "rental", "repair"]).length}>
+                <ItemList items={byType(["shop", "rental", "repair"]).map((p) => ({ ...p, schedule: p.type === "shop" ? "Shop" : p.type === "rental" ? "Hire (often also a shop)" : "Repair" }))} verified={v} empty="No cycling shops, hire or repair businesses sourced yet." />
+                <p className="mt-2 text-[11px] text-muted-foreground">Found through web search, so small local shops can be missing. Many hire businesses also sell and repair.</p>
+              </Sub>
               <Sub title="Cycling cafés" count={byType(["cafe"]).length}><ItemList items={byType(["cafe"])} verified={v} empty="No cycling cafés sourced yet." /></Sub>
               <Sub title="Regular group rides" count={cyc?.groupRides.length ?? 0}><ItemList items={cyc?.groupRides ?? []} verified={v} empty="No regular group rides with a published schedule found." /></Sub>
               <Sub title="Cycling events" count={cyc?.events.length ?? 0}><ItemList items={cyc?.events ?? []} verified={v} empty="No cycling events sourced yet." /></Sub>

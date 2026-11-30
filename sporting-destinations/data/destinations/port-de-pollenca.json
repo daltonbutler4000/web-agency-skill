@@ -570,7 +570,10 @@
       "value": 6,
       "rationale": "English-speaking guided-ride businesses are confirmed, but no resident club was found, so the year-round community is unknown."
     },
-    "beach": null,
+    "beach": {
+      "value": 7,
+      "rationale": "A long, narrow, calm sandy beach along the bay; pleasant rather than spectacular. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
     "townLife": {
       "value": 5,
       "rationale": "Small seasonal resort rather than a year-round town; editorial judgement with limited sourcing."

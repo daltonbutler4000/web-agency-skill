@@ -717,7 +717,10 @@
       "value": 3,
       "rationale": "Only Spanish-language local clubs of unknown openness were found in the city; the nearest confirmed English-speaking group is an hour away in Mojácar."
     },
-    "beach": null,
+    "beach": {
+      "value": 6,
+      "rationale": "Long urban beaches of darker sand in the city, with wilder Cabo de Gata beaches a drive away. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
     "townLife": {
       "value": 7,
       "rationale": "A real year-round city of about 205,000, though provincial rather than cosmopolitan."

@@ -536,12 +536,18 @@
       "value": 8,
       "rationale": "Strong cycling-holiday base with flat bay roads and the northern Tramuntana within reach, slightly further from the climbs than Port de Pollença."
     },
-    "running": null,
+    "running": {
+      "value": 6,
+      "rationale": "Flat bay-front promenade and paths around s'Albufera, and the town hosts a 70.3 triathlon; no running club was found. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
     "community": {
       "value": 5,
       "rationale": "Only commercial operators and camps were confirmed; resident English-speaking clubs are unknown rather than known to be absent."
     },
-    "beach": null,
+    "beach": {
+      "value": 9,
+      "rationale": "The long, shallow, pale-sand bay shared with Playa de Muro is among the best beaches on the island. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
     "townLife": {
       "value": 5,
       "rationale": "Resort-driven and seasonal next to a historic old town; editorial judgement with limited sourcing."

@@ -387,10 +387,22 @@
       "value": 8,
       "rationale": "Island's longest climb from the valley floor and the Tramuntana all around, but almost no flat riding or sourced cycling services."
     },
-    "running": null,
-    "community": null,
-    "beach": null,
-    "townLife": null,
+    "running": {
+      "value": 6,
+      "rationale": "The bay promenade is short, but the trail running is outstanding and a UTMB-series race finishes here. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
+    "community": {
+      "value": 5,
+      "rationale": "Six clubs and operators found, two confirmed English-speaking, but mostly guided hiking and tour businesses, not resident run or ride clubs. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
+    "beach": {
+      "value": 5,
+      "rationale": "Two small sandy beaches inside the bay; fine for a swim, not a beach destination. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
+    "townLife": {
+      "value": 5,
+      "rationale": "A harbour village that is busy in season and quiet in winter; Sóller town is 4 km inland. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
     "accessibility": {
       "value": 6,
       "rationale": "Roughly 40 minutes' drive from Palma airport, which has year-round UK flights; public transport not researched."

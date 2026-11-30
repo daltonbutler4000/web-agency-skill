@@ -365,13 +365,22 @@
       "value": 6,
       "rationale": "Ortigia laps, a flat ex-railway coastal path and a track; no parkrun or confirmed open club."
     },
-    "community": null,
-    "beach": null,
+    "community": {
+      "value": 3,
+      "rationale": "Local clubs plus two English-speaking tour operators; no resident international group. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
+    "beach": {
+      "value": 5,
+      "rationale": "Little sand in the city itself; the good sandy beaches are 10 to 20 km south. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
     "townLife": {
       "value": 7,
       "rationale": "Substantial historic city with year-round life, smaller and less cosmopolitan than Palma."
     },
-    "accessibility": null
+    "accessibility": {
+      "value": 6,
+      "rationale": "Catania airport is under an hour away; winter UK flights were not confirmed. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    }
   },
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ortigia_%28SR%29.jpg",

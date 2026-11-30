@@ -495,7 +495,10 @@
       "value": 6,
       "rationale": "Seafront plus hills and Madonie trails, one local club and a half marathon; no track or parkrun found."
     },
-    "community": null,
+    "community": {
+      "value": 2,
+      "rationale": "One local running club and a shop team were found; nothing international. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
     "beach": {
       "value": 8,
       "rationale": "Long golden sandy beach in town with more sandy coves within a few km."

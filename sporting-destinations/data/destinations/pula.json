@@ -279,9 +279,18 @@
     ]
   },
   "ratings": {
-    "cycling": null,
-    "running": null,
-    "community": null,
+    "cycling": {
+      "value": 6,
+      "rationale": "Quiet coast road towards Chia and climbs into the Sulcis hills, but no road-cycling scene was found. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
+    "running": {
+      "value": 5,
+      "rationale": "Coastal paths and a trail race at Nora; no running club found. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
+    "community": {
+      "value": 2,
+      "rationale": "A bike-hire business, a resort triathlon academy and local groups; nothing international. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
     "beach": {
       "value": 9,
       "rationale": "Golden sand at Nora and a long run of fine white-sand coves at Santa Margherita within about 10 km."

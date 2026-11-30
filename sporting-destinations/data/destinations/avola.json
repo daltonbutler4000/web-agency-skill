@@ -416,14 +416,26 @@
       "value": 6,
       "rationale": "A proper hairpin climb from town and quiet plateau roads, but moderate in scale and with no identified services or scene."
     },
-    "running": null,
-    "community": null,
-    "beach": null,
+    "running": {
+      "value": 5,
+      "rationale": "A seafront and quiet country roads, plus two local athletics clubs. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
+    "community": {
+      "value": 2,
+      "rationale": "Only local Italian-language clubs were found; nothing international or English-speaking. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
+    "beach": {
+      "value": 7,
+      "rationale": "A long sandy town lido with more sand beaches along the coast to the south. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
     "townLife": {
       "value": 4,
       "rationale": "Authentic year-round small town, limited for meeting an international crowd."
     },
-    "accessibility": null
+    "accessibility": {
+      "value": 5,
+      "rationale": "Catania airport is over an hour away and winter UK flights were not confirmed. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    }
   },
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Avola_panorama.JPG",
