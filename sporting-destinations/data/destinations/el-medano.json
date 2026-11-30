@@ -4,5 +4,454 @@
   "region": "Tenerife",
   "country": "Spain",
   "lat": 28.045,
-  "lon": -16.537
+  "lon": -16.537,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "El Médano",
+  "summary": "El Médano (municipality of Granadilla de Abona) is a small, windy, laid-back surf-and-kite town five minutes from Tenerife South airport, with long natural beaches and a quieter Teide ascent (38 km, ~2,290 m to the park sign) straight out of town. It is the cheapest of the three southern options (~3,000 €/m² at municipality level), has a Bike Point rental/guided-ride base and a local triathlon club (Trimedano), but the scene is small and no English-speaking club was confirmed.",
+  "population": {
+    "value": 54942,
+    "year": null,
+    "source": "https://diariodeavisos.elespanol.com/2024/06/sur-de-tenerife-municipios-con-mas-poblacion/",
+    "note": null
+  },
+  "airport": {
+    "name": "Tenerife South Airport",
+    "code": "TFS",
+    "distanceKm": 6,
+    "driveMinutes": null,
+    "ukFlights": "year-round direct",
+    "source": "https://www.kayak.es/news/?p=54816",
+    "note": null
+  },
+  "cycling": {
+    "overview": "The south of Tenerife is one of Europe's main winter road-cycling bases: dry, sunny and warm when mainland Europe is cold, with Mount Teide climbable from sea level in a single 33-63 km ascent (2,100-2,800 m of climbing depending on where you measure to). From El Médano the climb goes via San Isidro and Granadilla to Vilaflor; PJAMM/Epic Road Rides note its lower slopes are quieter than the Los Cristianos side. GoBik's guide also starts a ride here, heading inland towards Vilaflor. There is almost no flat riding — every ride goes uphill from the coast — and the coastal strip (TF-1 motorway corridor, resort roads) is busy, so most riders head straight inland via Arona, San Miguel, Granadilla or Vilaflor. A dense cluster of rental shops and guided-ride/training-camp operators serves visiting riders, though most are commercial businesses rather than open clubs. El Médano is notably windy (it is the island's windsurf/kite centre), which affects coastal riding.",
+    "roadQuality": null,
+    "traffic": "Lower slopes of the Teide climb are quieter than from Los Cristianos (Epic Road Rides).",
+    "climbs": [
+      {
+        "name": "Mount Teide from El Médano (via Granadilla & Vilaflor)",
+        "distanceKm": 38.3,
+        "elevationGainM": 2289,
+        "avgGradientPct": 5.7,
+        "summitM": null,
+        "distanceFromTownKm": 0,
+        "lat": null,
+        "lon": null,
+        "note": "PJAMM figures to the park sign; Epic Road Rides gives 54.1 km / 2,629 m / 4.2% for the full route. Lower slopes are quieter than the Los Cristianos side.",
+        "source": "https://pjammcycling.com/climb/1280.Teide-El-Medano"
+      },
+      {
+        "name": "Mount Teide from Los Cristianos (TF-51 / TF-21 via Arona & Vilaflor)",
+        "distanceKm": 33.2,
+        "elevationGainM": 2109,
+        "avgGradientPct": 6.4,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "PJAMM figures to the national-park sign on TF-21. Epic Road Rides lists a longer full version (63 km, 2,787 m, 4.3%) and calls it the most frequently cycled Teide ascent.",
+        "source": "https://pjammcycling.com/climb/1887.Mount-Teide-Los-Cristianos"
+      },
+      {
+        "name": "Mount Teide from Puertito de Güímar (east side)",
+        "distanceKm": 54.6,
+        "elevationGainM": null,
+        "avgGradientPct": 4.9,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder rates this the toughest ascent on the island by its difficulty score; elevation gain not shown in the result.",
+        "source": "https://climbfinder.com/en/regions/tenerife"
+      }
+    ],
+    "places": [
+      {
+        "name": "Bike Point Tenerife — El Médano",
+        "type": "rental",
+        "note": "Bike hire centre operating since 2006 (BMC, Cervélo, Focus road bikes; e-road bikes) with guided road and MTB tours. Two different street addresses appear in listings (Calle Villa de la Orotava 10 / Av. José Miguel Galván Bello 28) — confirm before visiting.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.webtenerife.co.uk/plan-trip/tourist-service-companies/activity-companies/bike-point-tenerife"
+      },
+      {
+        "name": "Cafetería La Paz (Vilaflor)",
+        "type": "cafe",
+        "note": "Classic cyclists' coffee stop in Vilaflor on the southern Teide climb; Komoot road-cycling highlight recommended by 94 of 98 road cyclists.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.komoot.com/highlight/362079"
+      }
+    ],
+    "groupRides": [],
+    "events": [
+      {
+        "name": "Vuelta al Teide",
+        "month": "May",
+        "note": "Island cicloturista / cycling tour; listed for 16 May 2026. Participant numbers not found.",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/vuelta-al-teide/",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/vuelta-al-teide/"
+      },
+      {
+        "name": "Tenerife Teide 360",
+        "month": "April",
+        "note": "Non-competitive long-distance single-stage event circling Mount Teide (listed 11 April 2026); discipline details not visible in the search snippet.",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/"
+      }
+    ]
+  },
+  "running": {
+    "overview": "Running here means the beach boardwalk, the coastal paths towards Montaña Roja and La Tejita, and dry trails inland — often into a strong wind. No running club, shop or track was found in searches; the local endurance body is the Trimedano triathlon club.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [],
+    "trail": null,
+    "tracks": [],
+    "events": [
+      {
+        "name": "Tenerife Bluetrail by UTMB",
+        "month": "March",
+        "distances": "ultra / trail / marathon / half marathon / vertical (about a dozen formats)",
+        "url": "https://www.spain.info/en/calendar/tenerife-bluetrail",
+        "source": "https://rtvc.es/llega-la-tenerife-blutrail-que-arrancara-con-la-vertical-el-proximo-jueves-16-marzo-2026/"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Trimedano Triatlón",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/trimedano/",
+      "website": null,
+      "source": "https://www.facebook.com/trimedano/",
+      "note": "Describes itself as a triathlon club from the El Médano neighbourhood. Training schedule and languages not found."
+    },
+    {
+      "name": "Bike Point Tenerife — El Médano (guided road & MTB tours)",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": {
+        "name": "Bike Point El Médano",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.webtenerife.co.uk/plan-trip/tourist-service-companies/activity-companies/bike-point-tenerife",
+      "note": "Rental centre since 2006 organising guided road, MTB and e-bike tours; one source names a Flemish owner. A Strava club named Bike Point Tenerife shows ~1,093 members per search snippet. Guide languages not confirmed."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Playa de El Médano",
+      "sand": "unknown",
+      "origin": "natural",
+      "distanceKm": 0,
+      "lat": 28.045,
+      "lon": -16.537,
+      "wikipediaTitle": null,
+      "note": "Long natural, windy town beach, popular for windsurfing and kitesurfing; sand colour not stated in the source found.",
+      "source": "https://news.yahoo.com/8-best-beaches-tenerife-110306749.html"
+    },
+    {
+      "name": "Playa de La Tejita",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": 2.5,
+      "lat": 28.032,
+      "lon": -16.556,
+      "wikipediaTitle": null,
+      "note": "Long beach on the far side of Montaña Roja; named in beach lists but sand type/origin not stated in the sources found.",
+      "source": "https://news.yahoo.com/8-best-beaches-tenerife-110306749.html"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 3005,
+      "period": "Oct 2026",
+      "status": "verified",
+      "note": "idealista price report, municipality of Granadilla de Abona (asking prices); +2.5% year-on-year.",
+      "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/canarias/santa-cruz-de-tenerife-provincia/"
+    },
+    "rentPerSqmEur": {
+      "value": 15.7,
+      "period": "Oct 2026",
+      "status": "verified",
+      "note": "idealista rental price report, municipality of Granadilla de Abona. idealista notes a methodology change from July 2026.",
+      "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/canarias/santa-cruz-de-tenerife-provincia/"
+    },
+    "twoBedEur": {
+      "low": 190000,
+      "high": 260000,
+      "status": "estimate",
+      "note": "derived from €/m² × ~75 m², ±15%",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 270000,
+      "high": 365000,
+      "status": "estimate",
+      "note": "derived from €/m² × ~105 m², ±15%",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 1000,
+      "high": 1350,
+      "status": "estimate",
+      "note": "2-bed (~75 m²) per month, derived from rent €/m²; long-term supply is tight because many flats are let to holidaymakers",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate: at ~3,000 €/m² asking for the whole Granadilla de Abona municipality, €205,000 buys roughly 65-70 m² — a 2-bed flat inland (San Isidro/Granadilla); in beachside El Médano itself expect prices above the municipal average and so a smaller 1-bed.",
+    "listingLinks": [
+      {
+        "label": "Idealista — price report, province municipality table (incl. Granadilla de Abona)",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/canarias/santa-cruz-de-tenerife-provincia/"
+      },
+      {
+        "label": "Idealista — Tenerife homes for sale up to €200,000",
+        "url": "https://www.idealista.com/en/venta-viviendas/santa-cruz-de-tenerife/tenerife/con-precio-hasta_200000/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "Small, informal surf town with a young international watersports crowd rather than package tourism; character note is general knowledge.",
+    "internationalCommunity": "International windsurf/kite community is evident; for cycling/running only a commercial rental base and a local triathlon club were found.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "year-round",
+    "seasonalityNote": "Year-round sun; persistent strong wind is the defining feature.",
+    "remoteWork": null,
+    "pros": [
+      "Quieter Teide ascent from the door",
+      "Long natural beaches",
+      "Tenerife South airport ~6 km",
+      "Cheapest of the southern towns (municipality ~3,000 €/m²)"
+    ],
+    "cons": [
+      "Very windy",
+      "Small town; thin club scene and no confirmed English-speaking groups",
+      "No specialist running shop or track found",
+      "Aircraft noise/proximity to the airport and motorway"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 8,
+      "rationale": "A quieter 2,290 m Teide ascent from the door with rental/guiding on site; wind and limited route variety count against it."
+    },
+    "running": {
+      "value": 5,
+      "rationale": "Beach boardwalk and coastal paths but strong wind and no club, track or events found."
+    },
+    "community": {
+      "value": 4,
+      "rationale": "One local triathlon club and one commercial ride operator; English-speaking status unknown."
+    },
+    "beach": {
+      "value": 6,
+      "rationale": "Long natural sand beaches on the doorstep, though windy and sand colour was not confirmed by sources."
+    },
+    "townLife": {
+      "value": 5,
+      "rationale": "Pleasant year-round surf-town atmosphere but small."
+    },
+    "accessibility": {
+      "value": 9,
+      "rationale": "About 6 km from Tenerife South with year-round direct UK flights."
+    }
+  },
+  "communities": [
+    {
+      "name": "Strava tenerife",
+      "platform": "strava",
+      "topic": "multi",
+      "members": 3451,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/251694",
+      "source": "https://www.strava.com/clubs/251694",
+      "note": "Largest island-wide Strava club found."
+    },
+    {
+      "name": "CLUB OFICIAL STRAVA TENERIFE",
+      "platform": "strava",
+      "topic": "multi",
+      "members": 1672,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/club-oficial-strava-tenerife-126090",
+      "source": "https://www.strava.com/clubs/club-oficial-strava-tenerife-126090",
+      "note": "For people sharing routes and achievements on Strava; not limited to cycling."
+    },
+    {
+      "name": "Running Tenerife",
+      "platform": "strava",
+      "topic": "running",
+      "members": 1777,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/284127",
+      "source": "https://www.strava.com/clubs/284127",
+      "note": "Club for all runners on the island; listed location La Orotava."
+    },
+    {
+      "name": "Tenerife Bike Training",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 485,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/42269",
+      "source": "https://www.strava.com/clubs/42269",
+      "note": "Strava club of the guided-ride business run by the Delgado brothers."
+    },
+    {
+      "name": "Bike Point Tenerife",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 1093,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.strava.com/clubs/6368",
+      "note": "Strava club of the bike rental business (Las Américas / El Médano); exact club URL not identified in results."
+    },
+    {
+      "name": "Tenerife Bike Adventures",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 236,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/tenerife-bike-adventures-www-tenerifebikeadventures-es-324076",
+      "source": "https://www.strava.com/clubs/tenerife-bike-adventures-www-tenerifebikeadventures-es-324076",
+      "note": "Bike-tour business club; also has a Facebook page (facebook.com/tenerifebikeadventures)."
+    },
+    {
+      "name": "Tenerife Tribe",
+      "platform": "meetup",
+      "topic": "general",
+      "members": 2000,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.meetup.com/tenerife-tribe/",
+      "source": "https://www.meetup.com/tenerife-tribe/",
+      "note": "Free social meetups incl. frisbee games; events page showed a May 2026 date. Count shown as \"over 2,000\"."
+    },
+    {
+      "name": "Tenerife Nature and Fun",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": 1965,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.meetup.com/tenerife-nature-fun/",
+      "source": "https://www.meetup.com/tenerife-nature-fun/",
+      "note": "Hiking, sports and social activities."
+    },
+    {
+      "name": "Chill in Tenerife",
+      "platform": "meetup",
+      "topic": "general",
+      "members": 1038,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.meetup.com/es-ES/topics/hiking/es/tenerife/",
+      "note": "Appears in Meetup's Tenerife hiking-groups list."
+    },
+    {
+      "name": "Trimedano Triatlón",
+      "platform": "facebook",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/trimedano/",
+      "source": "https://www.facebook.com/trimedano/",
+      "note": "Facebook page of the El Médano triathlon club."
+    },
+    {
+      "name": "Equipo Tenerife BikePoint La Sede",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/U23cyclingtenerife/",
+      "source": "https://www.facebook.com/U23cyclingtenerife/",
+      "note": "Facebook page of a (U23) cycling team carrying the BikePoint name; few details in the snippet."
+    },
+    {
+      "name": "TenerifeVelo",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/TenerifeVelo/",
+      "source": "https://www.facebook.com/TenerifeVelo/",
+      "note": "English-language page for cycling trips and training camps incl. a two-week winter altitude camp at its Tenerife HQ; listing dated 2023 — check it is still running."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Epic Road Rides calls the Los Cristianos route the most frequently cycled Teide ascent by road (PJAMM: 33.2 km, 2,109 m, 6.4% to the park sign).",
+      "source": "https://epicroadrides.com/cycling-blog/cycle-routes-up-mount-teide/"
+    },
+    {
+      "text": "BikeRadar's destination guide describes Tenerife as \"the winter playground of the pros\".",
+      "source": "https://www.bikeradar.com/features/routes-and-rides/destination-guide-tenerife"
+    },
+    {
+      "text": "Tenerife Bluetrail by UTMB 2026 had about a dozen race formats and 3,400 runners.",
+      "source": "https://rtvc.es/llega-la-tenerife-blutrail-que-arrancara-con-la-vertical-el-proximo-jueves-16-marzo-2026/"
+    },
+    {
+      "text": "Climbfinder lists 268 climbs on Tenerife.",
+      "source": "https://climbfinder.com/en/regions/tenerife"
+    },
+    {
+      "text": "British Airways flies London Gatwick and Heathrow to Tenerife South (12 flights a week), and Newcastle Airport's guide lists easyJet, Jet2, Ryanair and TUI to TFS year-round.",
+      "source": "https://www.britishairways.com/content/flights/spain/tenerife/london-to-tenerife"
+    },
+    {
+      "text": "No public Facebook group for Tenerife road cyclists or expat runners surfaced in search — Facebook results were business pages; reddit and InterNations could not be searched in this environment.",
+      "source": "https://www.facebook.com/cyclingintenerife"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "Europe Triathlon Cup Tenerife 2026",
+      "month": null,
+      "note": "Elite World Triathlon continental-cup event listed for Tenerife in 2026; venue town and date not visible in the result.",
+      "url": "https://triathlon.org/events/2026-europe-triathlon-cup-tenerife",
+      "source": "https://triathlon.org/events/2026-europe-triathlon-cup-tenerife"
+    }
+  ],
+  "sceneSummary": "Small but real: Bike Point's El Médano base (its Strava club shows ~1,093 members) and the Trimedano triathlon club, on a quieter Teide approach. No running club, Meetup, specialist running shop or confirmed English-speaking group was found."
 }

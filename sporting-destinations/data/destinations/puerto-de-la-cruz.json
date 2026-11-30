@@ -4,5 +4,486 @@
   "region": "Tenerife",
   "country": "Spain",
   "lat": 28.414,
-  "lon": -16.549
+  "lon": -16.549,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Puerto de la Cruz",
+  "summary": "Puerto de la Cruz is the old-established resort town of the green north coast, sitting at the foot of the Orotava valley with the longest continuous road ascent of Teide (about 47 km, ~2,400 m) starting at the seafront. It is more of a real town than the southern resorts, but its beaches are black volcanic sand, the weather is cloudier, and the only sporting bodies found are local Spanish-speaking ones (Atletas 97 athletics club, a Los Realejos cycling club) plus one rental shop.",
+  "population": null,
+  "airport": {
+    "name": "Tenerife North–Ciudad de La Laguna Airport",
+    "code": "TFN",
+    "distanceKm": 27,
+    "driveMinutes": null,
+    "ukFlights": null,
+    "source": "https://www.webtenerife.co.uk/plan-trip/tips/tabla-distancias-tenerife/",
+    "note": null
+  },
+  "cycling": {
+    "overview": "The north-side Teide climb starts in town: ~47 km and ~2,400 m via La Orotava and the TF-21 to the high point near El Portillo, through pine forest and usually through the cloud layer into sun. The lower slopes are steep, built-up and traffic-heavy, so many riders start from La Orotava. West along the coast lie Garachico, the Teno massif and Masca. The north is greener, cooler and wetter than the south, and far fewer cycling businesses are based here — Bike-Base Tenerife in the town centre was the only road-bike rental found.",
+    "roadQuality": null,
+    "traffic": "Traffic in the first few kilometres out of Puerto de la Cruz can spoil the Teide climb; starting in La Orotava avoids the busier lower slopes (Epic Road Rides).",
+    "climbs": [
+      {
+        "name": "Mount Teide from Puerto de la Cruz (TF-21 via La Orotava)",
+        "distanceKm": 47,
+        "elevationGainM": 2429,
+        "avgGradientPct": 5,
+        "summitM": null,
+        "distanceFromTownKm": 0,
+        "lat": null,
+        "lon": null,
+        "note": "PJAMM figures to the TF-21 high point near El Portillo; Epic Road Rides gives 47.5 km / 2,400 m / 5%, Cyclefiesta 46.7 km / 5.0%. First kilometres are traffic-heavy; starting in La Orotava avoids the busiest part.",
+        "source": "https://pjammcycling.com/climb/429.Mount-Teide-Puerto-de-la-Cruz"
+      },
+      {
+        "name": "Masca (Mirador de Masca / Cherfe, from Masca village)",
+        "distanceKm": 4.2,
+        "elevationGainM": 433,
+        "avgGradientPct": 10.3,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": 28.304,
+        "lon": -16.84,
+        "note": "Cyclefiesta figures; Sigma Sports quotes 4 km / 441 m / 11%. Short, steep and famous hairpin road in the Teno massif (north-west).",
+        "source": "https://www.cyclefiesta.com/multimedia/climbs/tenerife/mirador-de-masca.htm"
+      },
+      {
+        "name": "Mount Teide from Chío (TF-38, west side)",
+        "distanceKm": 40,
+        "elevationGainM": null,
+        "avgGradientPct": 4.3,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder: 24.9 mi (~40 km) at 4.3%. Another guide quotes 28 km / 1,320 m / 4.7% to the park entrance — figures differ by where the climb is measured from.",
+        "source": "https://climbfinder.com/us/climbs/el-teide-chio"
+      }
+    ],
+    "places": [
+      {
+        "name": "Bike-Base Tenerife",
+        "type": "rental",
+        "note": "Calle Valois 30, Puerto de la Cruz: road bikes, MTB and e-bike rental, plus routes and training. Workshop not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/btt/bike-base-tenerife--e19637128"
+      },
+      {
+        "name": "Tenerife Rent a Bike (Los Realejos)",
+        "type": "rental",
+        "note": "Active-tourism company in neighbouring Los Realejos: MTB and e-bike rental and guided routes (not a road specialist).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/btt/tenerife-rent-a-bike--e19739674"
+      }
+    ],
+    "groupRides": [],
+    "events": [
+      {
+        "name": "Vuelta al Teide",
+        "month": "May",
+        "note": "Island cicloturista / cycling tour; listed for 16 May 2026. Participant numbers not found.",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/vuelta-al-teide/",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/vuelta-al-teide/"
+      },
+      {
+        "name": "Tenerife Teide 360",
+        "month": "April",
+        "note": "Non-competitive long-distance single-stage event circling Mount Teide (listed 11 April 2026); discipline details not visible in the search snippet.",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/"
+      }
+    ]
+  },
+  "running": {
+    "overview": "Running is centred on the seafront (San Telmo, Playa Jardín, Punta Brava) and the local club Atletas 97, which organises the town's Carrera Urbana (11th edition in 2026, 900+ runners) and a Christmas cross. A Meetup listing shows a Saturday social 5K in town, date not confirmed. Trail options rise steeply behind the town into the Orotava valley; the Tenerife Bluetrail finishes on this side of the island.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Playa Jardín – San Telmo Beach loop",
+        "distanceKm": null,
+        "note": "Komoot seafront loop between the town's two beach areas, rated moderate.",
+        "source": "https://www.komoot.com/guide/1536536/running-trails-around-puerto-de-la-cruz"
+      },
+      {
+        "name": "The Friar's Rock – San Telmo Beach loop",
+        "distanceKm": 8.9,
+        "note": "Popular Komoot loop, about 1 hour.",
+        "source": "https://www.komoot.com/guide/1536536/running-trails-around-puerto-de-la-cruz"
+      }
+    ],
+    "trail": "Steep trails behind the town into the Orotava valley; Swimrun Tenerife (2.8 km swim / 10.7 km run) is held in neighbouring La Orotava.",
+    "tracks": [],
+    "events": [
+      {
+        "name": "Carrera Urbana Puerto de la Cruz",
+        "month": "July",
+        "distances": null,
+        "url": "https://www.hellocanaryislands.com/events/tenerife/puerto-de-la-cruz-urban-race/",
+        "source": "https://diariodeavisos.elespanol.com/2026/07/la-xi-carrera-urbana-puerto-de-la-cruz-reune-a-mas-de-900-corredores-en-una-edicion-historica/"
+      },
+      {
+        "name": "Cross Navideño Puerto de la Cruz",
+        "month": "December",
+        "distances": null,
+        "url": "https://haid.app/en/events/ii-cross-navideno-puerto-de-la-cruz-2025-mq8s7102",
+        "source": "https://haid.app/en/events/ii-cross-navideno-puerto-de-la-cruz-2025-mq8s7102"
+      },
+      {
+        "name": "Tenerife Bluetrail by UTMB",
+        "month": "March",
+        "distances": "ultra / trail / marathon / half marathon / vertical (about a dozen formats)",
+        "url": "https://www.spain.info/en/calendar/tenerife-bluetrail",
+        "source": "https://rtvc.es/llega-la-tenerife-blutrail-que-arrancara-con-la-vertical-el-proximo-jueves-16-marzo-2026/"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Atletas 97",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://diariodeavisos.elespanol.com/2026/07/la-xi-carrera-urbana-puerto-de-la-cruz-reune-a-mas-de-900-corredores-en-una-edicion-historica/",
+      "note": "Local athletics club; organises the Carrera Urbana Puerto de la Cruz (900+ runners in 2026) and the Cross Navideño. A 2008 forum post says it trains at Tahoro in Puerto de la Cruz — not re-confirmed."
+    },
+    {
+      "name": "Club Ciclista Stelvio Team (Los Realejos)",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/p/Club-Ciclista-Stelvio-Team-100021421345530/",
+      "website": null,
+      "source": "https://www.facebook.com/p/Club-Ciclista-Stelvio-Team-100021421345530/",
+      "note": "Cycling club in neighbouring Los Realejos, founded to bring together friends and cycling fans. Ride schedule not found."
+    },
+    {
+      "name": "Bike-Base Tenerife",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": {
+        "name": "Calle Valois 30, Puerto de la Cruz",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.yumping.com/btt/bike-base-tenerife--e19637128",
+      "note": "Rental business that also advertises routes and training; no fixed ride timetable found."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Playa Jardín",
+      "sand": "black-volcanic",
+      "origin": "unknown",
+      "distanceKm": 1,
+      "lat": 28.412,
+      "lon": -16.56,
+      "wikipediaTitle": null,
+      "note": "Dark/black-sand town beach laid out with gardens and walkways.",
+      "source": "https://www.lonelyplanet.com/articles/best-beaches-in-tenerife"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 3462,
+      "period": "Oct 2026",
+      "status": "verified",
+      "note": "idealista price report, municipality of Puerto de la Cruz (asking prices); +4.4% year-on-year.",
+      "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/canarias/santa-cruz-de-tenerife-provincia/"
+    },
+    "rentPerSqmEur": {
+      "value": 16.6,
+      "period": "Oct 2026",
+      "status": "verified",
+      "note": "idealista rental price report, municipality of Puerto de la Cruz. idealista notes a methodology change from July 2026.",
+      "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/canarias/santa-cruz-de-tenerife-provincia/"
+    },
+    "twoBedEur": {
+      "low": 220000,
+      "high": 300000,
+      "status": "estimate",
+      "note": "derived from €/m² × ~75 m², ±15%",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 310000,
+      "high": 420000,
+      "status": "estimate",
+      "note": "derived from €/m² × ~105 m², ±15%",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 1050,
+      "high": 1450,
+      "status": "estimate",
+      "note": "2-bed (~75 m²) per month, derived from rent €/m²; long-term supply is tight because many flats are let to holidaymakers",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate: at ~3,460 €/m² asking, €205,000 buys roughly 55-60 m² — typically a 1-bed or compact 2-bed apartment, often in an older tourist-era block.",
+    "listingLinks": [
+      {
+        "label": "Idealista — price report, Santa Cruz de Tenerife province (municipality table incl. Puerto de la Cruz)",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/canarias/santa-cruz-de-tenerife-provincia/"
+      },
+      {
+        "label": "Idealista — Tenerife homes for sale up to €200,000",
+        "url": "https://www.idealista.com/en/venta-viviendas/santa-cruz-de-tenerife/tenerife/con-precio-hasta_200000/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "The island's oldest resort, with a real old town and resident population alongside long-stay (largely older, often German- and Spanish-speaking) visitors — character note is general knowledge, not from a fetched source.",
+    "internationalCommunity": "Meetup shows outdoor listings for Puerto de la Cruz (a Saturday social 5K, multi-day mountain trips) but no dated, confirmed English-speaking sports group was found.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "year-round",
+    "seasonalityNote": "Operates year-round; the north coast is noticeably cloudier and wetter than the south, especially in winter.",
+    "remoteWork": null,
+    "pros": [
+      "Longest Teide ascent (~47 km, ~2,400 m) from the seafront",
+      "More of a real town than the southern resorts",
+      "Cheaper than Arona/Adeje per m²",
+      "Green north: Orotava valley, Teno and Masca within reach"
+    ],
+    "cons": [
+      "Black-sand beaches only",
+      "Cloudier, wetter north-coast climate",
+      "No confirmed English-speaking clubs; very few cycling businesses",
+      "Tenerife South airport (year-round UK flights) is ~111 km away by the distance table"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 7,
+      "rationale": "A 2,400 m Teide ascent from the door plus Teno/Masca, but busy steep lower slopes, wetter weather and little cycling infrastructure."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Pleasant seafront loops, an active local club with a 900-runner town race, steep trails behind; no track or specialist shop confirmed."
+    },
+    "community": {
+      "value": 3,
+      "rationale": "Only local Spanish-language clubs found; English-speaking status unknown rather than absent."
+    },
+    "beach": {
+      "value": 2,
+      "rationale": "Town beaches are black volcanic sand; no golden-sand beach within ~10 km was found."
+    },
+    "townLife": {
+      "value": 6,
+      "rationale": "A lived-in historic resort town with year-round activity, but smaller and quieter than the capital."
+    },
+    "accessibility": {
+      "value": 6,
+      "rationale": "Tenerife North is ~27 km away (UK flights unconfirmed); the year-round UK hub at Tenerife South is about 111 km by road."
+    }
+  },
+  "communities": [
+    {
+      "name": "Strava tenerife",
+      "platform": "strava",
+      "topic": "multi",
+      "members": 3451,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/251694",
+      "source": "https://www.strava.com/clubs/251694",
+      "note": "Largest island-wide Strava club found."
+    },
+    {
+      "name": "CLUB OFICIAL STRAVA TENERIFE",
+      "platform": "strava",
+      "topic": "multi",
+      "members": 1672,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/club-oficial-strava-tenerife-126090",
+      "source": "https://www.strava.com/clubs/club-oficial-strava-tenerife-126090",
+      "note": "For people sharing routes and achievements on Strava; not limited to cycling."
+    },
+    {
+      "name": "Running Tenerife",
+      "platform": "strava",
+      "topic": "running",
+      "members": 1777,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/284127",
+      "source": "https://www.strava.com/clubs/284127",
+      "note": "Club for all runners on the island; listed location La Orotava."
+    },
+    {
+      "name": "Trail Running Tenerife",
+      "platform": "strava",
+      "topic": "trail",
+      "members": 900,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/253290",
+      "source": "https://www.strava.com/clubs/253290",
+      "note": "Based in Tacoronte (north); Spanish-language description; trail, road and track runners. Member count approximate."
+    },
+    {
+      "name": "Actividades Deportivas Tenerife",
+      "platform": "strava",
+      "topic": "multi",
+      "members": 303,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/431917",
+      "source": "https://www.strava.com/clubs/431917",
+      "note": "Tacoronte-based: swimming, triathlon, duathlon, trail running, cycling. URL matched from result title order — verify."
+    },
+    {
+      "name": "Tenerife Tribe",
+      "platform": "meetup",
+      "topic": "general",
+      "members": 2000,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.meetup.com/tenerife-tribe/",
+      "source": "https://www.meetup.com/tenerife-tribe/",
+      "note": "Free social meetups incl. frisbee games; events page showed a May 2026 date. Count shown as \"over 2,000\"."
+    },
+    {
+      "name": "Tenerife Nature and Fun",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": 1965,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.meetup.com/tenerife-nature-fun/",
+      "source": "https://www.meetup.com/tenerife-nature-fun/",
+      "note": "Hiking, sports and social activities."
+    },
+    {
+      "name": "Chill in Tenerife",
+      "platform": "meetup",
+      "topic": "general",
+      "members": 1038,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.meetup.com/es-ES/topics/hiking/es/tenerife/",
+      "note": "Appears in Meetup's Tenerife hiking-groups list."
+    },
+    {
+      "name": "Saturday social 5K run (Meetup outdoor listing, Puerto de la Cruz)",
+      "platform": "meetup",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.meetup.com/find/es--puerto-de-la-cruz/outdoor-activities/",
+      "note": "A Saturday all-levels social 5K appears in Meetup's Puerto de la Cruz outdoor listings; group name and current dates not visible."
+    },
+    {
+      "name": "TenerifeVelo",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/TenerifeVelo/",
+      "source": "https://www.facebook.com/TenerifeVelo/",
+      "note": "English-language page for cycling trips and training camps incl. a two-week winter altitude camp at its Tenerife HQ; listing dated 2023 — check it is still running."
+    },
+    {
+      "name": "Club Ciclista Stelvio Team",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/p/Club-Ciclista-Stelvio-Team-100021421345530/",
+      "source": "https://www.facebook.com/p/Club-Ciclista-Stelvio-Team-100021421345530/",
+      "note": "Los Realejos cycling club page."
+    }
+  ],
+  "signals": [
+    {
+      "text": "BikeRadar's destination guide describes Tenerife as \"the winter playground of the pros\".",
+      "source": "https://www.bikeradar.com/features/routes-and-rides/destination-guide-tenerife"
+    },
+    {
+      "text": "Tenerife Bluetrail by UTMB 2026 had about a dozen race formats and 3,400 runners.",
+      "source": "https://rtvc.es/llega-la-tenerife-blutrail-que-arrancara-con-la-vertical-el-proximo-jueves-16-marzo-2026/"
+    },
+    {
+      "text": "Climbfinder lists 268 climbs on Tenerife.",
+      "source": "https://climbfinder.com/en/regions/tenerife"
+    },
+    {
+      "text": "No public Facebook group for Tenerife road cyclists or expat runners surfaced in search — Facebook results were business pages; reddit and InterNations could not be searched in this environment.",
+      "source": "https://www.facebook.com/cyclingintenerife"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "Europe Triathlon Cup Tenerife 2026",
+      "month": null,
+      "note": "Elite World Triathlon continental-cup event listed for Tenerife in 2026; venue town and date not visible in the result.",
+      "url": "https://triathlon.org/events/2026-europe-triathlon-cup-tenerife",
+      "source": "https://triathlon.org/events/2026-europe-triathlon-cup-tenerife"
+    },
+    {
+      "name": "Triathlon Puerto de la Cruz",
+      "month": null,
+      "note": null,
+      "url": "https://www.hellocanaryislands.com/events/tenerife/triathlon-puerto-de-la-cruz",
+      "source": "https://www.hellocanaryislands.com/events/tenerife/triathlon-puerto-de-la-cruz"
+    },
+    {
+      "name": "Muelletlón Aqualia",
+      "month": "September",
+      "note": "Multisport event starting with a run in the town centre (Sept 2026); exact format not visible.",
+      "url": "https://www.hellocanaryislands.com/events/tenerife/muelletlon-aqualia/",
+      "source": "https://www.hellocanaryislands.com/events/tenerife/muelletlon-aqualia/"
+    },
+    {
+      "name": "Swimrun Tenerife (La Orotava)",
+      "month": "December",
+      "note": "2.8 km open-water swimming and 10.7 km running alternated; listed 13 Dec 2025.",
+      "url": "https://www.ahotu.com/acara/swimrun-tenerife",
+      "source": "https://www.ahotu.com/acara/swimrun-tenerife"
+    }
+  ],
+  "sceneSummary": "Thin online footprint: one local athletics club (Atletas 97) with a 900-runner town race, a Los Realejos cycling club on Facebook, one rental shop and an undated Meetup social 5K. Nothing English-speaking was confirmed and no cycling café, specialist shop or sizeable online group specific to the town was found."
 }

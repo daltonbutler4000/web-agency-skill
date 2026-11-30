@@ -4,5 +4,566 @@
   "region": "Tenerife",
   "country": "Spain",
   "lat": 28.4636,
-  "lon": -16.2518
+  "lon": -16.2518,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Santa Cruz de Tenerife",
+  "summary": "Santa Cruz is Tenerife's working capital: a real year-round port city of roughly 210,000 with the university town of La Laguna next door and the golden (imported-sand) Las Teresitas beach 7-8 km up the coast. For a cyclist/runner it offers the green, steep Anaga massif on the doorstep and a long ridge-road route to Teide, plus the island's densest calendar of local races — but the findable sporting community is overwhelmingly Spanish-speaking and the north-east is cloudier and wetter than the resort south.",
+  "population": {
+    "value": 211498,
+    "year": null,
+    "source": "https://citypopulation.de/en/spain/cities/canarias/",
+    "note": null
+  },
+  "airport": {
+    "name": "Tenerife North–Ciudad de La Laguna Airport",
+    "code": "TFN",
+    "distanceKm": 10,
+    "driveMinutes": null,
+    "ukFlights": null,
+    "source": "https://www.webtenerife.co.uk/plan-trip/tips/tabla-distancias-tenerife/",
+    "note": null
+  },
+  "cycling": {
+    "overview": "Riding from the capital splits two ways: north-east into the Anaga massif (laurel-forest ridge roads, steep and often damp) or up through La Laguna and along the La Esperanza ridge road towards Teide, which PJAMM lists as its own Teide ascent. The city itself is hilly and traffic-heavy, so rides start with an urban climb out. The big-name southern Teide climbs and the winter training-camp scene are an hour away by motorway (Tenerife South airport is ~61-66 km). Local cycling life is club-based and Spanish-speaking (e.g. Pelotón de Tenerife on Strava); specialist shops such as Tri-ciclos Canarias are in the city.",
+    "roadQuality": null,
+    "traffic": "City and TF-5/TF-1 corridors are busy; quieter once into Anaga or above La Esperanza (general characterisation — no source with measured data).",
+    "climbs": [
+      {
+        "name": "Mount Teide from Santa Cruz (via La Laguna / La Esperanza ridge road)",
+        "distanceKm": null,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": null,
+        "distanceFromTownKm": 0,
+        "lat": null,
+        "lon": null,
+        "note": "Listed by PJAMM as a separate Teide ascent; distance/elevation figures were not visible in the search result.",
+        "source": "https://pjammcycling.com/climb/1282.Teide-Santa-Cruz-de-Tenerife"
+      },
+      {
+        "name": "Mount Teide from Puertito de Güímar (east side)",
+        "distanceKm": 54.6,
+        "elevationGainM": null,
+        "avgGradientPct": 4.9,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder rates this the toughest ascent on the island by its difficulty score; elevation gain not shown in the result.",
+        "source": "https://climbfinder.com/en/regions/tenerife"
+      },
+      {
+        "name": "Mount Teide from Puerto de la Cruz (TF-21 via La Orotava)",
+        "distanceKm": 47,
+        "elevationGainM": 2429,
+        "avgGradientPct": 5,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "PJAMM figures to the TF-21 high point near El Portillo; Epic Road Rides gives 47.5 km / 2,400 m / 5%, Cyclefiesta 46.7 km / 5.0%. First kilometres are traffic-heavy; starting in La Orotava avoids the busiest part.",
+        "source": "https://pjammcycling.com/climb/429.Mount-Teide-Puerto-de-la-Cruz"
+      },
+      {
+        "name": "Masca (Mirador de Masca / Cherfe, from Masca village)",
+        "distanceKm": 4.2,
+        "elevationGainM": 433,
+        "avgGradientPct": 10.3,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": 28.304,
+        "lon": -16.84,
+        "note": "Cyclefiesta figures; Sigma Sports quotes 4 km / 441 m / 11%. Short, steep and famous hairpin road in the Teno massif (north-west).",
+        "source": "https://www.cyclefiesta.com/multimedia/climbs/tenerife/mirador-de-masca.htm"
+      }
+    ],
+    "places": [
+      {
+        "name": "Tri-ciclos Canarias",
+        "type": "shop",
+        "note": "Bike shop in Santa Cruz de Tenerife with a Facebook page aimed at cycling enthusiasts.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/TriCiclosCanarias/",
+        "source": "https://www.facebook.com/TriCiclosCanarias/"
+      }
+    ],
+    "groupRides": [],
+    "events": [
+      {
+        "name": "Vuelta al Teide",
+        "month": "May",
+        "note": "Island cicloturista / cycling tour; listed for 16 May 2026. Participant numbers not found.",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/vuelta-al-teide/",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/vuelta-al-teide/"
+      },
+      {
+        "name": "Tenerife Teide 360",
+        "month": "April",
+        "note": "Non-competitive long-distance single-stage event circling Mount Teide (listed 11 April 2026); discipline details not visible in the search snippet.",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/tenerife-teide-360/"
+      }
+    ]
+  },
+  "running": {
+    "overview": "The strongest running calendar on the island is here: Anaga trail races (Santa Cruz Extreme, K42 Canarias Anaga Marathon, Anaga Trail Solidaria), La Laguna events such as Trail Las Fuentes, and the Ocean Lava triathlon in March. Komoot lists 130+ running routes around the city. Social running exists but is small and local — the Banana Run Club (founded Nov 2023, ~25 members) is the one crew found with a stated weekly run.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [],
+    "trail": "Anaga Rural Park starts at the edge of the city: steep laurel-forest trails used by Santa Cruz Extreme, the K42 Canarias Anaga Marathon and Anaga Trail Solidaria; cooler months (Oct-May) are preferred for the harder mountain runs.",
+    "tracks": [],
+    "events": [
+      {
+        "name": "Santa Cruz Extreme",
+        "month": null,
+        "distances": "several trail formats in Anaga Rural Park",
+        "url": "https://www.hellocanaryislands.com/events/tenerife/santa-cruz-extreme/",
+        "source": "https://www.hellocanaryislands.com/events/tenerife/santa-cruz-extreme/"
+      },
+      {
+        "name": "K42 Canarias Anaga Marathon",
+        "month": null,
+        "distances": "42k trail (other distances not confirmed)",
+        "url": "https://gotrail.run/es/carrera/k42-canarias-anaga-marathon",
+        "source": "https://gotrail.run/es/carrera/k42-canarias-anaga-marathon"
+      },
+      {
+        "name": "Anaga Trail Solidaria",
+        "month": null,
+        "distances": null,
+        "url": "https://gotrail.run/es/carrera/anaga-trail-solidaria",
+        "source": "https://gotrail.run/es/carrera/anaga-trail-solidaria"
+      },
+      {
+        "name": "Trail Las Fuentes (La Laguna)",
+        "month": null,
+        "distances": "~10.5k trail",
+        "url": "https://gotrail.run/es/carrera/trail-las-fuentes",
+        "source": "https://gotrail.run/es/carrera/trail-las-fuentes"
+      },
+      {
+        "name": "Tenerife Bluetrail by UTMB",
+        "month": "March",
+        "distances": "ultra / trail / marathon / half marathon / vertical (about a dozen formats)",
+        "url": "https://www.spain.info/en/calendar/tenerife-bluetrail",
+        "source": "https://rtvc.es/llega-la-tenerife-blutrail-que-arrancara-con-la-vertical-el-proximo-jueves-16-marzo-2026/"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Banana Run Club",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Wed 19:00 (per runningcrews.com blog; the crew listing page itself shows no current weekly run info)",
+      "meetingPoint": {
+        "name": "Catrina Grill House, Santa Cruz de Tenerife",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": null,
+      "social": "Finishes with beers and margaritas",
+      "strava": null,
+      "instagram": "https://www.instagram.com/banana_runclub/",
+      "facebook": null,
+      "website": null,
+      "source": "https://runningcrews.com/blog/banana-run-club-santa-cruz-de-tenerife",
+      "note": "Founded November 2023, ~25 members. Instagram handle banana_runclub given by the source (URL built from the handle). Language of runs not confirmed."
+    },
+    {
+      "name": "Pelotón de Tenerife",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/64103",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/64103",
+      "note": "Describes itself as a cycling, triathlon and MTB team in Santa Cruz de Tenerife; ~61 members on Strava per search snippet."
+    },
+    {
+      "name": "Santa Cruz Triathlon",
+      "sport": "triathlon",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/santa-cruz-triathlon-757505",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/santa-cruz-triathlon-757505?hl=es-ES",
+      "note": "Tiny Strava group (~3 members) looking for training partners for mountain running and open-water swimming."
+    },
+    {
+      "name": "Real Club Náutico de Tenerife (open-water swimming section)",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "paid",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.hellocanaryislands.com/events/tenerife/cnt-open-water-swim/",
+      "note": "Organises the CNT Open Water Swim (150 m children / 1 km / 2 km), part of the Canary Islands Open Water Circuit, held September 2025. Membership terms not researched."
+    },
+    {
+      "name": "CD Vallivana",
+      "sport": "trail",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://gotrail.run/es/carrera/cross-popular-finca-don-leandro",
+      "note": "Club that organises the Cross Popular Finca de Don Leandro at La Esperanza (6th edition 1 Nov 2026), above La Laguna. Training sessions not found."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Playa de Las Teresitas",
+      "sand": "golden",
+      "origin": "artificial",
+      "distanceKm": 7,
+      "lat": 28.508,
+      "lon": -16.186,
+      "wikipediaTitle": "Playa de Las Teresitas",
+      "note": "Artificial beach at San Andrés: golden sand imported from Africa (Sahara) in the 1970s over what was a small black-sand strip; sheltered by a breakwater. Hosts an open-water swim event.",
+      "source": "https://www.wikipedia.org/wiki/Playa_de_Las_Teresitas"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 2913,
+      "period": "Oct 2026",
+      "status": "verified",
+      "note": "idealista price report, municipality of Santa Cruz de Tenerife (asking prices); +11.5% year-on-year; idealista news reported 2,606 €/m² in May and 2,668 €/m² in June 2026, so the series is rising fast.",
+      "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/canarias/santa-cruz-de-tenerife-provincia/"
+    },
+    "rentPerSqmEur": {
+      "value": 14.2,
+      "period": "Oct 2026",
+      "status": "verified",
+      "note": "idealista rental price report, municipality of Santa Cruz de Tenerife. idealista notes a methodology change from July 2026.",
+      "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/canarias/santa-cruz-de-tenerife-provincia/"
+    },
+    "twoBedEur": {
+      "low": 185000,
+      "high": 250000,
+      "status": "estimate",
+      "note": "derived from €/m² × ~75 m², ±15%",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 260000,
+      "high": 350000,
+      "status": "estimate",
+      "note": "derived from €/m² × ~105 m², ±15%",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 900,
+      "high": 1250,
+      "status": "estimate",
+      "note": "2-bed (~75 m²) per month, derived from rent €/m²; long-term supply is tight because many flats are let to holidaymakers",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate: at ~2,900 €/m² asking, €205,000 buys roughly 70 m² — a typical 2-bed flat in an ordinary city neighbourhood, or something smaller in the centre. The cheapest of the five Tenerife towns per m², but prices rose ~11.5% in a year.",
+    "listingLinks": [
+      {
+        "label": "Idealista — Tenerife homes for sale up to €200,000",
+        "url": "https://www.idealista.com/en/venta-viviendas/santa-cruz-de-tenerife/tenerife/con-precio-hasta_200000/"
+      },
+      {
+        "label": "Idealista — price report, Santa Cruz de Tenerife (city)",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/canarias/santa-cruz-de-tenerife-provincia/santa-cruz-de-tenerife/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A genuine Spanish provincial capital and port rather than a resort: administration, shopping, museums/auditorium and a famous carnival; neighbouring La Laguna adds a university and a historic centre.",
+    "internationalCommunity": "Island-wide Meetup groups (Tenerife Tribe 2,000+ members, Tenerife Nature and Fun ~1,965) exist, but no English-speaking sports club specific to Santa Cruz was found; daily life here is in Spanish.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "year-round",
+    "seasonalityNote": "Not a seasonal resort — a working city all year. The north-east is cloudier and wetter than the south, especially in winter and up at La Laguna.",
+    "remoteWork": null,
+    "pros": [
+      "Real year-round city life, least resort-like of the five",
+      "Lowest €/m² of the five towns (idealista Oct 2026)",
+      "Anaga trails and ridge roads from the door; densest local race calendar",
+      "Golden-sand Las Teresitas ~7 km away"
+    ],
+    "cons": [
+      "No confirmed English-speaking sports clubs found",
+      "Cloudier/wetter than the south; an hour from the main winter cycling scene",
+      "Year-round UK flights mainly use Tenerife South (~61-66 km)",
+      "Urban traffic and hills at the start of every ride"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 7,
+      "rationale": "Anaga and a Teide ridge route from the door, but city traffic, damper weather and distance from the southern training-camp infrastructure."
+    },
+    "running": {
+      "value": 7,
+      "rationale": "Excellent Anaga trail running and the island's busiest race calendar; seafront/promenade routes and tracks were not confirmed in this research."
+    },
+    "community": {
+      "value": 4,
+      "rationale": "Several real local clubs and one small social run crew, but English-speaking status is unknown for all of them."
+    },
+    "beach": {
+      "value": 6,
+      "rationale": "One good golden-sand beach (Las Teresitas, imported sand) about 7 km away; nothing in the city itself."
+    },
+    "townLife": {
+      "value": 8,
+      "rationale": "Year-round capital city of ~210k with La Laguna next door — lively and authentic, less international than Palma."
+    },
+    "accessibility": {
+      "value": 7,
+      "rationale": "Tenerife North is ~10 km away but UK flights from it were not confirmed; year-round UK routes fly to Tenerife South ~61-66 km away."
+    }
+  },
+  "communities": [
+    {
+      "name": "Strava tenerife",
+      "platform": "strava",
+      "topic": "multi",
+      "members": 3451,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/251694",
+      "source": "https://www.strava.com/clubs/251694",
+      "note": "Largest island-wide Strava club found."
+    },
+    {
+      "name": "CLUB OFICIAL STRAVA TENERIFE",
+      "platform": "strava",
+      "topic": "multi",
+      "members": 1672,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/club-oficial-strava-tenerife-126090",
+      "source": "https://www.strava.com/clubs/club-oficial-strava-tenerife-126090",
+      "note": "For people sharing routes and achievements on Strava; not limited to cycling."
+    },
+    {
+      "name": "Running Tenerife",
+      "platform": "strava",
+      "topic": "running",
+      "members": 1777,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/284127",
+      "source": "https://www.strava.com/clubs/284127",
+      "note": "Club for all runners on the island; listed location La Orotava."
+    },
+    {
+      "name": "Trail Running Tenerife",
+      "platform": "strava",
+      "topic": "trail",
+      "members": 900,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/253290",
+      "source": "https://www.strava.com/clubs/253290",
+      "note": "Based in Tacoronte (north); Spanish-language description; trail, road and track runners. Member count approximate."
+    },
+    {
+      "name": "Actividades Deportivas Tenerife",
+      "platform": "strava",
+      "topic": "multi",
+      "members": 303,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/431917",
+      "source": "https://www.strava.com/clubs/431917",
+      "note": "Tacoronte-based: swimming, triathlon, duathlon, trail running, cycling. URL matched from result title order — verify."
+    },
+    {
+      "name": "Pelotón de Tenerife",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 61,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/64103",
+      "source": "https://www.strava.com/clubs/64103",
+      "note": "Cycling, triathlon and MTB team in Santa Cruz de Tenerife."
+    },
+    {
+      "name": "Tenerife Tribe",
+      "platform": "meetup",
+      "topic": "general",
+      "members": 2000,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.meetup.com/tenerife-tribe/",
+      "source": "https://www.meetup.com/tenerife-tribe/",
+      "note": "Free social meetups incl. frisbee games; events page showed a May 2026 date. Count shown as \"over 2,000\"."
+    },
+    {
+      "name": "Tenerife Nature and Fun",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": 1965,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.meetup.com/tenerife-nature-fun/",
+      "source": "https://www.meetup.com/tenerife-nature-fun/",
+      "note": "Hiking, sports and social activities."
+    },
+    {
+      "name": "Chill in Tenerife",
+      "platform": "meetup",
+      "topic": "general",
+      "members": 1038,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.meetup.com/es-ES/topics/hiking/es/tenerife/",
+      "note": "Appears in Meetup's Tenerife hiking-groups list."
+    },
+    {
+      "name": "Meetup de Actividades en Tenerife",
+      "platform": "meetup",
+      "topic": "multi",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.meetup.com/Meetup-de-Actividades-en-Santa-Cruz-de-Tenerife/",
+      "source": "https://www.meetup.com/Meetup-de-Actividades-en-Santa-Cruz-de-Tenerife/",
+      "note": "Non-profit adult group: hikes, meals, kayaking, open-water swimming; listed hikes dated 2022 — possibly dormant."
+    },
+    {
+      "name": "Banana Run Club",
+      "platform": "instagram",
+      "topic": "running",
+      "members": 25,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.instagram.com/banana_runclub/",
+      "source": "https://runningcrews.com/crews/banana-run-club-santa-cruz-de-tenerife",
+      "note": "Social run crew founded Nov 2023 (~25 members per runningcrews.com); Instagram handle banana_runclub."
+    },
+    {
+      "name": "TenerifeVelo",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/TenerifeVelo/",
+      "source": "https://www.facebook.com/TenerifeVelo/",
+      "note": "English-language page for cycling trips and training camps incl. a two-week winter altitude camp at its Tenerife HQ; listing dated 2023 — check it is still running."
+    },
+    {
+      "name": "Ocean Lava Santa Cruz Tenerife",
+      "platform": "facebook",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/p/Ocean-Lava-Santa-Cruz-Tenerife-100051150372173/",
+      "source": "https://www.facebook.com/p/Ocean-Lava-Santa-Cruz-Tenerife-100051150372173/",
+      "note": "Event page for the Ocean Lava triathlon in Santa Cruz."
+    },
+    {
+      "name": "Activo Experience",
+      "platform": "facebook",
+      "topic": "multi",
+      "members": 2027,
+      "membersAsOf": "search result snippet, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/clubactivo/",
+      "source": "https://www.facebook.com/clubactivo/",
+      "note": "Santa Cruz business page; figure is page likes, not group members."
+    }
+  ],
+  "signals": [
+    {
+      "text": "BikeRadar's destination guide describes Tenerife as \"the winter playground of the pros\".",
+      "source": "https://www.bikeradar.com/features/routes-and-rides/destination-guide-tenerife"
+    },
+    {
+      "text": "Tenerife Bluetrail by UTMB 2026 had about a dozen race formats and 3,400 runners.",
+      "source": "https://rtvc.es/llega-la-tenerife-blutrail-que-arrancara-con-la-vertical-el-proximo-jueves-16-marzo-2026/"
+    },
+    {
+      "text": "Climbfinder lists 268 climbs on Tenerife.",
+      "source": "https://climbfinder.com/en/regions/tenerife"
+    },
+    {
+      "text": "No public Facebook group for Tenerife road cyclists or expat runners surfaced in search — Facebook results were business pages; reddit and InterNations could not be searched in this environment.",
+      "source": "https://www.facebook.com/cyclingintenerife"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "Ocean Lava Tenerife Santa Cruz",
+      "month": "March",
+      "note": "Supersprint, Olympic and middle distance plus para category; 2025 edition was 23 March.",
+      "url": "https://www.webtenerife.co.uk/events/2025/03/ocean-lava-tenerife-santa-cruz",
+      "source": "https://www.webtenerife.co.uk/events/2025/03/ocean-lava-tenerife-santa-cruz"
+    },
+    {
+      "name": "Europe Triathlon Cup Tenerife 2026",
+      "month": null,
+      "note": "Elite World Triathlon continental-cup event listed for Tenerife in 2026; venue town and date not visible in the result.",
+      "url": "https://triathlon.org/events/2026-europe-triathlon-cup-tenerife",
+      "source": "https://triathlon.org/events/2026-europe-triathlon-cup-tenerife"
+    },
+    {
+      "name": "CNT Open Water Swim (Real Club Náutico de Tenerife)",
+      "month": "September",
+      "note": "150 m (children), 1 km and 2 km; part of the Canary Islands Open Water Circuit.",
+      "url": "https://www.hellocanaryislands.com/events/tenerife/cnt-open-water-swim/",
+      "source": "https://www.hellocanaryislands.com/events/tenerife/cnt-open-water-swim/"
+    },
+    {
+      "name": "Open Water Swim Las Teresitas",
+      "month": null,
+      "note": null,
+      "url": "https://www.hellocanaryislands.com/events/tenerife/open-water-swim-las-teresitas",
+      "source": "https://www.hellocanaryislands.com/events/tenerife/open-water-swim-las-teresitas"
+    }
+  ],
+  "sceneSummary": "The largest genuinely local scene: island-wide Strava clubs in the thousands, a busy Anaga trail and triathlon calendar (Ocean Lava, Santa Cruz Extreme, K42 Anaga), a small Instagram run crew (Banana Run Club, ~25) and local teams such as Pelotón de Tenerife. Everything found is Spanish-language; no English-speaking club, specialist running shop or cycling café was found."
 }
