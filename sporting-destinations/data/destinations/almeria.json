@@ -238,6 +238,78 @@
         "lon": null,
         "url": "https://www.decathlon.es/es/store-view/tienda-de-deportes-v%C3%ADcar-0070050200502",
         "source": "https://www.decathlon.es/es/store-view/tienda-de-deportes-v%C3%ADcar-0070050200502"
+      },
+      {
+        "name": "Bikestore Almería",
+        "type": "shop",
+        "note": "Shop and workshop for road, MTB, gravel and e-bikes, Shimano Service Center; C/ Ntra. Sra. de Araceli 29.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.instagram.com/bikestorealmeria/",
+        "source": "https://www.instagram.com/bikestorealmeria/"
+      },
+      {
+        "name": "Bicicletas Almería",
+        "type": "shop",
+        "note": "Shop and workshop with parts and clothing for road and mountain bikes; Avenida Blas Infante 69.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/p/Bicicletas-Almer%C3%ADa-100063650253150/",
+        "source": "https://www.facebook.com/p/Bicicletas-Almer%C3%ADa-100063650253150/"
+      },
+      {
+        "name": "Huete Bikes",
+        "type": "shop",
+        "note": "Shop and workshop, official Specialized and Megamo dealer; address not shown in results.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/BicicletasAristides1/",
+        "source": "https://www.facebook.com/BicicletasAristides1/"
+      },
+      {
+        "name": "Deportes Eolo",
+        "type": "shop",
+        "note": "Trek stockist (Domane, Madone, Marlin listed) at Av. de Cabo de Gata 187.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.locally.com/store/252773/deportes-eolo"
+      },
+      {
+        "name": "Base Deportes Blanes (Ego Sport Center)",
+        "type": "running-shop",
+        "note": "Running, triathlon, trail and cycling shop on Avenida Cabo de Gata.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/BaseDeportesBlanesEgo/",
+        "source": "https://www.facebook.com/BaseDeportesBlanesEgo/"
+      },
+      {
+        "name": "Universo Running Almería",
+        "type": "running-shop",
+        "note": "Specialist running, trail and triathlon store.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.instagram.com/universorunningalmeria/",
+        "source": "https://www.instagram.com/universorunningalmeria/"
+      },
+      {
+        "name": "For Running [4|R] Almería",
+        "type": "running-shop",
+        "note": "Specialist running shop with its own Instagram.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.instagram.com/forrunningalmeria/",
+        "source": "https://www.instagram.com/forrunningalmeria/"
+      },
+      {
+        "name": "Juan Bicimecánico",
+        "type": "repair",
+        "note": "Independent bicycle repair service in Huércal de Almería (just outside the city).",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/juanbicimecanico/",
+        "source": "https://www.facebook.com/juanbicimecanico/"
       }
     ],
     "groupRides": [],
@@ -255,6 +327,27 @@
         "note": "Cicloturista march organised by Club Ciclista de Berja, west of the city; date not confirmed.",
         "url": null,
         "source": "https://www.dipalme.org/Servicios/Informacion/Informacion.nsf/BD010A2212C9C58AC12588FE002DA6E6/%24file/AJL_inform%40_n%C2%BA104.pdf"
+      },
+      {
+        "name": "Clásica de Almería (UCI pro race)",
+        "month": "February",
+        "note": "Pro one-day race, 15 Feb 2026, won by Biniam Girmay; spectator event, not mass participation.",
+        "url": null,
+        "source": "https://en.wikipedia.org/wiki/2026_Cl%C3%A1sica_de_Almer%C3%ADa"
+      },
+      {
+        "name": "Women Cycling Pro Costa de Almería",
+        "month": null,
+        "note": "Women's pro race started as a national event in 2022, now UCI 1.1.",
+        "url": null,
+        "source": "https://wielerflits.nl/wielerkalender/clasica-de-almeria-we-2026"
+      },
+      {
+        "name": "Škoda Titan Desert Almería",
+        "month": "October",
+        "note": "570 participants. MTB stage race 1-4 Oct 2026; record 570 riders from 20+ countries, Mojácar was main base for the first time (3 of 4 stages).",
+        "url": null,
+        "source": "https://euroweeklynews.com/2026/10/10/record-570-riders-make-mojacar-home-for-europes-only-titan-desert-race/"
       }
     ]
   },
@@ -300,6 +393,13 @@
         "distances": null,
         "url": null,
         "source": "https://euroweeklynews.com/2023/06/05/los-bandidos-take-on-the-16th-almeria-sprint-triathlon/"
+      },
+      {
+        "name": "Media Maratón de Almería (+10 km)",
+        "month": "April",
+        "note": "2026 edition 12 April; entry limit of 3,000 shown (a cap, not a finisher count).",
+        "url": "https://www.finishers.com/es/evento/media-maraton-de-almeria",
+        "source": "https://running.life/es/carrera/medio-maraton-almeria"
       }
     ]
   },
@@ -389,6 +489,130 @@
       "website": null,
       "source": "https://euroweeklynews.com/2024/03/18/walk-run-cycle-swim-and-eat-cake/",
       "note": "Based in Mojácar, about an hour's drive from Almería city - the nearest confirmed English-speaking sports club; members race the Almería half marathon and sprint triathlon. Founded June 2018 by Kevin Rowe; described in the English-language press as an expat club open to all ages, nationalities and abilities, residents and holidaymakers. Has grown from running into road cycling, sea swimming and triathlon. Has a Facebook page (URL not seen). Latest source is 2024 - confirm it is still active. Earlier schedule source: https://euroweeklynews.com/2020/06/29/expat-club-el-bandido-runners-celebrates-second-anniversary-in-spains-costa-almeria-holiday-resort-mojacar/"
+    },
+    {
+      "name": "Almería Run Club",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "free",
+      "meetings": "Thursdays 20:00, weekly social run",
+      "meetingPoint": null,
+      "distancePace": "5-10 km + recovery",
+      "social": "Instagram-run crew",
+      "strava": null,
+      "instagram": "https://www.instagram.com/almeriarunclub/",
+      "facebook": null,
+      "website": null,
+      "source": "https://www.instagram.com/almeriarunclub/",
+      "note": "Schedule taken from the Instagram bio as shown in search results; cost not stated (social run, assumed free)."
+    },
+    {
+      "name": "Club Run 04 Atletismo",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "es"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": "https://www.instagram.com/clubrun04/",
+      "facebook": null,
+      "website": null,
+      "source": "https://www.instagram.com/clubrun04/",
+      "note": null
+    },
+    {
+      "name": "Club Triatlón Almería",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "es"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/ClubTriatlonAlmeria/",
+      "website": null,
+      "source": "https://www.facebook.com/ClubTriatlonAlmeria/",
+      "note": "Self-described oldest triathlon club in Almería."
+    },
+    {
+      "name": "Club Triatlón La Dulce Alianza",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "es"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/C.T.LaDulceAlianza/",
+      "website": null,
+      "source": "https://www.facebook.com/C.T.LaDulceAlianza/",
+      "note": null
+    },
+    {
+      "name": "Almería Cycling Team",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "es"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/almeriacycling/",
+      "website": null,
+      "source": "https://www.facebook.com/almeriacycling/",
+      "note": "Peña ciclista open to road, MTB and triathlon riders."
+    },
+    {
+      "name": "EGO (Ego Sport Center training club)",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "es"
+      ],
+      "visitorsWelcome": null,
+      "cost": "paid",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/185960",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/185960",
+      "note": "Run/swim/triathlon training group based at the Ego Sport Center gym; cost inferred from being a sports-centre programme."
     }
   ],
   "beaches": [
@@ -511,5 +735,189 @@
     "credit": "Jebulon",
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alcazaba_1,_Almeria,_Spain.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "Triatlon Indalo",
+      "platform": "strava",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/triatlon-indalo-116681",
+      "source": "https://www.strava.com/clubs/triatlon-indalo-116681",
+      "note": "Strava club located in Almería; no description or member count shown."
+    },
+    {
+      "name": "EGO (Ego Sport Center)",
+      "platform": "strava",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/185960",
+      "source": "https://www.strava.com/clubs/185960",
+      "note": "Amateur training club for running, swimming and triathlon based at the Ego Sport Center, Almería; Spanish-language description."
+    },
+    {
+      "name": "Oxygenbike Team",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/oxygenbike-team-125021",
+      "source": "https://www.strava.com/clubs/oxygenbike-team-125021",
+      "note": "Strava cycling club listed in Almería; no description or member count shown."
+    },
+    {
+      "name": "LA DESÉRTICA DE ALMERIA",
+      "platform": "strava",
+      "topic": "multi",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/469612",
+      "source": "https://www.strava.com/clubs/469612",
+      "note": "Strava club named after the La Desértica event; details not shown in results."
+    },
+    {
+      "name": "C.T. M1 Europack",
+      "platform": "strava",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.strava.com/clubs/189105",
+      "note": "Almería \"Club de Triatlón y Running\" on Strava (running, cycling, walking); exact club URL not identified among the results."
+    },
+    {
+      "name": "Triatlón MD Cabo de Gata (unofficial training group)",
+      "platform": "strava",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.strava.com/clubs/199134",
+      "note": "Unofficial Strava group for sharing training for the Cabo de Gata-Níjar middle-distance triathlon; exact URL not identified."
+    },
+    {
+      "name": "CLUB TRIATLÓN ALMERIA",
+      "platform": "facebook",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/ClubTriatlonAlmeria/",
+      "source": "https://www.facebook.com/ClubTriatlonAlmeria/",
+      "note": "Page describes itself as the oldest triathlon club in Almería (Spanish)."
+    },
+    {
+      "name": "Club Triatlon La Dulce Alianza",
+      "platform": "facebook",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/C.T.LaDulceAlianza/",
+      "source": "https://www.facebook.com/C.T.LaDulceAlianza/",
+      "note": "Almería triathlon club, self-described group of friends (Spanish)."
+    },
+    {
+      "name": "Almería Cycling Team",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/almeriacycling/",
+      "source": "https://www.facebook.com/almeriacycling/",
+      "note": "Peña ciclista open to road, MTB and triathlon enthusiasts (Spanish)."
+    },
+    {
+      "name": "Tikitaka Club deportivo btt. Almeria",
+      "platform": "facebook",
+      "topic": "multi",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/ClubDeportivoTikitaka",
+      "source": "https://www.facebook.com/ClubDeportivoTikitaka",
+      "note": "MTB-led club that also does athletics, triathlon and cycling (Spanish)."
+    },
+    {
+      "name": "Almería Run Club",
+      "platform": "instagram",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.instagram.com/almeriarunclub/",
+      "source": "https://www.instagram.com/almeriarunclub/",
+      "note": "Weekly social run, 5-10 km + recovery, Thursdays 20:00, Paseo Marítimo (El Palmeral); bio shown in English."
+    },
+    {
+      "name": "Club Run 04 Atletismo",
+      "platform": "instagram",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.instagram.com/clubrun04/",
+      "source": "https://www.instagram.com/clubrun04/",
+      "note": "Running club (\"mejorar, pero siempre disfrutando de los entrenamientos\"); Spanish."
+    },
+    {
+      "name": "Almeria Expats",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/almeriaexpats",
+      "source": "https://www.facebook.com/almeriaexpats",
+      "note": "\"The social club for English speaking expatriates living in Almeria, Spain\" - province-wide, not sport-specific."
+    },
+    {
+      "name": "Expats in Almeria, Spain",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/ExpatslivinginAlneria/",
+      "source": "https://www.facebook.com/ExpatslivinginAlneria/",
+      "note": "\"A place to share experiences, learn, celebrate, unwind and keep in touch with expats\"; general, not sport-specific."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Human Powered Health (pro team) held its pre-season training camp in the Almería region ahead of the 2025 season; no 2026 team camp was found.",
+      "source": "https://humanpoweredhealthcycling.com/news/european-racing-begins-in-spain-after-training-camp/"
+    },
+    {
+      "text": "Almería hosts a UCI men's pro race (Clásica de Almería, February) and a UCI 1.1 women's race, so the province is on the early-season pro calendar.",
+      "source": "https://en.wikipedia.org/wiki/2026_Cl%C3%A1sica_de_Almer%C3%ADa"
+    },
+    {
+      "text": "Online scene is almost entirely Spanish-language: several triathlon clubs on Facebook/Strava and at least two Instagram run crews, but no English-language sports group surfaced.",
+      "source": "https://www.instagram.com/almeriarunclub/"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched (domains blocked for the search tool); the only Reddit hit was an r/Malaga MTB thread, and no r/Almeria or Nerja subreddit was seen.",
+      "source": "https://libreddit.winscloud.net/r/Malaga/comments/1gp6qku/mtb_question"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "Triatlón MD Cabo de Gata-Níjar",
+      "month": null,
+      "note": "Middle-distance triathlon known only via its unofficial Strava training group; date and size not found.",
+      "url": null,
+      "source": "https://www.strava.com/clubs/199134"
+    }
+  ],
+  "sceneSummary": "A real but almost wholly Spanish-speaking scene: multiple triathlon clubs, a peña ciclista, at least two Instagram run crews (Almería Run Club has a fixed Thursday 20:00 social run) and a decent set of independent bike and running shops. No member counts were visible for any Strava club and no English-language sports group, Meetup or cycling café was found; the only English communities are general expat Facebook pages."
 }

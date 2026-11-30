@@ -202,7 +202,26 @@
         "source": "https://climbfinder.com/us/regions/siracusa"
       }
     ],
-    "places": [],
+    "places": [
+      {
+        "name": "CarusoBike",
+        "type": "shop",
+        "note": "Avola bike shop described as official dealer for several bike brands with repair and service.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/p/CarusoBike-100063640327718/",
+        "source": "https://www.facebook.com/p/CarusoBike-100063640327718/"
+      },
+      {
+        "name": "Eco Bike Avola",
+        "type": "rental",
+        "note": "Rents e-bikes, scooters and regular bikes in Avola; tourist-oriented, not a road-bike specialist.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/rentebikesscootercarsavola",
+        "source": "https://www.facebook.com/rentebikesscootercarsavola"
+      }
+    ],
     "groupRides": [],
     "events": []
   },
@@ -213,9 +232,109 @@
     "coastalRoutes": [],
     "trail": null,
     "tracks": [],
-    "events": []
+    "events": [
+      {
+        "name": "Lumia 10,55 (Avola road race)",
+        "month": "November",
+        "note": "Held 9 Nov 2025, organised by ASD Marathon Athletic Avola; earlier FIDAL result sheets for Avola races exist for 2019 and 2023.",
+        "url": null,
+        "source": "https://calendario.fidal.it/files/Avola 9 novembre 2025.pdf"
+      },
+      {
+        "name": "Mezza dello Scoglio Bianco (Noto / Val di Noto half marathon)",
+        "month": "November",
+        "note": "Competitive point-to-point half marathon through Val di Noto towns, listed under Noto (about 9 km from Avola).",
+        "url": null,
+        "source": "https://trainerday.com/events/italy/it-siracusa"
+      }
+    ]
   },
-  "clubs": [],
+  "clubs": [
+    {
+      "name": "Sicily Cycling Club",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "en"
+      ],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/sicilycyclingclub/",
+      "website": null,
+      "source": "https://tripaligner.com/countries/italy-15/destinations/catania-3431/places/sicily-cycling-club-16361596",
+      "note": "Bike-travel company offering training camps, guided daily and group rides and carbon bike rental; a listing places it at Motta Sant'Anastasia near Catania (about 60-90 km north), so it is a regional operator, not based in Siracusa."
+    },
+    {
+      "name": "ASD Marathon Athletic Avola",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "it"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://calendario.fidal.it/files/Avola 9 novembre 2025.pdf",
+      "note": "FIDAL club code SR586; organiser of the 'Lumia 10,55' road race in Avola (9 Nov 2025)."
+    },
+    {
+      "name": "ASD Atletica Avola",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "it"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/atleticaavola/",
+      "website": null,
+      "source": "https://www.facebook.com/atleticaavola/",
+      "note": "Athletics club (track and road) with training for beginners."
+    },
+    {
+      "name": "ASD Multicar Amarù",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "it"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.quotidianodiragusa.it/2022/08/03/sport/avola-gli-esordienti-dellasd-multicar-amaru-ancora-in-vetrina/",
+      "note": "Youth racing cycling team reported racing in Avola (2020-2022 articles); home town not confirmed by the result - may be from Ragusa province."
+    }
+  ],
   "beaches": [],
   "property": {
     "pricePerSqmEur": {
@@ -314,5 +433,78 @@
     "credit": "Azotoliquido",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avola_panorama.JPG"
-  }
+  },
+  "communities": [
+    {
+      "name": "Siciliarunning.it",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/siciliarunning/",
+      "source": "https://www.facebook.com/siciliarunning/",
+      "note": "Island-wide online magazine on athletics and running (founded 2012); useful for the race calendar, Italian-language."
+    },
+    {
+      "name": "BioSportLab Sicily (formerly 'STRAVA Sicily')",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 2150,
+      "membersAsOf": "approx., as stated on the old Siracusa-listed club page, search result Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.strava.com/clubs/137818?hl=en-GB",
+      "note": "The Strava club listed under Siracusa (clubs/137818) says its members were moved to an island-wide club called BioSportLab Sicily; that club's own URL was not seen."
+    },
+    {
+      "name": "Federciclismo Siracusa",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/federciclismosiracusa/",
+      "source": "https://www.facebook.com/federciclismosiracusa/",
+      "note": "Provincial committee of the Italian cycling federation; the place to find local club and race listings."
+    },
+    {
+      "name": "ASD Atletica Avola",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/atleticaavola/",
+      "source": "https://www.facebook.com/atleticaavola/",
+      "note": "Avola athletics club offering athletics training; athletes appear in FIDAL results."
+    },
+    {
+      "name": "Polisportiva Avola",
+      "platform": "facebook",
+      "topic": "general",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/p/Polisportiva-Avola-100083067465553/",
+      "source": "https://www.facebook.com/p/Polisportiva-Avola-100083067465553/",
+      "note": "Page says the team was reformed in 2022; sports covered not stated in result."
+    }
+  ],
+  "signals": [
+    {
+      "text": "A non-competitive women's-cycling awareness ride from Siracusa to Avola was announced in January 2026, promoted by rider Concita Pintaldi.",
+      "source": "https://www.lasicilia.it/news/cronaca/3015872/pintaldi-la-forza-in-sella-punto-zero-per-dare-voce-al-ciclismo-femminile-in-sicilia.html"
+    },
+    {
+      "text": "Komoot lists over 70 road cycling routes in and around Avola, but no road-bike rental shop or cycling tour operator based in Avola or Noto was found.",
+      "source": "https://blog.komoot.de/guide/628155/road-cycling-routes-around-avola"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched in this environment (domains blocked), so no subreddit or InterNations data was collected for Sicily.",
+      "source": "https://www.reddit.com/"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "A small-town Italian scene: two athletics clubs (ASD Marathon Athletic Avola, ASD Atletica Avola), a November 10.55 km road race, one bike shop (CarusoBike) and an e-bike/tourist rental. No Strava club, no cycling club confirmed as Avola-based, no road-bike rental, no English-speaking or expat sports community was found."
 }

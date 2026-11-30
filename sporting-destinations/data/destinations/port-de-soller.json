@@ -72,7 +72,71 @@
         "source": "https://www.rouleur.cc/en-us/blogs/rouleur-explore/the-best-cycling-climbs-in-mallorca"
       }
     ],
-    "places": [],
+    "places": [
+      {
+        "name": "Reynés Cycling Café / Bikes&Bakes",
+        "type": "cafe",
+        "note": "Family-run cycling café in Port de Sóller that doubles as bike rental and gives route advice.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/equipsoller/",
+        "source": "https://wanderlog.com/place/details/2865014/reyns-cycling-caf-bikesbakes"
+      },
+      {
+        "name": "Tramuntana Tours",
+        "type": "outdoor-shop",
+        "note": "Outdoor equipment shop and bike hire with branches in Sóller town and Port de Sóller; runs guided tours.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/tramuntanatours/",
+        "source": "https://seemallorca.com/activities/cycling/tramuntana-tours-bike-hire-soller"
+      },
+      {
+        "name": "Vivas - Lloguer de Bicis",
+        "type": "rental",
+        "note": "Bike rental at Carrer de Santa Teresa 22, Sóller; serviced bikes with helmet, pump, lock, repair kit.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/en/directory/business/vivas-lloguer-de-bicis-soller-nkx-e84o"
+      },
+      {
+        "name": "Ciclos Mayol",
+        "type": "rental",
+        "note": "Local bike shop in Sóller town that rents bikes.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/en/directory/business/ciclos-mayol-soller-pcoktmwu"
+      },
+      {
+        "name": "Bike The Way Rental",
+        "type": "rental",
+        "note": "Bike rental in Sóller with group discounts.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/p/Bike-The-Way-Rental-61554693030652/",
+        "source": "https://www.facebook.com/p/Bike-The-Way-Rental-61554693030652/"
+      },
+      {
+        "name": "CCT Bike Rental (delivery to Port de Sóller)",
+        "type": "rental",
+        "note": "Delivery-only rental: min 3 days, book 3 days ahead, EUR 50 delivery within 15 km.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.cctbikerental.com/rentals/port-de-soller-bike-rentals/",
+        "source": "https://www.cctbikerental.com/rentals/port-de-soller-bike-rentals/"
+      },
+      {
+        "name": "Ca'n Topa",
+        "type": "cafe",
+        "note": "Café at the top of the Coll de Sóller (497 m), the most-cited cyclists' stop on the climb; a few km above Sóller, not in the port.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.seemallorca.com/cafes/can-topa-cafe-751083"
+      }
+    ],
     "groupRides": [],
     "events": []
   },
@@ -83,9 +147,177 @@
     "coastalRoutes": [],
     "trail": null,
     "tracks": [],
-    "events": []
+    "events": [
+      {
+        "name": "Mallorca by UTMB",
+        "month": "October/November",
+        "note": "2,396 participants. Third edition 30 Oct - 1 Nov 2026 finished in Port de Sóller with 2,396 runners from 64 countries.",
+        "url": "https://mallorca.utmb.world/",
+        "source": "https://mallorca.utmb.world/news/resumendeMallorcabyUTMB"
+      },
+      {
+        "name": "Cursa Vall de Sóller",
+        "month": "May",
+        "note": "22 km / 1,227 m+ mountain race organised by the town council and CMES (4 May 2025 edition).",
+        "url": null,
+        "source": "https://www.elitechip.net/"
+      },
+      {
+        "name": "Cursa Popular Ciutat de Sóller",
+        "month": "September",
+        "note": "One of the island's oldest road races (43rd edition 1 Sep 2024), ~8.6 km Sóller - Port de Sóller - Sóller.",
+        "url": null,
+        "source": "https://www.mallorcadiario.com/la-39a-cursa-ciutat-de-soller-recauda-500-euros-a-beneficio-de-proem-aid"
+      },
+      {
+        "name": "Mallorca 5000 Skyrunning",
+        "month": "October",
+        "note": "Aggregator listing: 3 October 2026, Sóller; unverified with organiser.",
+        "url": null,
+        "source": "https://trainerday.com/events/es/mallorca-5000-skyrunning"
+      },
+      {
+        "name": "Tramuntanya Winter",
+        "month": "October",
+        "note": "Aggregator listing: 17 October 2026, Sóller.",
+        "url": null,
+        "source": "https://trainerday.com/events/es/tramuntanya-winter-2026"
+      },
+      {
+        "name": "5K Mediterranean Fest (Port de Sóller)",
+        "month": "September",
+        "note": "5 km race held at Port de Sóller on 29 September 2024 per Elitechip regulation; later editions not confirmed.",
+        "url": null,
+        "source": "https://www.elitechip.net/"
+      }
+    ]
   },
-  "clubs": [],
+  "clubs": [
+    {
+      "name": "The Mallorca Hiking & Outdoors Group",
+      "sport": "other",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.meetup.com/MallorcaHikingGroup/",
+      "source": "https://www.meetup.com/MallorcaHikingGroup/",
+      "note": "Meetup group (~2,500 members) for hiking, trail running, climbing; current activity not confirmed."
+    },
+    {
+      "name": "Soller CC",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/soller-cc-195405",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/soller-cc-195405",
+      "note": "Only a Strava listing found; no members, schedule or contact visible."
+    },
+    {
+      "name": "Club Atletisme Sóller - Tòfol",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Catalan",
+        "Spanish"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.mallorcadiario.com/la-39a-cursa-ciutat-de-soller-recauda-500-euros-a-beneficio-de-proem-aid",
+      "note": "Local athletics club appearing in Cursa Popular Ciutat de Sóller results (2024); no online group found."
+    },
+    {
+      "name": "Club de Muntanya i Escalada Sóller (CMES)",
+      "sport": "trail",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Catalan",
+        "Spanish"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.elitechip.net/",
+      "note": "Mountain and climbing club that co-organises the Cursa Vall de Sóller trail race with the town council (per Elitechip race regulations PDF)."
+    },
+    {
+      "name": "Sóller Ben Amunt",
+      "sport": "trail",
+      "community": "unknown",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/sollerbenamunt/",
+      "website": null,
+      "source": "https://www.facebook.com/sollerbenamunt/",
+      "note": "Guided hiking and trail-running tours in the Sóller mountains; not a recurring free club."
+    },
+    {
+      "name": "Tramuntana Tours",
+      "sport": "multi",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/tramuntanatours/",
+      "website": null,
+      "source": "https://seemallorca.com/activities/cycling/tramuntana-tours-bike-hire-soller",
+      "note": "Adventure/bike tour operator with shops in Sóller town and Port de Sóller."
+    }
+  ],
   "beaches": [],
   "property": {
     "pricePerSqmEur": {
@@ -172,5 +404,96 @@
     "credit": "BuzzWoof",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_de_S%C3%B3ller.JPG"
-  }
+  },
+  "communities": [
+    {
+      "name": "Mallorca Expats",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": 9792,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/MallorcaExpats",
+      "source": "https://www.facebook.com/MallorcaExpats",
+      "note": "Private island-wide expat group (Palma address) for helping each other and meeting up; not sport-specific."
+    },
+    {
+      "name": "The Mallorca Hiking & Outdoors Group",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": 2500,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.meetup.com/MallorcaHikingGroup/",
+      "source": "https://www.meetup.com/MallorcaHikingGroup/",
+      "note": "Private Palma-based group for hiking, trail running, climbing, via ferrata; another Meetup listing shows ~2,782; only visible event in snapshot was from 2022, so activity uncertain."
+    },
+    {
+      "name": "Soller CC",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/soller-cc-195405",
+      "source": "https://www.strava.com/clubs/soller-cc-195405",
+      "note": "Strava club listed in Sóller; no member count or schedule visible."
+    },
+    {
+      "name": "Sóller Ben Amunt (\"Sóller High Up\")",
+      "platform": "facebook",
+      "topic": "trail",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/sollerbenamunt/",
+      "source": "https://www.facebook.com/sollerbenamunt/",
+      "note": "Hiking and trail-running tours in the Sóller mountains."
+    },
+    {
+      "name": "Reynes cycling - café (Equip Sóller)",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/equipsoller/",
+      "source": "https://www.facebook.com/equipsoller/",
+      "note": "Family-run cycling café in Port de Sóller that rents bikes and sells outdoor clothing."
+    },
+    {
+      "name": "Tramuntana Tours",
+      "platform": "facebook",
+      "topic": "multi",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/tramuntanatours/",
+      "source": "https://www.facebook.com/tramuntanatours/",
+      "note": "Adventure tour operator with outdoor equipment shop in Port de Sóller."
+    },
+    {
+      "name": "Bike The Way Rental",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/p/Bike-The-Way-Rental-61554693030652/",
+      "source": "https://www.facebook.com/p/Bike-The-Way-Rental-61554693030652/",
+      "note": "Bike rental in Sóller with group discounts for 12+."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Mallorca by UTMB finishes in Port de Sóller (2,396 runners from 64 countries in 2026), and Sóller hosts several trail/sky races, so trail is the town's strongest sporting signal.",
+      "source": "https://mallorca.utmb.world/news/resumendeMallorcabyUTMB"
+    },
+    {
+      "text": "Sóller has local Catalan-speaking clubs (Club Atletisme Sóller - Tòfol, Club de Muntanya i Escalada Sóller) but no English-speaking run or ride group was found; visiting cyclists are served by Reynés Cycling Café and a handful of rental shops.",
+      "source": "https://www.facebook.com/equipsoller/"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "Sóller is a destination people ride and run to rather than a place with an organised international scene: one cycling café with rental (Reynés), a few rental shops, Tramuntana Tours, and a Strava \"Soller CC\" with no visible details. Its real strength is trail: Mallorca by UTMB finishes in the port (2,396 runners, 64 countries) and local Catalan-speaking clubs run the Cursa Vall de Sóller and Cursa Ciutat de Sóller. No English-speaking run or ride group, no member counts and no open-water swim group were found."
 }

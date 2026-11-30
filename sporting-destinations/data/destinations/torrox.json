@@ -95,6 +95,33 @@
         "lon": null,
         "url": null,
         "source": "https://tripaligner.com/countries/spain-39/destinations/velez-malaga-8731/places/x-bike-nerja-6553415"
+      },
+      {
+        "name": "BikeStore Nerja",
+        "type": "shop",
+        "note": "Sales, own repair workshop and bike rental at Calle Antonio Ferrandis Chanquete 12, Nerja; has its own Strava team.",
+        "lat": null,
+        "lon": null,
+        "url": "https://bikestorenerja.com",
+        "source": "https://tripaligner.com/countries/spain-39/destinations/velez-malaga-8731/places/bikestore-nerja-12316075"
+      },
+      {
+        "name": "CCT Bike Rental (Nerja / Torrox delivery)",
+        "type": "rental",
+        "note": "Costa del Sol bike-rental operator that lists Nerja and Torrox rentals.",
+        "lat": null,
+        "lon": null,
+        "url": "https://cctbikerental.com/?p=11479",
+        "source": "https://cctbikerental.com/?p=11479"
+      },
+      {
+        "name": "Cycle Sierra Nevada (delivery to Nerja)",
+        "type": "rental",
+        "note": "Official BMC rental centre (road, gravel, MTB, carbon e-bikes) based in Vélez de Benaudalla with a cycling café there; delivers to Nerja.",
+        "lat": null,
+        "lon": null,
+        "url": "https://cyclesierranevada.squarespace.com/granada/bike-rental",
+        "source": "https://cyclesierranevada.squarespace.com/granada/bike-rental"
       }
     ],
     "groupRides": [
@@ -133,7 +160,22 @@
     ],
     "trail": null,
     "tracks": [],
-    "events": []
+    "events": [
+      {
+        "name": "Carrera Nocturna Faro de Torrox",
+        "month": "September",
+        "note": "8 km night race organised by Torrox town hall, 19 Sep 2026.",
+        "url": null,
+        "source": "https://trainerday.com/events/es/carrera-nocturna-faro-de-torrox-2026"
+      },
+      {
+        "name": "Desafío Torrox 10K Internacional",
+        "month": "March",
+        "note": "Certified urban 10 km, next edition 14 Mar 2027.",
+        "url": "https://running.life/es/carrera/desafio-torrox-10k-internacional",
+        "source": "https://running.life/es/carrera/desafio-torrox-10k-internacional"
+      }
+    ]
   },
   "clubs": [
     {
@@ -234,6 +276,27 @@
       "website": null,
       "source": "https://nerjatoday.com/travel-directory/cycle-nerja-bike-rental",
       "note": "Rental and tailored-tour business covering Nerja, Torrox and Frigiliana; commercial, not a club."
+    },
+    {
+      "name": "Andalucian Walks",
+      "sport": "other",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "en"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/AndalucianWalks/",
+      "website": null,
+      "source": "https://www.facebook.com/AndalucianWalks/",
+      "note": "Guided walks/hikes around Nerja and Frigiliana."
     }
   ],
   "beaches": [
@@ -372,5 +435,93 @@
     "credit": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tp2.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "Axarquía endurance athletes club (Strava club 226874, name not shown)",
+      "platform": "strava",
+      "topic": "multi",
+      "members": 45,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/226874",
+      "source": "https://www.strava.com/clubs/226874",
+      "note": "\"For friendly endurance hobby and amateur athletes ... Velez-Malaga, Torre del Mar, Axarquia, Nerja, Torrox\"; about 45 members shown."
+    },
+    {
+      "name": "Bikestore Nerja Team",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/bikestore-nerja-team-436741",
+      "source": "https://www.strava.com/clubs/bikestore-nerja-team-436741",
+      "note": "Shop team of BikeStore Nerja (bikestorenerja.com); Strava lists it under La Herradura."
+    },
+    {
+      "name": "Andalucian Walks",
+      "platform": "facebook",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/AndalucianWalks/",
+      "source": "https://www.facebook.com/AndalucianWalks/",
+      "note": "Guided walks and hikes in the foothills and mountains around Nerja and Frigiliana (commercial, English)."
+    },
+    {
+      "name": "Nerja International Club (CID Nerja)",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/CIDNERJA",
+      "source": "https://euroweeklynews.com/2026/08/24/nerja-international-club-throws-open-its-doors-again-on-september-5/",
+      "note": "All-nationalities social club with a private members Facebook group; season reopened 5 Sep 2026; trips and events, not sport-specific."
+    },
+    {
+      "name": "Nerja & Costa del Sol East (Facebook group)",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": null,
+      "source": "https://frigilianaguide.pages.dev/living/expat-community/",
+      "note": "Named by a Frigiliana expat guide as a useful local group for questions and what's on; URL and size not shown."
+    },
+    {
+      "name": "Malaga Hiking Lovers",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.meetup.com/malaga-hiking-lovers/",
+      "source": "https://www.meetup.com/malaga-hiking-lovers/",
+      "note": "Málaga-based Meetup that runs outings to Nerja (Río Chíllar hike, Maro cliffs kayak, 40 EUR, max 30 people) with WhatsApp carpool groups; mixed Spanish/English."
+    }
+  ],
+  "signals": [
+    {
+      "text": "A Frigiliana expat guide says several walking groups based in Frigiliana and Nerja meet weekly on the Sierra Almijara trails; none had a findable page with a schedule.",
+      "source": "https://frigilianaguide.pages.dev/living/expat-community/"
+    },
+    {
+      "text": "Visiting clubs use the area for cycling trips: Strava routes such as \"RDCC Day 3 Torrox Frigiliana Rio de la Miel\" show club-trip itineraries here.",
+      "source": "https://www.strava.com/routes/7483956"
+    },
+    {
+      "text": "No cycling, athletics, hiking or triathlon club based in Torrox itself was found; everything findable is Nerja- or Axarquía-wide.",
+      "source": "https://www.strava.com/clubs/226874"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched (domains blocked for the search tool); the only Reddit hit was an r/Malaga MTB thread, and no r/Almeria or Nerja subreddit was seen.",
+      "source": "https://libreddit.winscloud.net/r/Malaga/comments/1gp6qku/mtb_question"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "Essentially shares Nerja's scene; nothing sporting was found that is based in Torrox itself apart from two town-hall road races (night 8 km in September, a certified 10K in March). No Torrox club, shop, Strava club or expat sports group surfaced."
 }

@@ -232,6 +232,24 @@
         "lon": null,
         "url": "https://www.lokki.rent/en/rental-point/affittula",
         "source": "https://www.lokki.rent/en/rental-point/affittula"
+      },
+      {
+        "name": "AreaBici",
+        "type": "shop",
+        "note": "Cefalù bike shop that fields its own racing team (AreaBici Racing Team); address and stock not confirmed in results.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.strava.com/clubs/182450"
+      },
+      {
+        "name": "Lokki Rent Cefalù listings (carbon road bike via Affittula)",
+        "type": "rental",
+        "note": "Platform lists a carbon Bottecchia 8AVIO with Shimano 105 for hire in Cefalù; average bike hire price 18-53 EUR/day (Affittula itself already in data).",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.lokki.rent/en/rental/cefalu/bicycle",
+        "source": "https://www.lokki.rent/en/rental/cefalu/bicycle"
       }
     ],
     "groupRides": [],
@@ -265,6 +283,27 @@
         "distances": "23k trail",
         "url": "https://gotrail.run/it/evento/vivi-natura-trail",
         "source": "https://gotrail.run/it/evento/vivi-natura-trail"
+      },
+      {
+        "name": "Maratonina Perla del Tirreno (Half Marathon di Cefalù), 8th edition",
+        "month": "October",
+        "note": "4 Oct 2026, organised by ASD Murialdo Cefalù; entry 27 EUR full price.",
+        "url": "https://www.ahotu.com/it/evento/half-marathon-di-cefalu",
+        "source": "https://calendario.fidal.it/files/Regolamento Mezza maratona Cefalu' 2026.pdf"
+      },
+      {
+        "name": "Vivi Natura Trail (Castelbuono, Madonie)",
+        "month": "December",
+        "note": "13 Dec 2026; 22.5 km and 12 km races plus non-competitive walks in the Madonie park.",
+        "url": "https://gotrail.run/it/evento/vivi-natura-trail",
+        "source": "https://gotrail.run/it/evento/vivi-natura-trail"
+      },
+      {
+        "name": "Trail della Luna (Caltavuturo, Madonie)",
+        "month": "August",
+        "note": "Night trail on 19-20 August, stage of the Ecotrail Sicilia series; year of listing unclear.",
+        "url": null,
+        "source": "https://www.balarm.it/eventi/eventi-sportivi-e-giochi/trail-della-luna-corse-agonistiche-e-non-competitive-nel-parco-delle-madonie-73571"
       }
     ]
   },
@@ -291,6 +330,27 @@
       "website": null,
       "source": "https://calendario.fidal.it/files/Regolamento%20Mezza%20maratona%20Cefalu'%202026.pdf",
       "note": "FIDAL club (code PA673); organises the Maratonina Perla del Tirreno on 4 Oct 2026 with the 5th Memorial Pasquale Pagliuso. Training schedule and openness to visitors not found."
+    },
+    {
+      "name": "AreaBici Racing Team",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "it"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/182450",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/182450",
+      "note": "Shop team of the AREABICI bike shop; 54 Strava members."
     }
   ],
   "beaches": [
@@ -457,5 +517,63 @@
     "credit": "Ludvig14",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cefalu_View_0832.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "Siciliarunning.it",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/siciliarunning/",
+      "source": "https://www.facebook.com/siciliarunning/",
+      "note": "Island-wide online magazine on athletics and running (founded 2012); useful for the race calendar, Italian-language."
+    },
+    {
+      "name": "AreaBici Racing Team",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 54,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/182450",
+      "source": "https://www.strava.com/clubs/182450",
+      "note": "Cefalù-based team attached to the AREABICI bike shop; the only Cefalù Strava club found."
+    },
+    {
+      "name": "Nuoto Zenit Cefalù ASD",
+      "platform": "facebook",
+      "topic": "swimming",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/piscinaisnello.NuotoZenitCefalu/",
+      "source": "https://www.facebook.com/piscinaisnello.NuotoZenitCefalu/",
+      "note": "Swimming club using the public pool at Isnello, inland from Cefalù."
+    },
+    {
+      "name": "Trail Sicilia Challenge",
+      "platform": "facebook",
+      "topic": "trail",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/trailsiciliachallenge/",
+      "source": "https://www.facebook.com/trailsiciliachallenge/",
+      "note": "Sicily-wide trail-running page (not Cefalù-specific) relevant to Madonie trail races."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Komoot lists over 220 road cycling routes around Cefalù, from coastal spins to Madonie climbs, but no training-camp or guided road-ride operator based in Cefalù was found (only guided MTB/e-bike tours of the Madonie).",
+      "source": "https://blog.komoot.de/guide/563538/road-cycling-routes-around-cefalu"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched in this environment (domains blocked), so no subreddit or InterNations data was collected for Sicily.",
+      "source": "https://www.reddit.com/"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "Small and local: one Strava club (AreaBici Racing Team, 54 members) tied to the AreaBici shop, a swimming club using the Isnello pool, and ASD Murialdo's October half marathon; the nearby Madonie add Castelbuono's 100-year-old international road race and trail races. Road-bike hire exists (including a carbon bike via Lokki/Affittula) but no training-camp operator, running club on Strava/Instagram, expat group or English-speaking sports community was found."
 }

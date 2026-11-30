@@ -206,10 +206,81 @@
         "lon": null,
         "url": null,
         "source": "https://www.seemallorca.com/activities/cycling/wheels-sport-bike-shops-mallorca"
+      },
+      {
+        "name": "Revelo Mallorca",
+        "type": "cafe",
+        "note": "Bike rental and cycling café hub at Platja d'Alcúdia with its own Strava club.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.strava.com/clubs/1667821",
+        "source": "https://www.strava.com/clubs/1667821"
+      },
+      {
+        "name": "Enjoy Bike Coffee",
+        "type": "cafe",
+        "note": "Bike rental with attached café (coffee, baguettes, cakes) on Carretera d'Artà, Port d'Alcúdia.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/en/directory/business/enjoy-bike-coffe-bike-rental-pto-alcudia-alcudia-d-t855di"
+      },
+      {
+        "name": "Hürzeler Bike Station Puerto Alcúdia",
+        "type": "rental",
+        "note": "Station of the big Swiss-run road-bike rental network: rental, workshop and boutique.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.huerzeler.com/en/inspiration/stationen-und-hotels/stationen/puerto-alcudia",
+        "source": "https://www.huerzeler.com/en/inspiration/stationen-und-hotels/stationen/puerto-alcudia"
+      },
+      {
+        "name": "Cycling Mallorca (Fahrradverleih / Bike Rental)",
+        "type": "rental",
+        "note": "High-quality road bikes delivered to and collected from accommodation, online booking.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/en/directory/business/cycling-mallorca-fahrradverleih-bike-rental-mallorca-alcudia-kqkkhio8"
+      },
+      {
+        "name": "Siroko Alcúdia",
+        "type": "shop",
+        "note": "Cycling clothing and equipment brand store.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/en/directory/business/siroko-alcudia-kbsxllg8"
+      },
+      {
+        "name": "54/11 bikeholiday Alcúdia",
+        "type": "rental",
+        "note": "Road, gravel and e-bike rental branch.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/en/directory/business/5411-bikeholiday-alcudia-alcudia-wb0mzl4u"
+      },
+      {
+        "name": "Ecobikes Bike Rental",
+        "type": "rental",
+        "note": "Bicycle hire on Carrer de l'Hostaleria, Port d'Alcúdia, with helmet, lock and repair kit.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/en/directory/business/ecobikes-bike-rental-port-dalcudia-koa-sa5a"
       }
     ],
     "groupRides": [],
-    "events": []
+    "events": [
+      {
+        "name": "Mallorca 312 OK Mobility",
+        "month": "April",
+        "note": "8,500 participants. Starts/finishes in Playa de Muro next to Alcúdia (312/226/167 km); 2026 ran 25 April with 8,500 riders; 2027 (24 April) sold out all 8,500 places within minutes.",
+        "url": "https://mallorca312.com/en/condiciones-especificas",
+        "source": "https://www.majorcadailybulletin.com/holiday/attractions/2026/10/07/146387/mallorca-312-sells-all-8500-places-for-2027-minutes.html"
+      }
+    ]
   },
   "running": {
     "overview": "Not researched in detail: no running clubs, routes or events specific to Alcúdia were found before the search budget ran out. The neighbouring Playa de Muro is named as a calm-water open-water swimming spot.",
@@ -260,6 +331,126 @@
       "website": null,
       "source": "https://www.moncloa.com/2023/11/30/triathlonweek-2024-semana-de-entrenamiento-para-todos-los-publicos-en-alcudia-2316701/",
       "note": "Spanish-run triathlon and cycling training week open to all levels; a camp rather than a local club. Later editions not confirmed."
+    },
+    {
+      "name": "The Mallorca Hiking & Outdoors Group",
+      "sport": "other",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.meetup.com/MallorcaHikingGroup/",
+      "source": "https://www.meetup.com/MallorcaHikingGroup/",
+      "note": "Meetup group (~2,500 members) for hiking, trail running, climbing; current activity not confirmed."
+    },
+    {
+      "name": "CC Alcúdia",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Sunday mornings; Tuesday and Thursday 15:30",
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/cc-alcudia-19147",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/cc-alcudia-19147",
+      "note": "Local club, ~34 Strava members; schedule as shown on Strava page, may be dated."
+    },
+    {
+      "name": "SportActive Luxury Cycling",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/SportActiveCyclingTours/",
+      "website": "https://sportactive.net",
+      "source": "https://www.facebook.com/SportActiveCyclingTours/",
+      "note": "Alcúdia-based cycling holidays and sportive trips."
+    },
+    {
+      "name": "Luxcom Cycling Holidays",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/luxcomcycling/",
+      "website": null,
+      "source": "https://www.facebook.com/luxcomcycling/",
+      "note": "Alcúdia-based cycling tour operator."
+    },
+    {
+      "name": "HC Bike Tours",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": "e.g. \"EPIC Puig Major + Col de Soller\" 134 km, max 12 riders",
+      "social": null,
+      "strava": "https://www.strava.com/clubs/64901",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/64901/group_events/3466041062713517100",
+      "note": "Guided, paid group rides starting from Alcúdia posted as Strava club events."
+    },
+    {
+      "name": "Zafiro Cycling / Zafiro Triathlon (hotel service)",
+      "sport": "multi",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.zafirohotels.com/en/experiences/triathlon/",
+      "source": "https://www.zafirohotels.com/en/experiences/triathlon/",
+      "note": "Hotel-run service with pro bike rental, workshop, bike wash and secure garage; Zafiro is title sponsor of the Alcúdia Ironman 70.3."
     }
   ],
   "beaches": [
@@ -368,5 +559,122 @@
     "credit": "Mike Lehmann, Mike Switzerland 15:53, 5 November 2006 (UTC)",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alcudia_6745.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "Mallorca Expats",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": 9792,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/MallorcaExpats",
+      "source": "https://www.facebook.com/MallorcaExpats",
+      "note": "Private island-wide expat group (Palma address) for helping each other and meeting up; not sport-specific."
+    },
+    {
+      "name": "The Mallorca Hiking & Outdoors Group",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": 2500,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.meetup.com/MallorcaHikingGroup/",
+      "source": "https://www.meetup.com/MallorcaHikingGroup/",
+      "note": "Private Palma-based group for hiking, trail running, climbing, via ferrata; another Meetup listing shows ~2,782; only visible event in snapshot was from 2022, so activity uncertain."
+    },
+    {
+      "name": "Bicycling Mallorca",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/bicyclingmallorca",
+      "source": "https://www.facebook.com/bicyclingmallorca",
+      "note": "Guided multi-day MTB/road/gravel routes; lists Puerto de Pollensa and Puerto de Alcúdia among locations."
+    },
+    {
+      "name": "CC Alcúdia",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 34,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/cc-alcudia-19147",
+      "source": "https://www.strava.com/clubs/cc-alcudia-19147",
+      "note": "Local club: Sunday rides from the port, Tuesday/Thursday 15:30 from the Alcúdia walls."
+    },
+    {
+      "name": "Revelo Mallorca",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/1667821",
+      "source": "https://www.strava.com/clubs/1667821",
+      "note": "Strava club of a bike rental and cycling café hub at Platja d'Alcúdia."
+    },
+    {
+      "name": "IRONMAN Mallorca",
+      "platform": "strava",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/42480",
+      "source": "https://www.strava.com/clubs/42480",
+      "note": "Strava club for the Alcúdia Ironman / 70.3 with group events meeting in Alcúdia; some listings several years old."
+    },
+    {
+      "name": "SportActive Luxury Cycling",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/SportActiveCyclingTours/",
+      "source": "https://www.facebook.com/SportActiveCyclingTours/",
+      "note": "Tour agency in Alcúdia running cycling holidays and sportives."
+    },
+    {
+      "name": "Luxcom Cycling Holidays",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/luxcomcycling/",
+      "source": "https://www.facebook.com/luxcomcycling/",
+      "note": "Cycling tour operator based in Alcúdia."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Alcúdia hosts the Zafiro Ironman 70.3 (3,200+ triathletes reported) and sits beside the Mallorca 312 start in Playa de Muro (8,500 riders, 2027 sold out in minutes).",
+      "source": "https://www.majorcadailybulletin.com/holiday/attractions/2026/10/07/146387/mallorca-312-sells-all-8500-places-for-2027-minutes.html"
+    },
+    {
+      "text": "Mallorca.com lists 8 bike/e-bike rental businesses in Port d'Alcúdia, including a Hürzeler station and a Siroko store; the only resident club found is CC Alcúdia with about 34 Strava members.",
+      "source": "https://www.mallorca.com/en/directory/bike_rental/port-d-alcudia"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "Zafiro IRONMAN 70.3 Alcúdia-Mallorca",
+      "month": "May",
+      "note": "3,200 participants. \"More than 3,200 triathletes\" per Mallorca Diario (edition year not shown); 2026 race was 9 May with athletes from 60+ countries, next 8 May 2027.",
+      "url": "https://www.tri247.com/race/ironman-703-alcudia-mallorca",
+      "source": "https://www.mallorcadiario.com/mas-de-3-200-triatletas-participan-en-el-ironman-70-3"
+    },
+    {
+      "name": "XXI Travesía a nado Aguas Abiertas Alcúdia",
+      "month": "September",
+      "note": "21st edition of the open-water crossing, listed for 1 September 2026.",
+      "url": "https://www.mallorca.com/en/events/xxi-travesia-a-nado-aguas-abiertas-alcudia-2026-fba897",
+      "source": "https://www.mallorca.com/en/events/xxi-travesia-a-nado-aguas-abiertas-alcudia-2026-fba897"
+    }
+  ],
+  "sceneSummary": "Alcúdia is an event and training-camp town: Ironman 70.3 (3,200+), the 8,500-rider Mallorca 312 next door, an open-water crossing, a Hürzeler station and several rental shops and cycling cafés. The resident club scene looks thin and local - CC Alcúdia has about 34 Strava members with Sunday and Tue/Thu rides - and the rest are commercial tour operators (SportActive, Luxcom, HC Bike Tours). No running club, triathlon club or expat sport group was found."
 }

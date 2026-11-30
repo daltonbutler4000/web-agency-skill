@@ -59,7 +59,15 @@
     "coastalRoutes": [],
     "trail": null,
     "tracks": [],
-    "events": []
+    "events": [
+      {
+        "name": "CorriCassibileFontaneBianche",
+        "month": null,
+        "note": "FIDAL road race between Cassibile and Fontane Bianche; an 8th-edition results sheet exists (year not shown).",
+        "url": null,
+        "source": "https://calendario.fidal.it/files/RISULTATI_8^ CorriCassibileFontaneBianche.pdf"
+      }
+    ]
   },
   "clubs": [
     {
@@ -99,6 +107,27 @@
       "website": null,
       "source": "https://calendario.fidal.it/files/IN%20PISTA%202024.pdf",
       "note": "FIDAL athletics club (code SR248) that organises track meets in Siracusa. No amateur training schedule or contact details found. Placeolum (Palazzolo Acreide) also appears in FIDAL results. Based in Siracusa."
+    },
+    {
+      "name": "Sicily Cycling Club",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "en"
+      ],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/sicilycyclingclub/",
+      "website": null,
+      "source": "https://tripaligner.com/countries/italy-15/destinations/catania-3431/places/sicily-cycling-club-16361596",
+      "note": "Bike-travel company offering training camps, guided daily and group rides and carbon bike rental; a listing places it at Motta Sant'Anastasia near Catania (about 60-90 km north), so it is a regional operator, not based in Siracusa."
     }
   ],
   "beaches": [],
@@ -202,5 +231,56 @@
     "credit": "fab.",
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siracusa_fontane_bianche.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "Siciliarunning.it",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/siciliarunning/",
+      "source": "https://www.facebook.com/siciliarunning/",
+      "note": "Island-wide online magazine on athletics and running (founded 2012); useful for the race calendar, Italian-language."
+    },
+    {
+      "name": "BioSportLab Sicily (formerly 'STRAVA Sicily')",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 2150,
+      "membersAsOf": "approx., as stated on the old Siracusa-listed club page, search result Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.strava.com/clubs/137818?hl=en-GB",
+      "note": "The Strava club listed under Siracusa (clubs/137818) says its members were moved to an island-wide club called BioSportLab Sicily; that club's own URL was not seen."
+    },
+    {
+      "name": "Federciclismo Siracusa",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/federciclismosiracusa/",
+      "source": "https://www.facebook.com/federciclismosiracusa/",
+      "note": "Provincial committee of the Italian cycling federation; the place to find local club and race listings."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Trek-Segafredo's men's and women's teams held a joint winter training camp at the I Monasteri golf resort a few kilometres inland from Siracusa, with over 100 riders and staff.",
+      "source": "https://www.cyclingnews.com/news/trek-segafredo-mens-and-womens-teams-train-together-in-sicily-gallery"
+    },
+    {
+      "text": "Bike hire at Fontane Bianche appears only as a hotel/holiday-home amenity (Le Cave di Fontane Bianche, Casal Sikelio); no bike shop, club or sports business was found in the resort.",
+      "source": "https://booking.com/hotel/it/le-cave-di-fontane-bianche.en-gb.html"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched in this environment (domains blocked), so no subreddit or InterNations data was collected for Sicily.",
+      "source": "https://www.reddit.com/"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "Effectively nothing of its own: bike hire only as a hotel amenity, one FIDAL road race linking Cassibile and Fontane Bianche, and the pro-team camp resort (I Monasteri) a few kilometres inland. No clubs, shops, groups or events based in the resort were found; everything depends on Siracusa about 15 km north."
 }

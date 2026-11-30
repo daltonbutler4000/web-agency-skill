@@ -71,6 +71,42 @@
         "lon": null,
         "url": "https://cyclingcreta.gr/",
         "source": "https://cyclingcreta.gr/blog/bike-regions/heraklion/"
+      },
+      {
+        "name": "Mountain Club (Averof Georgiou 21)",
+        "type": "outdoor-shop",
+        "note": "City-centre outdoor shop with technical clothing, footwear and equipment for trekking, climbing, canyoning and trail running.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://tripaligner.com/countries/greece-2/destinations/erakleio-9476/places/mountain-club-goufas-13456134"
+      },
+      {
+        "name": "Cyclomania",
+        "type": "shop",
+        "note": "Facebook page describes it as a Heraklion cycling expert / bike shop; brands and address not shown in results.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/maniacyclo/followers/",
+        "source": "https://www.facebook.com/maniacyclo/followers/"
+      },
+      {
+        "name": "Motopodilatemboriki - Stefanaki Charoula",
+        "type": "shop",
+        "note": "Heraklion bicycle retailer advertising bicycle service and exclusive Crete import of brands incl. KTM and Peugeot; not road-specialist.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://heraklio.travelfind.gr/en/motopodilatemboriki-stefanaki-charoula"
+      },
+      {
+        "name": "Energy Sport Boutique (On dealer, Plateia Kallergon 10)",
+        "type": "running-shop",
+        "note": "On Running dealer listing trail models (Cloudultra, Cloudventure); a sports-fashion boutique rather than a dedicated running store.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mystore411.com/store/view/1113238389/Greece/On-Running-Shoes-Heraklion"
       }
     ],
     "groupRides": [],
@@ -88,6 +124,13 @@
         "note": "Unofficial test triathlon run by CyclingCreta with a Hersonissos beach hotel; ~25 km east of the city.",
         "url": "https://cyclingcreta.gr/sporting-events-crete/lyttos-test-triathlon/",
         "source": "https://cyclingcreta.gr/sporting-events-crete/lyttos-test-triathlon/"
+      },
+      {
+        "name": "Tour of Crete cyclosportive",
+        "month": "May",
+        "note": "Multi-day cyclosportive tour (12-17 May 2019 and a 2020 edition seen as Strava group events); current status not confirmed.",
+        "url": "https://www.facebook.com/thetourofcrete/",
+        "source": "https://www.strava.com/clubs/124152/group_events/397081"
       }
     ]
   },
@@ -152,6 +195,27 @@
         "distances": "21k",
         "url": null,
         "source": "https://ahotu.com/event/crete-half-marathon"
+      },
+      {
+        "name": "Crete Half Marathon (Arkalochori)",
+        "month": "October",
+        "note": "6,000 participants. Figure is \"over 6,000 participants from 54 countries\" reported for the previous edition; 2026 date 4 October; held in Arkalochori, about 30 km from Heraklion city.",
+        "url": "https://running.life/en/event/hmimarathwnios-kritis",
+        "source": "https://www.bta.bg/en/news/balkans/980170-crete-half-marathon-2025-to-mark-10th-anniversary-with-cultural-festivities"
+      },
+      {
+        "name": "Heraklion International Road Race",
+        "month": "May",
+        "note": "Listed for 10 May 2026 in the city centre; no entrant count.",
+        "url": null,
+        "source": "https://crete.direct/ar/events/heraklion-international-road-race"
+      },
+      {
+        "name": "Minoikos Athlos (Minoan Feat)",
+        "month": "December",
+        "note": "Listed for 6 December 2026 with 70 km and 23 km options; a \"17th Minoan Feat 2019\" also appears as a Cretan riders Strava event.",
+        "url": "https://running.life/el/event/minoikos-athlos",
+        "source": "https://running.life/el/event/minoikos-athlos"
       }
     ]
   },
@@ -334,6 +398,69 @@
       "website": "https://cyclingcreta.gr/",
       "source": "https://cyclingcreta.gr/blog/bike-regions/heraklion/",
       "note": "Bike rental at Ammoudara/Heraklion and the Lyttos Beach Bike Center (Hersonissos); guided MTB tours, self-guided multi-day road/touring packages, and a 'Skinakas climb' road route. Site is in English; ride-leading language not explicitly confirmed."
+    },
+    {
+      "name": "Καστρινοί Κουρσάροι (Kastrinoi Koursaroi)",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Greek"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/5403",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/5403",
+      "note": "Heraklion road-riding group found via Strava; has a Facebook group (URL not shown in results)."
+    },
+    {
+      "name": "Πέτρο-γκαζ (Petro-gaz) training group",
+      "sport": "multi",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Greek"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/117619",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/117619",
+      "note": "Informal coached group (coach Vangelis Petroulakis); discipline not stated."
+    },
+    {
+      "name": "Δρόμοι Ζωής (Dromoi Zois)",
+      "sport": "other",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Greek"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/dromoizoiscrete/",
+      "website": null,
+      "source": "https://www.facebook.com/dromoizoiscrete/",
+      "note": "Heraklion hiking and mountaineering excursion group."
     }
   ],
   "beaches": [
@@ -461,5 +588,170 @@
     "credit": "Stu's Images",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venetian_Fortress,_Heraklion,_Crete.JPG"
-  }
+  },
+  "communities": [
+    {
+      "name": "Cretan riders - Cycling in Crete Greece",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 556,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/124152",
+      "source": "https://www.strava.com/clubs/124152",
+      "note": "Island-wide club (road, MTB, trekking) with English title/description; posts race announcements and training rides, incl. Tour of Crete and Minoan Feat events (latest events seen dated 2019-2020)."
+    },
+    {
+      "name": "Crete Cycling (Crete Region club)",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 223,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/244274",
+      "source": "https://www.strava.com/clubs/244274",
+      "note": "Crete-wide Strava cycling club; name as reported in the search summary."
+    },
+    {
+      "name": "cyclingcreta team",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 2282,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/cyclingcreta",
+      "source": "https://www.strava.com/clubs/cyclingcreta",
+      "note": "Strava club of the commercial tour/rental operator CyclingCreta (English description); largest Crete cycling club found, but a customer community rather than a local riding group."
+    },
+    {
+      "name": "Crete MTB (Heraklion)",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 219,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/118689",
+      "source": "https://www.strava.com/clubs/118689",
+      "note": "Heraklion-based mountain-bike Strava club."
+    },
+    {
+      "name": "Καστρινοί Κουρσάροι (Kastrinoi Koursaroi)",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/5403",
+      "source": "https://www.strava.com/clubs/5403",
+      "note": "Heraklion road-cycling group, Greek-language description, links to its own Facebook group; member count not shown."
+    },
+    {
+      "name": "Σ.Δ.Υ. Ηρακλείου (Heraklion Health Runners Association)",
+      "platform": "strava",
+      "topic": "running",
+      "members": 88,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/329261",
+      "source": "https://www.strava.com/clubs/329261",
+      "note": "Strava club of the Heraklion health-runners association; Greek-language."
+    },
+    {
+      "name": "Πέτρο-γκαζ (Petro-gaz)",
+      "platform": "strava",
+      "topic": "multi",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/117619",
+      "source": "https://www.strava.com/clubs/117619",
+      "note": "Informal Heraklion athletes group under coach Vangelis Petroulakis; sport not stated in the result."
+    },
+    {
+      "name": "Cretan Wild",
+      "platform": "facebook",
+      "topic": "trail",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/cretanwild/",
+      "source": "https://www.facebook.com/cretanwild/",
+      "note": "English-language page of the Chania-based running/hiking tour operator (operator already in data)."
+    },
+    {
+      "name": "Σύλλογος Μαραθωνοδρόμων Κρήτης (Crete Marathon Runners Club)",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/cretemarathonclub/",
+      "source": "https://www.facebook.com/cretemarathonclub/",
+      "note": "Facebook page of the Heraklion-based club (club already in data); snippet says founded 1998."
+    },
+    {
+      "name": "Cretan Mountain Bike Trails",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/people/Cretan-Mountain-Bike-Trails/100057093925161/",
+      "source": "https://www.facebook.com/people/Cretan-Mountain-Bike-Trails/100057093925161/",
+      "note": "Heraklion-based MTB trails page."
+    },
+    {
+      "name": "Δρόμοι Ζωής (Dromoi Zois)",
+      "platform": "facebook",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/dromoizoiscrete/",
+      "source": "https://www.facebook.com/dromoizoiscrete/",
+      "note": "Heraklion hiking/mountaineering excursion group, Greek-language."
+    },
+    {
+      "name": "Το Τρεχαλητό",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/p/%CE%A4%CE%BF-%CE%A4%CF%81%CE%B5%CF%87%CE%B1%CE%BB%CE%B7%CF%84%CF%8C-100087578410553/",
+      "source": "https://www.facebook.com/p/%CE%A4%CE%BF-%CE%A4%CF%81%CE%B5%CF%87%CE%B1%CE%BB%CE%B7%CF%84%CF%8C-100087578410553/",
+      "note": "Greek-language running community page listed under Heraklion."
+    },
+    {
+      "name": "Cscycling (The Tour of Crete)",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/thetourofcrete/",
+      "source": "https://www.facebook.com/thetourofcrete/",
+      "note": "Facebook page tied to the Tour of Crete cyclosportive / Cretan Sports Cycling operator."
+    }
+  ],
+  "signals": [
+    {
+      "text": "CyclingCreta publishes a list of bike-friendly cafes and tavernas in Crete and runs its main workshop at the Lyttos Beach hotel (east of Heraklion) rather than in the city.",
+      "source": "https://cyclingcreta.gr/bike-friendly-cafes-and-taverns-in-crete/"
+    },
+    {
+      "text": "CyclingCreta rents carbon road bikes (Shimano 105 builds from about EUR 45/day, 3-day minimum) with delivery across Crete.",
+      "source": "https://cyclingcreta.gr/our-bikes/road-bike-rental/"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched from this environment (domains blocked), and an open web search surfaced no r/crete thread on cycling, running or expats.",
+      "source": "https://www.strava.com/clubs/124152"
+    },
+    {
+      "text": "No Meetup group, Instagram run crew or dedicated cycling cafe was found for either town; the national Trexe Run Club lists chapters in Athens, Thessaloniki, Nicosia and Larnaca but none in Crete.",
+      "source": "https://www.instagram.com/trexerunclub/"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "Heraklion has more Strava presence than Chania by count (cyclingcreta team 2,282, Crete MTB 219, health runners 88, plus the Kastrinoi Koursaroi road group), but the big number belongs to a tour operator's customer club and the local groups are Greek-language. Events are solid for runners (Crete Half Marathon reported 6,000+ from 54 countries, Run Greece, Minoikos Athlos). Not found: any confirmed English-speaking local club, expat sport group, Meetup or Instagram run crew, a cycling cafe, or a clearly road-specialist bike shop or dedicated running store in the city (only an outdoor shop, general bike retailers and On dealers)."
 }

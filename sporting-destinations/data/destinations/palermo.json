@@ -92,6 +92,24 @@
         "lon": null,
         "url": "https://www.decathlon.it/vc/negozio-bici-palermo",
         "source": "https://www.decathlon.it/vc/negozio-bici-palermo"
+      },
+      {
+        "name": "Sicilia a Ruota Libera / Rent Bike Palermo",
+        "type": "rental",
+        "note": "Road, gravel and MTB rental (Giant TCR, Wilier GTR, Olympia Ikon) with its own workshop for check-ups and repairs, operating since 2012 at Via Torquato Tasso 74.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.siciliaaruotalibera.it/en/",
+        "source": "https://www.siciliaaruotalibera.it/en/portfolio/rental-road-bike-in-palermo-rental-bike-sicily/"
+      },
+      {
+        "name": "Sicily Cycling / Inspiring Tours (iopedaloinitalia)",
+        "type": "rental",
+        "note": "Rental shop at Via Divisi 52 near the central station offering full-carbon racing bikes and Trek Emonda road bikes, with delivery options.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.sicilycycling.com/bike-rental-in-sicily/",
+        "source": "https://iopedaloinitalia.it/en/bike-rental-palermo/"
       }
     ],
     "groupRides": [
@@ -189,6 +207,13 @@
         "distances": "sprint triathlon",
         "url": "https://livesicilia.it/mondello-cup-gara-triathlon-palermo/",
         "source": "https://livesicilia.it/mondello-cup-gara-triathlon-palermo/"
+      },
+      {
+        "name": "Maratona di Palermo (marathon, half, relay)",
+        "month": "November",
+        "note": "3,300 participants. About 3,300 entrants from 67 countries reported for the most recent edition, 1,273 of them from abroad; next listed date 15 Nov 2026.",
+        "url": "https://running.life/it/evento/maratona-di-palermo",
+        "source": "https://www.blogsicilia.it/palermo/palermo-corre-verso-il-record-3-300-atleti-da-67-paesi-la-maratona-vale-oltre-un-milione-di-euro-e-rilancia-il-turismo-in-sicilia/1324266/"
       }
     ]
   },
@@ -414,6 +439,90 @@
       "website": "https://www.bajabikes.eu/en/private-tour-palermo/",
       "source": "https://www.bajabikes.eu/en/private-tour-palermo/",
       "note": "Guided city bike tours with an English-speaking guide; sightseeing pace, not road training."
+    },
+    {
+      "name": "AmicInBici - Palermo",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "it"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": null,
+      "note": "About 287 Strava members per search result; exact club URL not confirmed. WebSearch on strava.com, Nov 2026"
+    },
+    {
+      "name": "Palermo Cycling",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "it"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://palermocycling.it",
+      "source": null,
+      "note": "Website address taken from the Strava club description; about 21 Strava members. WebSearch on strava.com, Nov 2026"
+    },
+    {
+      "name": "ASD Sicilia Running Team",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "it"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/siciliarunningteam/",
+      "website": null,
+      "source": "https://www.facebook.com/siciliarunningteam/",
+      "note": "Palermo athletics club with youth and masters sections."
+    },
+    {
+      "name": "Equilibra Running Team Palermo",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "it"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/equilibrarunningteampalermo/",
+      "website": null,
+      "source": "https://www.facebook.com/equilibrarunningteampalermo/",
+      "note": null
     }
   ],
   "beaches": [
@@ -550,5 +659,177 @@
     "credit": "Tango7174",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sicilia_Palermo5_tango7174.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "AmicInBici - Palermo",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 287,
+      "membersAsOf": "approx., search result Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": null,
+      "note": "Largest Palermo cycling club surfaced on Strava; Italian-language local group. WebSearch on strava.com, Nov 2026 (club page is one of strava.com/clubs/36566, /205608, /123189, /149034 - mapping not shown)"
+    },
+    {
+      "name": "Palermo Cycling",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 21,
+      "membersAsOf": "approx., search result Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": null,
+      "note": "Small Strava club of a cycling club with website palermocycling.it. WebSearch on strava.com, Nov 2026 (club page is one of strava.com/clubs/36566, /205608, /123189, /149034 - mapping not shown)"
+    },
+    {
+      "name": "A.S.D. Biciclettando",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": null,
+      "note": "Palermo-based cycling association with a Strava club. WebSearch on strava.com, Nov 2026 (club page is one of strava.com/clubs/36566, /205608, /123189, /149034 - mapping not shown)"
+    },
+    {
+      "name": "ASD Ride Around",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": null,
+      "note": "Official Strava club of the Palermo association 'Ride Around'; Italian-language. WebSearch on strava.com, Nov 2026 (club page is one of strava.com/clubs/36566, /205608, /123189, /149034 - mapping not shown)"
+    },
+    {
+      "name": "Uditore parkrun (Strava clubs)",
+      "platform": "strava",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/uditore-parkrun-230562",
+      "source": "https://www.strava.com/clubs/uditore-parkrun-230562",
+      "note": "Strava club for the free weekly 5 km timed run at Uditore (English description); a second duplicate club exists at /clubs/uditore-parkrun-263360."
+    },
+    {
+      "name": "Trofeo Città di Palermo (Team SpeedPass club event)",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/1388963/group_events/1924207",
+      "source": "https://www.strava.com/clubs/1388963/group_events/1924207",
+      "note": "Strava club 1388963 (Team SpeedPass) posts group events; this one met at Via Salvatore Corleone, Palermo - sport not stated in result, assumed cycling."
+    },
+    {
+      "name": "aRUNcina Run Club (@aruncina)",
+      "platform": "instagram",
+      "topic": "running",
+      "members": 5700,
+      "membersAsOf": "approx. Instagram followers, search result Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.instagram.com/aruncina/",
+      "source": "https://www.instagram.com/aruncina/",
+      "note": "Club already in data file; new here is the follower count and that posts say it is open to all runners with a weekly easy run in Palermo."
+    },
+    {
+      "name": "ASD Palermo Running & Mtb",
+      "platform": "facebook",
+      "topic": "multi",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/palermorunningemtb/",
+      "source": "https://www.facebook.com/palermorunningemtb/",
+      "note": "Facebook page of the Palermo running and mountain-bike association."
+    },
+    {
+      "name": "ASD Sicilia Running Team",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/siciliarunningteam/",
+      "source": "https://www.facebook.com/siciliarunningteam/",
+      "note": "Palermo athletics club with youth and masters sections."
+    },
+    {
+      "name": "Equilibra Running Team Palermo",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/equilibrarunningteampalermo/",
+      "source": "https://www.facebook.com/equilibrarunningteampalermo/",
+      "note": "Company-backed Palermo running team."
+    },
+    {
+      "name": "Riders Club Palermo",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/people/Riders-Club-Palermo/100063481123089/",
+      "source": "https://www.facebook.com/people/Riders-Club-Palermo/100063481123089/",
+      "note": "Facebook page surfaced for Palermo; result did not state whether it is bicycle or motorbike riders - verify."
+    },
+    {
+      "name": "Expats Living In Palermo",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": 4674,
+      "membersAsOf": "approx. page followers, search result Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/ExpatsLivingInPalermo/",
+      "source": "https://www.facebook.com/ExpatsLivingInPalermo/",
+      "note": "Describes itself in English as an international social connecting expats and locals, with cultural events, sports, trips and social nights; points to palermoforexpats.com."
+    },
+    {
+      "name": "The Honourable and Glorious Association of Expats in Sicily",
+      "platform": "meetup",
+      "topic": "expat",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.meetup.com/cities/it/pa/palermo/",
+      "source": "https://www.meetup.com/cities/it/pa/palermo/",
+      "note": "Listed among Meetup groups near Palermo; no member count or activity level shown (url is the city listing, not the group page)."
+    },
+    {
+      "name": "Siciliarunning.it",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/siciliarunning/",
+      "source": "https://www.facebook.com/siciliarunning/",
+      "note": "Island-wide online magazine on athletics and running (founded 2012); useful for the race calendar, Italian-language."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Palermo's two big road races are strongly international: about 1,273 foreign entrants of 3,300 at the marathon and about 1,400 foreign of 2,100 at the Mondello-start International Half Marathon.",
+      "source": "https://www.lasicilia.it/news/sport/3002467/atletica-si-corre-da-mondello-la-palermo-international-half-marathon-con-record-di-partecipanti.html"
+    },
+    {
+      "text": "Searches found no independent Specialized/Trek/Pinarello road dealer, no specialist running store and no cycling café in Palermo beyond Decathlon and the rental-led bike businesses.",
+      "source": "https://www.decathlon.it/vc/negozio-bici-palermo"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched in this environment (domains blocked), so no subreddit or InterNations data was collected for Sicily.",
+      "source": "https://www.reddit.com/"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "A sizeable but overwhelmingly Italian-language scene: several Strava cycling clubs (largest found AmicInBici at about 287 members), multiple running ASDs on Facebook, the aRUNcina run club with about 5,700 Instagram followers, and parkrun. The international element shows in the races (about 1,273 foreign entrants at the marathon) and an English-language 'Expats Living In Palermo' Facebook page (about 4,674 followers) rather than in any English-speaking sports club. Not found: an independent high-end road shop, a specialist running store, a cycling café, or any Reddit/InterNations data (blocked)."
 }

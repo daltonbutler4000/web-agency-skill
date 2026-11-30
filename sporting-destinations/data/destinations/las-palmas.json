@@ -83,6 +83,78 @@
         "lon": null,
         "url": "https://www.eatsleepcycle.com/bike-hire/bike-rental-gran-canaria",
         "source": "https://www.eatsleepcycle.com/bike-hire/bike-rental-gran-canaria"
+      },
+      {
+        "name": "Tri-Ciclos Las Palmas",
+        "type": "shop",
+        "note": "Bike shop with workshop specialising in cycling and triathlon.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/tricicloslaspalmas",
+        "source": "https://www.facebook.com/tricicloslaspalmas"
+      },
+      {
+        "name": "Napa Premium Cycling",
+        "type": "shop",
+        "note": "Premium cycling shop that doubles as a club, listed at Calle Castillejos 43.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/NAPAsportgoods",
+        "source": "https://www.facebook.com/NAPAsportgoods"
+      },
+      {
+        "name": "Bicicletas Canarias (Tamaraceite)",
+        "type": "shop",
+        "note": "Road and MTB shop with accessories and bike-fit (biomechanics) service at Calle Pintor Pepe Dámaso 25, Tamaraceite; 94% recommendation from 52 reviews shown.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/bicicletas.canarias/",
+        "source": "https://www.facebook.com/bicicletas.canarias/"
+      },
+      {
+        "name": "Bici Guiniguada",
+        "type": "repair",
+        "note": "Workshop and bike shop at Ctra. Dragonal Bajo 24, opposite the Jardín Canario.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.instagram.com/biciguiniguada/",
+        "source": "https://www.instagram.com/biciguiniguada/"
+      },
+      {
+        "name": "Bike Lane Canarias",
+        "type": "shop",
+        "note": "Sales and repair, official dealer for Giant, Liv, Haibike, Ghost, Conway and Winora; exact address not shown in results.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/bikelanecanarias/",
+        "source": "https://www.facebook.com/bikelanecanarias/"
+      },
+      {
+        "name": "Arista Tienda",
+        "type": "outdoor-shop",
+        "note": "Mountain-sports shop of the Transgrancanaria organiser's group that also sells bikes and has a workshop (Vistahermosa industrial area per listing).",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/AristaTienda/",
+        "source": "https://www.facebook.com/AristaTienda/"
+      },
+      {
+        "name": "Laister Gran Canaria",
+        "type": "running-shop",
+        "note": "Branch of the Laister specialist running chain (known for gait analysis) surfaced via its Instagram profile; Las Palmas address not confirmed in results.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.instagram.com/laistergrancanaria/",
+        "source": "https://www.instagram.com/laistergrancanaria/"
+      },
+      {
+        "name": "Bici Café (Agaete)",
+        "type": "cafe",
+        "note": "Described by Komoot users as very cycling friendly, near the Agaete ferry terminal on the north-west coast ride from Las Palmas.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.komoot.com/highlight/417038"
       }
     ],
     "groupRides": [],
@@ -336,6 +408,109 @@
       "website": null,
       "source": "https://www.flatio.com/blog/nelleke-meijer-founder-of-live-it-up-las-palmas-on-their-growing-community-spain-s-digital-nomad-visa-commitment-dating-renting-accommodation-and-more",
       "note": "Not a sports club: a community/events platform for digital nomads, remote workers, expats and locals (claims a 10,000+ network). Likely route into informal international sports groups; sports activities not confirmed."
+    },
+    {
+      "name": "C.D. Beattraining",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Spanish"
+      ],
+      "visitorsWelcome": null,
+      "cost": "paid",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/447013",
+      "instagram": null,
+      "facebook": null,
+      "website": "https://beattraining.es",
+      "source": "https://www.strava.com/clubs/447013",
+      "note": "Coached group (triathlon, running, trail, swimming, personal training); 55 Strava members shown."
+    },
+    {
+      "name": "Joel Pedroche | Disfrutar entrenando",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Spanish"
+      ],
+      "visitorsWelcome": null,
+      "cost": "paid",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/186368",
+      "note": "Private coached Strava group for triathlon, running, trail, swimming and cycling led by coach Joel Pedroche; Strava URL attribution inferred from results, treat as unverified."
+    },
+    {
+      "name": "Napa Premium Cycling (NAPA)",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Spanish"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/napa-176480",
+      "instagram": null,
+      "facebook": "https://www.facebook.com/NAPAsportgoods",
+      "website": null,
+      "source": "https://www.facebook.com/NAPAsportgoods",
+      "note": "Cycling club and shop; describes itself as outdoor enthusiasts for whom the bike is the pretext for shared experiences."
+    },
+    {
+      "name": "Asphalt Cycling",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/81782",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/81782",
+      "note": "Small Las Palmas road club (14 Strava members) with regular outings around the city."
+    },
+    {
+      "name": "Gran Canaria - Learn by Expeditions (Meetup hiking group)",
+      "sport": "other",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "paid",
+      "meetings": "Weekly outings (per Meetup listing)",
+      "meetingPoint": null,
+      "distancePace": "Fit participants; on- and off-trail exploration, max 12 people",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.meetup.com/gran-canaria-learn-by-expeditions-hiking-workshops/",
+      "source": "https://www.meetup.com/gran-canaria-learn-by-expeditions-hiking-workshops/",
+      "note": "About 10 EUR per outing plus bus fare; participants must be comfortable communicating in English."
     }
   ],
   "beaches": [
@@ -483,5 +658,233 @@
     "credit": "Bengt Nyman from Vaxholm, Sweden",
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canteras_EM1B2907_(40642755393).jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "STRAVA Running Gran Canaria",
+      "platform": "strava",
+      "topic": "running",
+      "members": 2169,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/strava-running-gran-canaria-67312",
+      "source": "https://www.strava.com/clubs/strava-running-gran-canaria-67312",
+      "note": "Already in the data file as a club; added here only for the member count. Description is in Spanish (running, mountain, nature, island residents)."
+    },
+    {
+      "name": "Strava Gran Canaria",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 2400,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://m.strava.com/clubs/strava-gran-canaria-6826",
+      "source": "https://m.strava.com/clubs/strava-gran-canaria-6826",
+      "note": "Island-wide road cycling club, English description ('cyclists who ride the finest roads in the island of Gran Canaria'); count shown as 'about 2,400'."
+    },
+    {
+      "name": "Arista Eventos",
+      "platform": "strava",
+      "topic": "trail",
+      "members": 192,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/AristaEventos",
+      "source": "https://www.strava.com/clubs/AristaEventos",
+      "note": "Club of the Las Palmas-based organiser of Transgrancanaria, LPA Trail, Transgrancanaria Bike, Artenara Trail."
+    },
+    {
+      "name": "C.D. Beattraining",
+      "platform": "strava",
+      "topic": "triathlon",
+      "members": 55,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/447013",
+      "source": "https://www.strava.com/clubs/447013",
+      "note": "Las Palmas coaching group: triathlon, road and trail running, swimming (Spanish description)."
+    },
+    {
+      "name": "Asphalt Cycling",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 14,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/81782",
+      "source": "https://www.strava.com/clubs/81782",
+      "note": "Very small Las Palmas road club with regular outings around the city."
+    },
+    {
+      "name": "NAPA",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/napa-176480",
+      "source": "https://www.strava.com/clubs/napa-176480",
+      "note": "Las Palmas cycling group linked to the Napa Premium Cycling club/shop; member count not shown."
+    },
+    {
+      "name": "Gran Canaria - Learn by Expeditions, hiking & workshops (Nature minded Hiking and Exploring off the beaten tracks)",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.meetup.com/gran-canaria-learn-by-expeditions-hiking-workshops/",
+      "source": "https://www.meetup.com/gran-canaria-learn-by-expeditions-hiking-workshops/",
+      "note": "Weekly English-language exploration hikes, max 12 people, about 10 EUR plus bus fare; member count shown inconsistently as roughly 2,000-3,000 so left null."
+    },
+    {
+      "name": "Discover Gran Canaria with friends",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": 974,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.meetup.com/las-palmas-excursions-meetup-gruppe/",
+      "source": "https://www.meetup.com/las-palmas-excursions-meetup-gruppe/",
+      "note": "International excursions group (hikes, day trips to mountain villages)."
+    },
+    {
+      "name": "Las Palmas & Gran Canaria Hiking / Senderismo Meetup",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": 796,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.meetup.com/cities/es/las_palmas/",
+      "note": "Spanish-English hiking group listed on Meetup's Las Palmas city page; own URL not shown in results."
+    },
+    {
+      "name": "A Slow Stroll Hiking",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": 50,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.meetup.com/cities/es/las_palmas/",
+      "note": "Small hiking group listed on Meetup's Las Palmas city page; own URL not shown in results."
+    },
+    {
+      "name": "Cycle Gran Canaria",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/CycleGranCanaria/",
+      "source": "https://www.facebook.com/CycleGranCanaria/",
+      "note": "English-named island cycling page; no detail shown in results."
+    },
+    {
+      "name": "MTB Gran Canaria",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/mtbgc/",
+      "source": "https://www.facebook.com/mtbgc/",
+      "note": "Mountain-bike page for the island; no detail shown."
+    },
+    {
+      "name": "Gran Canaria Bike Team",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/grancanariabiketeam/",
+      "source": "https://www.facebook.com/grancanariabiketeam/",
+      "note": "Las Palmas MTB-XCO and road team; page reported as not updated for about 978 days, possibly inactive."
+    },
+    {
+      "name": "D-Route Bike Club",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/p/D-Route-Bike-Club-100090514117063/",
+      "source": "https://www.facebook.com/p/D-Route-Bike-Club-100090514117063/",
+      "note": "Cycling enthusiasts' group tied to a bike store; appeared for a Las Palmas query but exact location not confirmed."
+    },
+    {
+      "name": "Grupo Montañero Gran Canaria",
+      "platform": "facebook",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/gmgrancanaria/",
+      "source": "https://www.facebook.com/gmgrancanaria/",
+      "note": "Spanish-language mountaineering club active since 1954."
+    },
+    {
+      "name": "Track & Trail",
+      "platform": "facebook",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/TrackAndTrailGC/",
+      "source": "https://www.facebook.com/TrackAndTrailGC/",
+      "note": "Las Palmas-based hiking page labelled in English, German and Spanish."
+    },
+    {
+      "name": "LPA Trail",
+      "platform": "facebook",
+      "topic": "trail",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/LPATrail/",
+      "source": "https://www.facebook.com/LPATrail/",
+      "note": "Page of the Las Palmas city trail race (5K / 11K / 19K)."
+    },
+    {
+      "name": "Challenge Family Triathlon",
+      "platform": "strava",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/1108533",
+      "source": "https://www.strava.com/clubs/1108533",
+      "note": "International Challenge Family club that posts about the Anfi Challenge Mogán-Gran Canaria race; not a local club."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Tadej Pogačar spent a week training in Gran Canaria in December before the 2026 season, per Cyclingnews.",
+      "source": "https://www.cyclingnews.com/pro-cycling/training-camps/teams-are-desperate-to-hit-the-ground-running-in-2026-why-cyclings-elites-are-already-pushing-hard-in-december-training-camps"
+    },
+    {
+      "text": "A former INEOS sports director (Tosatto) called Gran Canaria the best overall place for pro winter training because of mild temperatures and varied terrain.",
+      "source": "https://cyclinguptodate.com/cycling/why-is-almost-every-team-training-in-spain-former-ineos-sports-director-gives-the-reasons"
+    },
+    {
+      "text": "A new UCI 2.1 stage race across Gran Canaria and Tenerife planned for January 2027 was postponed to January 2028.",
+      "source": "https://www.domestiquecycling.com/en/news/inaugural-canary-islands-stage-race-postponed-until-january-2028/"
+    },
+    {
+      "text": "No current team-by-team evidence was found of WorldTour squads holding winter 2026-27 camps specifically in Maspalomas; most teams base in mainland Spain (Calpe, Dénia, Benidorm).",
+      "source": "https://www.domestiquecycling.com/en/news/pogacar-vingegaard-and-evenepoel-among-worldtour-stars-heading-to-spain-for-pre-season/"
+    },
+    {
+      "text": "Running Society's Instagram lists a Tuesday 19:00 5K and a Saturday 9:30 8K with coffee, all levels welcome (tagged 'GC').",
+      "source": "https://www.instagram.com/wearerunningsociety/"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched from this environment, so no subreddit or InterNations data was gathered for Gran Canaria.",
+      "source": "https://www.strava.com/clubs/strava-running-gran-canaria-67312"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "The city has the island's broadest local scene: several independent bike shops with workshops (Tri-Ciclos, Napa, Bicicletas Canarias, Bici Guiniguada), Spanish-language coached triathlon groups and island-wide Strava clubs of about 2,200 runners and 2,400 cyclists. The clearly English-speaking layer is hiking Meetups (roughly 800-3,000 members) plus the already-known Running Society; cycling clubs found are small and Spanish-language. Not found: a confirmed specialist running store address, a cyclists' café in the city, a subreddit (Reddit not searchable) or participant numbers for city road races."
 }

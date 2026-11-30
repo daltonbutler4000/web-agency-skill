@@ -45,6 +45,15 @@
         "lon": null,
         "url": "https://www.sicicla.com/",
         "source": "https://www.sicicla.com/excursions/the-coast-of-palermo-mondello-and-the-favorita-park/"
+      },
+      {
+        "name": "Sicilia a Ruota Libera / Rent Bike Palermo",
+        "type": "rental",
+        "note": "Road, gravel and MTB rental (Giant TCR, Wilier GTR, Olympia Ikon) with its own workshop for check-ups and repairs, operating since 2012 at Via Torquato Tasso 74.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.siciliaaruotalibera.it/en/",
+        "source": "https://www.siciliaaruotalibera.it/en/portfolio/rental-road-bike-in-palermo-rental-bike-sicily/"
       }
     ],
     "groupRides": [],
@@ -378,5 +387,63 @@
     "credit": "Andrea Calcagno from PALERMO, Italia",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il_golfo_di_Mondello.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "AmicInBici - Palermo",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 287,
+      "membersAsOf": "approx., search result Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": null,
+      "note": "Largest Palermo cycling club surfaced on Strava; Italian-language local group. WebSearch on strava.com, Nov 2026 (club page is one of strava.com/clubs/36566, /205608, /123189, /149034 - mapping not shown)"
+    },
+    {
+      "name": "aRUNcina Run Club (@aruncina)",
+      "platform": "instagram",
+      "topic": "running",
+      "members": 5700,
+      "membersAsOf": "approx. Instagram followers, search result Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.instagram.com/aruncina/",
+      "source": "https://www.instagram.com/aruncina/",
+      "note": "Club already in data file; new here is the follower count and that posts say it is open to all runners with a weekly easy run in Palermo."
+    },
+    {
+      "name": "Expats Living In Palermo",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": 4674,
+      "membersAsOf": "approx. page followers, search result Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/ExpatsLivingInPalermo/",
+      "source": "https://www.facebook.com/ExpatsLivingInPalermo/",
+      "note": "Describes itself in English as an international social connecting expats and locals, with cultural events, sports, trips and social nights; points to palermoforexpats.com."
+    },
+    {
+      "name": "Siciliarunning.it",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/siciliarunning/",
+      "source": "https://www.facebook.com/siciliarunning/",
+      "note": "Island-wide online magazine on athletics and running (founded 2012); useful for the race calendar, Italian-language."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Palermo's two big road races are strongly international: about 1,273 foreign entrants of 3,300 at the marathon and about 1,400 foreign of 2,100 at the Mondello-start International Half Marathon.",
+      "source": "https://www.lasicilia.it/news/sport/3002467/atletica-si-corre-da-mondello-la-palermo-international-half-marathon-con-record-di-partecipanti.html"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched in this environment (domains blocked), so no subreddit or InterNations data was collected for Sicily.",
+      "source": "https://www.reddit.com/"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "Mondello has no scene of its own in the results; it shares Palermo's clubs and rental shops and is the start of the Palermo International Half Marathon (about 2,100 registered, roughly two-thirds foreign). No Mondello-based club, shop, cycling café, triathlon or open-water event was found."
 }

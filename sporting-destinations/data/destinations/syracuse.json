@@ -98,10 +98,45 @@
         "lon": null,
         "url": null,
         "source": "https://wanderlog.com/place/details/4696365/sicily-sport-tours"
+      },
+      {
+        "name": "Lombardo Bici - Sir Bici di Conti Corrado",
+        "type": "shop",
+        "note": "Lombardo-brand bike dealer at Via Sbarcadero S. Lucia 8, Siracusa; whether it stocks road bikes or has a workshop is not stated.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.promoqui.it/siracusa/negozio/lombardo-bici-sir-bici-di-conti-corrado-sas-via-sbarcadero-s-lucia-8"
+      },
+      {
+        "name": "Lombardo Bici - Valente Giuseppe",
+        "type": "shop",
+        "note": "Lombardo-brand bike dealer at Corso Umberto I 38, Siracusa (near Ortigia bridge); specialism not stated.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.promoqui.it/siracusa/negozio/lombardo-bici-valente-giuseppe-corso-umberto-i-38"
+      },
+      {
+        "name": "Syracuse Bicycle Rental",
+        "type": "rental",
+        "note": "Rental near Siracusa station/Ortigia listed as offering road bikes alongside city and mountain bikes, helmets included.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://activities.marriott.com/europe/italy/siracusa/activities/syracuse_bicycle_rental-X0B8BT"
       }
     ],
     "groupRides": [],
-    "events": []
+    "events": [
+      {
+        "name": "Randonnée del Barocco",
+        "month": null,
+        "note": "Non-competitive randonnée starting from Piazza Duomo, organised by ASD Nuova Ortigia Bike Friends.",
+        "url": null,
+        "source": "https://siracusaoggi.it/ciclismo-la-randonnee-del-barocco-al-via-da-piazza-duomo/?print=pdf"
+      }
+    ]
   },
   "running": {
     "overview": "The Pista Ciclabile Rossana Maiorca, a flat cycle/pedestrian path on the old Targia - Siracusa coastal railway line (about 7 km per one source), is the main traffic-free run, plus laps of Ortigia. The Campo Scuola \"Pippo Di Natale\" athletics track has been resurfaced and reopened. A Siracusa City Marathon has been held in past years but no 2026 date was found.",
@@ -124,7 +159,22 @@
         "source": "https://siracusaoggi.it/atletica-taglio-del-nastro-per-la-pista-del-di-natale-qui-gli-allenamenti-invernali-dei-campioni-italiani/?print=pdf"
       }
     ],
-    "events": []
+    "events": [
+      {
+        "name": "Siracusa City Marathon (half marathon from Ortigia)",
+        "month": "January",
+        "note": "15th edition reported starting in Ortigia on 26 January (year not shown); loop of Ortigia then out past the Ciane spring.",
+        "url": null,
+        "source": "https://siracusaoggi.it/siracusa-city-marathon-il-via-in-ortigia-il-26-gennaio/?print=pdf"
+      },
+      {
+        "name": "CorriCassibileFontaneBianche",
+        "month": null,
+        "note": "FIDAL road race between Cassibile and Fontane Bianche; an 8th-edition results sheet exists (year not shown).",
+        "url": null,
+        "source": "https://calendario.fidal.it/files/RISULTATI_8^ CorriCassibileFontaneBianche.pdf"
+      }
+    ]
   },
   "clubs": [
     {
@@ -185,6 +235,48 @@
       "website": null,
       "source": "https://www.ebookers.ie/things-to-do/siracusa-coastal-bike-tour.a51975880.activity-details",
       "note": "Guided coastal ride south to the fishing harbour of Ognina with an English-speaking guide, bike and helmet (listed at about EUR 90). Leisure pace, not a training group."
+    },
+    {
+      "name": "ASD Nuova Ortigia Bike Friends",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "it"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://siracusaoggi.it/ciclismo-la-randonnee-del-barocco-al-via-da-piazza-duomo/?print=pdf",
+      "note": "Organises the Randonnée del Barocco, a non-competitive ride starting from Piazza Duomo in Ortigia."
+    },
+    {
+      "name": "Sicily Cycling Club",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "en"
+      ],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/sicilycyclingclub/",
+      "website": null,
+      "source": "https://tripaligner.com/countries/italy-15/destinations/catania-3431/places/sicily-cycling-club-16361596",
+      "note": "Bike-travel company offering training camps, guided daily and group rides and carbon bike rental; a listing places it at Motta Sant'Anastasia near Catania (about 60-90 km north), so it is a regional operator, not based in Siracusa."
     }
   ],
   "beaches": [],
@@ -289,5 +381,101 @@
     "credit": "AndreaCT78",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ortigia_(SR).jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "Siciliarunning.it",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/siciliarunning/",
+      "source": "https://www.facebook.com/siciliarunning/",
+      "note": "Island-wide online magazine on athletics and running (founded 2012); useful for the race calendar, Italian-language."
+    },
+    {
+      "name": "BioSportLab Sicily (formerly 'STRAVA Sicily')",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 2150,
+      "membersAsOf": "approx., as stated on the old Siracusa-listed club page, search result Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.strava.com/clubs/137818?hl=en-GB",
+      "note": "The Strava club listed under Siracusa (clubs/137818) says its members were moved to an island-wide club called BioSportLab Sicily; that club's own URL was not seen."
+    },
+    {
+      "name": "Canottieri Siracusa",
+      "platform": "strava",
+      "topic": "multi",
+      "members": 7,
+      "membersAsOf": "approx., search result Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/428966",
+      "source": "https://www.strava.com/clubs/428966",
+      "note": "Rowing club (Anapo and Ciane rivers); tiny Strava presence."
+    },
+    {
+      "name": "Federciclismo Siracusa",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/federciclismosiracusa/",
+      "source": "https://www.facebook.com/federciclismosiracusa/",
+      "note": "Provincial committee of the Italian cycling federation; the place to find local club and race listings."
+    },
+    {
+      "name": "Gruppo Roccia Siracusa SSD",
+      "platform": "facebook",
+      "topic": "general",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/grupporocciasiracusa/",
+      "source": "https://www.facebook.com/grupporocciasiracusa/",
+      "note": "Sport-climbing club in Siracusa (FASI/UISP affiliated)."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Trek-Segafredo's men's and women's teams held a joint winter training camp at the I Monasteri golf resort a few kilometres inland from Siracusa, with over 100 riders and staff.",
+      "source": "https://www.cyclingnews.com/news/trek-segafredo-mens-and-womens-teams-train-together-in-sicily-gallery"
+    },
+    {
+      "text": "UAE Team Emirates published a gallery from a training camp in Siracusa (2017).",
+      "source": "https://www.uaeteamemirates.com/gallery-training-camp-siracusa"
+    },
+    {
+      "text": "La Sicilia reports the Latvian Olympic national team basing itself in Siracusa to prepare for a world championship (sport not shown in the result).",
+      "source": "https://www.lasicilia.it/news/sport/3025190/la-lettonia-approda-a-siracusa-la-nazionale-olimpica-si-prepara-al-mondiale-sotto-il-sole-siciliano.html"
+    },
+    {
+      "text": "A non-competitive women's-cycling awareness ride from Siracusa to Avola was announced in January 2026, promoted by rider Concita Pintaldi.",
+      "source": "https://www.lasicilia.it/news/cronaca/3015872/pintaldi-la-forza-in-sella-punto-zero-per-dare-voce-al-ciclismo-femminile-in-sicilia.html"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched in this environment (domains blocked), so no subreddit or InterNations data was collected for Sicily.",
+      "source": "https://www.reddit.com/"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "Sicily Triathlon Series stage, Ortigia",
+      "month": null,
+      "note": "150 participants. Local press reports triathlon returning to Siracusa with more than 150 participants on a course inside Ortigia (FITRI circuit); date not shown - source URL is the nearest Siracusa Oggi result, exact article not identified.",
+      "url": null,
+      "source": "https://siracusaoggi.it/grand-prix-sicilia-open-water-nelle-acque-di-casa-trionfa-marco-inglima-match-ball/?print=pdf"
+    },
+    {
+      "name": "Grand Prix Sicilia Open Water - Ortigia stage (Circolo Canottieri Ortigia)",
+      "month": null,
+      "note": "80 participants. About 80 athletes in a double open-water race off Ortigia; date not shown.",
+      "url": null,
+      "source": "https://siracusaoggi.it/nuoto-in-acque-libere-80-atleti-si-contendono-la-vittoria/?print=pdf"
+    }
+  ],
+  "sceneSummary": "Thin online footprint for a city of its size: no Siracusa running or triathlon club on Strava, the Siracusa-listed cycling club redirects to an island-wide one (BioSportLab Sicily, about 2,150 members), and Facebook shows only the federation page and a climbing club. Physical signals are better - pro teams (Trek-Segafredo, UAE) have held camps nearby, and there is a January half marathon, a triathlon and open-water races in Ortigia and a randonnée by ASD Nuova Ortigia Bike Friends. No specialist running shop, confirmed road-specialist bike shop, cycling café or expat group was found."
 }

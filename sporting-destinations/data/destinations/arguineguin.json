@@ -224,6 +224,33 @@
         "lon": null,
         "url": "https://www.eatsleepcycle.com/bike-hire/bike-rental-gran-canaria",
         "source": "https://www.eatsleepcycle.com/bike-hire/bike-rental-gran-canaria"
+      },
+      {
+        "name": "Bike Sensations (Anfi Tauro)",
+        "type": "rental",
+        "note": "Rental shop in the Anfi Tauro complex, Mogán, with Sensa road bikes on Shimano Ultegra / Dura-Ace.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.cyclingspain.com/do-it-yourself/bike-rental-gran-canaria/"
+      },
+      {
+        "name": "Moto & Bike Rent S.L. (Puerto Rico)",
+        "type": "rental",
+        "note": "General motorbike and bicycle rental with an office in Puerto Rico covering Arguineguín, Puerto Rico and Mogán; road-bike stock not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.odoo.com/es/customers/moto-bike-rent-s-l-4379684"
+      },
+      {
+        "name": "Café with a view of the Soria dam (Mogán)",
+        "type": "cafe",
+        "note": "One of the most-used road-cycling café stops on Komoot (4.9 from 151 ratings), on the Soria climb inland from Arguineguín.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.komoot.com/highlight/417038"
       }
     ],
     "groupRides": [
@@ -382,6 +409,48 @@
       "website": null,
       "source": "https://www.strava.com/clubs/strava-running-gran-canaria-67312?hl=en-GB",
       "note": "Online Strava club for runners/hikers living on the island ('RUN FREE!'); no confirmed in-person meet-ups."
+    },
+    {
+      "name": "Club Veredas Atauro",
+      "sport": "trail",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Spanish"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/veredasAtauro/",
+      "website": "https://clubveredasatauro.es",
+      "source": "https://www.facebook.com/veredasAtauro/",
+      "note": "Mogán sports club for hiking (senderismo), trail running and climbing."
+    },
+    {
+      "name": "Gran Canaria Cycling (grancanariacycling.com)",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/gran-canaria-cycling-503974",
+      "instagram": null,
+      "facebook": "https://www.facebook.com/grancanariacycling/",
+      "website": "https://grancanariacycling.com",
+      "source": "https://www.facebook.com/grancanariacycling/",
+      "note": "Maspalomas-listed cycling holidays and tours operator with a 364-member Strava club."
     }
   ],
   "beaches": [
@@ -543,5 +612,160 @@
     "credit": "Bård Ove Myhr",
     "license": "CC BY 2.5",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ParqueArguineguin3956.JPG"
-  }
+  },
+  "communities": [
+    {
+      "name": "STRAVA Running Gran Canaria",
+      "platform": "strava",
+      "topic": "running",
+      "members": 2169,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/strava-running-gran-canaria-67312",
+      "source": "https://www.strava.com/clubs/strava-running-gran-canaria-67312",
+      "note": "Already in the data file as a club; added here only for the member count. Description is in Spanish (running, mountain, nature, island residents)."
+    },
+    {
+      "name": "Strava Gran Canaria",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 2400,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://m.strava.com/clubs/strava-gran-canaria-6826",
+      "source": "https://m.strava.com/clubs/strava-gran-canaria-6826",
+      "note": "Island-wide road cycling club, English description ('cyclists who ride the finest roads in the island of Gran Canaria'); count shown as 'about 2,400'."
+    },
+    {
+      "name": "Gran Canaria Cycling",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 364,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/gran-canaria-cycling-503974",
+      "source": "https://www.strava.com/clubs/gran-canaria-cycling-503974",
+      "note": "Strava club of the Maspalomas-listed cycling holiday/tour business grancanariacycling.com; leaderboard shows international riders."
+    },
+    {
+      "name": "Arista Eventos",
+      "platform": "strava",
+      "topic": "trail",
+      "members": 192,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/AristaEventos",
+      "source": "https://www.strava.com/clubs/AristaEventos",
+      "note": "Club of the Las Palmas-based organiser of Transgrancanaria, LPA Trail, Transgrancanaria Bike, Artenara Trail."
+    },
+    {
+      "name": "Gran Canaria Cycling (Facebook page)",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/grancanariacycling/",
+      "source": "https://www.facebook.com/grancanariacycling/",
+      "note": "Page listed in Maspalomas promoting cycling holidays and tours; a business page, not a members' group."
+    },
+    {
+      "name": "Cycle Gran Canaria",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/CycleGranCanaria/",
+      "source": "https://www.facebook.com/CycleGranCanaria/",
+      "note": "English-named island cycling page; no detail shown in results."
+    },
+    {
+      "name": "MTB Gran Canaria",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/mtbgc/",
+      "source": "https://www.facebook.com/mtbgc/",
+      "note": "Mountain-bike page for the island; no detail shown."
+    },
+    {
+      "name": "Club Veredas Atauro",
+      "platform": "facebook",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/veredasAtauro/",
+      "source": "https://www.facebook.com/veredasAtauro/",
+      "note": "Mogán municipal sports club based in Arguineguín: hiking, trail running, climbing (Spanish)."
+    },
+    {
+      "name": "Challenge Mogán Gran Canaria",
+      "platform": "facebook",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/challengegrancanaria/",
+      "source": "https://www.facebook.com/challengegrancanaria/",
+      "note": "Event page of the Anfi Challenge Mogán Gran Canaria triathlon."
+    },
+    {
+      "name": "Challenge Family Triathlon",
+      "platform": "strava",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/1108533",
+      "source": "https://www.strava.com/clubs/1108533",
+      "note": "International Challenge Family club that posts about the Anfi Challenge Mogán-Gran Canaria race; not a local club."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Tadej Pogačar spent a week training in Gran Canaria in December before the 2026 season, per Cyclingnews.",
+      "source": "https://www.cyclingnews.com/pro-cycling/training-camps/teams-are-desperate-to-hit-the-ground-running-in-2026-why-cyclings-elites-are-already-pushing-hard-in-december-training-camps"
+    },
+    {
+      "text": "A former INEOS sports director (Tosatto) called Gran Canaria the best overall place for pro winter training because of mild temperatures and varied terrain.",
+      "source": "https://cyclinguptodate.com/cycling/why-is-almost-every-team-training-in-spain-former-ineos-sports-director-gives-the-reasons"
+    },
+    {
+      "text": "A new UCI 2.1 stage race across Gran Canaria and Tenerife planned for January 2027 was postponed to January 2028.",
+      "source": "https://www.domestiquecycling.com/en/news/inaugural-canary-islands-stage-race-postponed-until-january-2028/"
+    },
+    {
+      "text": "No current team-by-team evidence was found of WorldTour squads holding winter 2026-27 camps specifically in Maspalomas; most teams base in mainland Spain (Calpe, Dénia, Benidorm).",
+      "source": "https://www.domestiquecycling.com/en/news/pogacar-vingegaard-and-evenepoel-among-worldtour-stars-heading-to-spain-for-pre-season/"
+    },
+    {
+      "text": "Anfi Challenge Mogán Gran Canaria sold out for the first time in its history more than a month ahead of its 10th edition in April 2026.",
+      "source": "https://endurance.biz/2026/industry-news/anfi-challenge-mogan-gran-canaria-reports-sell-out-for-first-time-in-events-history/"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched from this environment, so no subreddit or InterNations data was gathered for Gran Canaria.",
+      "source": "https://www.strava.com/clubs/strava-running-gran-canaria-67312"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "Anfi Challenge Mogán Gran Canaria (half and short distance triathlon)",
+      "month": "April",
+      "note": "500 participants. 10th edition on 18 April 2026 sold out for the first time: about 500 triathletes from 27 nationalities, 60+ pros; 2027 edition listed for 17 April.",
+      "url": "https://challengefamily.com/races/challenge-mogan-gran-canaria/",
+      "source": "https://rtvc.es/anfi-challenge-mogan-gran-canaria-abre-camino-mundial-the-championship-13-abril-2026/"
+    },
+    {
+      "name": "Spanish SwimRun Championship at Anfi (Mogán)",
+      "month": "September",
+      "note": "National swimrun championship held at Anfi, Mogán in September 2025; participant numbers not shown.",
+      "url": null,
+      "source": "https://diariodeavisos.elespanol.com/2025/09/rodriguez-y-munoz-brillan-en-gran-canaria-al-conquistar-el-nacional-de-swimrun-en-anfi-mogan/"
+    }
+  ],
+  "sceneSummary": "Physical signals are modest but real: the Anfi Challenge Mogán triathlon (about 500 athletes, 27 nationalities, sold out in 2026), a national swimrun at Anfi, the local hiking/trail club Veredas Atauro and road-bike rental at Bike Sensations in Anfi Tauro. Online, nothing Arguineguín-specific turned up on Strava or Meetup, and Running GC's Facebook page (already in the data) showed its latest post from 2019. Not found: any cycling club, Norwegian/Scandinavian sport group pages, or a specialist running shop."
 }

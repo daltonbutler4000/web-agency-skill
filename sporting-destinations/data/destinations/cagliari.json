@@ -170,6 +170,51 @@
         "lon": null,
         "url": "https://www.decathlon.it/store-view/negozio-sport-cagliari-santa-gilla-0070256502565",
         "source": "https://www.decathlon.it/store-view/negozio-sport-cagliari-santa-gilla-0070256502565"
+      },
+      {
+        "name": "The Runaway",
+        "type": "running-shop",
+        "note": "Specialist shop for running and walking at Via Farina 44/b, Cagliari (per its Instagram bio).",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.instagram.com/the_runaway_cagliari_marial/",
+        "source": "https://www.instagram.com/the_runaway_cagliari_marial/"
+      },
+      {
+        "name": "Deriu Sport",
+        "type": "running-shop",
+        "note": "Describes itself as \"Specialista Running\"; surfaced for a Quartu/Cagliari query but the exact address was not shown - verify.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/deriusport/",
+        "source": "https://www.facebook.com/deriusport/"
+      },
+      {
+        "name": "Bike Green",
+        "type": "shop",
+        "note": "Cagliari bike sales and rental: Giant and Trek dealer with clothing, components and multisport watches.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/p/Bike-Green-100054546305993/",
+        "source": "https://www.facebook.com/p/Bike-Green-100054546305993/"
+      },
+      {
+        "name": "Officina Meccanica Biciclette",
+        "type": "repair",
+        "note": "Cagliari workshop doing all-round repair of every type of bicycle.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/p/Officina-Meccanica-Biciclette-100063681544532/",
+        "source": "https://www.facebook.com/p/Officina-Meccanica-Biciclette-100063681544532/"
+      },
+      {
+        "name": "Sardinia Grand Tour (bike rental)",
+        "type": "rental",
+        "note": "Tour operator/rental in Cagliari offering road bikes from Italian brands (Bianchi, Wilier, De Rosa), trekking and e-bikes with route maps; carbon Wilier GTR Team with Ultegra seen on a booking listing.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.world-tourism.org/road-trekking-or-e-bike-bike-rental-in-cagliari/"
       }
     ],
     "groupRides": [],
@@ -245,6 +290,13 @@
         "distances": null,
         "url": null,
         "source": "https://www.unionesarda.it/en/athletes-from-all-over-italy-will-be-at-poetto-beach-for-the-quot-city-of-cagliari-triathlonquot-v8sq5b4r"
+      },
+      {
+        "name": "CagliariRespira - Mezza Maratona Citta di Cagliari",
+        "month": "December",
+        "note": "2,300 participants. 18th edition on 6 Dec 2026; 2025 edition had over 2,300 participants in total, over 1,200 of them in the half marathon. Organised by ASD Cagliari Marathon Club.",
+        "url": "https://www.finishers.com/en/event/cagliarirespira-mezza-maratona-internazionale-citta-di-cagliari",
+        "source": "https://www.unionesarda.it/sport/altri/cagliarirespira-conto-alla-rovescia-per-la-mezza-maratona-targata-af-motors-buls8sco"
       }
     ]
   },
@@ -385,6 +437,111 @@
       "website": "https://www.caicagliari.it/cicloescursionismo/",
       "source": "https://www.caicagliari.it/cicloescursionismo/wp-content/uploads/sites/4/2025/11/2025_11_09-Descrizione-cicloescursione-7-Fratelli.pdf",
       "note": "Italian Alpine Club cycle-touring section; outings are mainly off-road/MTB with morning meeting points, not road group rides."
+    },
+    {
+      "name": "Isolarun",
+      "sport": "running",
+      "community": "mixed",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/315414",
+      "instagram": null,
+      "facebook": null,
+      "website": "https://isolarun.com",
+      "source": "https://www.strava.com/clubs/315414",
+      "note": "FIDAL and UISP affiliated society; describes itself as open to runners from across Italy and abroad. About 535 on Strava."
+    },
+    {
+      "name": "ASD Extreme Bike Cagliari",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/extreme-bike-32596",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/435728",
+      "note": "Amateur road and MTB association based in Serdiana near Cagliari; 67 and 13 members on its two Strava pages."
+    },
+    {
+      "name": "OCR Cagliari",
+      "sport": "other",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": "WhatsApp / email contact per Instagram bio",
+      "strava": null,
+      "instagram": "https://www.instagram.com/ocr_cagliari/",
+      "facebook": null,
+      "website": null,
+      "source": "https://www.instagram.com/ocr_cagliari/",
+      "note": "Obstacle-course racing crew that also runs; Nature Race Series 2022 champions per bio."
+    },
+    {
+      "name": "NUR Running Club",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Every Wednesday 7.30 PM (per Instagram bio)",
+      "meetingPoint": null,
+      "distancePace": "All distances",
+      "social": null,
+      "strava": null,
+      "instagram": "https://www.instagram.com/nur.runningclub/",
+      "facebook": null,
+      "website": null,
+      "source": "https://www.instagram.com/nur.runningclub/",
+      "note": "Social run crew with English bio and about 3,891 Instagram followers; city NOT confirmed by the search result - verify it is Cagliari before relying on it."
+    },
+    {
+      "name": "SardiniaCycling",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/30841",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/30841",
+      "note": "Licensed tour operator (since 2008) specialising in cycling holidays in Sardinia; about 682 Strava members."
     }
   ],
   "beaches": [
@@ -523,5 +680,166 @@
     "credit": "Giuseppe Barberis",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cagliari_Panorama_del_Quartiere_di_Castello.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "Isolarun",
+      "platform": "strava",
+      "topic": "running",
+      "members": 535,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/315414",
+      "source": "https://www.strava.com/clubs/315414",
+      "note": "Cagliari FIDAL/UISP running society whose Strava page says it is open to runners from all of Italy and abroad; member figure is the leaderboard count reported in the search result."
+    },
+    {
+      "name": "Extreme Bike",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 67,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/extreme-bike-32596",
+      "source": "https://www.strava.com/clubs/extreme-bike-32596",
+      "note": "Road and MTB amateur club listed in Cagliari; links a Facebook page."
+    },
+    {
+      "name": "Extreme bike cagliari",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 13,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/435728",
+      "source": "https://www.strava.com/clubs/435728",
+      "note": "Second Strava page of the same ASD, listed in Serdiana just north of Cagliari."
+    },
+    {
+      "name": "SardiniaCycling",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 682,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/30841",
+      "source": "https://www.strava.com/clubs/30841",
+      "note": "Island-wide Strava club of a licensed cycling-holiday tour operator founded 2008; not tied to one town."
+    },
+    {
+      "name": "GS Runners Cagliari (@gs_runners_cagliari)",
+      "platform": "instagram",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.instagram.com/gs_runners_cagliari/",
+      "source": "https://www.instagram.com/gs_runners_cagliari/",
+      "note": "Instagram account of the existing ASD GS Runners Cagliari; website gsrunners.it."
+    },
+    {
+      "name": "Cagliari Marathon Club (@cagliarimarathonclub)",
+      "platform": "instagram",
+      "topic": "running",
+      "members": 1251,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.instagram.com/cagliarimarathonclub/",
+      "source": "https://www.instagram.com/cagliarimarathonclub/",
+      "note": "Instagram followers (not members) of ASD Cagliari Marathon Club, organiser of the CagliariRespira half marathon."
+    },
+    {
+      "name": "NUR running club (@nur.runningclub)",
+      "platform": "instagram",
+      "topic": "running",
+      "members": 3891,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.instagram.com/nur.runningclub/",
+      "source": "https://www.instagram.com/nur.runningclub/",
+      "note": "English-language bio (\"Great people | All distances | Untalented runners\", every Wednesday 7.30 PM at a park); appeared for a Cagliari query but the result does not confirm the city - verify. Figure is Instagram followers."
+    },
+    {
+      "name": "OCR Cagliari (@ocr_cagliari)",
+      "platform": "instagram",
+      "topic": "multi",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.instagram.com/ocr_cagliari/",
+      "source": "https://www.instagram.com/ocr_cagliari/",
+      "note": "Obstacle-course racing group; running info handled via WhatsApp or email per its bio."
+    },
+    {
+      "name": "Amici della Bicicletta Cagliari",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/amicidellabicicletta.ca/",
+      "source": "https://www.facebook.com/amicidellabicicletta.ca/",
+      "note": "Non-profit for everyday/urban cycling in Cagliari (advocacy, not road racing)."
+    },
+    {
+      "name": "Ciclisti Urbani Cagliari",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/CiclistiUrbaniCagliari/",
+      "source": "https://www.facebook.com/CiclistiUrbaniCagliari/",
+      "note": "Association promoting urban cycling mobility."
+    },
+    {
+      "name": "MTB CAI Cagliari",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/p/MTB-CAI-Cagliari-100057220339418/",
+      "source": "https://www.facebook.com/p/MTB-CAI-Cagliari-100057220339418/",
+      "note": "Official Facebook page of the CAI Cagliari cicloescursionismo (MTB touring) commission."
+    },
+    {
+      "name": "Cagliari Expats",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/CagliariExpats/",
+      "source": "https://www.facebook.com/CagliariExpats/",
+      "note": "Page connecting foreigners living in Cagliari; no sport focus and no member count shown."
+    },
+    {
+      "name": "English Meetings Cagliari",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/EnglishMeetingsCagliari/",
+      "source": "https://www.facebook.com/EnglishMeetingsCagliari/",
+      "note": "Community for English speakers running a weekly meetup for expats and locals."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Searches for specialist road-bike shops in Cagliari returned mostly Decathlon and aggregator rental pages; the independents found (Bike Green, Officina Meccanica Biciclette, Sardinia Grand Tour) surfaced only via Facebook or booking sites.",
+      "source": "https://www.facebook.com/p/Bike-Green-100054546305993/"
+    },
+    {
+      "text": "Cagliari has a visible Instagram/Strava running scene (Isolarun about 535 on Strava, Cagliari Marathon Club about 1,251 Instagram followers) but almost all of it is in Italian.",
+      "source": "https://www.strava.com/clubs/315414"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched (domains blocked for the search tool), so no subreddit or InterNations data was collected for Sardinia.",
+      "source": "https://www.strava.com/clubs/30841"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "The largest scene of the four: a sizeable, findable but Italian-language running community (Isolarun about 535 on Strava, Cagliari Marathon Club, GS Runners, a 2,300-runner December half marathon) and small amateur cycling clubs (Extreme Bike 67 on Strava) plus urban-cycling advocacy groups. English-speaking contact points are generic expat pages (Cagliari Expats, English Meetings Cagliari), not sport groups; NUR Running Club has an English bio but its city was not confirmed. No large road-cycling Strava club, no cycling cafe, no Meetup sport group and no Reddit data were found; specialist shops exist (The Runaway, Bike Green) but are thinly documented."
 }

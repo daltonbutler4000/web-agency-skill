@@ -81,7 +81,15 @@
         "source": "https://euroweeklynews.com/2024/03/18/walk-run-cycle-swim-and-eat-cake/"
       }
     ],
-    "events": []
+    "events": [
+      {
+        "name": "Škoda Titan Desert Almería",
+        "month": "October",
+        "note": "570 participants. MTB stage race 1-4 Oct 2026; record 570 riders from 20+ countries, Mojácar was main base for the first time (3 of 4 stages).",
+        "url": null,
+        "source": "https://euroweeklynews.com/2026/10/10/record-570-riders-make-mojacar-home-for-europes-only-titan-desert-race/"
+      }
+    ]
   },
   "running": {
     "overview": "Running life revolves around the flat 5 km Paseo Marítimo along Mojácar Playa, which is the regular course of the Los Bandidos club. Club members race across the province (Vera Christmas race, Turre 10K, Cross Mar de Pulpí, Almería half marathon). Komoot lists running trails around the town.",
@@ -118,6 +126,34 @@
         "distances": null,
         "url": null,
         "source": "https://www.euroweeklynews.com/2020/03/02/the-costa-almerias-el-bandido-runners-strike-again-at-the-vi-cross-mar-de-pulpi/"
+      },
+      {
+        "name": "Carrera Popular de Mojácar",
+        "month": "October",
+        "note": "2025 edition 26 Oct, start/finish Paseo del Mediterráneo; 2026 date not found.",
+        "url": null,
+        "source": "https://andaluciarunning.com/wp-content/uploads/Reglamento-Carrera-Popular-Mojacar-2025.pdf"
+      },
+      {
+        "name": "Mojácar - Circuito de Carreras Populares Diputación de Almería",
+        "month": "September",
+        "note": "8 km stop of the provincial race circuit, 20 Sep 2026.",
+        "url": "https://running.life/es/carrera/mojacar-circuito-de-carreras-populares-diputacion-de-almeria",
+        "source": "https://m.murciatoday.com/september-20-popular-race-circuit-in-mojácar_1000274041-a.html"
+      },
+      {
+        "name": "Media Maratón y 11K Ciudad de Vera",
+        "month": null,
+        "note": "XII edition listed; in neighbouring Vera; date not shown.",
+        "url": null,
+        "source": "https://haid.app/en/events/xii-media-maraton-y-11k-ciudad-de-vera-mq8rnp5p"
+      },
+      {
+        "name": "Carrera Popular Aguacarbo (Agua Amarga - Carboneras 10 km)",
+        "month": "August",
+        "note": "Coastal 10 km, 22 Aug 2026, limited places; south of Mojácar.",
+        "url": "https://running.life/es/carrera/carrera-popular-aguacarbo",
+        "source": "https://running.life/es/carrera/carrera-popular-aguacarbo"
       }
     ]
   },
@@ -167,6 +203,88 @@
       "website": null,
       "source": "https://euroweeklynews.com/2020/03/09/costa-almeria-indalo-hash-house-harriers-dressed-to-impress-for-international-womens-day/",
       "note": "Newest sources found are from 2020 (about 20 hashers at a Lubrín meet, newcomers welcomed) plus undated English-language club postings on Angloinfo (https://angloinfo.com/costa-del-sol/discussions/sport-leisure). Could not confirm the chapter is still active in 2026."
+    },
+    {
+      "name": "Club Ciclista Deportivo Mojácar",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "es"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/mojacarbikeccd",
+      "website": null,
+      "source": "https://www.facebook.com/mojacarbikeccd",
+      "note": null
+    },
+    {
+      "name": "C.C. Garrucha",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/c-c-garrucha-31523",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/c-c-garrucha-31523",
+      "note": "Road & MTB club in neighbouring Garrucha; English description on Strava."
+    },
+    {
+      "name": "Mojacar Walking Group",
+      "sport": "other",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "en"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/mojacarwalking/",
+      "website": "https://mojacarwalkinggroup.com",
+      "source": "https://www.facebook.com/mojacarwalking/",
+      "note": "Walking/hiking group; schedule not shown in results."
+    },
+    {
+      "name": "Pets and Pedals",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "en"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/mojacarcyclingholidays/",
+      "website": null,
+      "source": "https://www.facebook.com/mojacarcyclingholidays/",
+      "note": "Cycle guide service in Mojácar and surroundings (also pet sitting)."
     }
   ],
   "beaches": [
@@ -314,5 +432,119 @@
     "credit": "INDALOMANIA",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_pueblo_de_Moj%C3%A1car_-_compacto_-_panoramio.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "Almeria Expats",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/almeriaexpats",
+      "source": "https://www.facebook.com/almeriaexpats",
+      "note": "\"The social club for English speaking expatriates living in Almeria, Spain\" - province-wide, not sport-specific."
+    },
+    {
+      "name": "Expats in Almeria, Spain",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/ExpatslivinginAlneria/",
+      "source": "https://www.facebook.com/ExpatslivinginAlneria/",
+      "note": "\"A place to share experiences, learn, celebrate, unwind and keep in touch with expats\"; general, not sport-specific."
+    },
+    {
+      "name": "Mojácar cycling club (Strava club 234154, name not shown)",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 79,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/234154",
+      "source": "https://www.strava.com/clubs/234154",
+      "note": "Strava club for cycling in and around Mojácar; 79 members shown in the result."
+    },
+    {
+      "name": "C.C. Garrucha",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/c-c-garrucha-31523",
+      "source": "https://www.strava.com/clubs/c-c-garrucha-31523",
+      "note": "\"Cycling Club (Road & MTB) from Garrucha City, Almeria, Spain\" - description in English; Garrucha adjoins Mojácar Playa."
+    },
+    {
+      "name": "Mojacar Walking Group",
+      "platform": "facebook",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/mojacarwalking/",
+      "source": "https://www.facebook.com/mojacarwalking/",
+      "note": "\"Walking in and around Mojacar, Almeria, Spain\"; posts route updates, own site mojacarwalkinggroup.com."
+    },
+    {
+      "name": "Club Ciclista Deportivo Mojácar",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/mojacarbikeccd",
+      "source": "https://www.facebook.com/mojacarbikeccd",
+      "note": "Local Spanish-language cycling club open to all enthusiasts; address listed on Calle Artesas 7."
+    },
+    {
+      "name": "Pets and Pedals (Mojácar cycling holidays)",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/mojacarcyclingholidays/",
+      "source": "https://www.facebook.com/mojacarcyclingholidays/",
+      "note": "Commercial cycle guide (plus pet sitting) in Mojácar and surrounding areas; English."
+    },
+    {
+      "name": "Costa Almería News",
+      "platform": "facebook",
+      "topic": "general",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/CostaAlmeriaNews/",
+      "source": "https://www.facebook.com/CostaAlmeriaNews/",
+      "note": "English-language newspaper for Almería province since 2005, tagged to Mojácar - useful for local event listings, not a sports group."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Mojácar received a \"Bike Territory\" certification in June 2026, alongside the launch of promenade e-bike rental.",
+      "source": "https://euroweeklynews.com/2026/06/08/hoppy-travels-explore-mojacar-with-new-electric-bike-rental-service/"
+    },
+    {
+      "text": "A Strava club ran a \"Gran Fondo Costa Almeria Cycling Week\" (1-8 May 2019) using Mojácar village as meet-up point; no newer edition found.",
+      "source": "https://www.strava.com/clubs/450082/group_events/385298"
+    },
+    {
+      "text": "No specialist road-bike shop, carbon road-bike rental or cycling café was found in Mojácar, Garrucha, Vera or Turre; nearest road-bike rental surfaced is in Almería city.",
+      "source": "https://www.yumping.com/en/deals/bike-rental/almeria/road-bike-rental-in-almeria-1-day--o60394"
+    },
+    {
+      "text": "Epic Road Rides and the Parador de Mojácar both promote the town as a winter road-cycling base, but no guided training-camp operator based there was found.",
+      "source": "https://epicroadrides.com/destinations/cycling-spain/cycling-andalucia-costa-almeria"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched (domains blocked for the search tool); the only Reddit hit was an r/Malaga MTB thread, and no r/Almeria or Nerja subreddit was seen.",
+      "source": "https://libreddit.winscloud.net/r/Malaga/comments/1gp6qku/mtb_question"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "Small scene: a 79-member Strava cycling club, a local Spanish cycling club, Garrucha's road/MTB club and an English-speaking walking group, plus general Almería expat pages. No running club, no specialist bike shop or road-bike rental, no cycling café and no training-camp operator were found; the biggest signal is Titan Desert basing 570 riders there in October 2026."
 }

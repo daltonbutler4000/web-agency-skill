@@ -144,6 +144,42 @@
         "lon": null,
         "url": null,
         "source": "https://seemallorca.com/activities/cycling/ciclos-quintana-s-arenal-and-playa-de-palma"
+      },
+      {
+        "name": "Tribe (Tribe Mallorca)",
+        "type": "running-shop",
+        "note": "Specialist running, trail and triathlon store (On dealer) with individual shoe fitting, at Gremi Hortolans 15, Son Rossinyol estate.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/thetribeconcept/",
+        "source": "https://www.mallorca.com/de/verzeichnis/firma/tribe-palma-4gudmyni"
+      },
+      {
+        "name": "The Workshop Cafe",
+        "type": "cafe",
+        "note": "Cyclist café at Carrer Magalhaes 1 that also rents road bikes.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://epicroadrides.com/cycling-blog/mallorcas-best-cafes-coffee-stops/"
+      },
+      {
+        "name": "Giant Palma",
+        "type": "shop",
+        "note": "Giant brand store with its own 432-member Strava club.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.strava.com/clubs/1178091",
+        "source": "https://www.strava.com/clubs/1178091"
+      },
+      {
+        "name": "Palma on Bike",
+        "type": "rental",
+        "note": "Bike rental and tours near Plaça de la Reina.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://seemallorca.com/activities/report/bike-hire-in-palma-de-mallorca"
       }
     ],
     "groupRides": [
@@ -604,6 +640,122 @@
       "website": null,
       "source": "https://openwaterpedia.com/wiki/Mallorca_Open_Swim",
       "note": "Island-wide open-water swimming group founded by Boris Nowalski offering swim routes around Mallorca; regular Palma meet-ups not confirmed."
+    },
+    {
+      "name": "C.E. Spartan's Mallorca",
+      "sport": "trail",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/438240",
+      "instagram": null,
+      "facebook": null,
+      "website": "https://spartansacademymallorca.com",
+      "source": "https://www.strava.com/clubs/438240",
+      "note": "Trail running and running club, 67 Strava members."
+    },
+    {
+      "name": "Illes Cycling Club",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "free",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/illes-cycling-club-494508",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.tour-magazin.de/en/event/people-and-types/cycling-scene-mallorca-the-natives/",
+      "note": "Road and MTB club in Marratxí beside Palma, ~588 Strava members; founder says no membership fees, membership required for club rides and races."
+    },
+    {
+      "name": "Giant Palma",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/1178091",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/1178091",
+      "note": "Store-linked cycling club, 432 Strava members; ride schedule not shown."
+    },
+    {
+      "name": "Transcend Run Club",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": "Saturdays",
+      "meetingPoint": null,
+      "distancePace": "all levels",
+      "social": null,
+      "strava": "https://www.strava.com/clubs/1797762",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/1797762",
+      "note": "Social running group in Palma."
+    },
+    {
+      "name": "Club Triatlón HDG",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/243604",
+      "note": "Private triathlon club, 11 Strava members."
+    },
+    {
+      "name": "The Mallorca Hiking & Outdoors Group",
+      "sport": "other",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.meetup.com/MallorcaHikingGroup/",
+      "source": "https://www.meetup.com/MallorcaHikingGroup/",
+      "note": "Meetup group (~2,500 members) for hiking, trail running, climbing; current activity not confirmed."
     }
   ],
   "beaches": [
@@ -777,5 +929,243 @@
     "credit": "Thomas Wolf, www.foto-tw.de",
     "license": "CC BY-SA 3.0 de",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathedrale_von_Palma.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "Café du Cycliste Mallorca",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 2171,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/565617",
+      "source": "https://www.strava.com/clubs/565617",
+      "note": "Shop/café club; group rides from Plaça del Rosari incl. weekly Cortado Rides and Mallorca 312 warm-up rides."
+    },
+    {
+      "name": "Hollyday Running",
+      "platform": "strava",
+      "topic": "running",
+      "members": 491,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/hollydayrunning",
+      "source": "https://www.strava.com/clubs/hollydayrunning",
+      "note": "Strava page of the existing Hollyday Run Club; social runs Sunday and Tuesday mornings, coordinated via WhatsApp."
+    },
+    {
+      "name": "Illes Cycling Club",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 588,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/illes-cycling-club-494508",
+      "source": "https://www.strava.com/clubs/illes-cycling-club-494508",
+      "note": "Verified road + MTB club based in Marratxí next to Palma; Tour Magazin feature says no membership fee."
+    },
+    {
+      "name": "Giant Palma",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 432,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/1178091",
+      "source": "https://www.strava.com/clubs/1178091",
+      "note": "Shop-linked cycling club focused on routes around the island."
+    },
+    {
+      "name": "PR Club / C.E. Palmarunners",
+      "platform": "strava",
+      "topic": "multi",
+      "members": 567,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.strava.com/clubs/157513",
+      "note": "Triathlon, cycling, trail and running club; member count shown in search summary, exact Strava URL ambiguous between clubs/157513 and clubs/243604."
+    },
+    {
+      "name": "C.E. Spartan's Mallorca",
+      "platform": "strava",
+      "topic": "trail",
+      "members": 67,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/438240",
+      "source": "https://www.strava.com/clubs/438240",
+      "note": "Trail running and running club; website spartansacademymallorca.com."
+    },
+    {
+      "name": "Transcend Run Club",
+      "platform": "strava",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/1797762",
+      "source": "https://www.strava.com/clubs/1797762",
+      "note": "Social running group in Palma, meets Saturdays, all levels."
+    },
+    {
+      "name": "Pas Normal Studios Mallorca",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/684458",
+      "source": "https://www.strava.com/clubs/684458",
+      "note": "Strava club of the Santa Catalina store; Tuesday and Thursday rides from the store, also hosts \"PNS Vuelta a Mallorca\" events."
+    },
+    {
+      "name": "Tempo Cycle Club",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/tempocyclehub",
+      "source": "https://www.strava.com/clubs/tempocyclehub",
+      "note": "Private, invitation-only Strava club."
+    },
+    {
+      "name": "Duetciclismoenmallorca",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/duetciclismoenmallorca-106729",
+      "source": "https://www.strava.com/clubs/duetciclismoenmallorca-106729",
+      "note": "Palma cycling club also listed as triathlon club; details thin."
+    },
+    {
+      "name": "Club Triatlón HDG",
+      "platform": "strava",
+      "topic": "triathlon",
+      "members": 11,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": null,
+      "source": "https://www.strava.com/clubs/243604",
+      "note": "Small private triathlon club in Palma; exact Strava URL not confirmed."
+    },
+    {
+      "name": "Mallorca Expats",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": 9792,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/MallorcaExpats",
+      "source": "https://www.facebook.com/MallorcaExpats",
+      "note": "Private island-wide expat group (Palma address) for helping each other and meeting up; not sport-specific."
+    },
+    {
+      "name": "Club Esportiu Palmarunners",
+      "platform": "facebook",
+      "topic": "multi",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/palmarunners/",
+      "source": "https://www.facebook.com/palmarunners/",
+      "note": "Training group and club for running, trail, triathlon and cycling; page in Spanish/Catalan; base at C/ de Jesús 27 per mallorca.com."
+    },
+    {
+      "name": "MallorcaTrail",
+      "platform": "facebook",
+      "topic": "trail",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/MallorcaTrail/",
+      "source": "https://www.facebook.com/MallorcaTrail/",
+      "note": "Trail-running and ultra-endurance coaching page."
+    },
+    {
+      "name": "RunMallorca",
+      "platform": "facebook",
+      "topic": "trail",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/RunMallorca/",
+      "source": "https://www.facebook.com/RunMallorca/",
+      "note": "Guided trail-running tours in the Serra de Tramuntana."
+    },
+    {
+      "name": "Port de Palma Triathlon Mallorca",
+      "platform": "facebook",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/people/Port-de-Palma-Triathlon-Mallorca/100045235796332/",
+      "source": "https://www.facebook.com/people/Port-de-Palma-Triathlon-Mallorca/100045235796332/",
+      "note": "Event page for a triathlon in the port of Palma (2024 edition listed)."
+    },
+    {
+      "name": "The Mallorca Hiking & Outdoors Group",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": 2500,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.meetup.com/MallorcaHikingGroup/",
+      "source": "https://www.meetup.com/MallorcaHikingGroup/",
+      "note": "Private Palma-based group for hiking, trail running, climbing, via ferrata; another Meetup listing shows ~2,782; only visible event in snapshot was from 2022, so activity uncertain."
+    },
+    {
+      "name": "Meetup de Senderismo en Palma",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": 3890,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.meetup.com/meetup-de-senderismo-en-palma/",
+      "source": "https://www.meetup.com/meetup-de-senderismo-en-palma/",
+      "note": "Large hiking group, events mostly in Spanish, includes multi-day trips."
+    },
+    {
+      "name": "Mallorca Explorers",
+      "platform": "meetup",
+      "topic": "multi",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.meetup.com/Mallorca-Explorers-Meetup/",
+      "source": "https://www.meetup.com/Mallorca-Explorers-Meetup/",
+      "note": "Day hikes, bike rides and social meals, aimed at ages 45-60; mostly Spanish/Catalan."
+    },
+    {
+      "name": "Active Exploring Meetup Group",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.meetup.com/Active-Exploring-Meetup-Group/",
+      "source": "https://www.meetup.com/Active-Exploring-Meetup-Group/",
+      "note": "Hiking and wellness retreats, normally in Mallorca."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Rapha, Pas Normal Studios and Café du Cycliste all run clubhouses/stores with club rides in central Palma, and the Café du Cycliste Strava club alone shows about 2,171 members.",
+      "source": "https://www.strava.com/clubs/565617"
+    },
+    {
+      "text": "Meetup lists two large Palma hiking groups (about 2,500 and 3,890 members) but no dedicated expat cycling club; cycling group rides are found via the brand clubhouses and Strava instead.",
+      "source": "https://www.meetup.com/MallorcaHikingGroup/"
+    },
+    {
+      "text": "reddit.com could not be searched in this environment, so r/mallorca size and its cycling/running threads are unverified.",
+      "source": "https://www.cyclechat.net/threads/mallorca-cycling-groups.220157"
+    }
+  ],
+  "otherEvents": [],
+  "sceneSummary": "Palma has by far the largest and most international scene on the island: beyond the 17 clubs already listed, Strava shows further sizeable clubs (Café du Cycliste 2,171, Illes Cycling Club 588, Palmarunners 567, Hollyday 491, Giant Palma 432), a 9,792-member Mallorca Expats Facebook group and Meetup hiking groups of 2,500-3,900. A specialist running/trail/triathlon store (Tribe) exists alongside the brand cycling clubhouses. Not found: any Reddit data (reddit.com and internations.org were blocked), a dedicated English-speaking cycling Facebook group, or an open-water swim group beyond what was already listed."
 }

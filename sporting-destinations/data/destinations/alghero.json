@@ -185,7 +185,17 @@
         "source": "https://no.wikiloc.com/cycling-trails/shardana-bike-monte-mannu-loop-tour-62km-1200m-6384444"
       }
     ],
-    "places": [],
+    "places": [
+      {
+        "name": "Raggi di Sardegna Rent a Bike & Tours",
+        "type": "rental",
+        "note": "Alghero bike rental and tour operator rated 4.9 from 295 reviews on Lokki; listing shows city/trekking/e-bikes, road bikes not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.lokki.rent/en/rental-point/raggi-di-sardegna-rent-a-bike-and-tours",
+        "source": "https://www.lokki.rent/en/rental-point/raggi-di-sardegna-rent-a-bike-and-tours"
+      }
+    ],
     "groupRides": [],
     "events": [
       {
@@ -232,6 +242,13 @@
         "distances": null,
         "url": null,
         "source": "https://www.unionesarda.it/news-sardegna/sassari-provincia/alguerunway-tutti-in-pista-per-i-piccoli-ricoverati-in-pediatria-oqxsygyp"
+      },
+      {
+        "name": "Alghero Half Marathon",
+        "month": "September",
+        "note": "27 Sep 2026, 21 km start 9.40 from Scalo Tarantiello by the port; organised by ASD Alghero Marathon. Field size not shown.",
+        "url": null,
+        "source": "https://calendario.fidal.it/files/REGOLAMENTO AHM 2026.pdf"
       }
     ]
   },
@@ -292,6 +309,111 @@
       "website": "https://www.skedaddle.com/uk/classicroad/holiday/Classic_Road_Rides/Italy_-_Sardinia_-_Coastal_Explorer_-_Road_Cycling_Holiday/137/view.rails",
       "source": "https://www.skedaddle.com/uk/classicroad/holiday/Classic_Road_Rides/Italy_-_Sardinia_-_Coastal_Explorer_-_Road_Cycling_Holiday/137/view.rails",
       "note": "UK tour operator running an 8-day guided road holiday that includes the Alghero-Bosa coast road; a visiting tour, not a resident club. Guide language not explicitly confirmed."
+    },
+    {
+      "name": "SardiniaCycling",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/30841",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/30841",
+      "note": "Licensed tour operator (since 2008) specialising in cycling holidays in Sardinia; about 682 Strava members."
+    },
+    {
+      "name": "Sardegna Dentro ASD",
+      "sport": "other",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/sardegnadentroescursioni/",
+      "website": null,
+      "source": "https://www.facebook.com/sardegnadentroescursioni/",
+      "note": "Alghero outdoor association: trekking, 4x4 and MTB."
+    },
+    {
+      "name": "Mistral DH Team Alghero",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/p/Mistral-DH-Team-Alghero-100065473929766/",
+      "website": null,
+      "source": "https://www.facebook.com/p/Mistral-DH-Team-Alghero-100065473929766/",
+      "note": "Downhill MTB club, FCI affiliated; not road cycling."
+    },
+    {
+      "name": "Cyclefiesta - Sardinia Coast to Coast",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://cyclefiesta.com/cycling-holidays/sardinia.htm",
+      "source": "https://cyclefiesta.com/cycling-holidays/sardinia.htm",
+      "note": "8-day self-guided tour starting from a hotel on the edge of Alghero old town; road bikes, hybrids or e-bikes supplied."
+    },
+    {
+      "name": "Cycling Safaris - North Sardinia Grand Tour Sportive",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://cyclingsafaris.com/itinerary/italy-northern-sardinia-sportive/",
+      "source": "https://cyclingsafaris.com/itinerary/italy-northern-sardinia-sportive/",
+      "note": "Guided and self-guided road tour of about 500 km in 8 days; road bike hire listed at EUR 210 in the 2026 PDF."
     }
   ],
   "beaches": [
@@ -451,5 +573,130 @@
     "credit": "Gianni Careddu",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alghero_-_Panorama_(02).jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "SardiniaCycling",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 682,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/30841",
+      "source": "https://www.strava.com/clubs/30841",
+      "note": "Island-wide Strava club of a licensed cycling-holiday tour operator founded 2008; not tied to one town."
+    },
+    {
+      "name": "C.N. Vilafranca Triatlo",
+      "platform": "strava",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/120400",
+      "source": "https://www.strava.com/clubs/120400",
+      "note": "Strava lists it under Alghero, Sassari, but the Catalan name suggests a mislocated club; treat as doubtful."
+    },
+    {
+      "name": "ASD Alghero Bike",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/algherobike/",
+      "source": "https://www.facebook.com/algherobike/",
+      "note": "Facebook page of the existing club: in Alghero since 2004, FCI cycling school covering MTB, road, cyclocross, gravel and downhill."
+    },
+    {
+      "name": "Sardegna Dentro asd",
+      "platform": "facebook",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/sardegnadentroescursioni/",
+      "source": "https://www.facebook.com/sardegnadentroescursioni/",
+      "note": "Alghero-based ASD organising trekking, 4x4 and MTB outings."
+    },
+    {
+      "name": "Mistral DH Team Alghero",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/p/Mistral-DH-Team-Alghero-100065473929766/",
+      "source": "https://www.facebook.com/p/Mistral-DH-Team-Alghero-100065473929766/",
+      "note": "FCI-affiliated downhill MTB club racing regionally and nationally."
+    },
+    {
+      "name": "Exploralghero",
+      "platform": "facebook",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/exploralgheroescursioni/",
+      "source": "https://www.facebook.com/exploralgheroescursioni/",
+      "note": "Guided excursions including trekking around Alghero; language not shown."
+    },
+    {
+      "name": "Alghero English Conversation",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/algheroenglishconversationalmonbarbistrot/",
+      "source": "https://www.facebook.com/algheroenglishconversationalmonbarbistrot/",
+      "note": "Casual weekly English-conversation meet-up; the only English-speaking social group found, not sport-specific."
+    },
+    {
+      "name": "Ocean Tribe Watersport Alghero",
+      "platform": "facebook",
+      "topic": "swimming",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/oceantribealghero",
+      "source": "https://www.facebook.com/oceantribealghero",
+      "note": "Windsurf, kayak and SUP courses, rental and excursions (water sports, not open-water swim club)."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Alghero hosted the WTCS round and the first IRONMAN 70.3 Alghero on the same weekend in June 2026, with roughly 2,800-3,000 athletes from 91 countries; the 70.3 returns on 30 May 2027.",
+      "source": "https://www.unionesarda.it/sport/ironman-grande-successo-ad-alghero-arrivederci-al-2027-dagcdbvr"
+    },
+    {
+      "text": "Several English-language road-cycling tour operators (Cyclefiesta, Skedaddle, Cycling Safaris, Tripsite) start or route tours through Alghero and the Alghero-Bosa coast road, but no fixed training-camp base or cycling hotel was found.",
+      "source": "https://cyclefiesta.com/cycling-holidays/sardinia.htm"
+    },
+    {
+      "text": "No Alghero-based road-cycling or running club was found on Strava; the only Alghero-tagged clubs were a virtual challenge team and a probably mislocated triathlon club.",
+      "source": "https://www.strava.com/clubs/cycleagues_team-pastana-106687?hl=en-GB"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched (domains blocked for the search tool), so no subreddit or InterNations data was collected for Sardinia.",
+      "source": "https://www.strava.com/clubs/30841"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "IRONMAN 70.3 Alghero Sardegna",
+      "month": "June",
+      "note": "2,800 participants. First edition 7 June 2026, sold out; sources give 2,800+ to 3,000 athletes from 91 countries. Next edition announced for 30 May 2027.",
+      "url": "https://www.sardegnaturismo.it/it/eventi/ironman-703-alghero",
+      "source": "https://www.unionesarda.it/sport/ironman-grande-successo-ad-alghero-arrivederci-al-2027-dagcdbvr"
+    },
+    {
+      "name": "World Triathlon Championship Series Alghero",
+      "month": "June",
+      "note": "Elite WTCS round held in Alghero (2025 and again the day before the 2026 Ironman 70.3).",
+      "url": "https://triathlon.org/events/wtcs/alghero",
+      "source": "https://triathlon.org/events/wtcs/alghero"
+    }
+  ],
+  "sceneSummary": "Event profile is far bigger than the resident club scene: WTCS and a sold-out IRONMAN 70.3 (about 3,000 athletes from 91 countries, returning May 2027), a September half marathon, and several English-language road-cycling tour operators using Alghero as a start point. Locally only ASD Alghero Bike, a downhill team and trekking/outdoor ASDs surfaced, all in Italian. No road-cycling or running Strava club, no run crew, no specialist road-bike shop or confirmed road-bike rental, no cycling cafe and no sporting expat group were found."
 }

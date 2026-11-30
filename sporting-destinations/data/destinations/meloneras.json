@@ -108,6 +108,69 @@
         "lon": null,
         "url": "https://www.eatsleepcycle.com/bike-hire/bike-rental-gran-canaria",
         "source": "https://www.eatsleepcycle.com/bike-hire/bike-rental-gran-canaria"
+      },
+      {
+        "name": "Grupo Canary Athletes (Vecindario)",
+        "type": "running-shop",
+        "note": "On Running dealer at C/ Insular 48, Vecindario, the nearest specialist running retailer found for the south (about midway between Las Palmas and Maspalomas).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mystore411.com/store/view/1113238139/Spain/On-Running-Shoes-Las-Palmas-de-Gran-Canaria"
+      },
+      {
+        "name": "Life On 2 Wheels",
+        "type": "rental",
+        "note": "Bike rental, workshop and guided-tour/cycling-holiday operator in Maspalomas.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/lifeon2wheels.eu/",
+        "source": "https://www.facebook.com/lifeon2wheels.eu/"
+      },
+      {
+        "name": "Bike 10Mil (CicloSur)",
+        "type": "shop",
+        "note": "Cycling business in San Bartolomé de Tirajana selling road bikes and organising tours.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.strava.com/clubs/bike10mil",
+        "source": "https://www.strava.com/clubs/bike10mil"
+      },
+      {
+        "name": "Sadia's Bikes",
+        "type": "rental",
+        "note": "General bike rental at Avenida de Italia 21, Playa del Inglés; no road bikes mentioned, so of limited use to a road cyclist.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/en/mountain-biking/sadias-bikes--e19626914"
+      },
+      {
+        "name": "Café with a view of the Soria dam (Mogán)",
+        "type": "cafe",
+        "note": "One of the most-used road-cycling café stops on Komoot (4.9 from 151 ratings), on the Soria climb inland from Arguineguín.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.komoot.com/highlight/417038"
+      },
+      {
+        "name": "Bar La Cuevita (San Bartolomé de Tirajana)",
+        "type": "cafe",
+        "note": "Komoot road-cycling highlight recommended by 94 of 97 road cyclists; local bar on the classic climb from Maspalomas.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.komoot.com/highlight/417038"
+      },
+      {
+        "name": "La Bikina Bakery (Santa Lucía de Tirajana)",
+        "type": "cafe",
+        "note": "Bakery-café where Komoot reviewers report meeting many cyclists for cake and coffee.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.komoot.com/highlight/417038"
       }
     ],
     "groupRides": [
@@ -145,6 +208,13 @@
         "note": "Mass-start hill climb from Telde to the island summit (30 May edition reported by RTVC).",
         "url": null,
         "source": "https://rtvc.es/telde-acoge-este-domingo-la-salida-a-la-escalada-al-pico-de-las-nieves/"
+      },
+      {
+        "name": "EPIC Gran Canaria",
+        "month": "March",
+        "note": "680 participants. Ninth edition (2026) reported 680 cyclists from 28 countries; RTVC separately reported 500 places selling out in 6 hours.",
+        "url": null,
+        "source": "https://maspalomas24h.uk/Article/10008/The-ninth-Epic-Gran-Canaria-sees-a-surge-in-participation--reaching-680-cyclists-from-28-countries."
       }
     ]
   },
@@ -183,6 +253,13 @@
         "distances": "half distance + standard/short distance (check official site)",
         "url": "https://challengefamily.com/races/challenge-mogan-gran-canaria/",
         "source": "https://running.life/es/carrera/challenge-mogan-gran-canaria"
+      },
+      {
+        "name": "Gran Canaria Maspalomas Marathon",
+        "month": "November",
+        "note": "600 participants. Second edition had 600+ marathon runners (year not shown); a race listing says it was not organised in 2024 and no 2026 edition was found, so status is uncertain.",
+        "url": null,
+        "source": "https://rtvc.es/segunda-edicion-de-la-gran-canaria-maspalomas-marathon/"
       }
     ]
   },
@@ -250,6 +327,128 @@
       "website": null,
       "source": "https://www.strava.com/clubs/strava-running-gran-canaria-67312?hl=en-GB",
       "note": "Online Strava club for runners/hikers living on the island ('RUN FREE!'); no confirmed in-person meet-ups."
+    },
+    {
+      "name": "ItalyTeam-Gran Canaria",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/ItalyTeamGranCanaria/",
+      "website": null,
+      "source": "https://www.facebook.com/ItalyTeamGranCanaria/",
+      "note": "Group of Italian amateur cyclists living in Maspalomas; no ride schedule shown in results."
+    },
+    {
+      "name": "Life On 2 Wheels Bikes and Tours",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/lifeon2wheels",
+      "instagram": null,
+      "facebook": "https://www.facebook.com/lifeon2wheels.eu/",
+      "website": null,
+      "source": "https://www.strava.com/clubs/lifeon2wheels",
+      "note": "Maspalomas / San Bartolomé de Tirajana operator: guided cycling tours, bike rental, workshop and cycling holidays."
+    },
+    {
+      "name": "Bike 10Mil (CicloSur)",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/bike10mil",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/bike10mil",
+      "note": "San Bartolomé de Tirajana cycling business that sells road bikes and organises tours; has its own Strava club."
+    },
+    {
+      "name": "Gran Canaria Cycling (grancanariacycling.com)",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/gran-canaria-cycling-503974",
+      "instagram": null,
+      "facebook": "https://www.facebook.com/grancanariacycling/",
+      "website": "https://grancanariacycling.com",
+      "source": "https://www.facebook.com/grancanariacycling/",
+      "note": "Maspalomas-listed cycling holidays and tours operator with a 364-member Strava club."
+    },
+    {
+      "name": "Bike Tours Gran Canaria",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/BikeToursGranCanaria/",
+      "website": null,
+      "source": "https://www.facebook.com/BikeToursGranCanaria/",
+      "note": "Guided bike tour operator listed in Maspalomas; no further detail shown."
+    },
+    {
+      "name": "Rocky Adventure",
+      "sport": "other",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Swedish"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/Rocky.Adventure/",
+      "website": null,
+      "source": "https://www.facebook.com/Rocky.Adventure/",
+      "note": "Hiking tour and event company running hikes from Maspalomas since 1996; page is in Swedish."
     }
   ],
   "beaches": [
@@ -406,5 +605,172 @@
     "credit": "Ángel Miguel Sánchez",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faro_Maspalomas.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "STRAVA Running Gran Canaria",
+      "platform": "strava",
+      "topic": "running",
+      "members": 2169,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/strava-running-gran-canaria-67312",
+      "source": "https://www.strava.com/clubs/strava-running-gran-canaria-67312",
+      "note": "Already in the data file as a club; added here only for the member count. Description is in Spanish (running, mountain, nature, island residents)."
+    },
+    {
+      "name": "Strava Gran Canaria",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 2400,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://m.strava.com/clubs/strava-gran-canaria-6826",
+      "source": "https://m.strava.com/clubs/strava-gran-canaria-6826",
+      "note": "Island-wide road cycling club, English description ('cyclists who ride the finest roads in the island of Gran Canaria'); count shown as 'about 2,400'."
+    },
+    {
+      "name": "Gran Canaria Cycling",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 364,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/gran-canaria-cycling-503974",
+      "source": "https://www.strava.com/clubs/gran-canaria-cycling-503974",
+      "note": "Strava club of the Maspalomas-listed cycling holiday/tour business grancanariacycling.com; leaderboard shows international riders."
+    },
+    {
+      "name": "EPIC GRAN CANARIA",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 605,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/309938",
+      "source": "https://www.strava.com/clubs/309938",
+      "note": "Maspalomas-listed club of the Epic Gran Canaria gran fondo / stage event; description text still refers to the 2019 edition."
+    },
+    {
+      "name": "Gran Canaria Maspalomas Marathon (official)",
+      "platform": "strava",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/gran-canaria-maspalomas-marathon-official-945417",
+      "source": "https://www.strava.com/clubs/gran-canaria-maspalomas-marathon-official-945417",
+      "note": "Official runners' group of the Maspalomas Marathon (San Bartolomé de Tirajana); current status of the race itself is unclear."
+    },
+    {
+      "name": "Arista Eventos",
+      "platform": "strava",
+      "topic": "trail",
+      "members": 192,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/AristaEventos",
+      "source": "https://www.strava.com/clubs/AristaEventos",
+      "note": "Club of the Las Palmas-based organiser of Transgrancanaria, LPA Trail, Transgrancanaria Bike, Artenara Trail."
+    },
+    {
+      "name": "ItalyTeam-Gran Canaria",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/ItalyTeamGranCanaria/",
+      "source": "https://www.facebook.com/ItalyTeamGranCanaria/",
+      "note": "Facebook page of Italian amateur road cyclists resident in Maspalomas (page text in Italian)."
+    },
+    {
+      "name": "Gran Canaria Cycling (Facebook page)",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/grancanariacycling/",
+      "source": "https://www.facebook.com/grancanariacycling/",
+      "note": "Page listed in Maspalomas promoting cycling holidays and tours; a business page, not a members' group."
+    },
+    {
+      "name": "Cycle Gran Canaria",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/CycleGranCanaria/",
+      "source": "https://www.facebook.com/CycleGranCanaria/",
+      "note": "English-named island cycling page; no detail shown in results."
+    },
+    {
+      "name": "MTB Gran Canaria",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/mtbgc/",
+      "source": "https://www.facebook.com/mtbgc/",
+      "note": "Mountain-bike page for the island; no detail shown."
+    },
+    {
+      "name": "Challenge Family Triathlon",
+      "platform": "strava",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/1108533",
+      "source": "https://www.strava.com/clubs/1108533",
+      "note": "International Challenge Family club that posts about the Anfi Challenge Mogán-Gran Canaria race; not a local club."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Tadej Pogačar spent a week training in Gran Canaria in December before the 2026 season, per Cyclingnews.",
+      "source": "https://www.cyclingnews.com/pro-cycling/training-camps/teams-are-desperate-to-hit-the-ground-running-in-2026-why-cyclings-elites-are-already-pushing-hard-in-december-training-camps"
+    },
+    {
+      "text": "A former INEOS sports director (Tosatto) called Gran Canaria the best overall place for pro winter training because of mild temperatures and varied terrain.",
+      "source": "https://cyclinguptodate.com/cycling/why-is-almost-every-team-training-in-spain-former-ineos-sports-director-gives-the-reasons"
+    },
+    {
+      "text": "A new UCI 2.1 stage race across Gran Canaria and Tenerife planned for January 2027 was postponed to January 2028.",
+      "source": "https://www.domestiquecycling.com/en/news/inaugural-canary-islands-stage-race-postponed-until-january-2028/"
+    },
+    {
+      "text": "No current team-by-team evidence was found of WorldTour squads holding winter 2026-27 camps specifically in Maspalomas; most teams base in mainland Spain (Calpe, Dénia, Benidorm).",
+      "source": "https://www.domestiquecycling.com/en/news/pogacar-vingegaard-and-evenepoel-among-worldtour-stars-heading-to-spain-for-pre-season/"
+    },
+    {
+      "text": "Free Motion runs daily guided road rides starting around 9:15-9:30 from its Playa del Inglés shop and lists several shops across the south of the island.",
+      "source": "https://www.free-motion.com/en/gran-canaria/tours/road_bike-palmitos_ayagaures/11482732"
+    },
+    {
+      "text": "Eat Sleep Cycle's Gran Canaria road-bike hire was a temporary pop-up from 1 January to 28 February 2026, so it may not operate outside that window.",
+      "source": "https://www.eatsleepcycle.com/bike-hire/bike-rental-gran-canaria"
+    },
+    {
+      "text": "Transgrancanaria 2026 sold out its quota (marathon distance in 54 hours) and the organiser closed registration citing environmental impact.",
+      "source": "https://transgrancanaria.net/en/the-north-face-transgrancanaria-2026-sells-out-entries-for-its-27th-edition/"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched from this environment, so no subreddit or InterNations data was gathered for Gran Canaria.",
+      "source": "https://www.strava.com/clubs/strava-running-gran-canaria-67312"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "Maspalomas Open Water",
+      "month": "September",
+      "note": "500 participants. 15th edition in 2026 drew more than 500 swimmers.",
+      "url": null,
+      "source": "https://diariodeavisos.elespanol.com/2026/09/maspalomas-open-water-2026-reune-a-mas-de-500-nadadores-en-su-15a-edicion/"
+    }
+  ],
+  "sceneSummary": "Meloneras shares Maspalomas's operators and events and hosts the Transgrancanaria expo at ExpoMeloneras, but nothing based in Meloneras itself was found. Expect to use Playa del Inglés shops and guided rides; cyclists' coffee stops are inland (San Bartolomé de Tirajana, Santa Lucía, Soria). Not found: any club, crew, shop or online group specific to Meloneras."
 }

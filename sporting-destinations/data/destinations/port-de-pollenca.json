@@ -98,6 +98,123 @@
         "lon": null,
         "url": null,
         "source": "https://www.lastminute.com/travel-inspiration/europe/majorca/bike-rental-pollenca"
+      },
+      {
+        "name": "Bike Island Mallorca",
+        "type": "cafe",
+        "note": "Central rental shop with bike café: coffee, route planning, live cycling on TV.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.seemallorca.com/cycle-hire/bike-island-mallorca-ctcle-hire-port-de-pollenca-(puerto-pollensa)-715973"
+      },
+      {
+        "name": "Pro Cycle Hire",
+        "type": "rental",
+        "note": "Road-bike rental shop at Carrer del Corb Marí 6 (home of Pro Cycle Cafe) with guided group rides; road bikes listed EUR 17-45/day.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/p/Pro-Cycle-Hire-Mallorca-100054605313311/",
+        "source": "https://www.mallorca.com/de/verzeichnis/firma/pro-cycle-hire-port-de-pollenca"
+      },
+      {
+        "name": "2GoCycling",
+        "type": "shop",
+        "note": "Bike shop, workshop, rental and guided rides; aggregator mentions an in-store coffee shop.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/2GoCycling",
+        "source": "https://www.facebook.com/2GoCycling"
+      },
+      {
+        "name": "Pollensa Cycling (Pollença Cycling Centre)",
+        "type": "shop",
+        "note": "Road-bike specialists: hire, tours, workshop and shop.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/pollensacycling/",
+        "source": "https://www.seemallorca.com/activities/cycling/pollenca-cycling-centre-port-de-pollenca"
+      },
+      {
+        "name": "Ultimate Bike Hire",
+        "type": "rental",
+        "note": "Road bike rental with delivery to accommodation.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://seemallorca.com/cycle-hire/ultimate-bike-road-bike-hire-port-de-pollenca-(puerto-pollensa)-731675"
+      },
+      {
+        "name": "Rent March Bike Hire",
+        "type": "rental",
+        "note": "Road, MTB, city and e-bike hire at Carrer de Joan XXIII 89.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/en/directory/business/rent-march-bike-hire-port-de-pollenca"
+      },
+      {
+        "name": "Formentor Rent Bike",
+        "type": "rental",
+        "note": "Cyclist-focused rental at Carrer de les Monges 6 with technical support for rides and training.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/en/directory/business/formentor-rent-bike-port-de-pollenca-rie3xigy"
+      },
+      {
+        "name": "54/11 bikeholiday Port de Pollença",
+        "type": "rental",
+        "note": "Road, gravel and e-bike rental at Carrer de Roger de Llúria 2, online reservation.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/en/directory/business/5411-bikeholiday-port-de-pollenca-port-de-pollenca-ic54o2i8"
+      },
+      {
+        "name": "The Bike Lounge Mallorca",
+        "type": "rental",
+        "note": "Seasonal bike business at Carrer de la Gola 20 (listing said closed for winter, reopening 1 March 2026).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/en/directory/business/the-bike-lounge-mallorca-closed-for-the-winter-we-re-open-1st-march-2026-port-de-pollenca-7rtiuqge"
+      },
+      {
+        "name": "Bike Experience Mallorca",
+        "type": "rental",
+        "note": "Rental shop in Puerto de Pollensa.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/bike.experience/",
+        "source": "https://www.facebook.com/bike.experience/"
+      },
+      {
+        "name": "Pro Am Cycles",
+        "type": "shop",
+        "note": "British family-run cycling business established 2005.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/ProAmCycles/",
+        "source": "https://www.facebook.com/ProAmCycles/"
+      },
+      {
+        "name": "Gran Cafe 1919",
+        "type": "cafe",
+        "note": "Seafront café on Passeig d'Anglada Camarasa, open out of season and reputedly a Team Sky coffee stop.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://epicroadrides.com/cycling-blog/mallorcas-best-cafes-coffee-stops/"
+      },
+      {
+        "name": "Tolo's",
+        "type": "cafe",
+        "note": "Beach-view restaurant known as a cyclists' refuelling/lunch stop.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://epicroadrides.com/cycling-blog/mallorcas-best-cafes-coffee-stops/"
       }
     ],
     "groupRides": [
@@ -108,7 +225,22 @@
         "source": "https://www.lastminute.com/travel-inspiration/europe/majorca/bike-rental-pollenca"
       }
     ],
-    "events": []
+    "events": [
+      {
+        "name": "Mallorca 312 OK Mobility",
+        "month": "April",
+        "note": "8,500 participants. Starts/finishes in Playa de Muro next to Alcúdia (312/226/167 km); 2026 ran 25 April with 8,500 riders; 2027 (24 April) sold out all 8,500 places within minutes.",
+        "url": "https://mallorca312.com/en/condiciones-especificas",
+        "source": "https://www.majorcadailybulletin.com/holiday/attractions/2026/10/07/146387/mallorca-312-sells-all-8500-places-for-2027-minutes.html"
+      },
+      {
+        "name": "Trofeo Pollença - Port d'Andratx (Challenge Mallorca)",
+        "month": "January",
+        "note": "Professional one-day race; 27 Jan 2024 edition listed.",
+        "url": "https://www.procyclingstats.com/location/pollenca",
+        "source": "https://www.procyclingstats.com/location/pollenca"
+      }
+    ]
   },
   "running": {
     "overview": "Running is flat and scenic rather than organised: the seafront Passeig de Colom and the Pine Walk give several kilometres of traffic-free running, and a cycle/walking track links the port with Pollença town. No running club or social run group based in the port was found.",
@@ -195,6 +327,168 @@
       "website": null,
       "source": "https://www.lastminute.com/travel-inspiration/europe/majorca/bike-rental-pollenca",
       "note": "Shop-led group rides listed in a travel guide; schedule not confirmed with the shop."
+    },
+    {
+      "name": "The Mallorca Hiking & Outdoors Group",
+      "sport": "other",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.meetup.com/MallorcaHikingGroup/",
+      "source": "https://www.meetup.com/MallorcaHikingGroup/",
+      "note": "Meetup group (~2,500 members) for hiking, trail running, climbing; current activity not confirmed."
+    },
+    {
+      "name": "Sa Calobra Cycling Club",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/sa-calobra-cycling-club-510986",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/sa-calobra-cycling-club-510986",
+      "note": "Pollença-based amateur club started 2018; private Strava club with ~184 members."
+    },
+    {
+      "name": "Villa Veloco",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/veloco",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/veloco",
+      "note": "Cycling villa in Port de Pollença with a Strava club for its friends and clients."
+    },
+    {
+      "name": "Stuart Hall Cycling",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/Stuarthallcycling",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/Stuarthallcycling",
+      "note": "Guided cycling-trip operator listed in Pollença."
+    },
+    {
+      "name": "Mallorca Cycling Holidays (Mallorca Cycling Clubhouse)",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/mallorcacyclingclubhouse/",
+      "website": null,
+      "source": "https://www.facebook.com/mallorcacyclingclubhouse/",
+      "note": "Cycling holidays, club house and bike hire in Puerto de Pollença; group rates."
+    },
+    {
+      "name": "2GoCycling guided rides",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/2GoCycling",
+      "website": null,
+      "source": "https://www.facebook.com/2GoCycling",
+      "note": "Shop/workshop/rental that also runs guided rides."
+    },
+    {
+      "name": "Arrivo Cycling",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/ArrivoCycling/",
+      "website": null,
+      "source": "https://www.facebook.com/ArrivoCycling/",
+      "note": "Cycling plans and breaks operator."
+    },
+    {
+      "name": "Endurance Nation Mallorca cycling camp",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.wetravel.com/trips/mallorca-camp-2025-endurance-nation-29183533",
+      "source": "https://www.wetravel.com/trips/mallorca-camp-2025-endurance-nation-29183533",
+      "note": "US coaching group runs an autumn camp based in Port Pollença (2025 session listed at $3,499)."
     }
   ],
   "beaches": [],
@@ -294,5 +588,178 @@
     "credit": "No machine-readable author provided. Ryanl~commonswiki assumed (based on copyrig",
     "license": "CC BY 2.5",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porto-pollensa.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "Mallorca Expats",
+      "platform": "facebook",
+      "topic": "expat",
+      "members": 9792,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/MallorcaExpats",
+      "source": "https://www.facebook.com/MallorcaExpats",
+      "note": "Private island-wide expat group (Palma address) for helping each other and meeting up; not sport-specific."
+    },
+    {
+      "name": "The Mallorca Hiking & Outdoors Group",
+      "platform": "meetup",
+      "topic": "hiking",
+      "members": 2500,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.meetup.com/MallorcaHikingGroup/",
+      "source": "https://www.meetup.com/MallorcaHikingGroup/",
+      "note": "Private Palma-based group for hiking, trail running, climbing, via ferrata; another Meetup listing shows ~2,782; only visible event in snapshot was from 2022, so activity uncertain."
+    },
+    {
+      "name": "Sa Calobra Cycling Club",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 184,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/sa-calobra-cycling-club-510986",
+      "source": "https://www.strava.com/clubs/sa-calobra-cycling-club-510986",
+      "note": "Verified but private club based in Pollença, started 2018 for amateur riders."
+    },
+    {
+      "name": "Villa Veloco",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/veloco",
+      "source": "https://www.strava.com/clubs/veloco",
+      "note": "Club for friends and clients of the Villa Veloco cycling villa in Port de Pollença."
+    },
+    {
+      "name": "Stuart Hall Cycling",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/Stuarthallcycling",
+      "source": "https://www.strava.com/clubs/Stuarthallcycling",
+      "note": "Strava club of a guided cycling-trip operator listed in Pollença, for guests of its trips."
+    },
+    {
+      "name": "pollensacycling.com (Pollensa Cycling)",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/pollensacycling/",
+      "source": "https://www.facebook.com/pollensacycling/",
+      "note": "Business page: hire, tours, workshop, shop."
+    },
+    {
+      "name": "Mallorca Cycling Holidays (Mallorca Cycling Clubhouse)",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/mallorcacyclingclubhouse/",
+      "source": "https://www.facebook.com/mallorcacyclingclubhouse/",
+      "note": "Cycling holidays, club house and bike hire from Puerto de Pollença."
+    },
+    {
+      "name": "Pro Cycle Hire Mallorca",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/p/Pro-Cycle-Hire-Mallorca-100054605313311/",
+      "source": "https://www.facebook.com/p/Pro-Cycle-Hire-Mallorca-100054605313311/",
+      "note": "Rental shop page (the shop behind Pro Cycle Cafe)."
+    },
+    {
+      "name": "2GoCycling",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/2GoCycling",
+      "source": "https://www.facebook.com/2GoCycling",
+      "note": "Bike shop, workshop, rentals and guided rides in Puerto de Pollensa."
+    },
+    {
+      "name": "Arrivo Cycling",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/ArrivoCycling/",
+      "source": "https://www.facebook.com/ArrivoCycling/",
+      "note": "Cycling breaks operator on Carrer Pare Vives, Pollença."
+    },
+    {
+      "name": "Bike Experience Mallorca",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/bike.experience/",
+      "source": "https://www.facebook.com/bike.experience/",
+      "note": "Rental shop in Puerto de Pollensa."
+    },
+    {
+      "name": "Pro Am Cycles",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/ProAmCycles/",
+      "source": "https://www.facebook.com/ProAmCycles/",
+      "note": "British family-run cycling business, established 2005."
+    },
+    {
+      "name": "Bicycling Mallorca",
+      "platform": "facebook",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/bicyclingmallorca",
+      "source": "https://www.facebook.com/bicyclingmallorca",
+      "note": "Guided multi-day MTB/road/gravel routes; lists Puerto de Pollensa and Puerto de Alcúdia among locations."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Directory and search results show roughly ten separate bike rental/shop businesses in Port de Pollença (Pro Cycle Hire, 2GoCycling, Bike Island, Pollensa Cycling, Ultimate Bike Hire, Rent March, Formentor Rent Bike, 54/11, Bike Lounge, Bike Experience, Pro Am Cycles).",
+      "source": "https://www.mallorca.com/en/directory/bike_rental/port-de-pollenca"
+    },
+    {
+      "text": "Cycling press names Port de Pollença as the base for the Formentor lighthouse ride and for commercial camps (Team Sky-branded ride camps, Endurance Nation); pro teams such as Sky, Astana and Canyon-SRAM are cited as having trained on the island.",
+      "source": "https://www.cyclingweekly.com/routes/cycling-in-mallorca-377800"
+    },
+    {
+      "text": "Club Pollença, descended from a cycling club founded in 1910, is now a cultural centre whose membership includes many foreign (especially British) residents.",
+      "source": "https://www.majorcadailybulletin.com/news/local/2022/01/29/96547/the-remarkable-club-pollensa.html"
+    },
+    {
+      "text": "No running, triathlon or open-water club based in Port de Pollença was found; the scene is cycling businesses plus hotels (e.g. PortBlue Club Pollentia) marketing to triathletes.",
+      "source": "https://www.portbluehotels.com/?p=4081"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "Audere Swimrun Port de Pollença",
+      "month": null,
+      "note": "Swimrun starting at the port's military base; date and field size not shown.",
+      "url": null,
+      "source": "https://www.spain.info/en/top/sporting-events-balearic-islands/"
+    }
+  ],
+  "sceneSummary": "The physical cycling infrastructure is very dense for a small resort (around ten rental/shop businesses, bike cafés, British-run operators, camp organisers) and clearly English-speaking, but it is commercial and seasonal rather than club-based. Online communities are small: the only resident-style club found is the private Sa Calobra Cycling Club (184 on Strava), plus operator clubs like Villa Veloco. No running, triathlon or swimming club, no local Facebook sport group and no member-count evidence of a year-round community was found."
 }

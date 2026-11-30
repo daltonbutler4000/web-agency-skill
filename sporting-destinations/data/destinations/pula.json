@@ -23,7 +23,26 @@
     "roadQuality": null,
     "traffic": null,
     "climbs": [],
-    "places": [],
+    "places": [
+      {
+        "name": "Pro Bike Pula",
+        "type": "rental",
+        "note": "Bike rental and guided MTB/road excursions for 10+ years at Corso Vittorio Emanuele 118, Pula.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.yumping.com/en/mountain-biking/pro-bike-pula--e19632981",
+        "source": "https://www.yumping.com/en/mountain-biking/pro-bike-pula--e19632981"
+      },
+      {
+        "name": "CCT Bike Rental (Pula delivery)",
+        "type": "rental",
+        "note": "Road-bike rental service listing Pula as a Sardinia location; booking 3+ days ahead, minimum 3 rental days.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.cctbikerental.com/location/sardinia-bike-rentals/",
+        "source": "https://www.cctbikerental.com/location/sardinia-bike-rentals/"
+      }
+    ],
     "groupRides": [],
     "events": [
       {
@@ -56,10 +75,109 @@
         "distances": null,
         "url": null,
         "source": "https://www.initaly.it/en/articolo/orienteering-4-research-sardinia-2026-calendario-eventi-e-iniziative-12590"
+      },
+      {
+        "name": "Nora Mountain Trail",
+        "month": "April",
+        "note": "ITRA-listed trail race in Pula, 19 Apr 2026; long course 41.84 km with 1,639 m ascent plus shorter distances.",
+        "url": "https://gotrail.run/en/race/nora-mountain-trail",
+        "source": "https://itra.run/Races/RaceDetails/Nora.Mountain.Trail.Long/2026/117652"
+      },
+      {
+        "name": "Chia21 Half Marathon (Chia Sport Week)",
+        "month": "April",
+        "note": "21/10/5 km in Chia (Domus de Maria, the next bay west of Pula), late April; Ahotu lists race size 500-999. Same week hosts the ChiaTri triathlon.",
+        "url": "https://www.finishers.com/en/event/chia-21-chia-half-marathon",
+        "source": "https://ahotu.com/event/chia21-half-marathon"
       }
     ]
   },
-  "clubs": [],
+  "clubs": [
+    {
+      "name": "SardiniaCycling",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/30841",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/30841",
+      "note": "Licensed tour operator (since 2008) specialising in cycling holidays in Sardinia; about 682 Strava members."
+    },
+    {
+      "name": "Team Picci",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/117252",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/117252",
+      "note": "Cycling club listed on Strava in Pula; no schedule or size shown."
+    },
+    {
+      "name": "PULA Trekking & Mountain Bike",
+      "sport": "other",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/people/PULA-Trekking-Mountain-Bike/100063605469672/",
+      "website": null,
+      "source": "https://www.facebook.com/people/PULA-Trekking-Mountain-Bike/100063605469672/",
+      "note": "Guided trekking and MTB excursions in the Pixinamanna forests; unclear whether an ASD or a guide business."
+    },
+    {
+      "name": "Forte Village Triathlon Academy",
+      "sport": "triathlon",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.breakingtravelnews.com/news/article/forte-village-signs-degasperi-for-new-triathlon-academy/",
+      "note": "Resort academy fronted by Ironman winner Alessandro Degasperi, free for resort guests; a travel-agency guide lists a 24-25 Oct 2026 edition plus a cycling academy. Resort guests only."
+    }
+  ],
   "beaches": [
     {
       "name": "Nora",
@@ -185,5 +303,64 @@
     "credit": "Olaf Tausch",
     "license": "CC BY 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pula_Schirme_06.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "SardiniaCycling",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 682,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/30841",
+      "source": "https://www.strava.com/clubs/30841",
+      "note": "Island-wide Strava club of a licensed cycling-holiday tour operator founded 2008; not tied to one town."
+    },
+    {
+      "name": "Team Picci",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/117252",
+      "source": "https://www.strava.com/clubs/117252",
+      "note": "Only Strava club found listed in Pula; no further details shown."
+    },
+    {
+      "name": "PULA Trekking & Mountain Bike",
+      "platform": "facebook",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/people/PULA-Trekking-Mountain-Bike/100063605469672/",
+      "source": "https://www.facebook.com/people/PULA-Trekking-Mountain-Bike/100063605469672/",
+      "note": "Guided trekking, MTB and dog-trekking in the Pixinamanna forest park behind Pula."
+    }
+  ],
+  "signals": [
+    {
+      "text": "Forte Village resort at Santa Margherita di Pula runs guest sports academies (triathlon with Alessandro Degasperi, cycling, swimming) and hosts the Challenge Forte Village middle-distance triathlon each October.",
+      "source": "https://www.healingholidays.com/blog/forte-village-guide-and-expert-faq"
+    },
+    {
+      "text": "Chia Laguna Resort near Pula offers only mountain-bike rental and guided MTB tours, not road bikes.",
+      "source": "https://www.chialagunaresort.com/en/?p=3014"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched (domains blocked for the search tool), so no subreddit or InterNations data was collected for Sardinia.",
+      "source": "https://www.strava.com/clubs/30841"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "Challenge Forte Village Sardinia",
+      "month": "October",
+      "note": "Middle-distance triathlon (1.9/90/21 km) at Forte Village, Santa Margherita di Pula, 25 Oct 2026; 41 pros started in 2025; 2027 listed for 23-24 Oct. Age-group numbers not shown.",
+      "url": "https://www.k226.com/events/eventitem.aspx?id=2109",
+      "source": "https://www.k226.com/events/eventitem.aspx?id=2109"
+    }
+  ],
+  "sceneSummary": "Very thin local scene: one unnamed-size Strava cycling club (Team Picci), one trekking/MTB guide page and one rental/guiding shop (Pro Bike Pula). The sporting activity is resort- and event-driven - Forte Village academies, the Challenge Forte Village triathlon in October, Nora Mountain Trail in April and Chia21/ChiaTri nearby - and is international but only for visitors. No running club, no Facebook sport group, no English-speaking community, no specialist running or road-bike shop and no cycling cafe were found."
 }

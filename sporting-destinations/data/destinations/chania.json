@@ -80,6 +80,33 @@
         "lon": null,
         "url": null,
         "source": "https://www.tripadvisor.co.uk/Attraction_Review-g189415-d33004246-Reviews-Ride_Around_Chania-Chania_Town_Chania_Prefecture_Crete.html"
+      },
+      {
+        "name": "On by Chania Running Store (Kissamou 60)",
+        "type": "running-shop",
+        "note": "Listed as an On Running dealer at Kissamou 60, Chania 73136, stocking trail models (Cloudventure); the only running-specific store found in Chania, known only from a dealer directory.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mystore411.com/store/view/1113238333/Greece/On-Running-Shoes-Chania"
+      },
+      {
+        "name": "Karistianis Lifestyle Co.",
+        "type": "outdoor-shop",
+        "note": "Large Chania shop mixing hiking clothes/shoes with everyday wear (Helly Hansen, Odlo); recommended by a Crete walking guide.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.discoveronfoot.com/blog/629872_walking-shoes-hiking-gear-on-crete"
+      },
+      {
+        "name": "CCT Bike Rental (Chania listings)",
+        "type": "rental",
+        "note": "Rental platform listing road bikes for the Chania area, including Wilier and carbon Scott Addict (Shimano 105) models.",
+        "lat": null,
+        "lon": null,
+        "url": "https://cctbikerental.com/",
+        "source": "https://cctbikerental.com/all-rentals/page/162"
       }
     ],
     "groupRides": [
@@ -97,6 +124,13 @@
         "note": "Reported for May 2025; a federation-style road race, not a gran fondo.",
         "url": null,
         "source": "https://www.discovercrete.com/blog/spring-cycling-tour-in-platanias"
+      },
+      {
+        "name": "Tour of Crete cyclosportive",
+        "month": "May",
+        "note": "Multi-day cyclosportive tour (12-17 May 2019 and a 2020 edition seen as Strava group events); current status not confirmed.",
+        "url": "https://www.facebook.com/thetourofcrete/",
+        "source": "https://www.strava.com/clubs/124152/group_events/397081"
       }
     ]
   },
@@ -149,6 +183,20 @@
         "distances": null,
         "url": null,
         "source": "https://athletopia.com/?p=7129"
+      },
+      {
+        "name": "Crete Marathon (Chania) - marathon, 10 km, 5 km, 2.5 km",
+        "month": "April",
+        "note": "3,800 participants. 10th edition on 19 April 2026 reported a record 3,800 registered runners across all distances.",
+        "url": "https://crete-marathon.gr/",
+        "source": "https://www.discovercrete.com/blog/record-participation-for-the-anniversary-10th-international-crete-marathon-2026"
+      },
+      {
+        "name": "Sfakia Vertical Run",
+        "month": null,
+        "note": "Organised by Arkalos trail club; date and field size not shown.",
+        "url": null,
+        "source": "https://www.facebook.com/Arkalos.m.u.t.runners/"
       }
     ]
   },
@@ -342,6 +390,46 @@
       "website": null,
       "source": "https://www.pinkbike.com/directory/6467/hellas-bike/",
       "note": "Guided bike-trekking and mountain-bike tours, ~9 km west of Chania; MTB rather than road."
+    },
+    {
+      "name": "The Hermes Running Club of Chania",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/TheHermesRunningClubofChania/",
+      "website": null,
+      "source": "https://www.facebook.com/TheHermesRunningClubofChania/",
+      "note": "Only evidence is its English-language Facebook page; schedule, size and current activity unknown."
+    },
+    {
+      "name": "Παλαιόχωρα TRT Running Team",
+      "sport": "trail",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/paleochoratrt/",
+      "website": null,
+      "source": "https://www.facebook.com/paleochoratrt/",
+      "note": "Based in Palaiochora on the south-west coast, not in Chania town; organises a trail race and a half marathon."
     }
   ],
   "beaches": [
@@ -489,5 +577,160 @@
     "credit": "dronepicr",
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Old_Venetian_Harbour_in_Chania,_Greece.jpg"
-  }
+  },
+  "communities": [
+    {
+      "name": "Cannondale Club (Chania)",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 772,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/267712",
+      "source": "https://www.strava.com/clubs/267712",
+      "note": "Chania-located Strava club for Cannondale owners and cyclists in general; a second snapshot of the same club showed 721 members."
+    },
+    {
+      "name": "Downhill Team Chania",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/downhill-team-chania-125474",
+      "source": "https://www.strava.com/clubs/downhill-team-chania-125474",
+      "note": "Private Strava club in Chania; downhill MTB, not road."
+    },
+    {
+      "name": "Cretan riders - Cycling in Crete Greece",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 556,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "confirmed",
+      "url": "https://www.strava.com/clubs/124152",
+      "source": "https://www.strava.com/clubs/124152",
+      "note": "Island-wide club (road, MTB, trekking) with English title/description; posts race announcements and training rides, incl. Tour of Crete and Minoan Feat events (latest events seen dated 2019-2020)."
+    },
+    {
+      "name": "Crete Cycling (Crete Region club)",
+      "platform": "strava",
+      "topic": "cycling",
+      "members": 223,
+      "membersAsOf": "search result, Nov 2026",
+      "englishSpeaking": "unknown",
+      "url": "https://www.strava.com/clubs/244274",
+      "source": "https://www.strava.com/clubs/244274",
+      "note": "Crete-wide Strava cycling club; name as reported in the search summary."
+    },
+    {
+      "name": "The Hermes Running Club of Chania",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/TheHermesRunningClubofChania/",
+      "source": "https://www.facebook.com/TheHermesRunningClubofChania/",
+      "note": "Facebook page with English name and English self-description (\"runners who strive to get in shape\"); current activity and schedule not shown."
+    },
+    {
+      "name": "Arkalos Mountain/Ultra/Trail Runners",
+      "platform": "facebook",
+      "topic": "trail",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/Arkalos.m.u.t.runners/",
+      "source": "https://www.facebook.com/Arkalos.m.u.t.runners/",
+      "note": "Facebook page of the Chania trail club (already in data as a club); page text in English: \"official trail runners club based in Chania\", organiser of the Sfakia Vertical Run."
+    },
+    {
+      "name": "ChaniAthlon",
+      "platform": "facebook",
+      "topic": "triathlon",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/ChaniAthlon/",
+      "source": "https://www.facebook.com/ChaniAthlon/",
+      "note": "Page of the Chania triathlon race (sprint + Olympic); latest edition visible in results was the 4th, in 2019."
+    },
+    {
+      "name": "Παλαιόχωρα TRT Running Team",
+      "platform": "facebook",
+      "topic": "trail",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/paleochoratrt/",
+      "source": "https://www.facebook.com/paleochoratrt/",
+      "note": "Mountain and road runners in Palaiochora (SW Chania prefecture, well outside the city); organises a trail race and a half marathon."
+    },
+    {
+      "name": "Μαραθώνιος Κρήτης - Crete Marathon",
+      "platform": "facebook",
+      "topic": "running",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/@cretemarathon/",
+      "source": "https://www.facebook.com/@cretemarathon/",
+      "note": "Official Facebook page of the Chania-based Crete Marathon."
+    },
+    {
+      "name": "Cretan Wild",
+      "platform": "facebook",
+      "topic": "trail",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "confirmed",
+      "url": "https://www.facebook.com/cretanwild/",
+      "source": "https://www.facebook.com/cretanwild/",
+      "note": "English-language page of the Chania-based running/hiking tour operator (operator already in data)."
+    },
+    {
+      "name": "Hiking Creta",
+      "platform": "facebook",
+      "topic": "hiking",
+      "members": null,
+      "membersAsOf": null,
+      "englishSpeaking": "unknown",
+      "url": "https://www.facebook.com/Hikingcreta/",
+      "source": "https://www.facebook.com/Hikingcreta/",
+      "note": "Ski and hiking tours page with a Chania listing; commercial."
+    }
+  ],
+  "signals": [
+    {
+      "text": "An airline road-cycling guide says many cyclists choose Chania as their base on Crete even though Heraklion is the usual gateway.",
+      "source": "https://flyedelweiss.com/ch/en/destinations/tips/road-cycling/crete.html"
+    },
+    {
+      "text": "A BikeRadar forum thread on Chania notes that road-bike hire on the island is much more limited than MTB hire, with only a few places offering it.",
+      "source": "https://forum.bikeradar.com/discussion/comment/18955867/"
+    },
+    {
+      "text": "Expat guides describe Chania and nearby Apokoronas as the main expat area of Crete, with Facebook groups and organised social events, but no named group or member count surfaced.",
+      "source": "https://expatra.com/guides/greece/living-in-crete-as-an-expat/"
+    },
+    {
+      "text": "Reddit and InterNations could not be searched from this environment (domains blocked), and an open web search surfaced no r/crete thread on cycling, running or expats.",
+      "source": "https://www.strava.com/clubs/124152"
+    },
+    {
+      "text": "No Meetup group, Instagram run crew or dedicated cycling cafe was found for either town; the national Trexe Run Club lists chapters in Athens, Thessaloniki, Nicosia and Larnaca but none in Crete.",
+      "source": "https://www.instagram.com/trexerunclub/"
+    }
+  ],
+  "otherEvents": [
+    {
+      "name": "Chaniathlon triathlon (sprint and Olympic)",
+      "month": null,
+      "note": "Latest edition visible was the 4th in 2019; unclear whether it still runs.",
+      "url": "https://www.facebook.com/ChaniAthlon/",
+      "source": "https://www.facebook.com/ChaniAthlon/"
+    }
+  ],
+  "sceneSummary": "The online scene is small but real: a 772-member Cannondale Strava club located in Chania, the island-wide Cretan riders club (556), English-language Facebook pages for Hermes Running Club and Arkalos trail runners, and a marathon that drew a record 3,800 registrants in April 2026. It looks mostly local and Greek-run, with visitors served by commercial operators rather than open group rides. Not found: any Strava running club, a scheduled English-speaking group ride or run, a named expat Facebook group, a Meetup group, a cycling cafe, or a confirmed specialist road-bike shop (only an On dealer listing and an outdoor/lifestyle shop)."
 }
