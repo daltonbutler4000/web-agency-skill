@@ -351,6 +351,27 @@
       "website": null,
       "source": "https://www.strava.com/clubs/182450",
       "note": "Shop team of the AREABICI bike shop; 54 Strava members."
+    },
+    {
+      "name": "CAI Cefalù",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Annual programme of hikes and Montagnaterapia outings, incl. a Madonie traverse in May (2023 programme)",
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://archivio.cai.it/wp-content/uploads/2023/01/Programma-Attività-Cai-Cefalù-2023-RUOTA-LIBERA.pdf",
+      "note": "Only the 2023 programme was found."
     }
   ],
   "beaches": [
@@ -514,6 +535,14 @@
     "transport": {
       "value": 6,
       "rationale": "Frequent, fast train to Palermo and a rail route to the airport, but local and inland buses are sparse."
+    },
+    "hiking": {
+      "value": 7,
+      "rationale": "A proper hill from the door and a high mountain park behind the town, comparable to Palma's access to the Tramuntana."
+    },
+    "swimming": {
+      "value": 4,
+      "rationale": "Good summer sea swimming and an occasional race, but no pool or swim club was found."
     }
   },
   "photo": {
@@ -581,7 +610,15 @@
       "source": "https://www.reddit.com/"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "GP Sicilia Open Water - Cefalù stage",
+      "month": null,
+      "note": "Third leg of the FIN/ASI circuit in the 2021 season; not listed among 2026 stops.",
+      "url": null,
+      "source": "https://www.blogsicilia.it/palermo/gp-sicilia-open-water-nuoto-cefalu/621938/"
+    }
+  ],
   "sceneSummary": "Small and local: one Strava club (AreaBici Racing Team, 54 members) tied to the AreaBici shop, a swimming club using the Isnello pool, and ASD Murialdo's October half marathon; the nearby Madonie add Castelbuono's 100-year-old international road race and trail races. Road-bike hire exists (including a carbon bike via Lokki/Affittula) but no training-camp operator, running club on Strava/Instagram, expat group or English-speaking sports community was found.",
   "transport": {
     "summary": "Cefalù is on the Palermo-Messina railway: about 21-23 regional trains a day to Palermo Centrale in roughly 50-56 minutes. The town itself is walkable, and SAIS buses leave from the station forecourt for the Madonie villages (Castelbuono, Geraci Siculo, Gangi) with a combined train+bus ticket since February 2025, though only a few runs a day. Good for a car-free life along the rail line, weak for the mountains.",
@@ -606,5 +643,64 @@
       "https://www.trenitalia.com/it/regionale/collegamenti-regionale/parco-delle-madonie.html",
       "https://regione.sicilia.it/index%2Ephp/la-regione-informa/madonie-arico-nuovi-collegamenti-treni-bus-scoprire-bellezze-territorio"
     ]
+  },
+  "hiking": {
+    "overview": "The Rocca di Cefalù (about 268 m) is climbed straight from the old town on a short, steep, ticketed path. Behind the town is the Madonie park, where Pizzo Carbonara is reached from Piano Battaglia and the Sentiero Italia passes through. A CAI Cefalù section publishes a yearly programme including a Madonie traverse.",
+    "routes": [
+      {
+        "name": "Rocca di Cefalù loop",
+        "distanceKm": 3.79,
+        "note": "Starts in town; about 1 h 20, easy paths but steep, past medieval walls; adult ticket reported as 5 EUR.",
+        "url": null,
+        "source": "https://www.komoot.com/de-de/smarttour/e963616762/rocca-di-cefalu",
+        "ascentM": 210
+      },
+      {
+        "name": "Rocca di Cefalù (longer version)",
+        "distanceKm": 4.3,
+        "note": "About 2 h 05, moderate, partly shaded.",
+        "url": null,
+        "source": "https://www.decathlon-outdoor.com/it/explore/italy/passeggiata-sulla-rocca-di-cefalu-687368c13e4eb",
+        "ascentM": 312
+      },
+      {
+        "name": "Pizzo Carbonara from Piano Battaglia (CAI trail 551)",
+        "distanceKm": 7.04,
+        "note": "Loop to the high point of the Madonie from Piano Battaglia; about 2 h 30 round trip without scrambling; distance from Komoot, ascent from the CAI sheet; driving distance from town not stated in sources.",
+        "url": "https://www.komoot.com/smarttour/3965428",
+        "source": "https://archivio.cai.it/wp-content/uploads/2020/07/47_scopriamo_nuovi_sentieri_sicilia-pizzocarbonara.pdf",
+        "ascentM": 380
+      },
+      {
+        "name": "Pizzo Carbonara and Pizzo Scalonazzo loop",
+        "distanceKm": 8.7,
+        "note": "Longer Komoot loop from Piano Battaglia in the Madonie park.",
+        "url": null,
+        "source": "https://www.komoot.com/smarttour/3965428",
+        "ascentM": 400
+      },
+      {
+        "name": "Sentiero Italia (stage Petralia Sottana - Piano Battaglia)",
+        "distanceKm": null,
+        "note": "The national long-distance trail crosses the Madonie; a Va' Sentiero stage page exists for Petralia Sottana to Piano Battaglia (details not shown in search results).",
+        "url": null,
+        "source": "https://www.vasentiero.org/stage/petralia-sottana-piano-battaglia",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "No public pool was found in Cefalù in two targeted searches; the nearest documented pools are in Palermo. Sea swimming is from the town beach, and Cefalù has hosted a stage of the GP Sicilia Open Water circuit.",
+    "pools": [],
+    "openWater": [
+      {
+        "name": "Cefalù seafront",
+        "distanceKm": null,
+        "note": "Venue of a GP Sicilia Open Water stage (third leg in the 2021 season per BlogSicilia).",
+        "url": null,
+        "source": "https://www.blogsicilia.it/palermo/gp-sicilia-open-water-nuoto-cefalu/621938/"
+      }
+    ],
+    "seaTemp": null
   }
 }

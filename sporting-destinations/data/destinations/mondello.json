@@ -271,6 +271,112 @@
       "website": "https://www.sicicla.com/",
       "source": "https://www.sicicla.com/excursions/the-coast-of-palermo-mondello-and-the-favorita-park/",
       "note": "Road bike rental (alloy and full-carbon; a booking-platform listing showed about EUR 60/day for carbon) plus guided and self-guided tours incl. Palermo coast, Mondello, Favorita and Monte Pellegrino MTB. Tour language not confirmed here."
+    },
+    {
+      "name": "CAI - Club Alpino Italiano, Sezione di Palermo",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Sunday treks and 'seniores' outings on Monte Pellegrino and Monte Gallo listed on Balarm",
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.balarm.it/eventi/una-domenica-di-trekking-alla-scoperta-di-monte-gallo-con-il-club-alpino-come-partecipare-116168",
+      "note": "No section website or 2026 programme surfaced in search."
+    },
+    {
+      "name": "TeLiMar",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://livesicilia.it/?p=1525062",
+      "note": "Palermo swimming and water-polo club whose swimmers enter Mondello open-water races; hosted the 2018 Italian masters open-water events; forced to train between Palermo and Terrasini during the pool closure."
+    },
+    {
+      "name": "Mimmo Ferrito Palermo",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.nuoto.com/wp-content/uploads/2022/05/mimmo_ferrito_miglio.pdf",
+      "note": "Palermo swimming club associated with a 'miglio' open-water race (2022 document)."
+    },
+    {
+      "name": "ASD Olympia",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://livesicilia.it/?p=1861346",
+      "note": "Organiser of the Palermo stage of Dominate The Water at Mondello."
+    },
+    {
+      "name": "Monte Pellegrino / Monte Gallo guided hikes (commercial, English)",
+      "sport": "hiking",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English",
+        "Italian"
+      ],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": "Bookable group walks, e.g. 8:30 start",
+      "meetingPoint": null,
+      "distancePace": "About 10 km and 500 m ascent on Monte Pellegrino",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.travelocity.com/things-to-do/palermo-treasures-of-monte-pellegrino.a51082450.activity-details",
+      "note": "Paid one-off tours, not a standing club."
     }
   ],
   "beaches": [
@@ -284,6 +390,46 @@
       "wikipediaTitle": "Mondello",
       "note": "Long bay beach in front of the village; described by visitors as beautiful but very chaotic in July and August. Sand colour was not confirmed by a source in this session.",
       "source": "https://www.komoot.com/highlight/2178310"
+    },
+    {
+      "name": "Barcarello (Sferracavallo)",
+      "sand": "mixed",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Alternates sand and rocks beside the fishing village of Sferracavallo and the Capo Gallo reserve.",
+      "source": "https://www.balarm.it/luoghi/spiaggia-di-barcarello-sferracavallo-palermo-2554"
+    },
+    {
+      "name": "Addaura",
+      "sand": "rocky",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Rocky rather than sandy shore between Mondello and Palermo.",
+      "source": "https://www.spiagge.it/magazine/le-spiagge-piu-belle-del-golfo-di-palermo/"
+    },
+    {
+      "name": "Arenella - Vergine Maria",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Free urban beach at the foot of Monte Pellegrino, rarely crowded and slowly being restored; sources differ on sand vs rock.",
+      "source": "https://www.balarm.it/luoghi/spiaggia-arenella-vergine-maria-palermo-2550"
+    },
+    {
+      "name": "Cala Gallo (Capo Gallo reserve)",
+      "sand": "rocky",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "No beach, only water-smoothed rocks; clear protected water for snorkelling.",
+      "source": "https://www.balarm.it/luoghi/cala-gallo-riserva-naturale-di-capo-gallo-palermo-2562"
     }
   ],
   "property": {
@@ -390,6 +536,14 @@
     "transport": {
       "value": 5,
       "rationale": "A single frequent-in-summer city bus line to Palermo with a history of winter cuts, no rail and no direct airport link."
+    },
+    "hiking": {
+      "value": 6,
+      "rationale": "Two reserves with marked paths flank the bay, but routes are short and bigger mountains need a drive."
+    },
+    "swimming": {
+      "value": 6,
+      "rationale": "A sheltered gulf with a real open-water race scene on the doorstep, held back by the closed 50 m pool and no confirmed year-round swim group."
     }
   },
   "photo": {
@@ -457,7 +611,57 @@
       "source": "https://www.reddit.com/"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "Dominate The Water - Mondello",
+      "month": "September/October",
+      "note": "Gregorio Paltrinieri's open-water circuit: 3 km on Saturday and Miglio Marino on Sunday; third Palermo edition 13-14 September (2025), an earlier one on 12-13 October.",
+      "url": null,
+      "source": "https://livesicilia.it/?p=1861346"
+    },
+    {
+      "name": "Traversata a nuoto del Golfo di Mondello",
+      "month": "October",
+      "note": "25th edition reported in a search summary; no technical swimwear or aids allowed; exact source page not identified.",
+      "url": null,
+      "source": null
+    },
+    {
+      "name": "Trofeo Mykeleya",
+      "month": null,
+      "note": "Historic 1.5 km race in the gulf, reported in a search summary; exact source page not identified.",
+      "url": null,
+      "source": null
+    },
+    {
+      "name": "Bagno di Santo Stefano",
+      "month": "December",
+      "note": "Sea swim on 26 December from the Antico Stabilimento Balneare.",
+      "url": null,
+      "source": "https://www.balarm.it/news/magazine/natale-in-spiaggia-a-mondello-bagno-di-santo-stefano-12024"
+    },
+    {
+      "name": "FINP open-water circuit stage, Mondello",
+      "month": null,
+      "note": "Paralympic federation national circuit stage with 500, 1500 and 3000 m (2023 and 2025).",
+      "url": null,
+      "source": "https://www.natatoria.com/MANIFESTAZIONI/1755/CIRCOLARE TAPPA CIRCUITO ITALIANO IN ACQUE LIBERE MONDELLO.pdf"
+    },
+    {
+      "name": "Sferra Swim",
+      "month": null,
+      "note": "Palermo open-water swim; only the headline surfaced.",
+      "url": null,
+      "source": "https://livesicilia.it/palermo-sferra-swim/"
+    },
+    {
+      "name": "Oceanman Palermo",
+      "month": null,
+      "note": "International open-water swim competition held in Palermo; only the headline surfaced, year unknown.",
+      "url": null,
+      "source": "https://livesicilia.it/palermo-ocenaman-competizione-nuoto-internazionale/"
+    }
+  ],
   "sceneSummary": "Mondello has no scene of its own in the results; it shares Palermo's clubs and rental shops and is the start of the Palermo International Half Marathon (about 2,100 registered, roughly two-thirds foreign). No Mondello-based club, shop, cycling café, triathlon or open-water event was found.",
   "transport": {
     "summary": "Mondello depends on AMAT city buses to Palermo: line 806 from Piazza Sturzo (behind the Politeama) is the main link, about 34 min, with stated frequencies between 10 and 20 minutes depending on season. The line has been cut or suspended in past winters, and other lines (544, 603, 606, 704) reach the area from other districts. There is no train or tram, so everything beyond Palermo means going into the centre first.",
@@ -478,5 +682,91 @@
       "https://www.balarm.it/news/rivoluzione-bus-a-palermo-la-linea-704-ti-porta-fino-a-mondello-il-nuovo-percorso-162834",
       "https://www.balarm.it/news/collegare-mondello-all-aeroporto-101-e-car-sharing-rivoluzione-amat-a-palermo-159269"
     ]
+  },
+  "hiking": {
+    "overview": "Mondello lies between Monte Pellegrino and the Capo Gallo reserve, so short coastal and hill walks start close to the beach. Longer mountain days mean Monte Cuccio behind Palermo or the Madonie park. CAI Palermo treks on Monte Gallo are advertised locally.",
+    "routes": [
+      {
+        "name": "Monte Gallo Semaphore trail",
+        "distanceKm": 6.3,
+        "note": "Through the Capo Gallo Nature Reserve with cliffs over the sea (Komoot listing).",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/50239/hiking-in-palermo",
+        "ascentM": null
+      },
+      {
+        "name": "Piano dello Stinco path, Riserva di Capo Gallo",
+        "distanceKm": 3,
+        "note": "About 2 hours, medium difficulty, inside the Capo Gallo reserve next to Mondello.",
+        "url": null,
+        "source": "https://travel.thewom.it/italia/sicilia/palermo/riserva-di-capo-gallo.html",
+        "ascentM": null
+      },
+      {
+        "name": "Monte Pellegrino ring tour",
+        "distanceKm": 9.7,
+        "note": "Moderate loop of about 3 hours on the limestone massif above the city (Komoot community figures).",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/50239/hiking-in-palermo",
+        "ascentM": 326
+      },
+      {
+        "name": "Sentiero della Rufuliata (Parco della Favorita to Monte Pellegrino)",
+        "distanceKm": null,
+        "note": "About 3 hours on forest tracks and paths up the west flank from the Favorita park; graded medium (E).",
+        "url": null,
+        "source": "https://turismo.cittametropolitana.pa.it/wp-content/uploads/sites/3/2022/05/programma-ita-sulle-orme-dei-Santi-di-Palermo.pdf",
+        "ascentM": 340
+      },
+      {
+        "name": "Pizzo Carbonara from Piano Battaglia (CAI trail 551)",
+        "distanceKm": 7.04,
+        "note": "Loop to the high point of the Madonie from Piano Battaglia; about 2 h 30 round trip without scrambling; distance from Komoot, ascent from the CAI sheet; driving distance from town not stated in sources.",
+        "url": "https://www.komoot.com/smarttour/3965428",
+        "source": "https://archivio.cai.it/wp-content/uploads/2020/07/47_scopriamo_nuovi_sentieri_sicilia-pizzocarbonara.pdf",
+        "ascentM": 380
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "The Gulf of Mondello is the focus of open-water swimming around Palermo, with the Dominate The Water races (3 km and Miglio Marino), a long-running gulf crossing and a Boxing Day swim. Summer and early-autumn open-water courses have been run by channel swimmer Mauro Giaconia. No pool was found in Mondello itself and Palermo's 50 m municipal pool is closed for renovation.",
+    "pools": [
+      {
+        "name": "Piscina Olimpionica Comunale, viale del Fante (Palermo)",
+        "distanceKm": null,
+        "note": "Two 50 m pools (indoor and outdoor) next to the Favorita park; closed for renovation since August 2024.",
+        "url": null,
+        "source": "https://www.balarm.it/luoghi/piscina-olimpionica-comunale-palermo-2674",
+        "lengthM": 50
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Gulf of Mondello",
+        "distanceKm": null,
+        "note": "Sheltered sandy gulf used for races over 1.5 km, a nautical mile and 3 km and for open-water courses.",
+        "url": null,
+        "source": "https://www.balarm.it/eventi/a-mondello-una-gara-di-nuoto-spettacolare-dominate-the-water-con-paltrinieri-140640"
+      },
+      {
+        "name": "Antico Stabilimento Balneare di Mondello",
+        "distanceKm": null,
+        "note": "Start point of the 26 December 'bagno di Santo Stefano' sea swim.",
+        "url": null,
+        "source": "https://www.balarm.it/news/magazine/natale-in-spiaggia-a-mondello-bagno-di-santo-stefano-12024"
+      },
+      {
+        "name": "Capo Gallo reserve",
+        "distanceKm": null,
+        "note": "Rocky coast with no sand; clear protected water for snorkelling.",
+        "url": null,
+        "source": "https://www.balarm.it/luoghi/cala-gallo-riserva-naturale-di-capo-gallo-palermo-2562"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14.6,
+      "summerC": 27.5,
+      "source": "https://seatemperature.info/mondello-water-temperature.html"
+    }
   }
 }

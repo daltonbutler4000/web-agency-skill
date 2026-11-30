@@ -128,9 +128,92 @@
       "website": null,
       "source": "https://tripaligner.com/countries/italy-15/destinations/catania-3431/places/sicily-cycling-club-16361596",
       "note": "Bike-travel company offering training camps, guided daily and group rides and carbon bike rental; a listing places it at Motta Sant'Anastasia near Catania (about 60-90 km north), so it is a regional operator, not based in Siracusa."
+    },
+    {
+      "name": "CAI Sezione di Siracusa",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.lasicilia.it/news/attualita/3013065/ad-erice-una-scintilla-accende-la-baita-del-cai-sentiero-italia-montagnaterapia-e-cura-del-paesaggio.html",
+      "note": "Listed among the 14 CAI sections in Sicily; no current programme found."
+    },
+    {
+      "name": "Circolo Canottieri Ortigia",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://siracusaoggi.it/nuoto-master-nove-ori-e-tre-argenti-per-lortigia-alla-coppa-santagata/?print=pdf",
+      "note": "Siracusa swimming and water-polo club with a masters swim team; lends its name to an open-water race off Ortigia."
     }
   ],
-  "beaches": [],
+  "beaches": [
+    {
+      "name": "Fontane Bianche",
+      "sand": "unknown",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Long sandy shore on a natural gulf between Siracusa and Avola with a shallow bottom.",
+      "source": "https://travel.thewom.it/italia/sicilia/siracusa/spiaggia-fontane-bianche.html"
+    },
+    {
+      "name": "Punta del Pero",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Small serviced beach south of Siracusa.",
+      "source": "https://www.spiagge.it/magazine/spiagge-piu-belle-siracusa/"
+    },
+    {
+      "name": "Ognina",
+      "sand": "rocky",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Cliffs and rock platforms dropping into deep blue water.",
+      "source": "https://www.spiagge.it/magazine/spiagge-piu-belle-siracusa/"
+    },
+    {
+      "name": "Arenella",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Crescent of fine golden sand towards Siracusa, mostly lidos with a free stretch.",
+      "source": "https://siviaggia.it/idee-di-viaggio/spiagge-migliori-siracusa-dintorni/290089/"
+    }
+  ],
   "property": {
     "pricePerSqmEur": {
       "value": 1338,
@@ -234,6 +317,14 @@
     "transport": {
       "value": 3,
       "rationale": "A handful of trains and one circular urban bus line, no hub, and services that drop out during works or off-season."
+    },
+    "hiking": {
+      "value": 5,
+      "rationale": "Close to the Cavagrande canyon but flat at the door and dependent on a car."
+    },
+    "swimming": {
+      "value": 5,
+      "rationale": "A calm shallow bay for summer swimming, but no pool, club or race in the resort itself."
     }
   },
   "photo": {
@@ -294,7 +385,22 @@
       "source": "https://www.reddit.com/"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "GP Sicilia Open Water - Siracusa (Ortigia) stage",
+      "month": null,
+      "note": "80 participants. Double race (mezzofondo and mile) named for Circolo Canottieri Ortigia and the Zen solarium; 80 athletes in one edition; Siracusa was a 2026 stop per Quotidiano di Ragusa.",
+      "url": null,
+      "source": "https://siracusaoggi.it/nuoto-in-acque-libere-80-atleti-si-contendono-la-vittoria/?print=pdf"
+    },
+    {
+      "name": "GP Sicilia Open Water - Avola stage",
+      "month": "September",
+      "note": "5 km and 2 km from Lido Eden plus a relay from the Tonnara; Avola was again a stop in the 2026 season.",
+      "url": null,
+      "source": "https://www.blogsicilia.it/siracusa/nuoto-gp-sicily-open-water-alle-fasi-finali-ad-avola-gara-conclusiva/634840/"
+    }
+  ],
   "sceneSummary": "Effectively nothing of its own: bike hire only as a hotel amenity, one FIDAL road race linking Cassibile and Fontane Bianche, and the pro-team camp resort (I Monasteri) a few kilometres inland. No clubs, shops, groups or events based in the resort were found; everything depends on Siracusa about 15 km north.",
   "transport": {
     "summary": "A beach suburb about 15 km south of Siracusa with its own small rail halt: roughly 13-16 direct trains a day (not all daily) to Siracusa in about 13 minutes and to Noto in 18-23 minutes. SAIS urban buses link Siracusa with Cassibile, one line being a circular via Fontane Bianche. During the June-December 2026 line works the rail-replacement buses skipped Fontane Bianche, and there are almost no shops or services on site off-season.",
@@ -318,5 +424,69 @@
       "https://www.rfi.it/it/news-e-media/infomobilita/avvisi/2026/6/15/linea-siracusa---modica---gela-.html",
       "https://siracusaoggi.it/siracusa-tre-pullman-da-50-posti-ad-emissioni-zero-per-fontane-bianche-epipoli-e-grottasanta/?print=pdf"
     ]
+  },
+  "hiking": {
+    "overview": "Fontane Bianche is a beach resort between Siracusa and Avola with no waymarked hills of its own. The nearest proper hiking is Cavagrande del Cassibile, with Pantalica and Vendicari as other day trips. Canyon walks suit the cooler months.",
+    "routes": [
+      {
+        "name": "Cavagrande del Cassibile loop",
+        "distanceKm": 11.1,
+        "note": "Komoot loop (about 4 h, graded hard) in the canyon reserve; the gorge drops about 300 m.",
+        "url": null,
+        "source": "https://www.komoot.com/guide/163710/hiking-around-nature-reserve-cavagrande-cassibile",
+        "ascentM": 370
+      },
+      {
+        "name": "Scala Cruci path to the Cavagrande pools",
+        "distanceKm": null,
+        "note": "Main descent from the Belvedere of Avola Antica; reported reopened in August 2024 with an entry ticket sold at the Belvedere, Carrubbella and Stallaini accesses; older pages still describe closures, so check status.",
+        "url": "https://travel.thewom.it/italia/sicilia/cavagrande-del-cassibile.html",
+        "source": "https://qds.it/siracusa-riserva-cavagrande-riapre-sentiero-scala-cruci/",
+        "ascentM": null
+      },
+      {
+        "name": "Necropolis of Pantalica loop",
+        "distanceKm": 12.2,
+        "note": "Demanding loop of about 3 h 50 through the UNESCO site in the Anapo valley (Komoot).",
+        "url": null,
+        "source": "https://www.komoot.com/guide/60123/hiking-in-siracusa",
+        "ascentM": 390
+      },
+      {
+        "name": "Vendicari reserve paths",
+        "distanceKm": null,
+        "note": "Well-kept flat paths between coastal lagoons rich in birdlife; no distance or ascent stated in sources.",
+        "url": null,
+        "source": "https://www.komoot.com/guide/60123/hiking-in-siracusa",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "The bay is a long sandy shore on a natural gulf with a shallow bottom, good for easy sea swimming in season. No pool was found locally; the Olympic pool in Siracusa and the new Priolo pool are the options. Open-water races take place in Siracusa and Avola on either side.",
+    "pools": [
+      {
+        "name": "Piscina Olimpionica 'Paolo Caldarella' (Siracusa)",
+        "distanceKm": null,
+        "note": "Outdoor Olympic pool with a 2026 public nuoto libero scheme; length not stated in results.",
+        "url": null,
+        "source": "https://static-www.comune.siracusa.it/wp-content/uploads/2026/03/avviso-nuoto-libero-signed.pdf",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Fontane Bianche bay",
+        "distanceKm": null,
+        "note": "Sandy natural gulf with shallow water, nicknamed the 'Caribbean of Siracusa'.",
+        "url": null,
+        "source": "https://travel.thewom.it/italia/sicilia/siracusa/spiaggia-fontane-bianche.html"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14.9,
+      "summerC": 26.9,
+      "source": "https://seatemperature.info/avola-water-temperature.html"
+    }
   }
 }

@@ -342,9 +342,71 @@
       "website": null,
       "source": "https://www.quotidianodiragusa.it/2022/08/03/sport/avola-gli-esordienti-dellasd-multicar-amaru-ancora-in-vetrina/",
       "note": "Youth racing cycling team reported racing in Avola (2020-2022 articles); home town not confirmed by the result - may be from Ragusa province."
+    },
+    {
+      "name": "CAI Sezione di Siracusa",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.lasicilia.it/news/attualita/3013065/ad-erice-una-scintilla-accende-la-baita-del-cai-sentiero-italia-montagnaterapia-e-cura-del-paesaggio.html",
+      "note": "Listed among the 14 CAI sections in Sicily; no current programme found."
     }
   ],
-  "beaches": [],
+  "beaches": [
+    {
+      "name": "Lido di Avola",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Wide soft-sand town beach with gently shelving water, walkable from the hexagonal centre.",
+      "source": "https://www.beachatlas.com/avola"
+    },
+    {
+      "name": "Pantanello",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Popular soft-sand beach with shallow water.",
+      "source": "https://www.beachatlas.com/avola"
+    },
+    {
+      "name": "Gallina",
+      "sand": "mixed",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Sand and pebbles with rocky sides, a few km north of Avola.",
+      "source": "https://www.spiagge.it/magazine/migliori-spiagge-avola/"
+    },
+    {
+      "name": "Calamosche (Vendicari reserve)",
+      "sand": "unknown",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Cove inside the Vendicari reserve between Noto and Marzamemi; not strictly an Avola beach.",
+      "source": "https://www.spiagge.it/magazine/migliori-spiagge-avola/"
+    }
+  ],
   "property": {
     "pricePerSqmEur": {
       "value": 1307,
@@ -448,6 +510,14 @@
     "transport": {
       "value": 4,
       "rationale": "Direct coaches to Siracusa, Catania and the airport plus a small rail station, but low frequency and no real hub or local bus network."
+    },
+    "hiking": {
+      "value": 6,
+      "rationale": "A spectacular canyon reserve on the doorstep, but little variety beyond it and access rules that change."
+    },
+    "swimming": {
+      "value": 5,
+      "rationale": "Easy sandy-beach sea swimming and a yearly open-water race, but no pool was found."
     }
   },
   "photo": {
@@ -530,7 +600,15 @@
       "source": "https://www.reddit.com/"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "GP Sicilia Open Water - Avola stage",
+      "month": "September",
+      "note": "5 km and 2 km from Lido Eden plus a relay from the Tonnara; Avola was again a stop in the 2026 season.",
+      "url": null,
+      "source": "https://www.blogsicilia.it/siracusa/nuoto-gp-sicily-open-water-alle-fasi-finali-ad-avola-gara-conclusiva/634840/"
+    }
+  ],
   "sceneSummary": "A small-town Italian scene: two athletics clubs (ASD Marathon Athletic Avola, ASD Atletica Avola), a November 10.55 km road race, one bike shop (CarusoBike) and an e-bike/tourist rental. No Strava club, no cycling club confirmed as Avola-based, no road-bike rental, no English-speaking or expat sports community was found.",
   "transport": {
     "summary": "Interbus coaches are the backbone: Avola to Siracusa (Corso Umberto) in 40-60 minutes several times a day, to Catania in about 1 h 20 min, and direct runs to Catania airport. Avola also has a station on the Siracusa-Noto-Gela regional railway (about 11 min from Fontane Bianche, 8 min to Noto on the pre-works timetable), with limited trains and bus replacement during the 2026 works. The town is flat and compact, so daily life is doable on foot or by bike, but trips out need timetable planning.",
@@ -559,5 +637,75 @@
       "https://www.omio.com/buses/avola/syracuse-od9yk",
       "https://www.e656.net/orario/treno/12916.html"
     ]
+  },
+  "hiking": {
+    "overview": "Avola sits below the Cavagrande del Cassibile reserve: the Scala Cruci path starts at the Belvedere of Avola Antica and descends about 300 m to the river pools. Trail access has been closed and reopened repeatedly and now carries an entry ticket. Vendicari's flat coastal paths and Pantalica are further day trips; summer heat makes spring and autumn the season.",
+    "routes": [
+      {
+        "name": "Scala Cruci path to the Cavagrande pools",
+        "distanceKm": null,
+        "note": "Main descent from the Belvedere of Avola Antica; reported reopened in August 2024 with an entry ticket sold at the Belvedere, Carrubbella and Stallaini accesses; older pages still describe closures, so check status.",
+        "url": "https://travel.thewom.it/italia/sicilia/cavagrande-del-cassibile.html",
+        "source": "https://qds.it/siracusa-riserva-cavagrande-riapre-sentiero-scala-cruci/",
+        "ascentM": null
+      },
+      {
+        "name": "Cavagrande del Cassibile loop",
+        "distanceKm": 11.1,
+        "note": "Komoot loop (about 4 h, graded hard) in the canyon reserve; the gorge drops about 300 m.",
+        "url": null,
+        "source": "https://www.komoot.com/guide/163710/hiking-around-nature-reserve-cavagrande-cassibile",
+        "ascentM": 370
+      },
+      {
+        "name": "Sentiero Carrubella (Cavagrande)",
+        "distanceKm": null,
+        "note": "Loop variants Carrubella A and B descend into the Cassibile gorge.",
+        "url": null,
+        "source": "https://it.wikivoyage.org/wiki/Riserva_naturale_orientata_Cavagrande_del_Cassibile",
+        "ascentM": null
+      },
+      {
+        "name": "Vendicari reserve paths",
+        "distanceKm": null,
+        "note": "Well-kept flat paths between coastal lagoons rich in birdlife; no distance or ascent stated in sources.",
+        "url": null,
+        "source": "https://www.komoot.com/guide/60123/hiking-in-siracusa",
+        "ascentM": null
+      },
+      {
+        "name": "Necropolis of Pantalica loop",
+        "distanceKm": 12.2,
+        "note": "Demanding loop of about 3 h 50 through the UNESCO site in the Anapo valley (Komoot).",
+        "url": null,
+        "source": "https://www.komoot.com/guide/60123/hiking-in-siracusa",
+        "ascentM": 390
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "No public pool was found in Avola in two targeted searches. The town is a regular stop, often the final, of the GP Sicilia Open Water circuit, with 5 km and 2 km races starting at Lido Eden. Lido di Avola and Pantanello have gently shelving sandy beaches.",
+    "pools": [],
+    "openWater": [
+      {
+        "name": "Lido di Avola / Lido Eden",
+        "distanceKm": null,
+        "note": "Start buoys for the 5 km and 2 km GP Sicilia Open Water races; sandy beach with a gradually deepening bottom.",
+        "url": null,
+        "source": "https://www.blogsicilia.it/siracusa/nuoto-gp-sicily-open-water-alle-fasi-finali-ad-avola-gara-conclusiva/634840/"
+      },
+      {
+        "name": "Cavagrande river pools (laghetti)",
+        "distanceKm": null,
+        "note": "Freshwater pools at the bottom of the canyon; bathing access has been restricted by ordinance at times.",
+        "url": null,
+        "source": "https://it.wikivoyage.org/wiki/Riserva_naturale_orientata_Cavagrande_del_Cassibile"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14.9,
+      "summerC": 26.9,
+      "source": "https://seatemperature.info/avola-water-temperature.html"
+    }
   }
 }

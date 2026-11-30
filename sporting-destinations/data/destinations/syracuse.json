@@ -331,9 +331,92 @@
       "website": null,
       "source": "https://tripaligner.com/countries/italy-15/destinations/catania-3431/places/sicily-cycling-club-16361596",
       "note": "Bike-travel company offering training camps, guided daily and group rides and carbon bike rental; a listing places it at Motta Sant'Anastasia near Catania (about 60-90 km north), so it is a regional operator, not based in Siracusa."
+    },
+    {
+      "name": "CAI Sezione di Siracusa",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.lasicilia.it/news/attualita/3013065/ad-erice-una-scintilla-accende-la-baita-del-cai-sentiero-italia-montagnaterapia-e-cura-del-paesaggio.html",
+      "note": "Listed among the 14 CAI sections in Sicily; no current programme found."
+    },
+    {
+      "name": "Circolo Canottieri Ortigia",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://siracusaoggi.it/nuoto-master-nove-ori-e-tre-argenti-per-lortigia-alla-coppa-santagata/?print=pdf",
+      "note": "Siracusa swimming and water-polo club with a masters swim team; lends its name to an open-water race off Ortigia."
     }
   ],
-  "beaches": [],
+  "beaches": [
+    {
+      "name": "Arenella",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": 10,
+      "lat": null,
+      "lon": null,
+      "note": "Crescent of fine golden sand about 10-11 km from Siracusa, mostly lidos with a free stretch.",
+      "source": "https://siviaggia.it/idee-di-viaggio/spiagge-migliori-siracusa-dintorni/290089/"
+    },
+    {
+      "name": "Fontane Bianche",
+      "sand": "unknown",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Long sandy shore on a natural gulf between Siracusa and Avola with a shallow bottom.",
+      "source": "https://travel.thewom.it/italia/sicilia/siracusa/spiaggia-fontane-bianche.html"
+    },
+    {
+      "name": "Punta del Pero",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Small serviced beach south of Siracusa.",
+      "source": "https://www.spiagge.it/magazine/spiagge-piu-belle-siracusa/"
+    },
+    {
+      "name": "Ognina",
+      "sand": "rocky",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Cliffs and rock platforms dropping into deep blue water.",
+      "source": "https://www.spiagge.it/magazine/spiagge-piu-belle-siracusa/"
+    }
+  ],
   "property": {
     "pricePerSqmEur": {
       "value": 1342,
@@ -438,6 +521,14 @@
     "transport": {
       "value": 5,
       "rationale": "Central coach/rail hub with a direct airport coach, but urban buses are infrequent and regional links are much thinner than Palma's."
+    },
+    "hiking": {
+      "value": 5,
+      "rationale": "Distinctive canyon and UNESCO-site walks within a drive, but nothing waymarked from the door and little altitude."
+    },
+    "swimming": {
+      "value": 6,
+      "rationale": "An Olympic pool with public lane swimming and regular Ortigia open-water races, offset by an outdoor-only pool with a patchy operating record."
     }
   },
   "photo": {
@@ -542,6 +633,13 @@
       "note": "80 participants. About 80 athletes in a double open-water race off Ortigia; date not shown.",
       "url": null,
       "source": "https://siracusaoggi.it/nuoto-in-acque-libere-80-atleti-si-contendono-la-vittoria/?print=pdf"
+    },
+    {
+      "name": "GP Sicilia Open Water - Siracusa (Ortigia) stage",
+      "month": null,
+      "note": "80 participants. Double race (mezzofondo and mile) named for Circolo Canottieri Ortigia and the Zen solarium; 80 athletes in one edition; Siracusa was a 2026 stop per Quotidiano di Ragusa.",
+      "url": null,
+      "source": "https://siracusaoggi.it/nuoto-in-acque-libere-80-atleti-si-contendono-la-vittoria/?print=pdf"
     }
   ],
   "sceneSummary": "Thin online footprint for a city of its size: no Siracusa running or triathlon club on Strava, the Siracusa-listed cycling club redirects to an island-wide one (BioSportLab Sicily, about 2,150 members), and Facebook shows only the federation page and a climbing club. Physical signals are better - pro teams (Trek-Segafredo, UAE) have held camps nearby, and there is a January half marathon, a triathlon and open-water races in Ortigia and a randonnée by ASD Nuova Ortigia Bike Friends. No specialist running shop, confirmed road-specialist bike shop, cycling café or expat group was found.",
@@ -576,5 +674,92 @@
       "https://www.lasicilia.it/news/cronaca/3053774/bus-a-siracusa-un-passo-avanti-che-non-basta-l-auto-vince-ancora.html",
       "https://www.rfi.it/it/news-e-media/infomobilita/avvisi/2026/6/15/linea-siracusa---modica---gela-.html"
     ]
+  },
+  "hiking": {
+    "overview": "Hiking from Siracusa means driving to the Iblean canyons: Pantalica and the Anapo valley, and Cavagrande del Cassibile above Avola, plus flat coastal walking at Vendicari and the Plemmirio. There are no mountains at the door, and the canyons are hot in summer and best from autumn to spring. A CAI Siracusa section exists but no current programme was found.",
+    "routes": [
+      {
+        "name": "Necropolis of Pantalica loop",
+        "distanceKm": 12.2,
+        "note": "Demanding loop of about 3 h 50 through the UNESCO site in the Anapo valley (Komoot).",
+        "url": null,
+        "source": "https://www.komoot.com/guide/60123/hiking-in-siracusa",
+        "ascentM": 390
+      },
+      {
+        "name": "Anapo valley walk (Pantalica)",
+        "distanceKm": 5.1,
+        "note": "Shorter valley-floor option, about 1 h 25.",
+        "url": null,
+        "source": "https://www.komoot.com/guide/60123/hiking-in-siracusa",
+        "ascentM": null
+      },
+      {
+        "name": "Cavagrande del Cassibile loop",
+        "distanceKm": 11.1,
+        "note": "Komoot loop (about 4 h, graded hard) in the canyon reserve; the gorge drops about 300 m.",
+        "url": null,
+        "source": "https://www.komoot.com/guide/163710/hiking-around-nature-reserve-cavagrande-cassibile",
+        "ascentM": 370
+      },
+      {
+        "name": "Scala Cruci path to the Cavagrande pools",
+        "distanceKm": null,
+        "note": "Main descent from the Belvedere of Avola Antica; reported reopened in August 2024 with an entry ticket sold at the Belvedere, Carrubbella and Stallaini accesses; older pages still describe closures, so check status.",
+        "url": "https://travel.thewom.it/italia/sicilia/cavagrande-del-cassibile.html",
+        "source": "https://qds.it/siracusa-riserva-cavagrande-riapre-sentiero-scala-cruci/",
+        "ascentM": null
+      },
+      {
+        "name": "Vendicari reserve paths",
+        "distanceKm": null,
+        "note": "Well-kept flat paths between coastal lagoons rich in birdlife; no distance or ascent stated in sources.",
+        "url": null,
+        "source": "https://www.komoot.com/guide/60123/hiking-in-siracusa",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "The outdoor Olympic pool 'Paolo Caldarella' at the Cittadella dello Sport is the main facility; the Comune published a public lane-swimming (nuoto libero) notice in March 2026, after years of complaints about cold water and closures. Open-water races are held off Ortigia from the Circolo Canottieri Ortigia and the Zen solarium, and Siracusa is a stop on the GP Sicilia Open Water circuit.",
+    "pools": [
+      {
+        "name": "Piscina Olimpionica 'Paolo Caldarella', Cittadella dello Sport",
+        "distanceKm": null,
+        "note": "Outdoor (uncovered) Olympic pool; March 2026 municipal notice opens nuoto libero to individual users in set morning slots; length not stated in results; water heating has been unreliable.",
+        "url": null,
+        "source": "https://static-www.comune.siracusa.it/wp-content/uploads/2026/03/avviso-nuoto-libero-signed.pdf",
+        "lengthM": null
+      },
+      {
+        "name": "Piscina comunale di Priolo Gargallo",
+        "distanceKm": null,
+        "note": "New indoor municipal pool inaugurated June 2026 with free swimming from September 2026; length not stated.",
+        "url": null,
+        "source": "https://www.lasicilia.it/news/cronaca/3047418/priolo-il-grande-giorno-della-piscina-comunale-sabato-il-taglio-del-nastro-con-il-ct-campagna.html",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Ortigia - Circolo Canottieri Ortigia and Zen solarium",
+        "distanceKm": null,
+        "note": "Stretch of sea used for open-water races (mezzofondo and the mile) with about 80 swimmers.",
+        "url": null,
+        "source": "https://siracusaoggi.it/nuoto-in-acque-libere-80-atleti-si-contendono-la-vittoria/?print=pdf"
+      },
+      {
+        "name": "Plemmirio marine area",
+        "distanceKm": null,
+        "note": "Protected coast south of the city that has hosted a GP Sicilia Open Water stage.",
+        "url": null,
+        "source": "https://www.blogsicilia.it/palermo/gp-sicilia-open-water-nuoto-cefalu/621938/"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14.8,
+      "summerC": 26.3,
+      "source": "https://www.weather-atlas.com/en/italy/syracuse-climate"
+    }
   }
 }
