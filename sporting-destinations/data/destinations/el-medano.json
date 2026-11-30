@@ -647,5 +647,12 @@
       "summerC": 23,
       "source": "https://en.tripmydream.com/spain/santa-cruz-de-tenerife/sea-temperature"
     }
+  },
+  "nearCity": {
+    "name": "Santa Cruz de Tenerife",
+    "id": "santa-cruz-de-tenerife",
+    "minutes": 45,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
   }
 }

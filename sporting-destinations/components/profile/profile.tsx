@@ -439,6 +439,12 @@ export function Profile({ destination, others }: { destination: Destination; oth
           <div className="grid gap-8 lg:grid-cols-[1.3fr_1fr]">
             <div className="space-y-4">
               <RatingNote value={d.ratings?.townLife?.value} rationale={d.ratings?.townLife?.rationale} mine={n.myRatings.townLife} />
+              {d.nearCity && (
+                <div className="flex flex-wrap items-center gap-2 rounded-xl bg-muted px-3.5 py-2.5 text-xs leading-relaxed">
+                  <StatusBadge status="estimate" />
+                  <span><span className="font-semibold">Nearest city: {d.nearCity.name}, about {d.nearCity.minutes} minutes.</span> {d.nearCity.note} That gives a “city within reach” score of <span className="tnum font-semibold">{r.scores.cityReach?.toFixed(1) ?? "–"}/10</span>, against {r.scores.townLife?.toFixed(1) ?? "–"} for the town on its own.</span>
+                </div>
+              )}
               <Prose label="Atmosphere:" text={town?.cosmopolitan} />
               <Prose label="International community:" text={town?.internationalCommunity} />
               <Prose label="Restaurants and cafés:" text={town?.dining} />

@@ -707,5 +707,12 @@
       "summerC": 26.9,
       "source": "https://seatemperature.info/avola-water-temperature.html"
     }
+  },
+  "nearCity": {
+    "name": "Syracuse",
+    "id": "syracuse",
+    "minutes": 30,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
   }
 }

@@ -23,9 +23,10 @@ export interface Ranked {
 export function useRanked(destinations: Destination[]): { ranked: Ranked[]; benchmark: Ranked | null } {
   const { state, notes } = useStore();
   return useMemo(() => {
+    const cityLife = Object.fromEntries(destinations.map((d) => [d.id, (state.useMyRatings ? notes(d.id).myRatings.townLife : undefined) ?? d.ratings?.townLife?.value ?? null]));
     const rows = destinations.map((d) => {
       const n = notes(d.id);
-      const scores = getScores(d, state.useMyRatings ? n.myRatings : undefined);
+      const scores = getScores(d, state.useMyRatings ? n.myRatings : undefined, cityLife);
       return { d, scores, overall: overallScore(scores, state.weights), weather: weatherScore(scores), affordability: affordabilityScore(scores), counts: clubCounts(d), places: placeCounts(d), sun: sunshinePerYear(d), notes: n };
     });
     const bench = rows.find((r) => r.d.id === BENCHMARK_ID) ?? null;

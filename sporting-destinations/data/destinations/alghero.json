@@ -875,5 +875,12 @@
       "summerC": 25,
       "source": "https://seatemperature.info/alghero-water-temperature.html"
     }
+  },
+  "nearCity": {
+    "name": "Sassari",
+    "id": null,
+    "minutes": 35,
+    "cityLife": 6,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure. Sassari is not in this comparison; its city life is taken as 6/10."
   }
 }

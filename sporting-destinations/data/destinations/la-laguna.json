@@ -1,0 +1,15 @@
+{
+  "id": "la-laguna",
+  "name": "La Laguna",
+  "region": "Tenerife",
+  "country": "Spain",
+  "lat": 28.487,
+  "lon": -16.315,
+  "nearCity": {
+    "name": "Santa Cruz de Tenerife",
+    "id": "santa-cruz-de-tenerife",
+    "minutes": 15,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  }
+}

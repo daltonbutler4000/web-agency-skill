@@ -868,5 +868,12 @@
       "summerC": 24.5,
       "source": "https://seatemperature.info/nerja-water-temperature.html"
     }
+  },
+  "nearCity": {
+    "name": "Málaga",
+    "id": null,
+    "minutes": 55,
+    "cityLife": 9,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure. Málaga is not in this comparison; its city life is taken as 9/10."
   }
 }

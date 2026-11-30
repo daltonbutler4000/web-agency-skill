@@ -628,5 +628,12 @@
     ],
     "openWater": [],
     "seaTemp": null
+  },
+  "nearCity": {
+    "name": "Málaga",
+    "id": null,
+    "minutes": 45,
+    "cityLife": 9,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure. Málaga is not in this comparison; its city life is taken as 9/10."
   }
 }

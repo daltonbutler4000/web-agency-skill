@@ -1013,5 +1013,12 @@
       "summerC": 26,
       "source": "https://www.seatemperatu.re/europe/mallorca/month/february/"
     }
+  },
+  "nearCity": {
+    "name": "Palma",
+    "id": "palma",
+    "minutes": 55,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
   }
 }

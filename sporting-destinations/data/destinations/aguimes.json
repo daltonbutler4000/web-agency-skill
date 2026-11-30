@@ -1,0 +1,15 @@
+{
+  "id": "aguimes",
+  "name": "Agüimes",
+  "region": "Gran Canaria",
+  "country": "Spain",
+  "lat": 27.906,
+  "lon": -15.446,
+  "nearCity": {
+    "name": "Las Palmas",
+    "id": "las-palmas",
+    "minutes": 30,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  }
+}

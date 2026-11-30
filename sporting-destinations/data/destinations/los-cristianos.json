@@ -712,5 +712,12 @@
       "summerC": 23.1,
       "source": "https://www.seatemperatu.re/europe/santa-cruz-de-tenerife/los-cristianos/when.html"
     }
+  },
+  "nearCity": {
+    "name": "Santa Cruz de Tenerife",
+    "id": "santa-cruz-de-tenerife",
+    "minutes": 55,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
   }
 }

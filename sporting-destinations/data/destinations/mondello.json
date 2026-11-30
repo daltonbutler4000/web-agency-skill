@@ -768,5 +768,12 @@
       "summerC": 27.5,
       "source": "https://seatemperature.info/mondello-water-temperature.html"
     }
+  },
+  "nearCity": {
+    "name": "Palermo",
+    "id": "palermo",
+    "minutes": 20,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
   }
 }

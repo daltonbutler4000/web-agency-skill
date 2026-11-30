@@ -1,0 +1,15 @@
+{
+  "id": "santa-brigida",
+  "name": "Santa Brígida",
+  "region": "Gran Canaria",
+  "country": "Spain",
+  "lat": 28.032,
+  "lon": -15.504,
+  "nearCity": {
+    "name": "Las Palmas",
+    "id": "las-palmas",
+    "minutes": 20,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  }
+}

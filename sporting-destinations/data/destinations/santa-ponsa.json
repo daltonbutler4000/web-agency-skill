@@ -795,5 +795,12 @@
       "summerC": 26,
       "source": "https://www.weather2travel.com/majorca/santa-ponsa/climate/?Units=1"
     }
+  },
+  "nearCity": {
+    "name": "Palma",
+    "id": "palma",
+    "minutes": 25,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
   }
 }

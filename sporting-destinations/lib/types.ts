@@ -235,6 +235,8 @@ export interface Destination {
     openWater: NamedItem[];
     seaTemp: { winterC: number | null; summerC: number | null; source: string | null } | null;
   } | null;
+  /** The nearest proper city, for towns that are not one themselves. */
+  nearCity?: { name: string; id: string | null; minutes: number; cityLife: number | null; note: string } | null;
   /** Public transport and living without a car. */
   transport?: Transport | null;
   /** Editorial 0–10 ratings. Always labelled "subjective" in the UI. */

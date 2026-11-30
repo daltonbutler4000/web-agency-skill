@@ -698,5 +698,12 @@
       }
     ],
     "seaTemp": null
+  },
+  "nearCity": {
+    "name": "Palma",
+    "id": "palma",
+    "minutes": 35,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
   }
 }

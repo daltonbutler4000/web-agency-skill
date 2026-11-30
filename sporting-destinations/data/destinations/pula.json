@@ -478,5 +478,12 @@
       "summerC": 26,
       "source": "https://seatemperature.info/cagliari-water-temperature.html"
     }
+  },
+  "nearCity": {
+    "name": "Cagliari",
+    "id": "cagliari",
+    "minutes": 40,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
   }
 }

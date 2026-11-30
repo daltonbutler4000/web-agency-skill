@@ -1,0 +1,15 @@
+{
+  "id": "la-orotava",
+  "name": "La Orotava",
+  "region": "Tenerife",
+  "country": "Spain",
+  "lat": 28.39,
+  "lon": -16.523,
+  "nearCity": {
+    "name": "Santa Cruz de Tenerife",
+    "id": "santa-cruz-de-tenerife",
+    "minutes": 35,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  }
+}

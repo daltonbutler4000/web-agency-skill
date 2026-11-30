@@ -13,6 +13,7 @@ export const CATEGORIES = [
   { key: "propertyAffordability", label: "Property affordability", short: "Buy price", basis: "computed" },
   { key: "rentalAffordability", label: "Rental affordability", short: "Rent price", basis: "computed" },
   { key: "townLife", label: "Town and city life", short: "Town life", basis: "subjective" },
+  { key: "cityReach", label: "City within reach", short: "City reach", basis: "computed" },
   { key: "accessibility", label: "Accessibility", short: "Access", basis: "subjective" },
   { key: "transport", label: "Public transport", short: "Transport", basis: "subjective" },
 ] as const;
@@ -101,10 +102,22 @@ export function beachScore(d: Destination): number | null {
   return r1(0.7 * values[0] + 0.3 * avg(top3));
 }
 
+/**
+ * "City within reach": the town's own town-life rating, or the nearby city's rating discounted by travel time,
+ * whichever is higher. The city counts in full within 15 minutes, half at an hour and a fifth at two hours.
+ */
+export function cityReachScore(d: Destination, own: number | null, cityLife: number | null): number | null {
+  const c = d.nearCity;
+  if (!c || cityLife == null) return own;
+  const m = c.minutes;
+  const f = m <= 15 ? 1 : m <= 60 ? 1 - ((m - 15) / 45) * 0.5 : Math.max(0.2, 0.5 - ((m - 60) / 60) * 0.3);
+  return r1(Math.max(own ?? 0, cityLife * f));
+}
+
 export type MyRatings = Partial<Record<RatingKey, number>>;
 
 /** Category scores, 0–10, or null when there is no data. My own ratings override editorial ones. */
-export function getScores(d: Destination, mine?: MyRatings): Scores {
+export function getScores(d: Destination, mine?: MyRatings, cityLifeById?: Record<string, number | null>): Scores {
   const rated = (k: CategoryKey) => {
     const rk = RATING_FOR[k]!;
     const own = mine?.[rk];
@@ -122,6 +135,7 @@ export function getScores(d: Destination, mine?: MyRatings): Scores {
     propertyAffordability: propertyScore(d),
     rentalAffordability: rentalScore(d),
     townLife: rated("townLife"),
+    cityReach: cityReachScore(d, rated("townLife"), d.nearCity ? ((d.nearCity.id ? cityLifeById?.[d.nearCity.id] : null) ?? d.nearCity.cityLife) : null),
     accessibility: rated("accessibility"),
     transport: rated("transport"),
     hiking: rated("hiking"),
@@ -204,14 +218,14 @@ export interface Profile {
   builtin?: boolean;
 }
 
-const W = (cycling: number, running: number, community: number, winterSun: number, summerClimate: number, beaches: number, propertyAffordability: number, rentalAffordability: number, townLife: number, accessibility: number, transport: number, hiking: number, swimming: number): Weights => ({
-  cycling, running, community, winterSun, summerClimate, beaches, propertyAffordability, rentalAffordability, townLife, accessibility, transport, hiking, swimming,
+const W = (cycling: number, running: number, community: number, winterSun: number, summerClimate: number, beaches: number, propertyAffordability: number, rentalAffordability: number, townLife: number, accessibility: number, transport: number, hiking: number, swimming: number, cityReach: number): Weights => ({
+  cycling, running, community, winterSun, summerClimate, beaches, propertyAffordability, rentalAffordability, townLife, accessibility, transport, hiking, swimming, cityReach,
 });
 
 export const PRESETS: Profile[] = [
-  { id: "relocation", name: "Permanent relocation", description: "Year-round living: community, town life and purchase price matter most.", builtin: true, weights: W(8, 7, 9, 7, 7, 6, 9, 4, 9, 7, 6, 5, 5) },
-  { id: "winter", name: "Winter escape", description: "A few months from November to March: warmth, riding and a fair rent.", builtin: true, weights: W(8, 6, 7, 10, 0, 5, 0, 8, 6, 7, 5, 4, 3) },
-  { id: "holiday", name: "Sporting holiday", description: "A week or two of riding and running with people to join.", builtin: true, weights: W(10, 8, 9, 6, 4, 6, 0, 3, 5, 8, 3, 5, 5) },
+  { id: "relocation", name: "Permanent relocation", description: "Year-round living: community, town life and purchase price matter most.", builtin: true, weights: W(8, 7, 9, 7, 7, 6, 9, 4, 9, 7, 6, 5, 5, 6) },
+  { id: "winter", name: "Winter escape", description: "A few months from November to March: warmth, riding and a fair rent.", builtin: true, weights: W(8, 6, 7, 10, 0, 5, 0, 8, 6, 7, 5, 4, 3, 4) },
+  { id: "holiday", name: "Sporting holiday", description: "A week or two of riding and running with people to join.", builtin: true, weights: W(10, 8, 9, 6, 4, 6, 0, 3, 5, 8, 3, 5, 5, 2) },
 ];
 
 /** Club counts shown on cards. Only researched (sourced) clubs count; my own additions are shown separately. */

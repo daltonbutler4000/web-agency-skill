@@ -690,5 +690,12 @@
       }
     ],
     "seaTemp": null
+  },
+  "nearCity": {
+    "name": "Almería",
+    "id": "almeria",
+    "minutes": 70,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
   }
 }

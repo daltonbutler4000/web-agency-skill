@@ -702,5 +702,12 @@
       }
     ],
     "seaTemp": null
+  },
+  "nearCity": {
+    "name": "Palermo",
+    "id": "palermo",
+    "minutes": 60,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
   }
 }

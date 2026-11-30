@@ -1,0 +1,15 @@
+{
+  "id": "agaete",
+  "name": "Agaete",
+  "region": "Gran Canaria",
+  "country": "Spain",
+  "lat": 28.1,
+  "lon": -15.7,
+  "nearCity": {
+    "name": "Las Palmas",
+    "id": "las-palmas",
+    "minutes": 35,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  }
+}

@@ -948,5 +948,12 @@
       "summerC": 23,
       "source": "https://www.weather2travel.com/gran-canaria/climate"
     }
+  },
+  "nearCity": {
+    "name": "Las Palmas",
+    "id": "las-palmas",
+    "minutes": 45,
+    "cityLife": null,
+    "note": "Approximate driving time, an editorial estimate, not a sourced figure."
   }
 }
