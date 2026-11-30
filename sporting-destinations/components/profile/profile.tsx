@@ -262,6 +262,8 @@ export function Profile({ destination, others }: { destination: Destination; oth
               <Sub title="Running shops" count={(run?.shops.length ?? 0) + byType(["running-shop"]).length}><ItemList items={[...(run?.shops ?? []), ...byType(["running-shop"])]} verified={v} empty="No running shops sourced yet." /></Sub>
               <Sub title="Athletics tracks" count={(run?.tracks.length ?? 0) + byType(["track"]).length}><ItemList items={[...(run?.tracks ?? []), ...byType(["track"])]} verified={v} empty="No athletics tracks sourced yet." /></Sub>
               <Sub title="Running events" count={run?.events.length ?? 0}><ItemList items={run?.events ?? []} verified={v} empty="No running events sourced yet." /></Sub>
+              <Sub title="Trail, hiking and outdoor shops" count={byType(["outdoor-shop"]).length}><ItemList items={byType(["outdoor-shop"])} verified={v} empty="No specialist outdoor shops sourced yet." /></Sub>
+              <Sub title="Triathlon and swimming events" count={d.otherEvents?.length ?? 0}><ItemList items={d.otherEvents ?? []} verified={v} empty="No triathlon or open-water events sourced yet." /></Sub>
             </div>
           </div>
         </Section>
@@ -269,6 +271,39 @@ export function Profile({ destination, others }: { destination: Destination; oth
         <Section id="community" title="Sporting community" kicker="Clubs, crews and groups" aside={<AddClubButton destinationId={d.id} />}>
           <div className="space-y-8">
             <RatingNote value={d.ratings?.community?.value} rationale={d.ratings?.community?.rationale} mine={n.myRatings.community} />
+            {(d.sceneSummary || d.signals?.length) && (
+              <div className="rounded-2xl bg-secondary p-5">
+                <p className="eyebrow mb-1.5">How busy does it look?</p>
+                {d.sceneSummary && <p className="max-w-3xl text-sm leading-relaxed">{d.sceneSummary}</p>}
+                {d.signals?.length ? (
+                  <ul className="mt-3 space-y-1.5 text-sm">
+                    {d.signals.map((x, i) => <li key={i} className="flex flex-wrap items-baseline gap-x-2"><span>• {x.text}</span><SourceLink url={x.source} verified={v} /></li>)}
+                  </ul>
+                ) : null}
+                <p className="mt-3 flex items-center gap-2 text-[11px] text-muted-foreground"><StatusBadge status="subjective" /> A reading of what public search results show, not a census.</p>
+              </div>
+            )}
+            <Sub title="Online communities" count={d.communities?.length ?? 0}>
+              {d.communities?.length ? (
+                <div className="overflow-x-auto rounded-xl border border-[var(--hairline)] bg-card">
+                  <table className="w-full min-w-[640px] text-sm">
+                    <thead className="text-xs text-muted-foreground"><tr><th className="px-3 py-2.5 text-left font-medium">Group</th><th className="px-3 py-2.5 text-left font-medium">Where</th><th className="px-3 py-2.5 text-left font-medium">About</th><th className="px-3 py-2.5 text-right font-medium">Members</th><th className="px-3 py-2.5 text-left font-medium">English</th></tr></thead>
+                    <tbody>
+                      {[...d.communities].sort((a, b) => (b.members ?? -1) - (a.members ?? -1)).map((c, i) => (
+                        <tr key={i} className="border-t border-[var(--hairline)] align-top">
+                          <td className="px-3 py-2.5">{c.url ? <a href={c.url} target="_blank" rel="noreferrer" className="font-medium underline decoration-dotted underline-offset-2">{c.name}</a> : <span className="font-medium">{c.name}</span>}{c.note && <p className="mt-0.5 max-w-md text-xs leading-relaxed text-muted-foreground">{c.note}</p>}</td>
+                          <td className="px-3 py-2.5 capitalize">{c.platform}</td>
+                          <td className="px-3 py-2.5 capitalize">{c.topic}</td>
+                          <td className="tnum px-3 py-2.5 text-right" title={c.membersAsOf ?? undefined}>{c.members != null ? c.members.toLocaleString("en-GB") : <span className="text-muted-foreground">not shown</span>}</td>
+                          <td className="px-3 py-2.5 text-xs">{c.englishSpeaking === "confirmed" ? <span className="rounded-full bg-accent px-2 py-0.5 font-medium text-[var(--lime-ink)]">Confirmed</span> : <span className="text-muted-foreground">Unknown</span>}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              ) : <Empty>No Strava clubs, Facebook groups, subreddits or Meetup groups found for this town yet.</Empty>}
+              <p className="mt-2 text-[11px] text-muted-foreground">Member counts are as shown in search results on the research date and may be out of date.</p>
+            </Sub>
             <Sub title="Confirmed English-speaking" count={confirmed.length}>
               {confirmed.length ? <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">{confirmed.map((c, i) => <ClubCard key={c.id ?? i} club={c} verified={v} onDelete={c.userAdded ? () => setNotes(d.id, { clubs: n.clubs.filter((x) => x.id !== c.id) }) : undefined} />)}</div> : <Empty>No club here has been confirmed as English-speaking. That is “not confirmed”, not “none exist”.</Empty>}
             </Sub>

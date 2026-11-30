@@ -14,7 +14,7 @@ const LAYERS = [
   { key: "climbs", label: "Famous cycling climbs", color: "#a8452e", mark: "▲" },
   { key: "bikeShops", label: "Cycling shops, hire & repair", color: "#257de0", mark: "S" },
   { key: "cafes", label: "Cycling cafés", color: "#8a5a2b", mark: "☕" },
-  { key: "runShops", label: "Running shops", color: "#e24d8b", mark: "R" },
+  { key: "runShops", label: "Running & outdoor shops", color: "#e24d8b", mark: "R" },
   { key: "clubs", label: "Sports clubs & meeting points", color: "#6a4ce2", mark: "C" },
   { key: "gyms", label: "Gyms", color: "#52606d", mark: "G" },
   { key: "properties", label: "Properties I have saved", color: "#0f8a8a", mark: "€" },
@@ -50,7 +50,7 @@ export function MapExplorer({ destinations }: { destinations: Destination[] }) {
       (d.beaches ?? []).forEach((b, i) => add("beaches", `${d.id}-${i}`, b.lat, b.lon, <Pop title={b.name} town={t} lines={[b.sand.replace("-", " ") + " · " + b.origin, b.distanceKm != null && `${b.distanceKm} km from centre`]} />));
       (d.cycling?.climbs ?? []).forEach((c, i) => add("climbs", `${d.id}-${i}`, c.lat, c.lon, <Pop title={c.name} town={`near ${t}`} lines={[[c.distanceKm && `${c.distanceKm} km`, c.elevationGainM && `+${c.elevationGainM} m`, c.avgGradientPct && `${c.avgGradientPct}%`].filter(Boolean).join(" · ")]} href={c.source} />));
       [...(d.cycling?.places ?? []), ...(d.pois?.items ?? [])].forEach((p, i) => {
-        const k: LayerKey | null = p.type === "cafe" ? "cafes" : p.type === "gym" ? "gyms" : p.type === "running-shop" ? "runShops" : ["shop", "repair", "rental"].includes(p.type) ? "bikeShops" : null;
+        const k: LayerKey | null = p.type === "cafe" ? "cafes" : p.type === "gym" ? "gyms" : p.type === "running-shop" || p.type === "outdoor-shop" ? "runShops" : ["shop", "repair", "rental"].includes(p.type) ? "bikeShops" : null;
         if (k) add(k, `${d.id}-${i}`, p.lat, p.lon, <Pop title={p.name} town={t} lines={[p.type, p.note]} href={p.url} />);
       });
       (d.running?.shops ?? []).forEach((p, i) => add("runShops", `${d.id}-r${i}`, p.lat, p.lon, <Pop title={p.name} town={t} lines={[p.note]} href={p.url} />));

@@ -20,7 +20,7 @@ import { Map, type MapPoint } from "@/components/maps/map";
 import { DestinationCard } from "./destination-card";
 import { DestinationTable } from "./destination-table";
 
-export type SortKey = "overall" | CategoryKey | "weather" | "affordability" | "temp" | "price" | "rent" | "clubs" | "intl" | "name";
+export type SortKey = "overall" | CategoryKey | "weather" | "affordability" | "temp" | "price" | "rent" | "clubs" | "intl" | "online" | "name";
 
 const SORTS: { key: SortKey; label: string }[] = [
   { key: "overall", label: "Overall lifestyle score" },
@@ -32,6 +32,7 @@ const SORTS: { key: SortKey; label: string }[] = [
   { key: "rent", label: "Rent per m²" },
   { key: "clubs", label: "Running & cycling clubs" },
   { key: "intl", label: "International clubs" },
+  { key: "online", label: "Online communities found" },
   { key: "name", label: "Name" },
 ];
 /** Keys where a smaller number is better, so "best first" means ascending. */
@@ -58,6 +59,7 @@ function sortValue(r: Ranked, k: SortKey, month: number): number | string | null
     case "rent": return r.d.property?.rentPerSqmEur?.value ?? null;
     case "clubs": return r.counts.runCycle;
     case "intl": return r.counts.international;
+    case "online": return r.counts.online;
     case "name": return r.d.name;
     default: return r.scores[k];
   }

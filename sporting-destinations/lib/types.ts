@@ -52,7 +52,7 @@ export interface Climb {
 
 export interface Place {
   name: string;
-  type: "shop" | "repair" | "rental" | "cafe" | "running-shop" | "gym" | "track";
+  type: "shop" | "repair" | "rental" | "cafe" | "running-shop" | "outdoor-shop" | "gym" | "track";
   note?: string | null;
   lat: number | null;
   lon: number | null;
@@ -96,6 +96,20 @@ export interface Club {
   /** Present only on clubs added by me in the browser. */
   userAdded?: boolean;
   id?: string;
+}
+
+/** A group that lives online: a Strava club, Facebook group, subreddit, Meetup… A signal of how active a place is. */
+export interface OnlineCommunity {
+  name: string;
+  platform: "strava" | "facebook" | "reddit" | "meetup" | "instagram" | "internations" | "whatsapp" | "other";
+  topic: string;
+  /** Only when the source showed a number. */
+  members: number | null;
+  membersAsOf: string | null;
+  englishSpeaking: "confirmed" | "unknown";
+  url: string | null;
+  source: string | null;
+  note: string | null;
 }
 
 export type SandType = "white" | "golden" | "black-volcanic" | "pebble" | "rocky" | "mixed" | "unknown";
@@ -171,6 +185,14 @@ export interface Destination {
     events: NamedItem[];
   };
   clubs?: Club[];
+  /** Online groups found in public search results. */
+  communities?: OnlineCommunity[];
+  /** One-line factual signals of popularity (pro-team camps, big events…), each with a source. */
+  signals?: { text: string; source: string | null }[];
+  /** Triathlon, swimming and other events that are neither purely cycling nor running. */
+  otherEvents?: NamedItem[];
+  /** Editorial read of how big and how international the scene looks, and what was not found. */
+  sceneSummary?: string | null;
   beaches?: Beach[];
   property?: {
     pricePerSqmEur: Figure | null;

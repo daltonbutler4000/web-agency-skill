@@ -187,7 +187,7 @@ export function clubCounts(d: Destination) {
   const clubs = d.clubs ?? [];
   const runCycle = clubs.filter((c) => ["running", "cycling", "triathlon", "trail", "multi"].includes(c.sport));
   const international = clubs.filter((c) => c.englishSpeaking === "confirmed" || c.community === "international");
-  return { total: clubs.length, runCycle: runCycle.length, international: international.length, english: clubs.filter((c) => c.englishSpeaking === "confirmed").length };
+  return { total: clubs.length, runCycle: runCycle.length, international: international.length, english: clubs.filter((c) => c.englishSpeaking === "confirmed").length, online: (d.communities ?? []).length };
 }
 
 export const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

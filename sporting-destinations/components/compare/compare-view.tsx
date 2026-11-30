@@ -147,7 +147,7 @@ export function CompareView({ destinations: base }: { destinations: Destination[
                     <div><span className="tnum font-medium text-foreground">{n(["shop", "repair", "rental"])}</span> bike shops, hire &amp; repair</div>
                     <div><span className="tnum font-medium text-foreground">{n(["cafe"])}</span> cycling cafés</div>
                     <div><span className="tnum font-medium text-foreground">{(r.d.running?.shops.length ?? 0) + n(["running-shop"])}</span> running shops</div>
-                    <div><span className="tnum font-medium text-foreground">{n(["gym"])}</span> gyms</div>
+                    <div><span className="tnum font-medium text-foreground">{n(["outdoor-shop"])}</span> outdoor &amp; trail shops</div>
                   </td>
                 );
               })}
@@ -161,6 +161,21 @@ export function CompareView({ destinations: base }: { destinations: Destination[
                   <div>{r.counts.total - r.counts.english} language unknown</div>
                 </ScoreCell>
               ))}
+            </tr>
+            <tr>
+              <th className="px-4 py-3 text-left align-top font-medium">Online communities<div className="mt-1 text-[11px] font-normal text-muted-foreground">Strava, Facebook, Reddit, Meetup and similar groups found.</div></th>
+              {sel.map((r) => {
+                const cs = r.d.communities ?? [];
+                const top = [...cs].filter((c) => c.members != null).sort((a, b) => b.members! - a.members!)[0];
+                const plats = [...new Set(cs.map((c) => c.platform))];
+                return (
+                  <td key={r.d.id} className="border-l border-[var(--hairline)] px-3 py-3 align-top text-xs leading-relaxed text-muted-foreground">
+                    <div><span className="tnum font-medium text-foreground">{cs.length}</span> groups found{plats.length ? ` (${plats.join(", ")})` : ""}</div>
+                    {top && <div>Largest with a count: {top.name}, {top.members!.toLocaleString("en-GB")}</div>}
+                    <div>{cs.filter((c) => c.englishSpeaking === "confirmed").length} confirmed English-language</div>
+                  </td>
+                );
+              })}
             </tr>
             <tr>
               <th className="px-4 py-3 text-left align-top font-medium">Beach quality<div className="mt-1"><StatusBadge status="subjective" /></div></th>

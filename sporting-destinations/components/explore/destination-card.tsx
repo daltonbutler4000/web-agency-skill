@@ -57,7 +57,7 @@ export function DestinationCard({ r, bench }: { r: Ranked; bench: Ranked | null 
         <div className="grid grid-cols-2 gap-x-2 gap-y-3 border-b border-[var(--hairline)] pb-3">
           <Stat label={`${MONTHS[state.month]} daytime`} value={m ? `${m.tempDayC.toFixed(0)}°C` : "—"} sub={m ? `${m.tempNightC.toFixed(0)}° at night` : "no data"} />
           <Stat label="per m² to buy" value={money(price?.value)} sub={price ? (price.status === "verified" ? "verified" : "estimate") : "no data"} />
-          <Stat label="run & cycle clubs" value={r.counts.runCycle} sub="sourced" />
+          <Stat label="run & cycle clubs" value={r.counts.runCycle} sub={`${r.counts.online} online groups`} />
           <Stat label="international" value={r.counts.international} sub={`${r.counts.english} English confirmed`} />
         </div>
         <div className="grid grid-cols-2 gap-x-5 gap-y-2.5">
