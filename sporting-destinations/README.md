@@ -82,6 +82,13 @@ Every figure carries one of these, and a source link plus the date it was checke
 - Summer is scored for exercising in, not sunbathing. Change the constants in `lib/scoring.ts` if you disagree.
 - Third-party terms: nothing is scraped at runtime; portal data is linked, not copied; OSM and Open-Meteo are attributed in the footer.
 
+## Hosted preview (no server)
+
+`node preview/build.mjs <outDir> [photosDir]` bundles the same components into one static page (hash routing,
+data and a land outline shipped beside it) for places where Next.js cannot run and other sites cannot be
+reached, such as a Claude Artifact. There the map shows a plain land outline instead of OpenStreetMap tiles,
+and climate is limited to what is stored in the JSON files.
+
 ## Layout
 
 ```
@@ -91,4 +98,5 @@ lib/                    types, data loader, scoring, local-storage store, browse
 hooks/use-ranked.ts     scores + ranks every destination under the current weights
 data/destinations/      one JSON file per destination
 scripts/                fetch-climate, fetch-photos, fetch-pois
+preview/                single-page build for the hosted preview
 ```

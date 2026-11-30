@@ -56,6 +56,9 @@ async function fetchOne(d: Destination) {
   try { localStorage.setItem(KEY, JSON.stringify(cache)); } catch {}
 }
 
+/** False on the hosted preview, whose sandbox blocks requests to other sites. */
+export const liveClimateAvailable = () => typeof window === "undefined" || !(window as { __SDE_STATIC__?: boolean }).__SDE_STATIC__;
+
 let running = false;
 const queue: Destination[] = [];
 async function drain() {
@@ -80,6 +83,7 @@ export function useWithClimate(destinations: Destination[]): Destination[] {
       try { cache = JSON.parse(localStorage.getItem(KEY) ?? "{}"); } catch {}
       emit();
     }
+    if (!liveClimateAvailable()) return;
     for (const d of destinations) {
       if (d.climate || cache[d.id] || pending.has(d.id) || failed.has(d.id)) continue;
       pending.add(d.id);

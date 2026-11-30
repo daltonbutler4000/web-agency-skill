@@ -5,7 +5,7 @@ import { useMemo } from "react";
 import { ArrowLeft, Check, ExternalLink, Minus, Plane, Plus } from "lucide-react";
 import type { Beach, Destination, NamedItem, Place, Range } from "@/lib/types";
 import { CATEGORIES, MONTHS } from "@/lib/scoring";
-import { useWithClimate } from "@/lib/climate";
+import { liveClimateAvailable, useWithClimate } from "@/lib/climate";
 import { BENCHMARK_ID, MAX_COMPARE, useMoney, useStore } from "@/lib/store";
 import { useRanked } from "@/hooks/use-ranked";
 import { cn } from "@/lib/utils";
@@ -300,7 +300,7 @@ export function Profile({ destination, others }: { destination: Destination; oth
                 <span>{d.climate.method}{d.climate.gridPoint ? ` Grid point ${d.climate.gridPoint.lat.toFixed(2)}, ${d.climate.gridPoint.lon.toFixed(2)} at ${d.climate.gridPoint.elevationM} m.` : ""}</span>
               </div>
             </div>
-          ) : <Empty>Climate for this town is being fetched from Open-Meteo by your browser. If it does not appear, run <code>npm run data:climate</code>.</Empty>}
+          ) : <Empty>{liveClimateAvailable() ? <>Climate for this town is being fetched from Open-Meteo by your browser. If it does not appear, run <code>npm run data:climate</code>.</> : "Climate for this town has not been downloaded yet, so its weather scores are left out for now."}</Empty>}
         </Section>
 
         <Section id="beaches" title="Beaches" kicker="Within easy reach">

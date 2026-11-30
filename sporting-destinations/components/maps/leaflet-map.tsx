@@ -3,7 +3,8 @@
 import "leaflet/dist/leaflet.css";
 import L from "leaflet";
 import { useEffect, useMemo } from "react";
-import { MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
+import { GeoJSON, MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
+import type { GeoJsonObject } from "geojson";
 
 export interface MapPoint {
   id: string;
@@ -15,6 +16,8 @@ export interface MapPoint {
   size?: number;
   popup: React.ReactNode;
 }
+
+const land = () => (typeof window === "undefined" ? null : ((window as { __SDE_LAND__?: GeoJsonObject }).__SDE_LAND__ ?? null));
 
 function Fit({ points, fitKey }: { points: MapPoint[]; fitKey: string }) {
   const map = useMap();
@@ -44,7 +47,12 @@ function Pin({ p }: { p: MapPoint }) {
 export default function LeafletMap({ points, fitKey, className }: { points: MapPoint[]; fitKey: string; className?: string }) {
   return (
     <MapContainer center={[38, 8]} zoom={5} scrollWheelZoom className={className} style={{ minHeight: 320 }}>
+      {land() ? (
+        // Hosted preview: map tiles from other sites are blocked, so draw a plain land outline instead.
+        <GeoJSON data={land()!} interactive={false} style={{ color: "var(--input)", weight: 1, fillColor: "var(--card)", fillOpacity: 1 }} attribution="Land outline: Natural Earth" />
+      ) : (
       <TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
+      )}
       <Fit points={points} fitKey={fitKey} />
       {points.map((p) => (
         <Pin key={p.id} p={p} />
