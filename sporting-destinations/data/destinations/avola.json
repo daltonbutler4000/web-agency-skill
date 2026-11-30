@@ -220,6 +220,15 @@
         "lon": null,
         "url": "https://www.facebook.com/rentebikesscootercarsavola",
         "source": "https://www.facebook.com/rentebikesscootercarsavola"
+      },
+      {
+        "name": "Fianchino Sport",
+        "type": "shop",
+        "note": "Sports shop at Via Siracusa 78, Avola; a generic directory says it offers bike rental and repair (unverified, phone first).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://nivessa.com/sporting_goods/italy/82/avola"
       }
     ],
     "groupRides": [],
@@ -435,6 +444,10 @@
     "accessibility": {
       "value": 5,
       "rationale": "Catania airport is over an hour away and winter UK flights were not confirmed. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
+    "transport": {
+      "value": 4,
+      "rationale": "Direct coaches to Siracusa, Catania and the airport plus a small rail station, but low frequency and no real hub or local bus network."
     }
   },
   "photo": {
@@ -518,5 +531,33 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "A small-town Italian scene: two athletics clubs (ASD Marathon Athletic Avola, ASD Atletica Avola), a November 10.55 km road race, one bike shop (CarusoBike) and an e-bike/tourist rental. No Strava club, no cycling club confirmed as Avola-based, no road-bike rental, no English-speaking or expat sports community was found."
+  "sceneSummary": "A small-town Italian scene: two athletics clubs (ASD Marathon Athletic Avola, ASD Atletica Avola), a November 10.55 km road race, one bike shop (CarusoBike) and an e-bike/tourist rental. No Strava club, no cycling club confirmed as Avola-based, no road-bike rental, no English-speaking or expat sports community was found.",
+  "transport": {
+    "summary": "Interbus coaches are the backbone: Avola to Siracusa (Corso Umberto) in 40-60 minutes several times a day, to Catania in about 1 h 20 min, and direct runs to Catania airport. Avola also has a station on the Siracusa-Noto-Gela regional railway (about 11 min from Fontane Bianche, 8 min to Noto on the pre-works timetable), with limited trains and bus replacement during the 2026 works. The town is flat and compact, so daily life is doable on foot or by bike, but trips out need timetable planning.",
+    "busHub": "Avola town stops (Corso Vittorio Emanuele; Avola Ospedale) - no central bus station identified",
+    "operators": [
+      {
+        "name": "Interbus",
+        "url": "https://www.interbus.it"
+      },
+      {
+        "name": "AST - Azienda Siciliana Trasporti",
+        "url": "https://www.aziendasicilianatrasporti.it"
+      },
+      {
+        "name": "Trenitalia",
+        "url": "https://www.trenitalia.com"
+      }
+    ],
+    "rail": "Avola station on the Siracusa-Noto-Modica-Gela regional line; a limited number of Regionale trains a day (exact count not found), partly replaced by buses 15 June - 12 December 2026.",
+    "airportLink": "Direct Interbus coach Avola - Catania Fontanarossa airport, about 1 h 10 min, several departures a day (listings show 06:13 from Corso Vittorio Emanuele and 10:15-16:15 roughly every 1-2 h from Avola Ospedale).",
+    "carFree": "possible",
+    "sources": [
+      "https://www.checkmybus.com/avola/catania-flughafen",
+      "https://getbybus.com/en/bus-avola-to-catania-airport",
+      "https://www.checkmybus.com/avola/siracusa",
+      "https://www.omio.com/buses/avola/syracuse-od9yk",
+      "https://www.e656.net/orario/treno/12916.html"
+    ]
+  }
 }

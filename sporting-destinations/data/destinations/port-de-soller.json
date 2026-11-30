@@ -135,6 +135,60 @@
         "lon": null,
         "url": null,
         "source": "https://www.seemallorca.com/cafes/can-topa-cafe-751083"
+      },
+      {
+        "name": "Quilòmetre Zero (Kilometro Cero)",
+        "type": "rental",
+        "note": "Road-bike hire and specialist cycling shop in central Sóller, Carrer de sa Lluna 53A; rental, puncture repair, delivery/collection, e-bikes.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/en/directory/business/quilometre-zero-soller-a1h-lfke"
+      },
+      {
+        "name": "Tramuntana Tours (Sóller town shop)",
+        "type": "repair",
+        "note": "Town branch at Carrer de sa Lluna 72, Sóller: bike hire, sale of mountain/trail gear, and listed as a repair workshop by Mallorca Cycling Lab (separate from the Port shop).",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.tramuntanatours.com/",
+        "source": "https://www.mallorca.com/es/directorio/empresa/tramuntana-tours-soller-r06jt5so"
+      },
+      {
+        "name": "Bike Hire Mallorca",
+        "type": "rental",
+        "note": "Premium bike rental at Passeig des Través 12, Port de Sóller, with a second Sóller town shop and island-wide delivery; same address as Tramuntana Tours' port shop, so probably the same operator.",
+        "lat": null,
+        "lon": null,
+        "url": "https://bikehiremallorca.com/",
+        "source": "https://bikehiremallorca.com/"
+      },
+      {
+        "name": "IMPERFECTAS Specialty Coffee",
+        "type": "cafe",
+        "note": "Specialty coffee on Carrer de sa Mar, Sóller; top-rated cyclist-friendly café in Sóller on Mallorca Cycling Lab (4.8 from 171 reviews).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/towns/soller"
+      },
+      {
+        "name": "Bar Es Firó",
+        "type": "cafe",
+        "note": "Café on Plaça de sa Constitució, Sóller, listed as cyclist-friendly (4.1 from 420 reviews); listed open daily 08:00-21:00.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/cafes/bar-es-firo"
+      },
+      {
+        "name": "Café Sóller",
+        "type": "cafe",
+        "note": "Café-restaurant on Plaça de sa Constitució, Sóller, listed as a cyclist stop (3.8 from about 1.1k reviews).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/towns/soller"
       }
     ],
     "groupRides": [],
@@ -406,6 +460,10 @@
     "accessibility": {
       "value": 6,
       "rationale": "Roughly 40 minutes' drive from Palma airport, which has year-round UK flights; public transport not researched."
+    },
+    "transport": {
+      "value": 6,
+      "rationale": "A half-hourly bus to Palma all day plus the local tram is workable, but there is one corridor only, a change in Palma for the airport and the rest of the island, and thinner Sunday service."
     }
   },
   "photo": {
@@ -507,5 +565,29 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "Sóller is a destination people ride and run to rather than a place with an organised international scene: one cycling café with rental (Reynés), a few rental shops, Tramuntana Tours, and a Strava \"Soller CC\" with no visible details. Its real strength is trail: Mallorca by UTMB finishes in the port (2,396 runners, 64 countries) and local Catalan-speaking clubs run the Cursa Vall de Sóller and Cursa Ciutat de Sóller. No English-speaking run or ride group, no member counts and no open-water swim group were found."
+  "sceneSummary": "Sóller is a destination people ride and run to rather than a place with an organised international scene: one cycling café with rental (Reynés), a few rental shops, Tramuntana Tours, and a Strava \"Soller CC\" with no visible details. Its real strength is trail: Mallorca by UTMB finishes in the port (2,396 runners, 64 countries) and local Catalan-speaking clubs run the Cursa Vall de Sóller and Cursa Ciutat de Sóller. No English-speaking run or ride group, no member counts and no open-water swim group were found.",
+  "transport": {
+    "summary": "TIB line 204 (operated by Grupo Ruiz) runs Port de Sóller-Sóller-Palma Estació Intermodal roughly every 30 minutes (30-60 on Sundays), about 35 minutes from Sóller and 45-60 from the Port, from about 06:30 until around 23:30-midnight; line 203 goes to Palma via Deià and Valldemossa. The historic tram links the Port and Sóller town (4.9 km) and the heritage Ferrocarril de Sóller train runs to Palma, but both are tourist-priced. Everything else on the island means changing in Palma.",
+    "busHub": null,
+    "operators": [
+      {
+        "name": "TIB (line 204/203, Grupo Ruiz)",
+        "url": "https://www.tib.org/en/xarxa-de-transports/estacio-intermodal-palma"
+      },
+      {
+        "name": "Ferrocarril de Sóller (train and tram)",
+        "url": null
+      }
+    ],
+    "rail": "Heritage Ferrocarril de Sóller train Sóller-Palma (27.3 km, terminating beside the Estació Intermodal) and the Sóller-Port de Sóller tram (4.9 km); no TIB rail.",
+    "airportLink": "No direct airport bus found: line 204 to Palma Estació Intermodal, then EMT A1 to the airport (20-30 min, every 12-15 min).",
+    "carFree": "possible",
+    "sources": [
+      "https://moovitapp.com/index/en/public_transit-line-204-Mallorca-1923-2411522-52296289-1",
+      "https://visitsoller.com/docs-descargas/L204-bus-port-soller-palma.pdf",
+      "https://mallorcatransfer.taxi/blog/palma-to-soller-train/",
+      "https://en.wikipedia.org/wiki/Mallorca_rail_network",
+      "https://www.mallorcamagazin.com/nachrichten/lokales/2026/03/27/150227/cala-und-cala-rajada-betroffen-uberlandbusse-auf-mallorca-starten-sommerlinien.html"
+    ]
+  }
 }

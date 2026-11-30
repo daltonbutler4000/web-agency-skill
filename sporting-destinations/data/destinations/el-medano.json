@@ -83,6 +83,42 @@
         "lon": null,
         "url": null,
         "source": "https://www.komoot.com/highlight/362079"
+      },
+      {
+        "name": "SportCenter El Médano",
+        "type": "rental",
+        "note": "Calle Hermano Pedro 3, El Médano; bike rental with full equipment plus guided tours (tours listed from 95 EUR).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/en/multiadventure/sportcenter-el-medano--e19716931"
+      },
+      {
+        "name": "Pedalis",
+        "type": "rental",
+        "note": "Avenida Santa Cruz 109, San Isidro de Abona; rents road, mountain and electric bikes.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/en/multiadventure/pedalis--e19744157"
+      },
+      {
+        "name": "Bikronos",
+        "type": "shop",
+        "note": "Bike shop on Avenida Islas Canarias, Granadilla (directory entry with no description; services not confirmed).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.pinkbike.com/directory/16040/bikronos/"
+      },
+      {
+        "name": "Wings On Wheels",
+        "type": "rental",
+        "note": "El Choco 14, Granadilla; guided bike routes (departing from the Golf del Sur area) and rental, not a workshop.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/alquiler-de-bicicletas/wings-on-wheels--e19706699"
       }
     ],
     "groupRides": [],
@@ -308,6 +344,10 @@
     "accessibility": {
       "value": 9,
       "rationale": "About 6 km from Tenerife South with year-round direct UK flights."
+    },
+    "transport": {
+      "value": 4,
+      "rationale": "Only a couple of local bus lines and no direct fast link to Santa Cruz from the town itself; fine for daily life in the village, limiting for the rest of the island."
     }
   },
   "communities": [
@@ -479,5 +519,25 @@
       "source": "https://triathlon.org/events/2026-europe-triathlon-cup-tenerife"
     }
   ],
-  "sceneSummary": "Small but real: Bike Point's El Médano base (its Strava club shows ~1,093 members) and the Trimedano triathlon club, on a quieter Teide approach. No running club, Meetup, specialist running shop or confirmed English-speaking group was found."
+  "sceneSummary": "Small but real: Bike Point's El Médano base (its Strava club shows ~1,093 members) and the Trimedano triathlon club, on a quieter Teide approach. No running club, Meetup, specialist running shop or confirmed English-speaking group was found.",
+  "transport": {
+    "summary": "El Médano is a small town served only by a few TITSA lines: 470 to Los Cristianos via La Tejita, Los Abrigos and Guaza (about 45 min, roughly every 30 min per Rome2rio) and 408 up to Granadilla; the motorway buses to Santa Cruz stop at San Isidro, not in town. The village is walkable and the South Airport is about 10-15 min away, but anything beyond the coast road needs a change.",
+    "busHub": "El Médano (Estación) bus stop",
+    "operators": [
+      {
+        "name": "TITSA",
+        "url": "https://titsa.com"
+      }
+    ],
+    "rail": null,
+    "airportLink": "Tenerife South (TFS) is 10-15 min away; guides describe a direct TITSA bus but disagree on the line number (111 is cited, which TITSA route tables show running via San Isidro), so check the TITSA planner. Tenerife North (TFN): change at San Isidro/Santa Cruz.",
+    "carFree": "hard",
+    "sources": [
+      "https://findit.city/cn/spain/arona/transport/bus/470",
+      "https://www.rome2rio.com/s/El-M%C3%A9dano-Station/Pico-de-Teide",
+      "https://wikiroutes.info/es/payment/206",
+      "https://unchartedlens.com/routes/spain/tenerife-south-airport-tfs-to-el-medano-transport-guide/",
+      "https://en.wikipedia.org/wiki/Intercambiador_Tenerife"
+    ]
+  }
 }

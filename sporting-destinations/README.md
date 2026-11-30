@@ -32,6 +32,7 @@ unknown shown as "No data yet". Then fill it in:
 npm run data:climate -- <id>     # 10-year monthly climate from Open-Meteo at the town's own coordinates
 npm run data:photos              # lead photo + author + licence from Wikimedia Commons
 npm run data:pois -- <id>        # cycling/sports shops, gyms, tracks from OpenStreetMap (Overpass)
+node scripts/merge-research.mjs file.json   # merge a shops + transport research file (shape in the script)
 ```
 
 Behind a proxy, run them with `NODE_USE_ENV_PROXY=1`.
@@ -47,7 +48,7 @@ Every figure carries one of these, and a source link plus the date it was checke
 
 ### Scoring
 
-- Six categories use the subjective ratings: cycling, running, international sporting community, beaches, town life, accessibility.
+- Seven categories use the subjective ratings: cycling, running, international sporting community, beaches, town life, accessibility, public transport.
 - Four are calculated (`lib/scoring.ts`): winter sunshine (Dec–Feb day temperature, sunshine, wet days), summer climate (Jun–Sep, judged for training comfort, so heat and warm nights lose points), property affordability (10 at ≤ €1,000/m², 0 at ≥ €6,000/m²) and rental affordability (10 at ≤ €6, 0 at ≥ €20 per m² per month).
 - The overall score is the weighted mean of the categories **that have data**; weights are re-normalised. A missing value is never treated as a low score, and minimum-score filters keep unknowns visible. Each profile page says what share of your weights had data behind it.
 - "Weather" and "Affordability" on the cards are combinations (60 % winter / 40 % summer; mean of buy and rent).

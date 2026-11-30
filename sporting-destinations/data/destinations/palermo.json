@@ -110,6 +110,51 @@
         "lon": null,
         "url": "https://www.sicilycycling.com/bike-rental-in-sicily/",
         "source": "https://iopedaloinitalia.it/en/bike-rental-palermo/"
+      },
+      {
+        "name": "Evolbike (Evol Bike)",
+        "type": "repair",
+        "note": "Bosch eBike dealer/service at Viale Croce Rossa 50(A), 90144 Palermo; collection, home repair, all brands serviced.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.bosch-ebike.com/nz/service/dealer-search/evolbike-37893"
+      },
+      {
+        "name": "Ecobike",
+        "type": "shop",
+        "note": "Bikes, parts and accessories at Via Marchese di Roccaforte 1c/1e/1g, 90143 Palermo (directory listing; repair service not confirmed).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.oraridiapertura24.it/filiale/Palermo-Ecobike-5390763S.html.html"
+      },
+      {
+        "name": "BikeLab (Bike Lab Palermo)",
+        "type": "shop",
+        "note": "Bikes, parts and accessories; one directory gives Via dei Leoni 7, 90143 Palermo (address from a second directory, unverified).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.oraridiapertura24.it/filiale/Palermo-BikeLab-5390762J.html"
+      },
+      {
+        "name": "Velotour Palermo",
+        "type": "rental",
+        "note": "Bike rental point listed on Lokki for Palermo/Mondello; reviewers ride it out to Mondello (about an hour). Road-bike stock not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.lokki.rent/en/rental-point/velotour-palermo"
+      },
+      {
+        "name": "CCT Bike Rental",
+        "type": "rental",
+        "note": "Palermo rental operator with e-bikes (25-30 km range models) pitched for the ride to Mondello.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.cctbikerental.com/",
+        "source": "https://www.cctbikerental.com/rentals/e-bike-14"
       }
     ],
     "groupRides": [
@@ -649,6 +694,10 @@
     "accessibility": {
       "value": 8,
       "rationale": "Own international airport with direct UK routes listed for easyJet, Ryanair, BA and (seasonally) Jet2; winter UK frequency was not confirmed."
+    },
+    "transport": {
+      "value": 7,
+      "rationale": "Big-city network with tram, suburban rail, a direct airport train and a central rail/coach hub, but buses are less reliable and the island-wide links are slower than Palma's TIB system."
     }
   },
   "photo": {
@@ -831,5 +880,37 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "A sizeable but overwhelmingly Italian-language scene: several Strava cycling clubs (largest found AmicInBici at about 287 members), multiple running ASDs on Facebook, the aRUNcina run club with about 5,700 Instagram followers, and parkrun. The international element shows in the races (about 1,273 foreign entrants at the marathon) and an English-language 'Expats Living In Palermo' Facebook page (about 4,674 followers) rather than in any English-speaking sports club. Not found: an independent high-end road shop, a specialist running store, a cycling café, or any Reddit/InterNations data (blocked)."
+  "sceneSummary": "A sizeable but overwhelmingly Italian-language scene: several Strava cycling clubs (largest found AmicInBici at about 287 members), multiple running ASDs on Facebook, the aRUNcina run club with about 5,700 Instagram followers, and parkrun. The international element shows in the races (about 1,273 foreign entrants at the marathon) and an English-language 'Expats Living In Palermo' Facebook page (about 4,674 followers) rather than in any English-speaking sports club. Not found: an independent high-end road shop, a specialist running store, a cycling café, or any Reddit/InterNations data (blocked).",
+  "transport": {
+    "summary": "AMAT runs the city buses and a four-line tram network (opened 30 Dec 2015), and Trenitalia's passante ferroviario works as a suburban line through the city to the airport. Regional trains from Palermo Centrale reach Cefalù roughly hourly and coaches leave from the bus terminal beside the station. A single integrated daily ticket covers bus, tram and urban train, but bus reliability is a recurring local complaint and there is no metro.",
+    "busHub": "Palermo Centrale station / Palermo Terminal Bus (Via Balsamo area); Piazza Sturzo (Politeama) for the Mondello bus",
+    "operators": [
+      {
+        "name": "AMAT Palermo (city buses and tram)",
+        "url": "https://amat.pa.it"
+      },
+      {
+        "name": "Trenitalia (passante ferroviario, regional trains)",
+        "url": "https://www.trenitalia.com"
+      },
+      {
+        "name": "Prestia e Comandè (airport coach)",
+        "url": null
+      },
+      {
+        "name": "SAIS (regional coaches)",
+        "url": "https://www.saisautolinee.it"
+      }
+    ],
+    "rail": "Four AMAT tram lines; Trenitalia passante ferroviario (suburban line with city stations) to Punta Raisi airport; regional trains east to Cefalù/Messina. A light metro has been planned for years but is not built.",
+    "airportLink": "Train Palermo Centrale - Punta Raisi airport: about 34 min on the fastest services up to about 1 h, roughly every 30 min (about 30 trains/day per aggregators). Prestia e Comandè coach about 50-57 min, roughly every 30 min, EUR 5-7.",
+    "carFree": "possible",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trams_in_Palermo",
+      "https://www.balarm.it/news/unico-e-giornaliero-a-palermo-si-viaggia-con-lo-stesso-biglietto-su-tram-autobus-e-treno-118909",
+      "https://www.rome2rio.com/s/Punta-Raisi/Palermo-Central",
+      "https://www.thetrainline.com/train-times/palermo-centrale-to-palermo-punta-raisi-aeroporto",
+      "https://omio.com/trains/palermo-airport/palermo-centrale-izalw"
+    ]
+  }
 }

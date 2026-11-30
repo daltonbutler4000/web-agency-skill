@@ -140,6 +140,15 @@
         "lon": null,
         "url": "https://www.facebook.com/bike4youtenerife/",
         "source": "https://www.strava.com/clubs/266382?hl=en-GB"
+      },
+      {
+        "name": "TeideBike Cycling Café-Bar",
+        "type": "cafe",
+        "note": "Cycling café-bar with healthy food at C/ Diario de Avisos 5, San Eugenio Alto, 38670 Adeje (attached to the existing TeideBike entry).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.webtenerife.co.uk/plan-trip/tourist-service-companies/activity-companies/teidebike/"
       }
     ],
     "groupRides": [
@@ -536,6 +545,10 @@
     "accessibility": {
       "value": 9,
       "rationale": "About 16 km from Tenerife South with year-round direct UK flights."
+    },
+    "transport": {
+      "value": 6,
+      "rationale": "A real bus station with direct motorway buses to Santa Cruz and a half-hourly airport bus, but bus-only and the spread-out resort and hill villages are awkward without a car."
     }
   },
   "communities": [
@@ -737,5 +750,26 @@
       "source": "https://www.hellocanaryislands.com/events/tenerife/alcaravan-open-water-swim-0"
     }
   ],
-  "sceneSummary": "The island's hub for paid sporting services: Tenerife Top Training, Free Motion camps, Cycling in Tenerife, Bike Experience, TeideBike and UK/Irish cycling-holiday packages, several with English confirmed. What was not found is a free, resident club or weekly social ride/run — the international scene here is transient and operator-led."
+  "sceneSummary": "The island's hub for paid sporting services: Tenerife Top Training, Free Motion camps, Cycling in Tenerife, Bike Experience, TeideBike and UK/Irish cycling-holiday packages, several with English confirmed. What was not found is a free, resident club or weekly social ride/run — the international scene here is transient and operator-led.",
+  "transport": {
+    "summary": "The Estación de Costa Adeje is the southern terminal of the TITSA network: line 110 runs direct to Santa Cruz (about 55 min, operating roughly 05:20-04:10), line 111 goes to Santa Cruz via the airport, line 40 to Los Cristianos and Tenerife South Airport (about 40 min, about every 30 min), line 418 to Los Cristianos and Valle San Lorenzo, and night line 711 runs 22:00-05:30. The resort strip is long, so local trips also depend on buses; there is no rail or tram.",
+    "busHub": "Estación de Guaguas de Costa Adeje",
+    "operators": [
+      {
+        "name": "TITSA",
+        "url": "https://titsa.com"
+      }
+    ],
+    "rail": null,
+    "airportLink": "Tenerife South (TFS): TITSA line 40 from Estación de Costa Adeje via Los Cristianos, about 40 min, about every 30-40 min until around 22:00; night line 711 every 60-90 min. Tenerife North (TFN): via Santa Cruz (line 110 then line 20) or line 343 from Los Cristianos.",
+    "carFree": "possible",
+    "sources": [
+      "https://titsa.com/index.php/tus-guaguas/lineas-y-horarios/linea-40",
+      "https://titsa.com/index.php/tus-guaguas/lineas-y-horarios/linea-418",
+      "https://findit.city/en/spain/tenerife/transport/bus/110",
+      "https://getbybus.com/en/blog/?p=12833",
+      "https://www.teneriffa-news.com/en/news/tenerife-airport-bus-new-routes_1464775.html",
+      "https://titsa.com/index.php/en/tenerife-by-bus/getting-to-the-airport/tenerife-south-airport/linea-711"
+    ]
+  }
 }

@@ -83,6 +83,60 @@
         "lon": null,
         "url": null,
         "source": "https://www.yumping.com/btt/tenerife-rent-a-bike--e19739674"
+      },
+      {
+        "name": "Road Bike Tenerife",
+        "type": "rental",
+        "note": "Road-bike shop/hire in the old town at Calle Forjador 2, Puerto de la Cruz; advice and guided tours, 4.9 rating from 16 reviews on the listing.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://tripaligner.com/countries/spain-39/destinations/san-cristobal-de-la-laguna-9184/places/road-bike-tenerife-15364840"
+      },
+      {
+        "name": "MTB Active",
+        "type": "rental",
+        "note": "Calle Puerto Viejo, Edf. Don Juan, 38400 Puerto de la Cruz; mainly guided MTB tours.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/btt/mtb-active--e19695372"
+      },
+      {
+        "name": "Vadebicis La Orotava",
+        "type": "shop",
+        "note": "Bike shop at Calle El Badén s/n, La Orotava (tel. 922 10 18 45); stocks Trek among other brands.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.locally.com/store/250077/vadebicis-la-orotava"
+      },
+      {
+        "name": "Tenerife Training (tenerife-training.net)",
+        "type": "rental",
+        "note": "Road and mountain bike hire with free delivery to the La Orotava / Puerto de la Cruz area all year.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.tenerife-training.net/",
+        "source": "https://www.tenerife-training.net/?p=1612"
+      },
+      {
+        "name": "CCT Bike Rental",
+        "type": "rental",
+        "note": "Bike rental with a Puerto de la Cruz page; bookings at least 3 days ahead, minimum 3 rental days.",
+        "lat": null,
+        "lon": null,
+        "url": "https://cctbikerental.com/",
+        "source": "https://cctbikerental.com/?p=23071"
+      },
+      {
+        "name": "Slow Coffee (La Orotava)",
+        "type": "cafe",
+        "note": "Coffee shop in La Orotava named as a cyclists' favourite in a Tenerife cycling guide; address not shown.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://gobik.com/en/blogs/gobik-stories/cycling-getaway-chapter-7-tenerife"
       }
     ],
     "groupRides": [],
@@ -335,6 +389,10 @@
     "accessibility": {
       "value": 6,
       "rationale": "Tenerife North is ~27 km away (UK flights unconfirmed); the year-round UK hub at Tenerife South is about 111 km by road."
+    },
+    "transport": {
+      "value": 6,
+      "rationale": "Good bus links to La Laguna, Santa Cruz and the North Airport from a proper bus station, but no rail and the south and its airport are a long, infrequent bus ride away."
     }
   },
   "communities": [
@@ -508,5 +566,25 @@
       "source": "https://www.ahotu.com/acara/swimrun-tenerife"
     }
   ],
-  "sceneSummary": "Thin online footprint: one local athletics club (Atletas 97) with a 900-runner town race, a Los Realejos cycling club on Facebook, one rental shop and an undated Meetup social 5K. Nothing English-speaking was confirmed and no cycling café, specialist shop or sizeable online group specific to the town was found."
+  "sceneSummary": "Thin online footprint: one local athletics club (Atletas 97) with a 900-runner town race, a Los Realejos cycling club on Facebook, one rental shop and an undated Meetup social 5K. Nothing English-speaking was confirmed and no cycling café, specialist shop or sizeable online group specific to the town was found.",
+  "transport": {
+    "summary": "All buses are TITSA and leave from the Estación de Puerto de la Cruz: line 103 to La Laguna (about 30 min on the timetable page), an express to Santa Cruz (about 45 min per one guide), night line 104 hourly, and line 343 across the island to Los Cristianos via both airports (about 2 h 30 end to end, only a few runs a day). The town itself is compact and walkable, but there is no rail or tram.",
+    "busHub": "Estación de Guaguas de Puerto de la Cruz",
+    "operators": [
+      {
+        "name": "TITSA",
+        "url": "https://titsa.com"
+      }
+    ],
+    "rail": null,
+    "airportLink": "Tenerife North (TFN): TITSA line 30, about 30 min, every 45-60 min. Tenerife South (TFS): line 343 direct via TFN, roughly 4-5 runs a day (one source says hourly 07:20-22:20); fare quoted 13.55 EUR / 9.55 EUR with the Ten+ card.",
+    "carFree": "possible",
+    "sources": [
+      "https://www.titsa.com/index.php/tus-guaguas/lineas-y-horarios/linea-103",
+      "https://transitapp.com/en/region/tenerife/titsa/bus-30",
+      "https://www.cestee.es/aueropuerto/tenerife-norte-tfn/como-llegar",
+      "https://www.teneriffa-news.com/en/news/tenerife-airport-bus-new-routes_1464775.html",
+      "https://www.teneriffa-news.com/en/news/bus-public-transport_1464721.html"
+    ]
+  }
 }

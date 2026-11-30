@@ -510,6 +510,10 @@
     "accessibility": {
       "value": 5,
       "rationale": "Depends on Palermo airport on the far side of the capital; distance and transfer time were not verified."
+    },
+    "transport": {
+      "value": 6,
+      "rationale": "Frequent, fast train to Palermo and a rail route to the airport, but local and inland buses are sparse."
     }
   },
   "photo": {
@@ -578,5 +582,29 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "Small and local: one Strava club (AreaBici Racing Team, 54 members) tied to the AreaBici shop, a swimming club using the Isnello pool, and ASD Murialdo's October half marathon; the nearby Madonie add Castelbuono's 100-year-old international road race and trail races. Road-bike hire exists (including a carbon bike via Lokki/Affittula) but no training-camp operator, running club on Strava/Instagram, expat group or English-speaking sports community was found."
+  "sceneSummary": "Small and local: one Strava club (AreaBici Racing Team, 54 members) tied to the AreaBici shop, a swimming club using the Isnello pool, and ASD Murialdo's October half marathon; the nearby Madonie add Castelbuono's 100-year-old international road race and trail races. Road-bike hire exists (including a carbon bike via Lokki/Affittula) but no training-camp operator, running club on Strava/Instagram, expat group or English-speaking sports community was found.",
+  "transport": {
+    "summary": "Cefalù is on the Palermo-Messina railway: about 21-23 regional trains a day to Palermo Centrale in roughly 50-56 minutes. The town itself is walkable, and SAIS buses leave from the station forecourt for the Madonie villages (Castelbuono, Geraci Siculo, Gangi) with a combined train+bus ticket since February 2025, though only a few runs a day. Good for a car-free life along the rail line, weak for the mountains.",
+    "busHub": "Piazzale in front of Cefalù railway station",
+    "operators": [
+      {
+        "name": "Trenitalia (regional trains)",
+        "url": "https://www.trenitalia.com/it/regionale/collegamenti-regionale/parco-delle-madonie.html"
+      },
+      {
+        "name": "SAIS Trasporti (Madonie buses)",
+        "url": "https://www.saisautolinee.it"
+      }
+    ],
+    "rail": "Cefalù station on the Palermo-Messina line; Trenitalia Regionale, about 21-23 trains/day to Palermo Centrale, 50-56 min.",
+    "airportLink": "Train to Palermo airport (Punta Raisi), usually with one change in Palermo: about 1 h 41 min on average, first departure around 04:25 and last around 20:01 per aggregators.",
+    "carFree": "possible",
+    "sources": [
+      "https://www.thetrainline.com/en/train-times/cefalu-to-palermo-centrale",
+      "https://www.omio.com/trains/cefalu/palermo-centrale-pnrbc",
+      "https://omio.com/trains/cefalu/palermo-airport-ctokt",
+      "https://www.trenitalia.com/it/regionale/collegamenti-regionale/parco-delle-madonie.html",
+      "https://regione.sicilia.it/index%2Ephp/la-regione-informa/madonie-arico-nuovi-collegamenti-treni-bus-scoprire-bellezze-territorio"
+    ]
+  }
 }

@@ -125,6 +125,60 @@
         "lon": null,
         "url": null,
         "source": "https://activities.marriott.com/europe/italy/siracusa/activities/syracuse_bicycle_rental-X0B8BT"
+      },
+      {
+        "name": "Micciulla Bike",
+        "type": "shop",
+        "note": "Via Italia 118, Siracusa; directory tags it for bike sales, rental and service.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.oraridiapertura24.it/filiale/Siracusa-Tecnobike%2520Aretusa-1193128D.html"
+      },
+      {
+        "name": "Sud Service Bike",
+        "type": "shop",
+        "note": "Via Nazionale 94, Siracusa; directory tags it for bikes, cycling clothing, accessories and service.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.oraridiapertura24.it/filiale/Siracusa-Tecnobike%2520Aretusa-1193128D.html"
+      },
+      {
+        "name": "Tecnobike Aretusa",
+        "type": "shop",
+        "note": "Bike shop at Via Monte Genuardo 7/c, Siracusa (directory listing; hours shown may be incomplete).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.oraridiapertura24.it/filiale/Siracusa-Tecnobike%2520Aretusa-1193128D.html"
+      },
+      {
+        "name": "Wayel",
+        "type": "shop",
+        "note": "Corso Gelone 140, Siracusa; listed for e-bikes and assistance (named in search summary, directory page not identified).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.promoqui.it/siracusa/negozi/lombardo-bici"
+      },
+      {
+        "name": "Siracusa Tour Bike",
+        "type": "rental",
+        "note": "Bike parking/shop at Via della Dogana 15 near Ortigia; rents mountain/'high tech' bikes and runs guided rides (based on a 2022 review).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://guideandgo.com/en/siracusa-tour-on-high-tech-bike-20792P1"
+      },
+      {
+        "name": "Ortigia Island Bike Rental (Via Eritrea)",
+        "type": "rental",
+        "note": "City-bike rental with office on Via Eritrea, about 50 m from Ortigia, around EUR 29 per adult; listing title, trading name not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://expedia.ie/things-to-do/syracuse-ortigia-island-bike-rental.a48165218.activity-details"
       }
     ],
     "groupRides": [],
@@ -380,6 +434,10 @@
     "accessibility": {
       "value": 6,
       "rationale": "Catania airport is under an hour away; winter UK flights were not confirmed. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
+    "transport": {
+      "value": 5,
+      "rationale": "Central coach/rail hub with a direct airport coach, but urban buses are infrequent and regional links are much thinner than Palma's."
     }
   },
   "photo": {
@@ -486,5 +544,37 @@
       "source": "https://siracusaoggi.it/nuoto-in-acque-libere-80-atleti-si-contendono-la-vittoria/?print=pdf"
     }
   ],
-  "sceneSummary": "Thin online footprint for a city of its size: no Siracusa running or triathlon club on Strava, the Siracusa-listed cycling club redirects to an island-wide one (BioSportLab Sicily, about 2,150 members), and Facebook shows only the federation page and a climbing club. Physical signals are better - pro teams (Trek-Segafredo, UAE) have held camps nearby, and there is a January half marathon, a triathlon and open-water races in Ortigia and a randonnée by ASD Nuova Ortigia Bike Friends. No specialist running shop, confirmed road-specialist bike shop, cycling café or expat group was found."
+  "sceneSummary": "Thin online footprint for a city of its size: no Siracusa running or triathlon club on Strava, the Siracusa-listed cycling club redirects to an island-wide one (BioSportLab Sicily, about 2,150 members), and Facebook shows only the federation page and a climbing club. Physical signals are better - pro teams (Trek-Segafredo, UAE) have held camps nearby, and there is a January half marathon, a triathlon and open-water races in Ortigia and a randonnée by ASD Nuova Ortigia Bike Friends. No specialist running shop, confirmed road-specialist bike shop, cycling café or expat group was found.",
+  "transport": {
+    "summary": "Regional coaches (Interbus, AST) use the Corso Umberto bus station next to the railway station; Interbus runs to Catania and Catania airport in about 1 h 10 min. SAIS Autolinee operates the urban bus network (trunk lines, Ortigia circulars, Cassibile/Fontane Bianche lines), but local press in July 2026 still called it uncompetitive with the car because of low frequencies. Trains run north to Catania and south to Noto/Modica.",
+    "busHub": "Siracusa Corso Umberto bus station (Corso Umberto I, about no. 196, by the railway station)",
+    "operators": [
+      {
+        "name": "Interbus (regional coaches, Catania airport)",
+        "url": "https://www.interbus.it"
+      },
+      {
+        "name": "AST - Azienda Siciliana Trasporti",
+        "url": "https://www.aziendasicilianatrasporti.it"
+      },
+      {
+        "name": "SAIS Autolinee (urban buses)",
+        "url": "https://www.saisautolinee.it/en/sicily-city-lines/siracusa"
+      },
+      {
+        "name": "Trenitalia",
+        "url": "https://www.trenitalia.com"
+      }
+    ],
+    "rail": "Siracusa station: Trenitalia trains to Catania/Messina and the Siracusa-Noto-Modica-Gela regional line (stops at Fontane Bianche, Avola, Noto). No tram or metro. Works on Modica-Siracusa from 15 June to 12 December 2026 replaced some trains with buses.",
+    "airportLink": "Interbus coach Corso Umberto - Catania Fontanarossa airport, about 1 h 10 min (55 min to 1 h 20 quoted), frequency quoted between every 30 min and hourly, EUR 5-7.",
+    "carFree": "possible",
+    "sources": [
+      "https://www.rome2rio.com/s/Catania-Airport-CTA/Siracusa-Bus-Terminal",
+      "https://www.checkmybus.com/bus-stop/siracusa-corso-umberto-bus-station/e2fz2",
+      "https://www.saisautolinee.it/en/news/la-nuova-rete-del-trasporto-urbano-di-siracusa-con-gli-autobus-di-sais-autolinee",
+      "https://www.lasicilia.it/news/cronaca/3053774/bus-a-siracusa-un-passo-avanti-che-non-basta-l-auto-vince-ancora.html",
+      "https://www.rfi.it/it/news-e-media/infomobilita/avvisi/2026/6/15/linea-siracusa---modica---gela-.html"
+    ]
+  }
 }

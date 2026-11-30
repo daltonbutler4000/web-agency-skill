@@ -269,6 +269,96 @@
         "lon": null,
         "url": null,
         "source": "https://www.mallorca.com/en/directory/business/ecobikes-bike-rental-port-dalcudia-koa-sa5a"
+      },
+      {
+        "name": "Bimont Bike Hire",
+        "type": "rental",
+        "note": "Carretera Artà 38, Port d'Alcúdia; hire plus quick repairs on customers' own bikes per reviews (some from 2019).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.tripadvisor.com/Attraction_Review-g580312-d8180372-Reviews-Bimont_Bike_Hire-Port_d_Alcudia_Alcudia_Majorca_Balearic_Islands.html"
+      },
+      {
+        "name": "Paco's Rent A Bike",
+        "type": "rental",
+        "note": "Carretera d'Artà 31, Port d'Alcúdia; rental with pump and repair kit, recent positive reviews.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.tripadvisor.com/Attraction_Review-g580312-d14998275-Reviews-Paco_s_Rent_A_Bike-Port_d_Alcudia_Alcudia_Majorca_Balearic_Islands.html"
+      },
+      {
+        "name": "Sport Bequi Cycling",
+        "type": "shop",
+        "note": "Carretera de Artà 40, Port d'Alcúdia; rental, mechanics and equipment sales (second branch in El Arenal).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorca-touristguide.co.uk/leisure-alcudia/sport-bequi"
+      },
+      {
+        "name": "Sun Cycling Mallorca",
+        "type": "rental",
+        "note": "Budget bike rental at C/ Coral 7, Puerto de Alcúdia.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/SunCyclingMallorca/",
+        "source": "https://www.facebook.com/SunCyclingMallorca/"
+      },
+      {
+        "name": "Rad-salon Mallorca Sunwing Alcudia",
+        "type": "repair",
+        "note": "Listed among Alcúdia's bike repair shops (also a rental station at the Sunwing hotel).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.mallorca.com/de/verzeichnis/firma/rad-salon-mallorca-sunwing-alcudia-alcudia-iyoyf-2y"
+      },
+      {
+        "name": "niu wave",
+        "type": "repair",
+        "note": "Listed as a bike repair shop near the Alcúdia marina; road-bike capability not stated.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/bike-repair/in/alcudia"
+      },
+      {
+        "name": "Spring Cycling Mallorca",
+        "type": "rental",
+        "note": "Listed bike rental shop in Alcúdia.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/bike-rentals/spring-cycling-mallorca"
+      },
+      {
+        "name": "New Horizon",
+        "type": "rental",
+        "note": "Listed bike rental shop in Alcúdia; one review complains of worn tyres and a noisy bottom bracket.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/bike-rentals/new-horizon"
+      },
+      {
+        "name": "Mallorca Rent & Tours",
+        "type": "rental",
+        "note": "Listed bike rental shop in Alcúdia aimed at German visitors.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/bike-rentals/mallorca-rent-and-tours-bicis-per-alemanys"
+      },
+      {
+        "name": "Bikes Zafiro",
+        "type": "rental",
+        "note": "Listed bike rental shop in Alcúdia.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/bike-rentals/bikes-zafiro"
       }
     ],
     "groupRides": [],
@@ -555,6 +645,10 @@
     "accessibility": {
       "value": 6,
       "rationale": "About an hour's drive from Palma airport, which has year-round UK flights; local public transport not researched."
+    },
+    "transport": {
+      "value": 6,
+      "rationale": "Frequent direct bus to Inca and Palma and a direct year-round airport bus, but no rail and seasonal variation in service."
     }
   },
   "photo": {
@@ -682,5 +776,24 @@
       "source": "https://www.mallorca.com/en/events/xxi-travesia-a-nado-aguas-abiertas-alcudia-2026-fba897"
     }
   ],
-  "sceneSummary": "Alcúdia is an event and training-camp town: Ironman 70.3 (3,200+), the 8,500-rider Mallorca 312 next door, an open-water crossing, a Hürzeler station and several rental shops and cycling cafés. The resident club scene looks thin and local - CC Alcúdia has about 34 Strava members with Sunday and Tue/Thu rides - and the rest are commercial tour operators (SportActive, Luxcom, HC Bike Tours). No running club, triathlon club or expat sport group was found."
+  "sceneSummary": "Alcúdia is an event and training-camp town: Ironman 70.3 (3,200+), the 8,500-rider Mallorca 312 next door, an open-water crossing, a Hürzeler station and several rental shops and cycling cafés. The resident club scene looks thin and local - CC Alcúdia has about 34 Strava members with Sunday and Tue/Thu rides - and the rest are commercial tour operators (SportActive, Luxcom, HC Bike Tours). No running club, triathlon club or expat sport group was found.",
+  "transport": {
+    "summary": "TIB line 302 (Can Picafort-Alcúdia-Inca-Palma) is the main link, running every 20 minutes at peak times in the summer timetable with last buses around midnight; line 324 covers the bay between Alcúdia and Can Picafort. There is no train in Alcúdia (nearest TIB rail is Sa Pobla/Inca). Winter frequencies were not confirmed.",
+    "busHub": null,
+    "operators": [
+      {
+        "name": "TIB",
+        "url": "https://www.tib.org/en/noticia-detall/-/asset_publisher/QlcrPuDmEcDV/content/id/2999058"
+      }
+    ],
+    "rail": null,
+    "airportLink": "TIB airport line A32 (Can Picafort-Alcúdia-Sa Pobla-Inca-airport), announced as running all year; journey time and frequency not stated.",
+    "carFree": "possible",
+    "sources": [
+      "https://www.tib.org/en/noticia-detall/-/asset_publisher/QlcrPuDmEcDV/content/id/2999058",
+      "https://www.tib.org/en/noticia-detall/-/asset_publisher/QlcrPuDmEcDV/content/id/2463750",
+      "https://www.tib.org/en/noticia-detall/-/asset_publisher/QlcrPuDmEcDV/content/id/3012143",
+      "https://tib.org/en/-/extended-tib-service-in-the-bay-of-alc%C3%BAdia"
+    ]
+  }
 }

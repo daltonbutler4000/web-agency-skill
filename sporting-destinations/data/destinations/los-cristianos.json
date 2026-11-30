@@ -351,6 +351,10 @@
     "accessibility": {
       "value": 9,
       "rationale": "Tenerife South is 14-18 km away with year-round direct UK flights from many airports."
+    },
+    "transport": {
+      "value": 6,
+      "rationale": "Frequent buses along the coast and to the South Airport and a direct motorway bus to Santa Cruz, but bus-only, with no central station and thin service inland and to the north."
     }
   },
   "communities": [
@@ -515,5 +519,26 @@
       "source": "https://triathlon.org/events/2026-europe-triathlon-cup-tenerife"
     }
   ],
-  "sceneSummary": "Physically well served — Free Motion, Bike Point (Las Américas) and Canary Bike Tours — and the start of the most-ridden Teide climb, so visiting cyclists are everywhere in winter. But the scene is commercial: no local club, run crew, Facebook group or Meetup specific to Los Cristianos/Arona was found."
+  "sceneSummary": "Physically well served — Free Motion, Bike Point (Las Américas) and Canary Bike Tours — and the start of the most-ridden Teide climb, so visiting cyclists are everywhere in winter. But the scene is commercial: no local club, run crew, Facebook group or Meetup specific to Los Cristianos/Arona was found.",
+  "transport": {
+    "summary": "Los Cristianos sits on the main southern TITSA corridor: line 40 (Costa Adeje - Los Cristianos - Tenerife South Airport) runs about every 30 min by day, line 111 continues to Santa Cruz via the airport, line 470 goes to El Médano, line 343 to Puerto de la Cruz via both airports, and night line 711 covers Santa Cruz - airport - Los Cristianos - Costa Adeje. There is no rail or tram in the south.",
+    "busHub": "Los Cristianos main bus stop (street stops rather than a full station; the terminal is Estación de Costa Adeje)",
+    "operators": [
+      {
+        "name": "TITSA",
+        "url": "https://titsa.com"
+      }
+    ],
+    "rail": null,
+    "airportLink": "Tenerife South (TFS): TITSA line 40, about every 30 min by day (roughly 06:55-22:10), every 1-2 h overnight; also lines 111 and 343 and night line 711. Tenerife North (TFN): line 343 direct (a few runs a day) or change in Santa Cruz.",
+    "carFree": "possible",
+    "sources": [
+      "https://titsa.com/index.php/tus-guaguas/lineas-y-horarios/linea-40",
+      "https://www.cestee.com/airport/tenerife-south-tfs/transport",
+      "https://appsavvytraveller.com/tenerife-south-airport-transfers/",
+      "https://wanderlog.com/place/details/6383952/main-bus-stop-los-cristianos",
+      "https://findit.city/es/spain/arona/transport/bus/483",
+      "https://titsa.com/index.php/en/tenerife-by-bus/getting-to-the-airport/tenerife-south-airport/linea-711"
+    ]
+  }
 }

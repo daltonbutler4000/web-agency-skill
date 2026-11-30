@@ -54,6 +54,15 @@
         "lon": null,
         "url": "https://www.siciliaaruotalibera.it/en/",
         "source": "https://www.siciliaaruotalibera.it/en/portfolio/rental-road-bike-in-palermo-rental-bike-sicily/"
+      },
+      {
+        "name": "Velotour Palermo",
+        "type": "rental",
+        "note": "Bike rental point listed on Lokki for Palermo/Mondello; reviewers ride it out to Mondello (about an hour). Road-bike stock not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.lokki.rent/en/rental-point/velotour-palermo"
       }
     ],
     "groupRides": [],
@@ -377,6 +386,10 @@
     "accessibility": {
       "value": 8,
       "rationale": "Palermo airport is on the same (west) side of the city; winter UK frequency not confirmed."
+    },
+    "transport": {
+      "value": 5,
+      "rationale": "A single frequent-in-summer city bus line to Palermo with a history of winter cuts, no rail and no direct airport link."
     }
   },
   "photo": {
@@ -445,5 +458,25 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "Mondello has no scene of its own in the results; it shares Palermo's clubs and rental shops and is the start of the Palermo International Half Marathon (about 2,100 registered, roughly two-thirds foreign). No Mondello-based club, shop, cycling café, triathlon or open-water event was found."
+  "sceneSummary": "Mondello has no scene of its own in the results; it shares Palermo's clubs and rental shops and is the start of the Palermo International Half Marathon (about 2,100 registered, roughly two-thirds foreign). No Mondello-based club, shop, cycling café, triathlon or open-water event was found.",
+  "transport": {
+    "summary": "Mondello depends on AMAT city buses to Palermo: line 806 from Piazza Sturzo (behind the Politeama) is the main link, about 34 min, with stated frequencies between 10 and 20 minutes depending on season. The line has been cut or suspended in past winters, and other lines (544, 603, 606, 704) reach the area from other districts. There is no train or tram, so everything beyond Palermo means going into the centre first.",
+    "busHub": "Piazza Mondello / line 806 stops (city terminus Piazza Sturzo, Palermo)",
+    "operators": [
+      {
+        "name": "AMAT Palermo",
+        "url": "https://amat.pa.it"
+      }
+    ],
+    "rail": null,
+    "airportLink": "No direct public link found; bus 806 into Palermo then the airport train or Prestia e Comandè coach. AMAT has announced plans to connect Mondello with the airport (status not confirmed).",
+    "carFree": "possible",
+    "sources": [
+      "https://www.rome2rio.com/s/Palermo-Terminal-Bus/Spiaggia-di-Mondello",
+      "https://livesicilia.it/?p=357863",
+      "https://www.balarm.it/news/a-palermo-potenziata-la-linea-806-per-mondello-le-novita-dall-amat-per-l-estate-136460",
+      "https://www.balarm.it/news/rivoluzione-bus-a-palermo-la-linea-704-ti-porta-fino-a-mondello-il-nuovo-percorso-162834",
+      "https://www.balarm.it/news/collegare-mondello-all-aeroporto-101-e-car-sharing-rivoluzione-amat-a-palermo-159269"
+    ]
+  }
 }

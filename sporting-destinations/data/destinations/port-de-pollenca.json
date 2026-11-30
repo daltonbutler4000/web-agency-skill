@@ -215,6 +215,69 @@
         "lon": null,
         "url": null,
         "source": "https://epicroadrides.com/cycling-blog/mallorcas-best-cafes-coffee-stops/"
+      },
+      {
+        "name": "Bistro Velo",
+        "type": "cafe",
+        "note": "Cyclist café on Passeig Saralegui, Port de Pollença; top-ranked cyclist café on Mallorca Cycling Lab (4.5 from 488 reviews).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/cafes/bistro-velo"
+      },
+      {
+        "name": "Cafeteria Can Nas",
+        "type": "cafe",
+        "note": "Cyclist-friendly café on Plaça Vella, Pollença town (4.9 from 251 reviews).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/best-cyclist-cafes-mallorca"
+      },
+      {
+        "name": "Cafe 1550",
+        "type": "cafe",
+        "note": "Listed as a cyclist-friendly café in Pollença; no further detail shown.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/cafes/cafe-1550"
+      },
+      {
+        "name": "Scott (bike rental)",
+        "type": "rental",
+        "note": "Rental shop on Carrer de Temple Fielding, Port de Pollença (4.8 from 776 reviews).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/bike-rentals/scott"
+      },
+      {
+        "name": "¡Vamos! Cycling Mallorca",
+        "type": "rental",
+        "note": "Rental on Carrer de Vicenç Buades, Port de Pollença; ranked first among Mallorca Cycling Lab's rental picks for the town.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/towns/pollenca"
+      },
+      {
+        "name": "The Bike Rooms",
+        "type": "shop",
+        "note": "Listed as a bicycle shop at Carrer de la Gola 20, Port de Pollença; workshop not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://biciscamacho.es/illes-balears/port-de-pollenca/"
+      },
+      {
+        "name": "Mototravel.pro",
+        "type": "repair",
+        "note": "Listed as a bike repair shop at Carrer del Voltor 1, Pollença (5.0 from 17 reviews).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/towns/pollenca"
       }
     ],
     "groupRides": [
@@ -581,6 +644,10 @@
     "accessibility": {
       "value": 6,
       "rationale": "About an hour's drive from Palma airport, which has year-round UK flights; local public transport not researched."
+    },
+    "transport": {
+      "value": 5,
+      "rationale": "One direct TIB line to Palma via Inca at the end of the network, no rail and no confirmed direct airport bus."
     }
   },
   "photo": {
@@ -764,5 +831,22 @@
       "source": "https://www.spain.info/en/top/sporting-events-balearic-islands/"
     }
   ],
-  "sceneSummary": "The physical cycling infrastructure is very dense for a small resort (around ten rental/shop businesses, bike cafés, British-run operators, camp organisers) and clearly English-speaking, but it is commercial and seasonal rather than club-based. Online communities are small: the only resident-style club found is the private Sa Calobra Cycling Club (184 on Strava), plus operator clubs like Villa Veloco. No running, triathlon or swimming club, no local Facebook sport group and no member-count evidence of a year-round community was found."
+  "sceneSummary": "The physical cycling infrastructure is very dense for a small resort (around ten rental/shop businesses, bike cafés, British-run operators, camp organisers) and clearly English-speaking, but it is commercial and seasonal rather than club-based. Online communities are small: the only resident-style club found is the private Sa Calobra Cycling Club (184 on Strava), plus operator clubs like Villa Veloco. No running, triathlon or swimming club, no local Facebook sport group and no member-count evidence of a year-round community was found.",
+  "transport": {
+    "summary": "TIB line 301 runs Port de Pollença-Pollença-Sa Pobla-Inca-Palma, with extra departures added in recent summer timetables; frequency and journey time were not stated in the sources. There is no rail, and other island destinations mean changing at Inca or Palma.",
+    "busHub": null,
+    "operators": [
+      {
+        "name": "TIB",
+        "url": "https://www.tib.org/en/noticia-detall/-/asset_publisher/QlcrPuDmEcDV/content/id/2999058"
+      }
+    ],
+    "rail": null,
+    "airportLink": "Line 301 does not serve the airport; TIB runs northern airport lines (A32 from Alcúdia, plus others mentioned for the north) but a direct Port de Pollença airport service was not confirmed, so assume a change in Alcúdia, Inca or Palma.",
+    "carFree": "possible",
+    "sources": [
+      "https://www.tib.org/en/noticia-detall/-/asset_publisher/QlcrPuDmEcDV/content/id/2999058",
+      "https://www.tib.org/en/noticia-detall/-/asset_publisher/QlcrPuDmEcDV/content/id/3012143"
+    ]
+  }
 }

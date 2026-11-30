@@ -180,6 +180,87 @@
         "lon": null,
         "url": null,
         "source": "https://seemallorca.com/activities/report/bike-hire-in-palma-de-mallorca"
+      },
+      {
+        "name": "NANO Bicycles",
+        "type": "repair",
+        "note": "Road-bike-only workshop in central Palma, C/ de la Mar 10.",
+        "lat": null,
+        "lon": null,
+        "url": "https://nanobicycles.com/Taller/",
+        "source": "https://nanobicycles.com/Taller/"
+      },
+      {
+        "name": "Jo&Bikes",
+        "type": "shop",
+        "note": "Multi-brand shop and workshop, C/ Ignasi Ferretjans 9; official dealer for Factor, Cervélo, Aurum, Orbea, Megamo, Bianchi; Mon-Fri 9:00-20:00.",
+        "lat": null,
+        "lon": null,
+        "url": "https://joandbikes.com/",
+        "source": "https://joandbikes.com/"
+      },
+      {
+        "name": "Iconick Ride",
+        "type": "rental",
+        "note": "Palma Old Town shop with professional workshop and road-bike rental.",
+        "lat": null,
+        "lon": null,
+        "url": "https://iconickride.com/es",
+        "source": "https://iconickride.com/es"
+      },
+      {
+        "name": "Velo Mallorca",
+        "type": "repair",
+        "note": "Specialized-focused shop/workshop at Calle Missió 14, 07003 Palma; Mon-Fri 10:00-20:00.",
+        "lat": null,
+        "lon": null,
+        "url": "https://velomallorca.net/en/pages/taller-de-bicicletas-palma-de-mallorca",
+        "source": "https://velomallorca.net/en/pages/taller-de-bicicletas-palma-de-mallorca"
+      },
+      {
+        "name": "Bike Stop",
+        "type": "repair",
+        "note": "Bicycle workshop at Carrer de la Balanguera 2, Palma.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.facebook.com/palmabikestop/",
+        "source": "https://mallorcacyclinglab.com/en/bike-repair"
+      },
+      {
+        "name": "Bike1",
+        "type": "repair",
+        "note": "Listed bike workshop at Plaça del Rosari 2, Centre, 07001 Palma.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/bike-repair"
+      },
+      {
+        "name": "Bici Espai",
+        "type": "repair",
+        "note": "Listed bike workshop at Carrer de Francesc Martí i Móra 84, Palma.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/bike-repair"
+      },
+      {
+        "name": "Bicitaller Rafal Nou",
+        "type": "repair",
+        "note": "Neighbourhood bike workshop at Passatge Particular de Sencelles 4, Palma.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://mallorcacyclinglab.com/en/bike-repair"
+      },
+      {
+        "name": "Bikila Mallorca",
+        "type": "running-shop",
+        "note": "Describes itself as a specialist athletics, trail and triathlon store, Av. Gabriel Alomar 27; listing is old, confirm it is still open.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://twitter.com/bikilamallorca?lang=es"
       }
     ],
     "groupRides": [
@@ -919,6 +1000,10 @@
     "accessibility": {
       "value": 10,
       "rationale": "Benchmark: major airport about 15 minutes away."
+    },
+    "transport": {
+      "value": 9,
+      "rationale": "Benchmark: central intermodal station with island-wide TIB buses and trains, metro, city buses and a frequent airport bus."
     }
   },
   "photo": {
@@ -1167,5 +1252,33 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "Palma has by far the largest and most international scene on the island: beyond the 17 clubs already listed, Strava shows further sizeable clubs (Café du Cycliste 2,171, Illes Cycling Club 588, Palmarunners 567, Hollyday 491, Giant Palma 432), a 9,792-member Mallorca Expats Facebook group and Meetup hiking groups of 2,500-3,900. A specialist running/trail/triathlon store (Tribe) exists alongside the brand cycling clubhouses. Not found: any Reddit data (reddit.com and internations.org were blocked), a dedicated English-speaking cycling Facebook group, or an open-water swim group beyond what was already listed."
+  "sceneSummary": "Palma has by far the largest and most international scene on the island: beyond the 17 clubs already listed, Strava shows further sizeable clubs (Café du Cycliste 2,171, Illes Cycling Club 588, Palmarunners 567, Hollyday 491, Giant Palma 432), a 9,792-member Mallorca Expats Facebook group and Meetup hiking groups of 2,500-3,900. A specialist running/trail/triathlon store (Tribe) exists alongside the brand cycling clubhouses. Not found: any Reddit data (reddit.com and internations.org were blocked), a dedicated English-speaking cycling Facebook group, or an open-water swim group beyond what was already listed.",
+  "transport": {
+    "summary": "Palma is the island's transport hub: the Estació Intermodal at Plaça d'Espanya combines TIB interurban buses, TIB trains to Inca, Sa Pobla and Manacor and the M1 metro, with EMT city buses on the surface. The EMT A1 airport bus runs to Plaça d'Espanya about every 12-15 minutes. Daily life without a car is straightforward.",
+    "busHub": "Estació Intermodal de Palma (Plaça d'Espanya)",
+    "operators": [
+      {
+        "name": "TIB",
+        "url": "https://www.tib.org/en/xarxa-de-transports/estacio-intermodal-palma"
+      },
+      {
+        "name": "EMT Palma",
+        "url": null
+      },
+      {
+        "name": "Ferrocarril de Sóller",
+        "url": null
+      }
+    ],
+    "rail": "TIB trains T1 (Inca), T2 (Sa Pobla), T3 (Manacor) and metro M1 (UIB/ParcBit; weekdays every 10-20 min, Saturdays every 30 min, none on Sundays) from the Estació Intermodal; heritage Ferrocarril de Sóller train from the adjacent station on Carrer Eusebi Estada.",
+    "airportLink": "EMT A1 bus airport-Plaça d'Espanya, on average every 12-15 minutes from about 06:15 to 02:30, 20-30 minutes; about EUR 5 cash / EUR 3 by card.",
+    "carFree": "easy",
+    "sources": [
+      "https://www.tib.org/en/xarxa-de-transports/estacio-intermodal-palma",
+      "https://www.palmaairport.info/taking-the-bus-from-palma-airport",
+      "https://www.palmaairport.info/public-transport/taking-the-metro",
+      "https://Www.wikipedia.org/wiki/Palma_Intermodal_Station",
+      "https://www.omio.co.uk/airports/spain/palma-de-mallorca/palma-de-mallorca-airport-pmi"
+    ]
+  }
 }

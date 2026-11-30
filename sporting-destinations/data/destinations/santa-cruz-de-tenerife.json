@@ -131,6 +131,60 @@
         "lon": null,
         "url": "https://www.picuco.com/es-es/activities/alquiler-bici-carretera-tenerife-la-laguna-explora",
         "source": "https://www.picuco.com/es-es/activities/alquiler-bici-carretera-tenerife-la-laguna-explora"
+      },
+      {
+        "name": "Total Bike Shop",
+        "type": "shop",
+        "note": "Bike shop listed at Calle Pilar 58, 38002 Santa Cruz de Tenerife (directory listing; services not confirmed).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.qdq.com/bicicletas-gil-189845"
+      },
+      {
+        "name": "Granja BMX Bike Shop",
+        "type": "shop",
+        "note": "Bike shop at Calle Simón Bolívar 14, 38007 Santa Cruz; own page gives hours Mon-Fri 10-19, Sat 10-15 (BMX focus by name).",
+        "lat": null,
+        "lon": null,
+        "url": "https://granjabmx.gumroad.com",
+        "source": "https://granjabmx.gumroad.com"
+      },
+      {
+        "name": "Eurobici Sport",
+        "type": "shop",
+        "note": "Bike shop listed at Avenida Majuelos s/n, 38107 La Gallega, Santa Cruz de Tenerife (directory listing; services not confirmed).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.qdq.com/bicicletas-gil-189845"
+      },
+      {
+        "name": "Bicicletas Gil",
+        "type": "shop",
+        "note": "Bike shop at Avenida Trinidad 31, 38204 San Cristóbal de La Laguna (by the tram terminus area; directory listing).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.qdq.com/bicicletas-gil-189845"
+      },
+      {
+        "name": "Teide Bike Service",
+        "type": "rental",
+        "note": "Road-bike rental at Plaza Llano de los Molinos 4, La Laguna; listed from 30 EUR/day (may be the operator behind the existing Picuco La Laguna listing).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/en/bike-rental/teide-bike-service--e19760330"
+      },
+      {
+        "name": "We The North (La Laguna)",
+        "type": "cafe",
+        "note": "Coffee shop in La Laguna named as a cyclists' favourite in a Tenerife cycling guide; address not shown.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://gobik.com/en/blogs/gobik-stories/cycling-getaway-chapter-7-tenerife"
       }
     ],
     "groupRides": [],
@@ -451,6 +505,10 @@
     "accessibility": {
       "value": 7,
       "rationale": "Tenerife North is ~10 km away but UK flights from it were not confirmed; year-round UK routes fly to Tenerife South ~61-66 km away."
+    },
+    "transport": {
+      "value": 8,
+      "rationale": "Island-wide bus hub plus a frequent tram to La Laguna and direct buses to both airports, but no island rail network like Palma's and cross-island trips are motorway buses only."
     }
   },
   "communities": [
@@ -657,5 +715,31 @@
       "source": "https://www.hellocanaryislands.com/events/tenerife/open-water-swim-las-teresitas"
     }
   ],
-  "sceneSummary": "The largest genuinely local scene: island-wide Strava clubs in the thousands, a busy Anaga trail and triathlon calendar (Ocean Lava, Santa Cruz Extreme, K42 Anaga), a small Instagram run crew (Banana Run Club, ~25) and local teams such as Pelotón de Tenerife. Everything found is Spanish-language; no English-speaking club, specialist running shop or cycling café was found."
+  "sceneSummary": "The largest genuinely local scene: island-wide Strava clubs in the thousands, a busy Anaga trail and triathlon calendar (Ocean Lava, Santa Cruz Extreme, K42 Anaga), a small Instagram run crew (Banana Run Club, ~25) and local teams such as Pelotón de Tenerife. Everything found is Spanish-language; no English-speaking club, specialist running shop or cycling café was found.",
+  "transport": {
+    "summary": "Santa Cruz is the hub of the island's TITSA bus (guagua) network: the Intercambiador is the terminus for motorway lines to the south (110 direct to Costa Adeje in about 55 min, 111 via Tenerife South Airport in about 68 min, night line 711) and to the north. Tram Line 1 runs from the Intercambiador up to La Laguna (La Trinidad), and line 20 links the city with La Laguna and the North Airport.",
+    "busHub": "Intercambiador de Santa Cruz de Tenerife",
+    "operators": [
+      {
+        "name": "TITSA",
+        "url": "https://titsa.com"
+      },
+      {
+        "name": "Metrotenerife (Tranvía de Tenerife)",
+        "url": "https://metrotenerife.com"
+      }
+    ],
+    "rail": "Tram only (no train): Tranvía de Tenerife Line 1, Intercambiador (Santa Cruz) to La Trinidad (La Laguna), 12.5 km, 21 stops, about 35 min end to end; about every 12 min on public holidays, with 4.5-minute peak headways announced by the Cabildo in 2023.",
+    "airportLink": "Tenerife North (TFN): TITSA line 20 from the Intercambiador via La Laguna, about 20 min. Tenerife South (TFS): line 111 from the Intercambiador via the TF-1 motorway (sources conflict on frequency: every 30 min vs hourly); night line 711 (about 1 h 30 to Los Cristianos via TFS).",
+    "carFree": "easy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Intercambiador_Tenerife",
+      "https://titsa.com/index.php/tus-guaguas/lineas-y-horarios/linea-20",
+      "https://titsa.com/index.php/en/tenerife-by-bus/getting-to-the-airport/tenerife-south-airport/linea-711",
+      "https://findit.city/en/spain/tenerife/transport/bus/110",
+      "https://transitapp.com/en/region/tenerife/titsa/bus-111",
+      "https://EN.wikipedia.com/wiki/Tenerife_Tram",
+      "https://metrotenerife.com/wp-content/uploads/2023/09/NP-MOVILIDAD-MEJORA-FRECUENCIA-TRANVIA.pdf"
+    ]
+  }
 }

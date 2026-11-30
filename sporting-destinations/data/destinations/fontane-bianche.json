@@ -230,6 +230,10 @@
     "accessibility": {
       "value": 5,
       "rationale": "About an hour from Catania airport; winter UK flights were not confirmed. Editorial estimate from general knowledge and the clubs found so far, not from a cited source."
+    },
+    "transport": {
+      "value": 3,
+      "rationale": "A handful of trains and one circular urban bus line, no hub, and services that drop out during works or off-season."
     }
   },
   "photo": {
@@ -291,5 +295,28 @@
     }
   ],
   "otherEvents": [],
-  "sceneSummary": "Effectively nothing of its own: bike hire only as a hotel amenity, one FIDAL road race linking Cassibile and Fontane Bianche, and the pro-team camp resort (I Monasteri) a few kilometres inland. No clubs, shops, groups or events based in the resort were found; everything depends on Siracusa about 15 km north."
+  "sceneSummary": "Effectively nothing of its own: bike hire only as a hotel amenity, one FIDAL road race linking Cassibile and Fontane Bianche, and the pro-team camp resort (I Monasteri) a few kilometres inland. No clubs, shops, groups or events based in the resort were found; everything depends on Siracusa about 15 km north.",
+  "transport": {
+    "summary": "A beach suburb about 15 km south of Siracusa with its own small rail halt: roughly 13-16 direct trains a day (not all daily) to Siracusa in about 13 minutes and to Noto in 18-23 minutes. SAIS urban buses link Siracusa with Cassibile, one line being a circular via Fontane Bianche. During the June-December 2026 line works the rail-replacement buses skipped Fontane Bianche, and there are almost no shops or services on site off-season.",
+    "busHub": null,
+    "operators": [
+      {
+        "name": "SAIS Autolinee (Siracusa urban buses)",
+        "url": "https://www.saisautolinee.it/en/sicily-city-lines/siracusa"
+      },
+      {
+        "name": "Trenitalia",
+        "url": "https://www.trenitalia.com"
+      }
+    ],
+    "rail": "Fontane Bianche halt on the Siracusa-Noto-Gela line: about 13-16 direct regional trains/day, 13 min to Siracusa, 18-23 min to Noto (first about 08:27, last about 20:47 towards Noto per e656).",
+    "airportLink": "No direct link; train or urban bus to Siracusa, then the Interbus coach to Catania airport (about 1 h 10 min).",
+    "carFree": "hard",
+    "sources": [
+      "https://www.e656.net/orario/collegamenti/fontane_bianche/noto.html",
+      "https://www.e656.net/orario/collegamenti/fontane_bianche/siracusa.html",
+      "https://www.rfi.it/it/news-e-media/infomobilita/avvisi/2026/6/15/linea-siracusa---modica---gela-.html",
+      "https://siracusaoggi.it/siracusa-tre-pullman-da-50-posti-ad-emissioni-zero-per-fontane-bianche-epipoli-e-grottasanta/?print=pdf"
+    ]
+  }
 }
