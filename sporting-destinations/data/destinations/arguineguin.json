@@ -606,6 +606,14 @@
     "transport": {
       "value": 5,
       "rationale": "A real working town with a direct hourly-ish bus to the airport and capital, but one corridor, bus-only, and the fast line stops around 21:30."
+    },
+    "hiking": {
+      "value": 6,
+      "rationale": "Reservoir and ravine country lies up the valley and Mogán's hills are close, but nothing waymarked was found from the door and the terrain is hot and dry."
+    },
+    "swimming": {
+      "value": 7,
+      "rationale": "Warm sea year-round and open-water/swimrun races on the doorstep balance the lack of a confirmed local public pool or swim club."
     }
   },
   "photo": {
@@ -769,6 +777,34 @@
       "note": "National swimrun championship held at Anfi, Mogán in September 2025; participant numbers not shown.",
       "url": null,
       "source": "https://diariodeavisos.elespanol.com/2025/09/rodriguez-y-munoz-brillan-en-gran-canaria-al-conquistar-el-nacional-de-swimrun-en-anfi-mogan/"
+    },
+    {
+      "name": "Anfi Mogán Open Water / Gloria Mogán Open Water",
+      "month": "November",
+      "note": "Late-November crossing (29 Nov 2025; listed for 28 Nov 2026) with a 4,600 m swim counting for the Canary Islands Open Water Cup; the 2019 edition started from Puerto Rico. Naming varies between sources.",
+      "url": "https://www.hellocanaryislands.com/events/gran-canaria/anfi-mogan-open-water",
+      "source": "https://trainerday.com/events/es/openwater-gloria-mogan"
+    },
+    {
+      "name": "Anfi Mogán SwimRun",
+      "month": "September",
+      "note": "200 participants. Swim-run between Anfi del Mar and Arguineguín (5 Sept 2026); 200+ athletes reported for 2025, when it hosted the national swimrun championship.",
+      "url": "https://www.hellocanaryislands.com/events/gran-canaria/anfi-mogan-swimrun",
+      "source": "https://rtvc.es/deportistas-anfi-mogan-swim-run-gran-canaria-27-agosto-2025/"
+    },
+    {
+      "name": "Gran Canaria SwimRun",
+      "month": "November",
+      "note": "Listed for November 2026 on the Canary Islands tourism calendar; venue not shown in results.",
+      "url": "https://www.hellocanaryislands.com/events/gran-canaria/gran-canaria-swimrun",
+      "source": "https://www.hellocanaryislands.com/events/gran-canaria/gran-canaria-swimrun"
+    },
+    {
+      "name": "Gran Canaria Walking Festival",
+      "month": "October",
+      "note": "15–18 October 2026; registration listed as free, organiser address in Las Palmas de Gran Canaria.",
+      "url": "https://www.avaibooksports.com/inscripcion/gran-canaria-walking-festival-2026/?lang=en",
+      "source": "https://www.avaibooksports.com/inscripcion/gran-canaria-walking-festival-2026/?lang=en"
     }
   ],
   "sceneSummary": "Physical signals are modest but real: the Anfi Challenge Mogán triathlon (about 500 athletes, 27 nationalities, sold out in 2026), a national swimrun at Anfi, the local hiking/trail club Veredas Atauro and road-bike rental at Bike Sensations in Anfi Tauro. Online, nothing Arguineguín-specific turned up on Strava or Meetup, and Running GC's Facebook page (already in the data) showed its latest post from 2019. Not found: any cycling club, Norwegian/Scandinavian sport group pages, or a specialist running shop.",
@@ -792,5 +828,77 @@
       "https://canaryforum.com/2/bus-services",
       "https://www.alsa.com/en/airports/gran-canaria"
     ]
+  },
+  "hiking": {
+    "overview": "Arguineguín lies at the mouth of the ravine that leads up to the Soria and Chira reservoirs, where the Ruta de las Presas crosses the Nublo and Pilancones parks. The Mogán–Veneguera hills are a short drive west and the GR 131 start is at Maspalomas. No waymarked route starting in the town itself was found, and the existing trail club (Club Veredas Atauro) is already in the dataset.",
+    "routes": [
+      {
+        "name": "Ruta de las Presas (Chira – Soria)",
+        "distanceKm": 12.2,
+        "note": "12.2 km route through the Nublo Rural Park and Pilancones Natural Park to the Soria dam, at the head of the Arguineguín ravine; Komoot warns that Chira-Soria hydro works may affect access.",
+        "url": null,
+        "source": "https://www.hellocanaryislands.com/hiking/gran-canaria/ruta-de-las-presas/",
+        "ascentM": null
+      },
+      {
+        "name": "Presa de Soria, Chira and Basilisa loop (from Soria)",
+        "distanceKm": 11.97,
+        "note": "Wikiloc user loop linking three reservoirs, moderate.",
+        "url": null,
+        "source": "https://www.hellocanaryislands.com/hiking/gran-canaria/ruta-de-las-presas/",
+        "ascentM": 540
+      },
+      {
+        "name": "Cruz de Mogán – Veneguera loop (from Mogán village)",
+        "distanceKm": 10.5,
+        "note": "Komoot lists 10.5 km / 500 m / 3h40, moderate; a Wikiloc variant is 10.94 km / 551 m; exposed, little shade.",
+        "url": null,
+        "source": "https://www.komoot.com/highlight/5510795",
+        "ascentM": 500
+      },
+      {
+        "name": "GR 131 stage 1: Faro de Maspalomas – Ayagaures",
+        "distanceKm": 18,
+        "note": "First stage of the GR 131 starts at the Maspalomas lighthouse: about 18 km with +500 m net ascent, via Presa de la Gambuesa and Pico de la Bandera.",
+        "url": null,
+        "source": "https://www.loc.wiki/hiking-trails/gran-canaria-gr131-coast-to-coast-crossing-in-6-days-161152421",
+        "ascentM": 500
+      },
+      {
+        "name": "Roque Nublo short loop",
+        "distanceKm": 4.7,
+        "note": "Komoot-listed loop of about 4.7 km / 180 m to the island's signature monolith in the central summits; reached by car from every town (drive time not sourced).",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/805/hiking-in-gran-canaria",
+        "ascentM": 180
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Sea swimming is the draw: about 19 °C in February and 23 °C in August, with the Anfi Mogán SwimRun (Anfi del Mar–Arguineguín) and the late-November Anfi/Gloria Mogán Open Water crossing (4,600 m, Canary Islands Open Water Cup) on this coast. No public pool was confirmed in Mogán municipality; the nearest confirmed public pool is the 25 m outdoor heated Piscina El Tablero in Maspalomas (distance not sourced).",
+    "pools": [
+      {
+        "name": "Piscina El Tablero (Maspalomas municipal)",
+        "distanceKm": null,
+        "note": "25 m x 12.5 m, 6 lanes, outdoor, heated; public, adult admission listed at EUR 2 (April 2018 listing).",
+        "url": null,
+        "source": "https://www.swimmersguide.com/locations/23521",
+        "lengthM": 25
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Anfi del Mar – Arguineguín – Patalavaca coast",
+        "distanceKm": null,
+        "note": "Course of the Anfi Mogán SwimRun (Anfi del Mar to Arguineguín) and the Anfi/Gloria Mogán Open Water crossing (4,600 m), i.e. the local stretch people race and train on.",
+        "url": null,
+        "source": "https://www.hellocanaryislands.com/events/gran-canaria/anfi-mogan-swimrun"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 19,
+      "summerC": 23,
+      "source": "https://www.weather2travel.com/gran-canaria/climate"
+    }
   }
 }

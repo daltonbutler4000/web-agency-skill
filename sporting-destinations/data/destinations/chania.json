@@ -457,6 +457,25 @@
       "website": null,
       "source": "https://www.facebook.com/paleochoratrt/",
       "note": "Based in Palaiochora on the south-west coast, not in Chania town; organises a trail race and a half marathon."
+    },
+    {
+      "name": "Chania Nautical Club (Naftikos Omilos Chanion)",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://crete.direct/cs/events/cretan-swimming-marathon-of-souda-bay",
+      "note": "Regularly organises open-water swimming events along the Cretan coast; based at the nautical centre in Chania."
     }
   ],
   "beaches": [
@@ -598,6 +617,14 @@
     "transport": {
       "value": 6,
       "rationale": "Central station, decent city buses and a regular airport bus, but coach-only, seasonal and thin to villages and mountain areas compared with Palma's TIB network and trains."
+    },
+    "hiking": {
+      "value": 8,
+      "rationale": "Samaria, the White Mountains, the E4 and several gorges are day trips from town, better than Palma's offer in scale, but the trailheads are a drive away and Samaria and the high peaks are closed or snowy in winter."
+    },
+    "swimming": {
+      "value": 8,
+      "rationale": "A 50 m pool, a municipal pool with adult sessions, a nautical club running open-water events and an Oceanman edition, with a sea slightly warmer than Palma's in winter."
     }
   },
   "photo": {
@@ -761,6 +788,20 @@
       "note": "Latest edition visible was the 4th in 2019; unclear whether it still runs.",
       "url": "https://www.facebook.com/ChaniAthlon/",
       "source": "https://www.facebook.com/ChaniAthlon/"
+    },
+    {
+      "name": "Oceanman Greece (Chania edition, 2024)",
+      "month": null,
+      "note": "International open-water race series; held in Chania in 2024, later editions not confirmed for Chania.",
+      "url": null,
+      "source": "https://trimore.gr/en/events/oceanman-greece"
+    },
+    {
+      "name": "Cretan Swimming Marathon of Souda Bay",
+      "month": null,
+      "note": "Open-water event in Souda Bay; date not stated in results.",
+      "url": null,
+      "source": "https://crete.direct/cs/events/cretan-swimming-marathon-of-souda-bay"
     }
   ],
   "sceneSummary": "The online scene is small but real: a 772-member Cannondale Strava club located in Chania, the island-wide Cretan riders club (556), English-language Facebook pages for Hermes Running Club and Arkalos trail runners, and a marathon that drew a record 3,800 registrants in April 2026. It looks mostly local and Greek-run, with visitors served by commercial operators rather than open group rides. Not found: any Strava running club, a scheduled English-speaking group ride or run, a named expat Facebook group, a Meetup group, a cycling cafe, or a confirmed specialist road-bike shop (only an On dealer listing and an outdoor/lifestyle shop).",
@@ -786,5 +827,100 @@
       "https://greeka.com/crete/chania/airport",
       "https://airmundo.com/en/chania-airport/public-transport/"
     ]
+  },
+  "hiking": {
+    "overview": "Chania is the closest city to the Samaria Gorge trailhead and the White Mountains (Lefka Ori), with the E4 European path running through the gorge. Several other gorges (Imbros, Agia Irini, Therisso) are day trips; Therisso starts about 10 km from town. Samaria is only open May to mid-October and the high White Mountains can hold snow from November to May, while Imbros is described as open year-round; sources warn that heavy rain has damaged some gorge paths.",
+    "routes": [
+      {
+        "name": "Samaria Gorge (Xyloskalo/Omalos to Agia Roumeli), part of the E4",
+        "distanceKm": 16,
+        "note": "Sources give 16 km or 18 km; starts at Xyloskalo near Omalos beneath the White Mountains and descends to the Libyan Sea; open May to mid-October; guided day tours from Chania last 12-14 hours.",
+        "url": null,
+        "source": "https://www.cretanbeaches.com/en/gorges-and-canyons-in-crete/west-crete-gorges-chania/samaria-gorge",
+        "ascentM": null
+      },
+      {
+        "name": "Samaria Gorge Entrance loop from Xyloskalo (White Mountains)",
+        "distanceKm": 24.7,
+        "note": "Komoot-listed mountain loop from the Samaria entrance; high peaks can be snow-covered November-May.",
+        "url": null,
+        "source": "https://blog.komoot.nl/guide/17707/hiking-in",
+        "ascentM": 1200
+      },
+      {
+        "name": "Imbros Gorge",
+        "distanceKm": 8,
+        "note": "Second-largest gorge in Crete, a less strenuous and less crowded alternative to Samaria; sources give about 8 km (others 11 km / about 3 hours); described as open year-round; bus from Chania in summer.",
+        "url": null,
+        "source": "https://www.visitgreece.gr/en/experiences/nature/gorges/imbros-gorge",
+        "ascentM": null
+      },
+      {
+        "name": "Therisso (Therissos) Gorge",
+        "distanceKm": 6,
+        "note": "About 10 km from Chania town; main gorge about 6 km long and also crossed by a road.",
+        "url": null,
+        "source": "https://greeka.com/crete/chania/sightseeing/therissos-gorge",
+        "ascentM": null
+      },
+      {
+        "name": "Kares - Sarakina Gorge loop (Therisso area)",
+        "distanceKm": 8.38,
+        "note": "Komoot loop of about 2 h 40 through a short gorge followed by a small mountain hike.",
+        "url": null,
+        "source": "https://www.komoot.com/highlight/7725539",
+        "ascentM": null
+      },
+      {
+        "name": "Agia Irini Gorge",
+        "distanceKm": 7,
+        "note": "Near Omalos/Sougia; listed as 7 km / 3 h 30 and ranked the third most visited gorge in Crete.",
+        "url": null,
+        "source": "https://www.cretanbeaches.com/en/gorges-and-canyons-of-crete/west-crete-gorges",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Chania has a 50 m pool at the National Nautical and Sports Centre on Akti Kanari (also a 25 m tank) plus the municipal Kladisos pool, which runs an adult swimming programme. The Chania Nautical Club organises open-water events along the coast and Oceanman Greece was held in Chania in 2024. Winter sea is roughly 14-16 C depending on the source.",
+    "pools": [
+      {
+        "name": "National Nautical and Sports Centre of Chania (Kolymvitirio Chanion), Akti Kanari",
+        "distanceKm": null,
+        "note": "50 m pool with 8 lanes plus a 25 m tank with 6 lanes; indoor/outdoor and public-access terms not stated.",
+        "url": null,
+        "source": "https://www.swimmersguide.com/locations/18283",
+        "lengthM": 50
+      },
+      {
+        "name": "Kladisos municipal pool",
+        "distanceKm": null,
+        "note": "Municipality of Chania pool; adult athletic swimming programme for 2026-27 with weekday morning and midday sessions; length not stated.",
+        "url": null,
+        "source": "https://www.argophilia.com/news/kladisos-pool-chania/249701/amp/",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Nea Chora (Kentro Afrikana)",
+        "distanceKm": null,
+        "note": "Listed as a simple sea bathing spot at the town beach of Nea Chora; no race or swim group confirmed there.",
+        "url": null,
+        "source": "https://www.swimcheck.com/en/city/757/outdoor-pools-chania"
+      },
+      {
+        "name": "Souda Bay",
+        "distanceKm": null,
+        "note": "Site of the Cretan Swimming Marathon of Souda Bay; the Chania Nautical Club regularly organises open-water events along the coast.",
+        "url": null,
+        "source": "https://crete.direct/cs/events/cretan-swimming-marathon-of-souda-bay"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14.3,
+      "summerC": 25.2,
+      "source": "https://en.climate-data.org/europe/greece/chania/chania-716/"
+    }
   }
 }

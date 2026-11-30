@@ -587,6 +587,69 @@
       "website": null,
       "source": "https://www.strava.com/clubs/30841",
       "note": "Licensed tour operator (since 2008) specialising in cycling holidays in Sardinia; about 682 Strava members."
+    },
+    {
+      "name": "CAI Cagliari - Escursionismo",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": "Outings of roughly 10 km, e.g. Sette Fratelli peaks (Jan 2024) and Punta Sebera, about 500 m ascent, grade E (Dec 2023)",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.caicagliari.it/escursionismo/",
+      "source": "https://www.caicagliari.it/escursionismo/wp-content/uploads/sites/2/2023/12/2023_12_17-Is-Cannoneris.pdf",
+      "note": "Hiking section of the Cagliari branch of the Club Alpino Italiano (the cycling section is already listed); programme documents are in Italian. Website URL inferred from the path of its published outing PDFs."
+    },
+    {
+      "name": "ASD Nuoto Club Cagliari",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.unionesarda.it/en/swimming-the-great-story-of-the-cagliari-poetto-the-pride-of-open-water-q5nlu0zh",
+      "note": "Organises the Cagliari-Poetto and Triangolo del Poetto open-water races; activity revived in 2004 by president Cesare Goffi, who also runs the 'Gruppo in Forma' behind the Trofeo Sant'Elia."
+    },
+    {
+      "name": "Esperia Cagliari (nuoto)",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.unionesarda.it/sport-sardegna/lesperia-domina-il-trofeo-santelia-in-acque-libere-wb8s12iq",
+      "note": "Cagliari swimming club based at the via Pessagno pool that dominates local open-water races; competitive club, adult/masters access not confirmed."
     }
   ],
   "beaches": [
@@ -719,6 +782,14 @@
     "transport": {
       "value": 8,
       "rationale": "Co-located bus and train stations, urban bus/trolleybus network, a light-rail line and a 5-7 minute airport train come close to Palma, but the island rail network and tram are thinner."
+    },
+    "hiking": {
+      "value": 5,
+      "rationale": "One short waymarked headland hike in the city and low forested mountains (to about 1,000 m) a 20+ km drive away, with nothing found on long-distance waymarked routes and hot summers; clearly below Palma's Tramuntana access."
+    },
+    "swimming": {
+      "value": 7,
+      "rationale": "A 50 m municipal pool, a real open-water race calendar on Poetto and the same roughly 14 C winter sea as Palma, held back by the documented pool closures and no confirmed year-round swim group."
     }
   },
   "photo": {
@@ -889,7 +960,29 @@
       "source": "https://www.strava.com/clubs/30841"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "Cagliari-Poetto",
+      "month": "September",
+      "note": "Open-water race from Sant'Elia to Poetto run by Nuoto Club Cagliari; 20th edition on 10 September 2023 over 7,000 m. Current-year date not confirmed.",
+      "url": null,
+      "source": "https://www.unionesarda.it/en/swimming-the-great-story-of-the-cagliari-poetto-the-pride-of-open-water-q5nlu0zh"
+    },
+    {
+      "name": "Triangolo del Poetto",
+      "month": "June",
+      "note": "Early-June race at Poetto that opens the Sardinian open-water season (4 June in the edition reported).",
+      "url": null,
+      "source": "https://www.unionesarda.it/sport-sardegna/nuoto-il-4-giugno-al-via-il-triangolo-del-poetto-grande-classico-delle-acque-libere-vwrgaqqf"
+    },
+    {
+      "name": "Trofeo Sant'Elia",
+      "month": null,
+      "note": "Two-day open-water event at Sant'Elia organised by the 'Gruppo in Forma'.",
+      "url": null,
+      "source": "https://www.unionesarda.it/sport-sardegna/lesperia-domina-il-trofeo-santelia-in-acque-libere-wb8s12iq"
+    }
+  ],
   "sceneSummary": "The largest scene of the four: a sizeable, findable but Italian-language running community (Isolarun about 535 on Strava, Cagliari Marathon Club, GS Runners, a 2,300-runner December half marathon) and small amateur cycling clubs (Extreme Bike 67 on Strava) plus urban-cycling advocacy groups. English-speaking contact points are generic expat pages (Cagliari Expats, English Meetings Cagliari), not sport groups; NUR Running Club has an English bio but its city was not confirmed. No large road-cycling Strava club, no cycling cafe, no Meetup sport group and no Reddit data were found; specialist shops exist (The Runaway, Bike Green) but are thinly documented.",
   "transport": {
     "summary": "Cagliari is the island's transport hub: CTM urban buses and trolleybuses cover the city and its suburbs from Piazza Matteotti, the ARST regional bus station and the Trenitalia station sit side by side at the port, and the Metrocagliari light rail runs from Piazza Repubblica towards Monserrato and the Policlinico. The airport is one short train stop away, so daily life and island trips without a car are realistic.",
@@ -919,5 +1012,123 @@
       "https://en.wikipedia.com/wiki/Cagliari_light_rail",
       "https://www.rome2rio.com/s/Cagliari/Monserrato"
     ]
+  },
+  "hiking": {
+    "overview": "The city has one genuine doorstep hike, the waymarked Sella del Diavolo promontory between Calamosca and Poetto (short 4-10 km loops, 110-170 m ascent). Proper forest and mountain walking is a drive away: the WWF Monte Arcosu reserve (about 20 km, inside the Gutturu Mannu regional park), the Sette Fratelli massif behind Sinnai/Burcei with Punta Serpeddi at 1,069 m, and the Is Cannoneris forest above Pula. Komoot recommends spring and autumn for Sette Fratelli; CAI Cagliari runs outings there in December-January, so winter is hiking season and summer is hot.",
+    "routes": [
+      {
+        "name": "Sella del Diavolo ascent",
+        "distanceKm": 3.7,
+        "note": "Easy walk of just over an hour to a coastal viewpoint on the promontory at the city's edge (Calamosca/Poetto).",
+        "url": "https://blog.komoot.de/smarttour/e1626562323/ascent-to-sella-del-diavolo",
+        "source": "https://blog.komoot.de/smarttour/e1626562323/ascent-to-sella-del-diavolo",
+        "ascentM": 110
+      },
+      {
+        "name": "Sella del Diavolo round trip",
+        "distanceKm": 10,
+        "note": "About 2 h 46 min loop over the coastal hills of Capo Sant'Elia, in the city.",
+        "url": "https://blog.komoot.de/smarttour/e994143762/sella-del-diavolo-cagliari-round-trip",
+        "source": "https://blog.komoot.de/smarttour/e994143762/sella-del-diavolo-cagliari-round-trip",
+        "ascentM": 160
+      },
+      {
+        "name": "Capo Sant'Elia lighthouse loop",
+        "distanceKm": 8.4,
+        "note": "Medium-difficulty loop of about 2 h 23 min on the same headland; a shorter 6.2 km / 150 m loop via the towers is also listed.",
+        "url": "https://www.komoot.com/it-it/guide/625586/fantastici-trekking-e-escursioni-nei-dintorni-di-casteddu-cagliari",
+        "source": "https://www.komoot.com/it-it/guide/625586/fantastici-trekking-e-escursioni-nei-dintorni-di-casteddu-cagliari",
+        "ascentM": 170
+      },
+      {
+        "name": "Oasi WWF Monte Arcosu nature trails",
+        "distanceKm": null,
+        "note": "About 20 km from Cagliari via the SS 195, no public transport; waymarked two-hour nature trails from two visitor centres plus 15-25 km trekking routes; a Komoot listing says it opens only Saturdays and Sundays 9:00-18:00.",
+        "url": "https://www.sardegnaturismo.it/it/esplora/oasi-di-monte-arcosu",
+        "source": "https://www.sardegnaturismo.it/it/esplora/oasi-di-monte-arcosu",
+        "ascentM": null
+      },
+      {
+        "name": "Discovering the Sette Fratelli Forest ring tour",
+        "distanceKm": 12.5,
+        "note": "Forest loop in the Monti dei Sette Fratelli starting from the Sinnai side; distance from Cagliari not stated in the source.",
+        "url": "https://blog.komoot.nl/smarttour/e994152734/discovering-the-sette-fratelli-forest-ring-tour",
+        "source": "https://blog.komoot.nl/smarttour/e994152734/discovering-the-sette-fratelli-forest-ring-tour",
+        "ascentM": 590
+      },
+      {
+        "name": "Sette Fratelli peaks (CAI Cagliari outing)",
+        "distanceKm": 10,
+        "note": "Roughly 10 km club hike to the Sette Fratelli summits run by CAI Cagliari on 6 January 2024; the club says it needs hiking experience.",
+        "url": "https://www.caicagliari.it/escursionismo/wp-content/uploads/sites/2/2023/12/2024_01_06-Settefratelli.pdf",
+        "source": "https://www.caicagliari.it/escursionismo/wp-content/uploads/sites/2/2023/12/2024_01_06-Settefratelli.pdf",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Cagliari has an Olympic municipal pool at Terramaini (G.B. Sicbaldi, 50 m, 8 lanes) but local press reports repeated closures there (June 2025 electrical fault, excess chlorine) and at the municipal pools in via dello Sport and viale Diaz. Open water is the strong point: the Poetto/Sant'Elia shore hosts a regional open-water circuit (Triangolo del Poetto in June, Cagliari-Poetto 7 km in September, Trofeo Sant'Elia), and foreign national teams come to Poetto for winter training. The sea is about 14 C in February and 25-26 C in August.",
+    "pools": [
+      {
+        "name": "Piscina olimpica comunale G.B. Sicbaldi (Terramaini, Pirri)",
+        "distanceKm": null,
+        "note": "Municipal Olympic pool, 50 m with 8 lanes (the Comune gives the basin as 51.25 x 21 m) plus a separate teaching/therapy pool, in via Roberto Pisano; indoor/outdoor not stated; closed temporarily in June 2025 after an electrical fault and earlier for excess chlorine, with extraordinary maintenance approved - check current status.",
+        "url": "https://www.comune.cagliari.it/portale/protected/183890/0/def/ref/DOC182825/",
+        "source": "https://www.comune.cagliari.it/portale/protected/183890/0/def/ref/DOC182825/",
+        "lengthM": 50
+      },
+      {
+        "name": "Piscina comunale di via dello Sport (Montemixi)",
+        "distanceKm": null,
+        "note": "Municipal pool reported closed several times, most recently from 26 January for heating-plant works; length not found.",
+        "url": null,
+        "source": "https://www.unionesarda.it/news-sardegna/cagliari/chiusa-la-piscina-comunale-di-via-dello-sport-a-cagliari-loi-fdi-disagi-continui-serve-una-soluzione-izr44ovu",
+        "lengthM": null
+      },
+      {
+        "name": "Piscina comunale di viale Diaz",
+        "distanceKm": null,
+        "note": "Reported closed to swimming amid a dispute over its concession; length not found.",
+        "url": null,
+        "source": "https://www.unionesarda.it/lunione-in-edicola/debiti-e-degrado-la-piscina-resta-chiusa-gp61eqcc",
+        "lengthM": null
+      },
+      {
+        "name": "Piscina di via Pessagno (Esperia)",
+        "distanceKm": null,
+        "note": "Home pool of the Esperia swimming club; length and public access not stated.",
+        "url": null,
+        "source": "https://www.unionesarda.it/sport-sardegna/lesperia-mette-in-mostra-i-suoi-talenti-bgq36hlh",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Poetto",
+        "distanceKm": null,
+        "note": "Venue of the Triangolo del Poetto season-opening race and finish of the Cagliari-Poetto swim; people bathe here out of season and European national teams use it for winter training after Epiphany.",
+        "url": null,
+        "source": "https://www.unionesarda.it/en/sardinia/sunbathing-and-diving-out-of-season-the-cold-doesn39-t-stop-the-assault-on-poetto-smvktd8d"
+      },
+      {
+        "name": "Sant'Elia",
+        "distanceKm": null,
+        "note": "Start of the Cagliari-Poetto race and venue of the Trofeo Sant'Elia open-water event.",
+        "url": null,
+        "source": "https://www.unionesarda.it/sport-sardegna/lesperia-domina-il-trofeo-santelia-in-acque-libere-wb8s12iq"
+      },
+      {
+        "name": "Calamosca",
+        "distanceKm": null,
+        "note": "Cove under the Sella del Diavolo that was the start of a 3,500 m middle-distance race in earlier editions of the Cagliari-Poetto (not run in 2023).",
+        "url": null,
+        "source": "https://www.unionesarda.it/en/swimming-the-great-story-of-the-cagliari-poetto-the-pride-of-open-water-q5nlu0zh"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14,
+      "summerC": 26,
+      "source": "https://seatemperature.info/cagliari-water-temperature.html"
+    }
   }
 }

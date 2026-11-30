@@ -563,6 +563,14 @@
     "transport": {
       "value": 5,
       "rationale": "Frequent coaches to Málaga and a walkable town, but a single operator, no rail and a slow, mostly indirect airport link."
+    },
+    "hiking": {
+      "value": 8,
+      "rationale": "A natural park with 1,800 m summits, a famous river gorge walk and a GR path all start at or beside the town, beating Palma for proximity, though high summer is hot and the big peaks are long days."
+    },
+    "swimming": {
+      "value": 6,
+      "rationale": "An indoor municipal pool, sheltered coves and a 27-year-old sea race are solid, but there is no 50 m pool, no confirmed swim group and the sea is as cold as Palma's in winter."
     }
   },
   "photo": {
@@ -733,7 +741,15 @@
       "source": "https://libreddit.winscloud.net/r/Malaga/comments/1gp6qku/mtb_question"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "Travesía a Nado de Nerja",
+      "month": "September",
+      "note": "27th edition on 14 September 2025: about 2,000 m from Playa Torrecilla to Playa Burriana, plus about 500 m for children; held in Nerja (Torrox is the neighbouring town). No 2026 date found.",
+      "url": null,
+      "source": "https://cdalandalus.github.io/datosweb/resultados/travesias/2025/2025-09-14_Travesia%20Nerja/883550807-Normativa-Travesia-a-Nado-Nerja-2025.pdf"
+    }
+  ],
   "sceneSummary": "Modest but more international than the Almería coast: a local cycling club (C.C. Narixa), a shop team (BikeStore Nerja), an Axarquía-wide endurance Strava club of about 45, English-language hiking guides and expat social clubs, and the Almijara Trail race. No social run crew, open-water swim group, running shop, cycling café or Facebook group member counts were found.",
   "transport": {
     "summary": "Nerja is compact and walkable, with a municipal bus linking the centre, beach areas and the Nerja caves. ALSA coaches along the coast are the lifeline: ALSA states 24 departures a day to Málaga (first 06:30, last 21:45), taking about 1h10-1h25, plus frequent hops to Torrox Costa and Torre del Mar. There is no train; the airport needs a change in Málaga or one of the few direct coaches.",
@@ -758,5 +774,99 @@
       "https://www.busbud.com/en-ca/bus-nerja-malaga-agp-airport/i/eyt1pf-eysb9s7",
       "https://www.alsa.com/pt/destino/nerja"
     ]
+  },
+  "hiking": {
+    "overview": "Nerja sits at the foot of the Sierras de Tejeda, Almijara y Alhama Natural Park, with summits such as El Cielo (climbed from the Nerja Caves), Navachica (1,832 m, the highest point of the Almijara) and Cerro Lucero (1,779 m). The Río Chíllar river walk starts on the edge of town and the GR 249 Gran Senda de Málaga (about 700 km) passes through with stages to Torrox and Frigiliana. Cicerone publishes a dedicated guide, 'The Mountains of Nerja', with 32 day walks of 3-22 km.",
+    "routes": [
+      {
+        "name": "Río Chíllar river walk to Vado de los Patos",
+        "distanceKm": 16,
+        "note": "About 8 km each way from Nerja, 6-7 hours return, much of it wading in the river gorge with pools and waterfalls; check current access rules before going.",
+        "url": "https://www.nerja-turismo.com/en/things-to-do-in-nerja/rio-chillar-walk",
+        "source": "https://www.nerja-turismo.com/en/things-to-do-in-nerja/rio-chillar-walk",
+        "ascentM": null
+      },
+      {
+        "name": "Río Chíllar loop from Nerja (Komoot)",
+        "distanceKm": 14.4,
+        "note": "Moderate loop starting in Nerja; a harder variant is listed at 17.3 km and 600 m.",
+        "url": "https://www.komoot.com/smarttour/40641987",
+        "source": "https://www.komoot.com/smarttour/40641987",
+        "ascentM": 280
+      },
+      {
+        "name": "Pico del Cielo from the Cuevas de Nerja",
+        "distanceKm": 18.6,
+        "note": "Round trip from the Nerja Caves just east of town; another source gives a 19.5 km loop with 1,387 m of ascent rated very difficult.",
+        "url": "https://www.hikingiberia.com/resources/routes/en/sierra-almijara-cuesta-cielo.pdf",
+        "source": "https://www.hikingiberia.com/resources/routes/en/sierra-almijara-cuesta-cielo.pdf",
+        "ascentM": 1103
+      },
+      {
+        "name": "Fuente del Esparto to Río Chíllar (natural park signed trail)",
+        "distanceKm": 3.1,
+        "note": "Official park trail, 3.1 km one way, about one hour, medium difficulty.",
+        "url": null,
+        "source": "https://juntadeandalucia.es/medioambiente/portal/documents/20151/88ec30a7-b81e-0a28-525f-08d67b7c21c2",
+        "ascentM": null
+      },
+      {
+        "name": "Navachica (1,832 m)",
+        "distanceKm": null,
+        "note": "Highest summit of the Sierra Almijara, in the Nerja tourist office route leaflet; route figures not shown in results.",
+        "url": "https://nerja.es/File/Senderismoenruta.pdf",
+        "source": "https://nerja.es/File/Senderismoenruta.pdf",
+        "ascentM": null
+      },
+      {
+        "name": "GR 249 Gran Senda de Málaga, stage 5 Nerja - Frigiliana",
+        "distanceKm": null,
+        "note": "Mountain stage of the roughly 700 km GR 249 starting in Nerja; a trail listing gives 3,419 ft (about 1,042 m) of ascent, distance not shown.",
+        "url": "https://www.loc.wiki/hiking-trails/gr-249-gran-senda-de-malaga-etapa-5-nerja-frigiliana-23653195",
+        "source": "https://www.loc.wiki/hiking-trails/gr-249-gran-senda-de-malaga-etapa-5-nerja-frigiliana-23653195",
+        "ascentM": 1042
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Nerja has a municipal indoor heated pool with a spa in its sports complex, open on weekdays 08:00-23:00 with adult swimming classes; its length was not confirmed. Sea swimming centres on Playa Burriana, finish of the long-running Travesía a Nado de Nerja (27th edition in 2025), with the Maro-Cerro Gordo cliffs to the east used mainly for kayak and paddle trips. Sea temperature is about 14-15 °C in February and 23-24.5 °C in August.",
+    "pools": [
+      {
+        "name": "Piscina Cubierta Municipal de Nerja (Piscina y Pabellón Cubiertos)",
+        "distanceKm": null,
+        "note": "Indoor heated municipal pool with spa, open all year, Mon-Fri 08:00-23:00, public classes; length not stated in results.",
+        "url": "https://deportes.nerja.es/",
+        "source": "https://deportes.nerja.es/wp-content/uploads/2025/07/006-DIPTICO-CLASES-ACTIVIDADES-ACUATICAS-2025-26-22-09-2025.pdf",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Playa Burriana",
+        "distanceKm": null,
+        "note": "Listed open-water swim spot and the finish of the annual Travesía a Nado (about 2,000 m from Playa Torrecilla).",
+        "url": "https://www.wildopenwater.com/swimspot/playa-burriana-málaga-andalucía-spain",
+        "source": "https://www.wildopenwater.com/swimspot/playa-burriana-málaga-andalucía-spain"
+      },
+      {
+        "name": "Playa Torrecilla to Playa Burriana (race course)",
+        "distanceKm": null,
+        "note": "The roughly 2 km stretch along the town's coves used for the Travesía a Nado.",
+        "url": null,
+        "source": "https://cdalandalus.github.io/datosweb/resultados/travesias/2025/2025-09-14_Travesia%20Nerja/883550807-Normativa-Travesia-a-Nado-Nerja-2025.pdf"
+      },
+      {
+        "name": "Acantilados de Maro-Cerro Gordo",
+        "distanceKm": null,
+        "note": "Cliff coast east of Nerja with coves and the Maro waterfall; results show guided kayak and paddle-surf tours rather than organised swims.",
+        "url": null,
+        "source": "https://esnerja.com/en/activities/kayak-route-along-the-cliffs-of-nerja-and-maro"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14.9,
+      "summerC": 24.5,
+      "source": "https://seatemperature.info/nerja-water-temperature.html"
+    }
   }
 }

@@ -223,6 +223,63 @@
       "website": null,
       "source": "https://www.facebook.com/RhodesRoads/",
       "note": "Cycling, hiking and sea-kayaking tours."
+    },
+    {
+      "name": "Nautical Club of Rhodes (NOR)",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.rhodes.gr/?p=6071",
+      "note": "Founded 1947; pool used for water polo, swimming competitions and swimming schools."
+    },
+    {
+      "name": "Hiking Rhodes",
+      "sport": "hiking",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://hikingrhodes.com/",
+      "source": "https://hikingrhodes.com/seven-springs-more-than-just-water/",
+      "note": "Guided hikes such as Seven Springs from Archangelos; listed at about $41 per adult."
+    },
+    {
+      "name": "Trekking Hellas (Profitis Ilias day hike)",
+      "sport": "hiking",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://trekking.gr/en/product_en/profitis-ilias-hiking",
+      "note": "Guided day tour on Profitis Ilias."
     }
   ],
   "beaches": [
@@ -382,6 +439,14 @@
     "transport": {
       "value": 6,
       "rationale": "Central hub, half-hourly airport bus and good coastal corridors, but two separate operators, strongly seasonal schedules and weak coverage of the interior and south."
+    },
+    "hiking": {
+      "value": 5,
+      "rationale": "A few worthwhile mountain and forest walks exist but they are scattered, partly poorly marked, need a car and there is no long-distance trail or club scene."
+    },
+    "swimming": {
+      "value": 6,
+      "rationale": "The warmest winter sea of the group and a nautical-club pool, but pool length and public access are unconfirmed and no open-water events or groups were found."
     }
   },
   "communities": [
@@ -536,5 +601,85 @@
       "https://www.rodos-rhodes.com/article/272/complete-guide-to-bus-routes-bus-stops-in-rhodes-2026",
       "https://www.nomadotravel.app/en/guides/getting-around-rhodes"
     ]
+  },
+  "hiking": {
+    "overview": "Rhodes' hiking is inland and needs a car: Attavyros (1,215 m, the island's highest peak), forested Profitis Ilias (798 m) above Salakos, and Seven Springs; Filerimos hill is about 12 km southwest of town. Some trails are poorly marked and public transport does not reach the trailheads. Attavyros is rugged and exposed, while the pine and cypress forest on Profitis Ilias stays cooler in warm months; no local walking club was found, only commercial guides.",
+    "routes": [
+      {
+        "name": "Attavyros trail",
+        "distanceKm": 12.66,
+        "note": "The most demanding route on the island, rugged and largely exposed, to the 1,215 m summit.",
+        "url": null,
+        "source": "https://www.allovergreece.com/Trekking/Descr/38/375/en",
+        "ascentM": null
+      },
+      {
+        "name": "Salakos - Profitis Ilias loop",
+        "distanceKm": 9.07,
+        "note": "Forest loop from Salakos village on the 798 m mountain; some trails are not well marked.",
+        "url": null,
+        "source": "https://blog.komoot.it/smarttour/14574897",
+        "ascentM": null
+      },
+      {
+        "name": "Seven Springs (Epta Piges) loop",
+        "distanceKm": 1.5,
+        "note": "Easy 1.4-1.5 km loop of about 30 minutes including a 150 m tunnel; Komoot lists longer loops of 11-11.8 km from Epta Piges and Archangelos.",
+        "url": null,
+        "source": "https://greeka.com/dodecanese/rhodes/sports/hiking",
+        "ascentM": null
+      },
+      {
+        "name": "Filerimos hill",
+        "distanceKm": null,
+        "note": "Municipal walking route from the foot of Filerimos, about 12 km southwest of Rhodes town; distance not stated.",
+        "url": null,
+        "source": "https://www.rhodes.gr/?p=5720",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "The Nautical Club of Rhodes (founded 1947) at the northern tip of the town has a pool described as built to Olympic specifications and a sea area described as very safe with mild currents. Two private schools have indoor heated 25 m pools. Rhodes has the warmest winter sea of the six towns at about 17 C in February; no open-water race or winter swim group was found.",
+    "pools": [
+      {
+        "name": "Nautical Club of Rhodes (NOR) pool",
+        "distanceKm": null,
+        "note": "Described as built to Olympic specifications and used for water polo, swimming competitions and lessons; exact length and public access not stated.",
+        "url": null,
+        "source": "https://www.cnn.gr/taksidi/story/375985/all-day-apolafsi-ston-paradeisenio-xoro-tou-naftikoy-omilou-rodou",
+        "lengthM": null
+      },
+      {
+        "name": "Rodos College pool",
+        "distanceKm": null,
+        "note": "Indoor heated, 25 x 16 m, 6 lanes; private school pool, public access not stated.",
+        "url": null,
+        "source": "https://www.gtp.gr/TDirectoryDetails.asp?id=87890",
+        "lengthM": 25
+      },
+      {
+        "name": "Rodion Pedia School pool",
+        "distanceKm": null,
+        "note": "Indoor heated, 25 x 10 m, 4 lanes; private school pool, public access not stated.",
+        "url": null,
+        "source": "https://www.gtp.gr/TDirectoryDetails.asp?id=87890",
+        "lengthM": 25
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Sea area at the Nautical Club of Rhodes (northern tip of town)",
+        "distanceKm": null,
+        "note": "Described as extremely safe with mild currents.",
+        "url": null,
+        "source": "https://www.rhodes.gr/?p=6071"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 17,
+      "summerC": 27,
+      "source": "https://www.weather2travel.com/climate-guides/greece/rhodes/"
+    }
   }
 }

@@ -554,7 +554,48 @@
       "note": "US coaching group runs an autumn camp based in Port Pollença (2025 session listed at $3,499)."
     }
   ],
-  "beaches": [],
+  "beaches": [
+    {
+      "name": "Platja del Port de Pollença",
+      "sand": "white",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Main town beach, fine sand, about 40 m wide; length given as 1.4-2.4 km depending on source; calm shallow water.",
+      "source": "https://www.spain.info/en/beach/port-pollenca/"
+    },
+    {
+      "name": "Platja d'Albercuix",
+      "sand": "white",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "About 1,450 m of narrow sandy strips and small coves along the bay, around 20 m wide, calm water.",
+      "source": "https://www.spain.info/en/beach/platja-albercuix/"
+    },
+    {
+      "name": "Cala Formentor (Platja de Formentor)",
+      "sand": "white",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "840 m long but only about 8 m wide strip of fine pale sand backed by pine forest; calm water; 18 minutes by bus 321.",
+      "source": "https://spain.info/en/beach/cala-formentor"
+    },
+    {
+      "name": "Cala Sant Vicenç",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Cluster of four small, rockier coves a short distance from Port de Pollença, popular for kayaking and snorkelling.",
+      "source": "https://www.lastminute.com/travel-inspiration/europe/majorca/pollenca-best-beaches"
+    }
+  ],
   "property": {
     "pricePerSqmEur": {
       "value": 5271,
@@ -648,6 +689,14 @@
     "transport": {
       "value": 5,
       "rationale": "One direct TIB line to Palma via Inca at the end of the network, no rail and no confirmed direct airport bus."
+    },
+    "hiking": {
+      "value": 8,
+      "rationale": "Coastal valley and ridge walks start from the town, Formentor and the end of the GR 221 are minutes away, and the high Tramuntana is closer than from Palma - though the Bóquer access question and summer heat count against it."
+    },
+    "swimming": {
+      "value": 6,
+      "rationale": "A very sheltered bay for sea swimming and a covered municipal pool, but no 50 m pool and no confirmed swim community, with the same roughly 14 °C winter sea as Palma."
     }
   },
   "photo": {
@@ -829,6 +878,20 @@
       "note": "Swimrun starting at the port's military base; date and field size not shown.",
       "url": null,
       "source": "https://www.spain.info/en/top/sporting-events-balearic-islands/"
+    },
+    {
+      "name": "Travesía a Nado Aguas Abiertas Alcúdia (XXI edition 2026)",
+      "month": "September",
+      "note": "7 km sea crossing from Formentor beach to Sant Pere beach (Mal Pas, Alcúdia); listed for 1 September 2026 at 08:30; free entry via elitechip.net; organised by the Patronat Municipal d'Esports d'Alcúdia.",
+      "url": "https://www.mallorca.com/es/eventos/xxi-travesia-a-nado-aguas-abiertas-alcudia-2026-fba897",
+      "source": "https://www.mallorca.com/es/eventos/xxi-travesia-a-nado-aguas-abiertas-alcudia-2026-fba897"
+    },
+    {
+      "name": "La Maleïda Swimrun",
+      "month": null,
+      "note": "Demanding swimrun (open-water swimming plus trail running) at Cala Sant Vicenç, Pollença; listed for 2026.",
+      "url": "https://worldsmarathons.com/marathon/la-maleida-swimrun",
+      "source": "https://worldsmarathons.com/marathon/la-maleida-swimrun"
     }
   ],
   "sceneSummary": "The physical cycling infrastructure is very dense for a small resort (around ten rental/shop businesses, bike cafés, British-run operators, camp organisers) and clearly English-speaking, but it is commercial and seasonal rather than club-based. Online communities are small: the only resident-style club found is the private Sa Calobra Cycling Club (184 on Strava), plus operator clubs like Villa Veloco. No running, triathlon or swimming club, no local Facebook sport group and no member-count evidence of a year-round community was found.",
@@ -848,5 +911,107 @@
       "https://www.tib.org/en/noticia-detall/-/asset_publisher/QlcrPuDmEcDV/content/id/2999058",
       "https://www.tib.org/en/noticia-detall/-/asset_publisher/QlcrPuDmEcDV/content/id/3012143"
     ]
+  },
+  "hiking": {
+    "overview": "Good walking starts at the edge of town: the Bóquer valley to Cala Bóquer is a 5-8 km outing, with harder ridge loops above it, and the Formentor peninsula (Talaia d'Albercutx) is next door. Pollença town, a few km inland, is the northern end of the GR 221 and has the short Puig de Maria climb; the high Tramuntana (Puig de Tomir, 1,103 m) starts about 25 minutes from Pollença. Year-round walking, very hot in summer; a komoot route page reports that access to the Bóquer valley from Port de Pollença was prohibited on nature-conservation grounds from March 2025 (single user source - check).",
+    "routes": [
+      {
+        "name": "Camí de la Cala Bóquer (Bóquer valley)",
+        "distanceKm": 5.2,
+        "note": "Out-and-back from Port de Pollença to the cove (5.2-5.6 km); loop versions are about 8.1-8.4 km; one komoot page reports access closed from March 2025 - verify locally.",
+        "url": "https://www.visorando.com/en/walk-cami-de-la-cala-de-boquer/",
+        "source": "https://www.visorando.com/en/walk-cami-de-la-cala-de-boquer/",
+        "ascentM": null
+      },
+      {
+        "name": "Cala Bóquer via the Portell de Sementer / Sa Talaia Vella ridge loop",
+        "distanceKm": 7.5,
+        "note": "Harder circular from Port de Pollença over the ridge above the Bóquer valley, rated hard.",
+        "url": "https://www.komoot.com/smarttour/e999016555/cala-boquer-via-the-portell-de-sementer-circular-from-the-port-de-pollenca",
+        "source": "https://www.komoot.com/smarttour/e999016555/cala-boquer-via-the-portell-de-sementer-circular-from-the-port-de-pollenca",
+        "ascentM": 350
+      },
+      {
+        "name": "Talaia d'Albercutx (Formentor)",
+        "distanceKm": 5.2,
+        "note": "Easy walk to the watchtower at 368 m on the Formentor road above the port; seasonal traffic restrictions apply on the Ma-2210.",
+        "url": "https://www.visorando.com/en/walk-la-talaia-d-albercutx/",
+        "source": "https://www.visorando.com/en/walk-la-talaia-d-albercutx/",
+        "ascentM": 212
+      },
+      {
+        "name": "Puig de Maria (Pollença)",
+        "distanceKm": 5.2,
+        "note": "Steady paved path through pine forest to the roughly 330 m hilltop sanctuary above Pollença town; other tracks give 4.2-6.3 km.",
+        "url": "https://www.visorando.com/en/walk-puig-de-maria-a-pollenca/",
+        "source": "https://www.visorando.com/en/walk-puig-de-maria-a-pollenca/",
+        "ascentM": 280
+      },
+      {
+        "name": "Puig de Tomir",
+        "distanceKm": null,
+        "note": "1,103 m summit, difficult, 5-6 hours, starting from Lluc or the Menut/Binifaldó estates about 25 minutes from Pollença.",
+        "url": null,
+        "source": "https://www.marhotels.com/blog/en/?p=4342",
+        "ascentM": null
+      },
+      {
+        "name": "GR 221 Ruta de Pedra en Sec (long-distance, ends at Pollença)",
+        "distanceKm": 150,
+        "note": "Tramuntana traverse from Port d'Andratx to Pollença (135-168 km by source); one source reports the section between Font des Noguer and Lluc and in the Vall d'en Marc closed pending clearing.",
+        "url": null,
+        "source": "https://www.cicerone.co.uk/trekking-in-mallorca",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "The Bay of Pollença is described as very sheltered with calm, shallow water and designated swimming areas, so sea swimming is easy from the town beach. There is a covered municipal pool in the port (length not stated) and an outdoor pool at the Pollença sports centre. A 7 km open-water crossing from Formentor beach to Alcúdia starts nearby each September; no regular swim group was found.",
+    "pools": [
+      {
+        "name": "Piscina Coberta Municipal del Port de Pollença",
+        "distanceKm": null,
+        "note": "Covered municipal pool with public entry (adult €4 as of March 2022); a 2023 project approved replacing the roof; length not stated.",
+        "url": null,
+        "source": "https://www.swimmersguide.com/locations/23949",
+        "lengthM": null
+      },
+      {
+        "name": "Pollença sports centre outdoor pool",
+        "distanceKm": null,
+        "note": "Outdoor swimming pool at the Pollença town sports centre, listed as open daily; length not stated.",
+        "url": null,
+        "source": "https://onesportmallorca.com/en/?p=8292",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Port de Pollença bay (Platja del Port / Llenaire / Albercuix)",
+        "distanceKm": null,
+        "note": "Very sheltered bay with calm, shallow water and designated swimming areas alongside sailing and paddleboarding.",
+        "url": null,
+        "source": "https://www.seemallorca.com/port-de-pollenca/beaches/"
+      },
+      {
+        "name": "Platja de Formentor",
+        "distanceKm": null,
+        "note": "Calm, shallow sea popular with swimmers and snorkellers, 18 minutes by bus 321; start of the 7 km crossing to Alcúdia.",
+        "url": null,
+        "source": "https://www.beachatlas.com/puerto-pollensa-beaches-a-guide-to-mallorca-s-northern-coast-for-2026-1790520963872"
+      },
+      {
+        "name": "Cala Sant Vicenç coves",
+        "distanceKm": null,
+        "note": "Four small rockier coves used for snorkelling and the La Maleïda swimrun; outer coves need more caution in open-water conditions.",
+        "url": null,
+        "source": "https://www.lastminute.com/travel-inspiration/europe/majorca/pollenca-best-beaches"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14,
+      "summerC": 26,
+      "source": "https://www.seatemperatu.re/europe/mallorca/month/february/"
+    }
   }
 }

@@ -438,6 +438,14 @@
     "transport": {
       "value": 4,
       "rationale": "Good coach frequency on the coast road, but the pueblo-costa split relies on a small urban bus, with no rail and no direct airport link."
+    },
+    "hiking": {
+      "value": 7,
+      "rationale": "The GR 249 passes through and the Almijara peaks and Río Chíllar are minutes away by car, comparable to Palma's access to the Tramuntana, but Torrox's own waymarked network looks thin."
+    },
+    "swimming": {
+      "value": 5,
+      "rationale": "A municipal pool exists and the sea is calm in summer, but pool details are unconfirmed and no open-water group or race was found in Torrox itself."
     }
   },
   "photo": {
@@ -535,7 +543,15 @@
       "source": "https://libreddit.winscloud.net/r/Malaga/comments/1gp6qku/mtb_question"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "Travesía a Nado de Nerja",
+      "month": "September",
+      "note": "27th edition on 14 September 2025: about 2,000 m from Playa Torrecilla to Playa Burriana, plus about 500 m for children; held in Nerja (Torrox is the neighbouring town). No 2026 date found.",
+      "url": null,
+      "source": "https://cdalandalus.github.io/datosweb/resultados/travesias/2025/2025-09-14_Travesia%20Nerja/883550807-Normativa-Travesia-a-Nado-Nerja-2025.pdf"
+    }
+  ],
   "sceneSummary": "Essentially shares Nerja's scene; nothing sporting was found that is based in Torrox itself apart from two town-hall road races (night 8 km in September, a certified 10K in March). No Torrox club, shop, Strava club or expat sports group surfaced.",
   "transport": {
     "summary": "Torrox is split between the hill pueblo and Torrox Costa; two urban bus lines start in Torrox Pueblo (L1 to El Morche via Torrox Costa, L2 to Torrox Park via El Morche). ALSA coastal coaches stop at Torrox Costa on the Málaga-Nerja corridor, about an hour to Málaga and 10-16 minutes to Nerja, with aggregators quoting anything from 17 to 44 services a day. No train, and the airport needs a change in Málaga.",
@@ -560,5 +576,57 @@
       "https://www.rome2rio.com/Bus/Torrox/Torrox-Costa",
       "https://es.hispanopedia.com/wiki/Autobuses_Urbanos_de_Torrox"
     ]
+  },
+  "hiking": {
+    "overview": "Torrox is on the GR 249 Gran Senda de Málaga: stage 4 runs 10.5 km from Torrox to Nerja, and a local path (SL-A 269) links Torrox pueblo with Torrox Costa. The big Sierra Almijara walks (Río Chíllar, El Cielo, Navachica) start around Nerja, roughly 8 km east, so they are a short drive rather than on the doorstep. No PR-A routes specific to Torrox were found.",
+    "routes": [
+      {
+        "name": "GR 249 Gran Senda de Málaga, stage 4 Torrox - Nerja",
+        "distanceKm": 10.5,
+        "note": "Stage of the roughly 700 km GR 249 starting in Torrox; described as also doable by bike.",
+        "url": "https://www.loc.wiki/hiking-trails/la-gran-senda-de-malaga-etapa-4-torrox-nerja-10790840",
+        "source": "https://www.loc.wiki/hiking-trails/la-gran-senda-de-malaga-etapa-4-torrox-nerja-10790840",
+        "ascentM": null
+      },
+      {
+        "name": "SL-A 269 Torrox - Torrox Costa",
+        "distanceKm": null,
+        "note": "Waymarked local path between the hill village and the coast; figures not shown in results.",
+        "url": null,
+        "source": "https://www.komoot.com/guide/1555707/hiking-around-nerja",
+        "ascentM": null
+      },
+      {
+        "name": "Río Chíllar river walk (Nerja)",
+        "distanceKm": 16,
+        "note": "About 8 km each way from Nerja, the neighbouring town; 6-7 hours return, wading in the gorge.",
+        "url": "https://www.nerja-turismo.com/en/things-to-do-in-nerja/rio-chillar-walk",
+        "source": "https://www.nerja-turismo.com/en/things-to-do-in-nerja/rio-chillar-walk",
+        "ascentM": null
+      },
+      {
+        "name": "Pico del Cielo from the Cuevas de Nerja",
+        "distanceKm": 18.6,
+        "note": "Round trip from the Nerja Caves, east of Nerja; a strenuous summit day in the Sierra Almijara.",
+        "url": "https://www.hikingiberia.com/resources/routes/en/sierra-almijara-cuesta-cielo.pdf",
+        "source": "https://www.hikingiberia.com/resources/routes/en/sierra-almijara-cuesta-cielo.pdf",
+        "ascentM": 1103
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Torrox has a municipal pool, the Piscina Municipal María Peláez in the La Granja sports complex; its length and current opening status could not be confirmed (one undated report described years of delays). The long Torrox Costa beaches are used for sea swimming but no swim group or race specific to Torrox was found; the nearest is Nerja's annual Travesía a Nado. No Torrox-specific sea temperature was found; neighbouring Nerja is about 15 °C in February and 24.5 °C in August.",
+    "pools": [
+      {
+        "name": "Piscina Municipal María Peláez (La Granja sports complex)",
+        "distanceKm": null,
+        "note": "Public municipal pool; length, indoor/outdoor and current opening status not confirmed in results.",
+        "url": null,
+        "source": "https://www.malagacar.co.uk/guide/sports/swimming.htm",
+        "lengthM": null
+      }
+    ],
+    "openWater": [],
+    "seaTemp": null
   }
 }

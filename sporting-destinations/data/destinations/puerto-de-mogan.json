@@ -278,6 +278,27 @@
       "website": "https://grancanariacycling.com",
       "source": "https://www.facebook.com/grancanariacycling/",
       "note": "Maspalomas-listed cycling holidays and tours operator with a 364-member Strava club."
+    },
+    {
+      "name": "SwimTrek – Puerto de Mogán swim trips",
+      "sport": "swimming",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": "Multi-day packaged trips (Short Escape runs Day 1 16:00 to Day 4 12:00)",
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.swimtrek.com/packages/swimming-holiday-puerto-de-mogan-gran-canaria",
+      "source": "https://www.swimtrek.com/packages/swimming-holiday-puerto-de-mogan-gran-canaria",
+      "note": "UK-based swim-holiday operator, not a resident club; guided boat-supported swims along the southern coast, plus a 'Short Swims' variant."
     }
   ],
   "beaches": [
@@ -425,6 +446,14 @@
     "transport": {
       "value": 4,
       "rationale": "Direct but long bus rides to the airport (about 55 min) and capital (about 1.5 h), roughly hourly, with the fast service ending around 21:30."
+    },
+    "hiking": {
+      "value": 7,
+      "rationale": "Varied waymarked hill and reserve routes start in the valley and a viewpoint loop from the harbour, roughly matching Palma's short drive to the Tramuntana."
+    },
+    "swimming": {
+      "value": 7,
+      "rationale": "Warm, calm south-west coast good enough for commercial swim holidays, offset by no confirmed public pool and no resident swim club found."
     }
   },
   "photo": {
@@ -588,6 +617,34 @@
       "note": "National swimrun championship held at Anfi, Mogán in September 2025; participant numbers not shown.",
       "url": null,
       "source": "https://diariodeavisos.elespanol.com/2025/09/rodriguez-y-munoz-brillan-en-gran-canaria-al-conquistar-el-nacional-de-swimrun-en-anfi-mogan/"
+    },
+    {
+      "name": "Anfi Mogán Open Water / Gloria Mogán Open Water",
+      "month": "November",
+      "note": "Late-November crossing (29 Nov 2025; listed for 28 Nov 2026) with a 4,600 m swim counting for the Canary Islands Open Water Cup; the 2019 edition started from Puerto Rico. Naming varies between sources.",
+      "url": "https://www.hellocanaryislands.com/events/gran-canaria/anfi-mogan-open-water",
+      "source": "https://trainerday.com/events/es/openwater-gloria-mogan"
+    },
+    {
+      "name": "Travesía a Nado Eufemiano Verde Taurito – Playa de Mogán",
+      "month": "July",
+      "note": "13th edition held in July 2019; no recent edition confirmed.",
+      "url": null,
+      "source": "https://www.que.es/2019/07/28/daniel-sanchez-y-carla-chaar-vencedores-de-la-xiii-travesia-a-nado-eufemiano-verde-taurito-playa-de-mogan/"
+    },
+    {
+      "name": "Gran Canaria SwimRun",
+      "month": "November",
+      "note": "Listed for November 2026 on the Canary Islands tourism calendar; venue not shown in results.",
+      "url": "https://www.hellocanaryislands.com/events/gran-canaria/gran-canaria-swimrun",
+      "source": "https://www.hellocanaryislands.com/events/gran-canaria/gran-canaria-swimrun"
+    },
+    {
+      "name": "Gran Canaria Walking Festival",
+      "month": "October",
+      "note": "15–18 October 2026; registration listed as free, organiser address in Las Palmas de Gran Canaria.",
+      "url": "https://www.avaibooksports.com/inscripcion/gran-canaria-walking-festival-2026/?lang=en",
+      "source": "https://www.avaibooksports.com/inscripcion/gran-canaria-walking-festival-2026/?lang=en"
     }
   ],
   "sceneSummary": "No bike shop, club or online group based in Puerto de Mogán itself was found; the nearest rentals are in Anfi Tauro and Puerto Rico, and the municipality's main events are the Anfi Challenge Mogán triathlon and swimrun. Strava shows popular routes through Mogán but no local clubs. Not found: a run crew, cycling café in the village, or any English-speaking sport community specific to it.",
@@ -611,5 +668,92 @@
       "https://canaryforum.com/2/bus-services",
       "https://www.aena.es/en/gran-canaria/getting-there/bus.html"
     ]
+  },
+  "hiking": {
+    "overview": "The best-placed southern town for walking: a circular route climbs from the harbour to a viewpoint, the Cruz de Mogán–Veneguera loops start in Mogán village up the valley, and Los Azulejos gives access to the Inagua Integral Nature Reserve. The wild Güigüí beach hike from Tasartico is on the west coast beyond. Slopes are exposed and dry, so winter is the season.",
+    "routes": [
+      {
+        "name": "Puerto de Mogán loop to the viewpoint",
+        "distanceKm": null,
+        "note": "Moderate circular walk through the village up to a viewpoint above the harbour, straight from the door; no distance given.",
+        "url": null,
+        "source": "https://destination-services.freshdesk.com/en/support/solutions/articles/103000326733-walking-routes",
+        "ascentM": null
+      },
+      {
+        "name": "Cruz de Mogán – Veneguera loop (from Mogán village)",
+        "distanceKm": 10.5,
+        "note": "Komoot lists 10.5 km / 500 m / 3h40, moderate; a Wikiloc variant is 10.94 km / 551 m; exposed, little shade.",
+        "url": null,
+        "source": "https://www.komoot.com/highlight/5510795",
+        "ascentM": 500
+      },
+      {
+        "name": "Cruz de Mogán loop",
+        "distanceKm": 6.1,
+        "note": "Shorter loop above Mogán village, about 6.1 km / 350 m and two hours.",
+        "url": null,
+        "source": "https://www.komoot.com/highlight/5510795",
+        "ascentM": 350
+      },
+      {
+        "name": "Los Azulejos – Charco de las Aneas – Mogán",
+        "distanceKm": null,
+        "note": "Challenging hike starting at Los Azulejos and entering the Inagua Integral Nature Reserve; no distance given in the source.",
+        "url": null,
+        "source": "https://destination-services.freshdesk.com/en/support/solutions/articles/103000326733-walking-routes",
+        "ascentM": null
+      },
+      {
+        "name": "Playa de Güigüí from Tasartico",
+        "distanceKm": 7.9,
+        "note": "Steep hike to a remote west-coast beach; Visorando lists 7.85 km / 1,011 m ascent, other sources 8–10.5 km and 635–900 m.",
+        "url": null,
+        "source": "https://www.visorando.com/en/walk-playa-de-guigui/",
+        "ascentM": 1011
+      },
+      {
+        "name": "Roque Nublo short loop",
+        "distanceKm": 4.7,
+        "note": "Komoot-listed loop of about 4.7 km / 180 m to the island's signature monolith in the central summits; reached by car from every town (drive time not sourced).",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/805/hiking-in-gran-canaria",
+        "ascentM": 180
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "SwimTrek runs its Gran Canaria open-water trips from Puerto de Mogán, citing warm water and calm conditions, with Playa de Mogán noted for swimmable water; sea about 19 °C in February and 23 °C in August. The Taurito–Playa de Mogán crossing and the Anfi/Gloria Mogán Open Water are local races. No public pool was confirmed in Mogán municipality; the nearest confirmed public pool is the 25 m outdoor heated Piscina El Tablero in Maspalomas (distance not sourced).",
+    "pools": [
+      {
+        "name": "Piscina El Tablero (Maspalomas municipal)",
+        "distanceKm": null,
+        "note": "25 m x 12.5 m, 6 lanes, outdoor, heated; public, adult admission listed at EUR 2 (April 2018 listing).",
+        "url": null,
+        "source": "https://www.swimmersguide.com/locations/23521",
+        "lengthM": 25
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Playa de Mogán and the south-west coast",
+        "distanceKm": null,
+        "note": "SwimTrek bases its Gran Canaria swim trips in Puerto de Mogán, citing high average water temperatures and calm open water in early and late season, with boat-supported swims along the southern coast.",
+        "url": "https://www.swimtrek.com/packages/swimming-holiday-puerto-de-mogan-gran-canaria",
+        "source": "https://www.swimtrek.com/packages/swimming-holiday-puerto-de-mogan-gran-canaria"
+      },
+      {
+        "name": "Taurito – Playa de Mogán",
+        "distanceKm": null,
+        "note": "Route of the Travesía a Nado Eufemiano Verde (13th edition July 2019); current status not confirmed.",
+        "url": null,
+        "source": "https://www.que.es/2019/07/28/daniel-sanchez-y-carla-chaar-vencedores-de-la-xiii-travesia-a-nado-eufemiano-verde-taurito-playa-de-mogan/"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 19,
+      "summerC": 23,
+      "source": "https://www.weather2travel.com/gran-canaria/climate"
+    }
   }
 }

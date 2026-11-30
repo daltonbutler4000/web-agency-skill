@@ -432,6 +432,46 @@
       "website": "https://cyclingsafaris.com/itinerary/italy-northern-sardinia-sportive/",
       "source": "https://cyclingsafaris.com/itinerary/italy-northern-sardinia-sportive/",
       "note": "Guided and self-guided road tour of about 500 km in 8 days; road bike hire listed at EUR 210 in the 2026 PDF."
+    },
+    {
+      "name": "CAI Sassari",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://caiscuola.cai.it/wp-content/uploads/2025/08/2025.09.24-28_73°CorsoCaiScuolaSassari.pdf",
+      "note": "Sassari section of the Club Alpino Italiano, the nearest CAI section to Alghero; has run outings in the Porto Conte park and hosted a 2025 CAI course covering Nurra and Alghero. Search summary gives its site as caisassari.it (not verified)."
+    },
+    {
+      "name": "Exploralghero Trekking",
+      "sport": "hiking",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://yumping.com/en/multiadventure/exploralghero--e19685230",
+      "note": "Commercial operator of guided excursions from Alghero, not a club."
     }
   ],
   "beaches": [
@@ -585,6 +625,14 @@
     "transport": {
       "value": 5,
       "rationale": "Hourly airport bus and a branch train to Sassari cover the basics, but there is no real interchange station, frequencies are low and the wider island needs a change in Sassari."
+    },
+    "hiking": {
+      "value": 6,
+      "rationale": "A compact regional park with several good half-day coastal loops close to town, but low (361 m top), limited in variety and with no long-distance route found, so a notch below Palma."
+    },
+    "swimming": {
+      "value": 5,
+      "rationale": "A sheltered bay good enough for international open-water events, but no confirmed working indoor pool and no local swim group or recurring amateur race found."
     }
   },
   "photo": {
@@ -718,6 +766,13 @@
       "note": "Elite WTCS round held in Alghero (2025 and again the day before the 2026 Ironman 70.3).",
       "url": "https://triathlon.org/events/wtcs/alghero",
       "source": "https://triathlon.org/events/wtcs/alghero"
+    },
+    {
+      "name": "World Para Swimming Open Water Cup - Sardinia 2026",
+      "month": "September",
+      "note": "Elite para open-water event at Lido San Giovanni on 19 September 2026 (fourth edition, three-year commitment); not a mass-participation race. The Ironman 70.3 Alghero (7 June 2026) also swims from the same beach.",
+      "url": "https://www.paralympic.org/swimming/sardinia-2026",
+      "source": "https://www.paralympic.org/swimming/sardinia-2026"
     }
   ],
   "sceneSummary": "Event profile is far bigger than the resident club scene: WTCS and a sold-out IRONMAN 70.3 (about 3,000 athletes from 91 countries, returning May 2027), a September half marathon, and several English-language road-cycling tour operators using Alghero as a start point. Locally only ASD Alghero Bike, a downhill team and trekking/outdoor ASDs surfaced, all in Italian. No road-cycling or running Strava club, no run crew, no specialist road-bike shop or confirmed road-bike rental, no cycling cafe and no sporting expat group were found.",
@@ -740,5 +795,85 @@
       "https://www.rome2rio.com/s/Alghero/Sassari",
       "https://www.omio.it/viaggi/alghero/cagliari"
     ]
+  },
+  "hiking": {
+    "overview": "Alghero's hiking is concentrated in the Porto Conte regional park on the Capo Caccia and Punta Giglio limestone headlands: coastal loops of 11-17 km to cliff viewpoints, WWII bunkers and the 361 m Monte Timidone. It is low-altitude coastal walking rather than mountains; access to the Punta Giglio forest complex may be charged in high season (roughly April-October). CAI Sassari is the local alpine-club section and runs outings in the park.",
+    "routes": [
+      {
+        "name": "Punta Giglio loop trail",
+        "distanceKm": 11.8,
+        "note": "About 3 h 24 min loop with views over Porto Conte bay, WWII bunkers and Cala Bramassa; entry/parking fee possible April-October.",
+        "url": "https://blog.komoot.de/smarttour/e995602963/punta-giglio-loop-trail",
+        "source": "https://blog.komoot.de/smarttour/e995602963/punta-giglio-loop-trail",
+        "ascentM": 280
+      },
+      {
+        "name": "Monte Timidone from Tramariglio loop",
+        "distanceKm": 11.5,
+        "note": "Moderate loop to the 361 m Monte Timidone in the Capo Caccia part of the park; a Wikiloc track from Tramariglio gives 13.3 km and 347 m ascent.",
+        "url": "https://www.komoot.com/smarttour/e1297005483/monte-timidone-from-tramariglio-loop-hike",
+        "source": "https://www.komoot.com/smarttour/e1297005483/monte-timidone-from-tramariglio-loop-hike",
+        "ascentM": null
+      },
+      {
+        "name": "Porto Conte e Monte Timidone",
+        "distanceKm": 17.35,
+        "note": "Longer medium-difficulty Wikiloc circuit linking Porto Conte and Monte Timidone.",
+        "url": "https://it.wikiloc.com/waypoints/TtzsbY/monte-timidone",
+        "source": "https://it.wikiloc.com/waypoints/TtzsbY/monte-timidone",
+        "ascentM": 651
+      },
+      {
+        "name": "Rundtour im Naturpark Porto Conte am Capo Caccia",
+        "distanceKm": 16.8,
+        "note": "Medium round tour of about 4 h 15 min in the park at Capo Caccia.",
+        "url": "https://www.ich-geh-wandern.de/rundtour-im-naturpark-porto-conte-am-capo-caccia",
+        "source": "https://www.ich-geh-wandern.de/rundtour-im-naturpark-porto-conte-am-capo-caccia",
+        "ascentM": null
+      },
+      {
+        "name": "Rundtour am Punta Giglio",
+        "distanceKm": null,
+        "note": "Alternative described round tour on the Punta Giglio headland; figures not shown in the result.",
+        "url": "https://www.ich-geh-wandern.de/rundtour-am-punta-giglio",
+        "source": "https://www.ich-geh-wandern.de/rundtour-am-punta-giglio",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "The pool situation is weak: the municipal complex at Maria Pia has an outdoor pool (reported as 33 x 25 m) with reported structural problems and an unfinished indoor 25 m pool whose works were described as a 'telenovela' and suspended; a petition asks for its completion. The sea is the asset: Lido San Giovanni hosts the Ironman 70.3 Alghero swim (7 June 2026) and the World Para Swimming Open Water Cup (19 September 2026), and Alghero has hosted world junior open-water championships and a LEN Cup race. Sea about 14 C in February and 25 C in August.",
+    "pools": [
+      {
+        "name": "Piscina comunale scoperta di Maria Pia",
+        "distanceKm": null,
+        "note": "Outdoor municipal pool reported as 33 x 25 m; a councillor reported major structural problems and its reopening was under council debate - status unconfirmed.",
+        "url": null,
+        "source": "https://www.unionesarda.it/news-sardegna/sassari-provincia/alghero-i-lavori-per-le-nuove-piscine-sono-una-telenovela-mu9yjt74",
+        "lengthM": null
+      },
+      {
+        "name": "Piscina comunale coperta di Maria Pia (under construction)",
+        "distanceKm": null,
+        "note": "Planned indoor 25 m pool plus children's pool; works reported suspended, and a public petition calls for completion - not confirmed open.",
+        "url": null,
+        "source": "https://www.change.org/p/vogliamo-il-completamento-della-piscina-comunale-coperta-ad-alghero",
+        "lengthM": 25
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Lido San Giovanni",
+        "distanceKm": null,
+        "note": "Town beach with a sandy seabed used for the Ironman 70.3 Alghero swim leg and the 2026 World Para Swimming Open Water Cup.",
+        "url": "https://www.paralympic.org/swimming/sardinia-2026",
+        "source": "https://www.paralympic.org/swimming/sardinia-2026"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14,
+      "summerC": 25,
+      "source": "https://seatemperature.info/alghero-water-temperature.html"
+    }
   }
 }

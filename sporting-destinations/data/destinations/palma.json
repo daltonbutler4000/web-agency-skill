@@ -837,6 +837,46 @@
       "website": "https://www.meetup.com/MallorcaHikingGroup/",
       "source": "https://www.meetup.com/MallorcaHikingGroup/",
       "note": "Meetup group (~2,500 members) for hiking, trail running, climbing; current activity not confirmed."
+    },
+    {
+      "name": "Mallorca Hiking Club",
+      "sport": "hiking",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": null,
+      "cost": "paid",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.seemallorca.com/reviews/mallorca-hiking-club-the-old-postman-s-route-esporles-666035",
+      "note": "Based in Esporles (not Palma itself), run by Fiona McLean; a review of about 2019 quotes €25 annual membership plus €5 per guided hike - current activity and prices unverified."
+    },
+    {
+      "name": "Club Natació Palma",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.mallorcamagazin.com/nachrichten/sport/2024/11/17/129507/nostalgie-pur-diesem-bad-palma-mallorca-lernten-die-mallorquiner-schwimmen.html",
+      "note": "Historic Palma swimming club mentioned in an article on the city's swimming history; no current details found."
     }
   ],
   "beaches": [
@@ -1004,6 +1044,14 @@
     "transport": {
       "value": 9,
       "rationale": "Benchmark: central intermodal station with island-wide TIB buses and trains, metro, city buses and a frequent airport bus."
+    },
+    "hiking": {
+      "value": 7,
+      "rationale": "Benchmark: the Serra de Tramuntana and GR 221 are a short drive away, but only the Bellver forest and Na Burguesa are close to the door."
+    },
+    "swimming": {
+      "value": 7,
+      "rationale": "Benchmark: two 50 m pools at Son Hugo, calm bay beaches and open-water races nearby, but the sea is about 14 °C in winter."
     }
   },
   "photo": {
@@ -1251,7 +1299,29 @@
       "source": "https://www.cyclechat.net/threads/mallorca-cycling-groups.220157"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "Sa Milla open-water charity swim (XXIII edition)",
+      "month": "August",
+      "note": "Held at Club Nàutic S'Arenal on 29 August 2026; entry from €15.",
+      "url": "https://thecalendarmallorca.com/events/xxiii-sa-milla-open-water-charity-swim/",
+      "source": "https://thecalendarmallorca.com/events/xxiii-sa-milla-open-water-charity-swim/"
+    },
+    {
+      "name": "Trofeu Ciutat de Palma Open Swimming Trophy (IX edition)",
+      "month": "February",
+      "note": "Pool meet (not open water) at the Son Hugo municipal pools, 7 February 2026.",
+      "url": "https://swimswam.com/palma-to-host-ix-ciutat-de-palma-open-swimming-trophy-in-february-2026/",
+      "source": "https://swimswam.com/palma-to-host-ix-ciutat-de-palma-open-swimming-trophy-in-february-2026/"
+    },
+    {
+      "name": "BEST Fest open-water swimming festival",
+      "month": null,
+      "note": "Open-water swim festival at Colònia de Sant Jordi, about 50 minutes' drive from Palma.",
+      "url": "https://swimquest.uk.com/best-fest-mallorca/",
+      "source": "https://swimquest.uk.com/best-fest-mallorca/"
+    }
+  ],
   "sceneSummary": "Palma has by far the largest and most international scene on the island: beyond the 17 clubs already listed, Strava shows further sizeable clubs (Café du Cycliste 2,171, Illes Cycling Club 588, Palmarunners 567, Hollyday 491, Giant Palma 432), a 9,792-member Mallorca Expats Facebook group and Meetup hiking groups of 2,500-3,900. A specialist running/trail/triathlon store (Tribe) exists alongside the brand cycling clubhouses. Not found: any Reddit data (reddit.com and internations.org were blocked), a dedicated English-speaking cycling Facebook group, or an open-water swim group beyond what was already listed.",
   "transport": {
     "summary": "Palma is the island's transport hub: the Estació Intermodal at Plaça d'Espanya combines TIB interurban buses, TIB trains to Inca, Sa Pobla and Manacor and the M1 metro, with EMT city buses on the surface. The EMT A1 airport bus runs to Plaça d'Espanya about every 12-15 minutes. Daily life without a car is straightforward.",
@@ -1280,5 +1350,84 @@
       "https://Www.wikipedia.org/wiki/Palma_Intermodal_Station",
       "https://www.omio.co.uk/airports/spain/palma-de-mallorca/palma-de-mallorca-airport-pmi"
     ]
+  },
+  "hiking": {
+    "overview": "Benchmark town. In the city itself the walking is limited to the Bellver forest and castle loops; the nearest real hills are the Serra de na Burguesa, the southernmost end of the Serra de Tramuntana (highest point Puig d'en Bou, 503 m). The GR 221 Dry Stone Route (Port d'Andratx to Pollença, 135-168 km depending on source, 8-11 stages) needs a drive or bus. Guides say the mountains are walkable nearly all year but very hot in summer, with occasional winter snow high up; operators recommend February-June and September-October.",
+    "routes": [
+      {
+        "name": "Bellver Castle - Bosc de Bellver loop from Palma Cathedral",
+        "distanceKm": 9.6,
+        "note": "Starts in the city centre; rated moderate, about 2 h 40 min through the Bellver forest to the castle.",
+        "url": "https://www.komoot.com/guide/205404",
+        "source": "https://blog.komoot.de/guide/205404/hiking-around-bosc-de-bellver",
+        "ascentM": null
+      },
+      {
+        "name": "Bellver Castle and Forest Loop",
+        "distanceKm": 5.2,
+        "note": "Easy loop from Palma's promenade up to Castell de Bellver; ascent is approximate.",
+        "url": "https://blog.komoot.nl/smarttour/e999751292/bellver-castle-and-forest-loop",
+        "source": "https://blog.komoot.nl/smarttour/e999751292/bellver-castle-and-forest-loop",
+        "ascentM": 100
+      },
+      {
+        "name": "Serra de na Burguesa (Mirador de na Burguesa)",
+        "distanceKm": 7,
+        "note": "Range between Palma and Santa Ponsa with fire tracks along the crest; a 7 km loop passes the viewpoint and a harder komoot route is 18.9 km with about 610 m of climbing.",
+        "url": null,
+        "source": "https://wikiwand.com/en/articles/Serra_de_Na_Burguesa",
+        "ascentM": null
+      },
+      {
+        "name": "GR 221 Ruta de Pedra en Sec (long-distance)",
+        "distanceKm": 150,
+        "note": "Tramuntana traverse from Port d'Andratx to Pollença; sources give 135, 150 or 168.4 km in 8-11 refuge-to-refuge stages; not reachable on foot from Palma.",
+        "url": null,
+        "source": "https://bookatrekking.com/en/blog/gr221-mallorca",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Palma has the island's main pool complex, Son Hugo, with two 50 m pools run by the municipal sports institute (IME), plus neighbourhood municipal pools. Open-water races are held around the bay (Sa Milla at S'Arenal) and BEST Fest at Colònia de Sant Jordi is about 50 minutes' drive. The search found no named sea-swim spots or regular open-water groups in the city beyond the already-listed Mallorca Open Swim.",
+    "pools": [
+      {
+        "name": "Piscines Municipals Son Hugo",
+        "distanceKm": null,
+        "note": "Two 50 m pools: an outdoor heated pool with ten lanes and an indoor pool usually divided into 25 m lanes; run by the IME with public courses; length confirmed at 50 m by the Spanish federation in 2023.",
+        "url": null,
+        "source": "https://www.mallorca.com/es/directorio/empresa/piscinas-municipales-de-son-hugo-palma",
+        "lengthM": 50
+      },
+      {
+        "name": "Polideportivo Municipal Germans Escalas",
+        "distanceKm": null,
+        "note": "Two pools incl. a main 25 m, 8-lane pool; reported closed for serious deficiencies with a full renovation of the centre announced in 2026 - check status.",
+        "url": null,
+        "source": "https://www.mallorca.com/es/directorio/empresa/polideportivo-municipal-germans-escalas-palma",
+        "lengthM": 25
+      }
+    ],
+    "openWater": [
+      {
+        "name": "S'Arenal (Club Nàutic S'Arenal)",
+        "distanceKm": null,
+        "note": "Venue of the Sa Milla open-water charity swim at the eastern end of the Bay of Palma.",
+        "url": "https://thecalendarmallorca.com/events/xxiii-sa-milla-open-water-charity-swim/",
+        "source": "https://thecalendarmallorca.com/events/xxiii-sa-milla-open-water-charity-swim/"
+      },
+      {
+        "name": "Cala Major and Platja de Palma",
+        "distanceKm": null,
+        "note": "Listed as swim spots/beaches on a wild-swimming directory; no detail on conditions found.",
+        "url": null,
+        "source": "https://www.wildopenwater.com/swimspot/playa-de-palma-illes-balears-illes-balears-spain"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14,
+      "summerC": 26,
+      "source": "https://www.weather2travel.com/balearic-islands/climate/?Units=0"
+    }
   }
 }

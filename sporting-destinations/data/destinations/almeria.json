@@ -640,6 +640,63 @@
       "website": null,
       "source": "https://www.strava.com/clubs/185960",
       "note": "Run/swim/triathlon training group based at the Ego Sport Center gym; cost inferred from being a sports-centre programme."
+    },
+    {
+      "name": "El Club de Senderismo Abejaruco",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://en.yumping.com/hiking/el-club-de-senderismo-abejaruco--e19635554",
+      "note": "Hiking club based in Vícar, not in Almería city; no schedule shown."
+    },
+    {
+      "name": "Club Deportivo Los Borondos de Senderismo",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://en.yumping.com/hiking/club-deportivo-los-borondos-de-senderismo--e19635510",
+      "note": "Hiking association based in Dalías with routes across Almería province; not in the city."
+    },
+    {
+      "name": "Rutas por Almería",
+      "sport": "hiking",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": "Routes tailored to the client's fitness and availability",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.yumping.com/multiaventura/rutas-por-almeria--e19672749",
+      "note": "Commercial guided-route outfitter, not a club."
     }
   ],
   "beaches": [
@@ -653,6 +710,46 @@
       "wikipediaTitle": null,
       "note": "Main urban beach along the Paseo Marítimo. Included from general knowledge only - sand type, length and distance were NOT verified this session (search budget ran out).",
       "source": null
+    },
+    {
+      "name": "Playa de El Palmeral",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "City seafront beach that hosts the Travesía Aguas Abiertas Carlos Tejada open-water race.",
+      "source": "https://www.planomato.com/es/almeria/p/vi-travesia-aguas-abiertas-almeria-carlos-tejada"
+    },
+    {
+      "name": "Playa de las Almadrabillas",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "City beach next to the port and the Club de Mar de Almería; the port authority plans to remodel the Almadrabillas area by 2029.",
+      "source": "https://andalucia.org/en/almeria-sports-club-de-mar-de-almeria"
+    },
+    {
+      "name": "Playa de los Genoveses (Cabo de Gata)",
+      "sand": "golden",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Large undeveloped bay of golden sand between volcanic hills, 3 km from San José, which is about 45 minutes from Almería; summer shuttle bus from San José.",
+      "source": "https://www.hola.com/viajes/20260825919793/playa-genoveses-cabo-gata-almeria/"
+    },
+    {
+      "name": "Cala de Mónsul (Cabo de Gata)",
+      "sand": "unknown",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Cove with fine dark-toned sand, a wave-shaped volcanic rock and a large dune, near Genoveses in Cabo de Gata-Níjar Natural Park.",
+      "source": "https://www.spain.info/es/playa/cala-monsul/"
     }
   ],
   "property": {
@@ -759,6 +856,14 @@
     "transport": {
       "value": 6,
       "rationale": "Proper intermodal bus/rail hub, city bus network and a direct airport bus, but far fewer trains and regional links than Palma and a reported 2026 bus strike."
+    },
+    "hiking": {
+      "value": 6,
+      "rationale": "Cabo de Gata, Sierra Alhamilla and Tabernas give varied, uncrowded winter walking, but everything needs a car (45 min to San José), nothing starts from the door and summers are too hot."
+    },
+    "swimming": {
+      "value": 6,
+      "rationale": "Several municipal and club pools, a provincial open-water race circuit and a sea marginally warmer than Palma's in winter, but a public 50 m pool and an open-water swim group could not be confirmed."
     }
   },
   "photo": {
@@ -951,6 +1056,27 @@
       "note": "Middle-distance triathlon known only via its unofficial Strava training group; date and size not found.",
       "url": null,
       "source": "https://www.strava.com/clubs/199134"
+    },
+    {
+      "name": "Travesía Aguas Abiertas Carlos Tejada - Ciudad de Almería",
+      "month": "August",
+      "note": "6th edition on 22 August 2026 at Playa de El Palmeral; also billed as the I Open Nacional de Travesía Inclusiva; part of the Diputación circuit.",
+      "url": "https://www.planomato.com/es/almeria/p/vi-travesia-aguas-abiertas-almeria-carlos-tejada",
+      "source": "https://www.planomato.com/es/almeria/p/vi-travesia-aguas-abiertas-almeria-carlos-tejada"
+    },
+    {
+      "name": "Travesías a Nado Diputación de Almería (provincial open-water circuit)",
+      "month": "July-August",
+      "note": "Four races along the Almería coast in July and August 2026; Mojácar council has hosted a leg of the provincial circuit in the past (theleader.info report, year not shown).",
+      "url": "https://www.planomato.com/es/almeria/p/travesias-nado-diputacion-almeria-2026",
+      "source": "https://www.planomato.com/es/almeria/p/travesias-nado-diputacion-almeria-2026"
+    },
+    {
+      "name": "Travesía a Nado Puertos de Roquetas",
+      "month": "August",
+      "note": "5th edition in 2025 at Roquetas de Mar, west of Almería city: 200 m, 750 m, 1,500 m, 5,000 m and 8,000 m distances. Month inferred from the rules' August 2025 publication, not confirmed.",
+      "url": null,
+      "source": "https://roquetasdemar.es/wp-content/uploads/2025/08/REGLAMENTO-V-TRAVESIA-A-NADO-2025.pdf"
     }
   ],
   "sceneSummary": "A real but almost wholly Spanish-speaking scene: multiple triathlon clubs, a peña ciclista, at least two Instagram run crews (Almería Run Club has a fixed Thursday 20:00 social run) and a decent set of independent bike and running shops. No member counts were visible for any Strava club and no English-language sports group, Meetup or cycling café was found; the only English communities are general expat Facebook pages.",
@@ -980,5 +1106,108 @@
       "https://everyrail.com/es/espana/almeria/",
       "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/paginas/2026/110826-puente-visita-obras-ave-almeria.aspx"
     ]
+  },
+  "hiking": {
+    "overview": "Almería city itself is flat and urban, but three distinct landscapes are a drive away: the volcanic coast of Cabo de Gata-Níjar Natural Park (San José is about 45 minutes away), Sierra Alhamilla and the Tabernas desert. Sources stress that most trailheads have poor public transport, so a car is needed. The climate is arid, so walking is at its best from autumn to spring; summer heat makes inland and exposed coastal routes hard going.",
+    "routes": [
+      {
+        "name": "Morrón de los Genoveses (Cabo de Gata, from San José)",
+        "distanceKm": 13,
+        "note": "Medium-difficulty coastal route of about 5.5 hours in Cabo de Gata-Níjar Natural Park; can be shortened by driving to the Genoveses beach car park. San José is about 45 minutes from Almería.",
+        "url": null,
+        "source": "https://www.barcelo.com/guia-turismo/es/espana/almeria/que-ver/senderismo-en-almeria/",
+        "ascentM": 500
+      },
+      {
+        "name": "Sierra Alhamilla circular",
+        "distanceKm": 10,
+        "note": "Circular of just under 10 km with about 400 m of ascent and views over the Tabernas desert; distance from the city not stated.",
+        "url": null,
+        "source": "https://www.tuscasasrurales.com/blog/rutas-senderismo-almeria/",
+        "ascentM": 400
+      },
+      {
+        "name": "Sendero del Desierto de Tabernas (PR-A 269), Cerro Alfaro",
+        "distanceKm": 15,
+        "note": "Waymarked desert route of about 15 km with steep climbs; stony ground.",
+        "url": null,
+        "source": "https://www.sensacionrural.es/blog/rutas-senderismo-almeria/",
+        "ascentM": null
+      },
+      {
+        "name": "GR 140 Puerto de la Ragua - Cabo de Gata",
+        "distanceKm": 169,
+        "note": "Long-distance path of 169 km from La Ragua (Sierra Nevada) across Sierra Alhamilla to Cabo de Gata.",
+        "url": "https://www.andalucia.org/en/routes-sendero-puerto-de-la-ragua-cabo-de-gata-gr-140",
+        "source": "https://www.andalucia.org/en/routes-sendero-puerto-de-la-ragua-cabo-de-gata-gr-140",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "The city has municipal sports complexes with pools run by Supera (Rafael Florido and Jairo Ruiz-Distrito 6), a 25 m indoor pool at Ego Sport Center and a university indoor pool; a 50 m outdoor 8-lane pool is advertised for training camps but the source does not name the facility. Open-water racing is organised: the city's Travesía Carlos Tejada at Playa de El Palmeral is part of the Diputación de Almería summer circuit. Sea temperature averages about 15 °C in February and about 25 °C in August.",
+    "pools": [
+      {
+        "name": "Complejo Deportivo Municipal Rafael Florido (Supera)",
+        "distanceKm": null,
+        "note": "Municipal sports complex operated by Supera with a 2026 price list covering swimming; pool length and indoor/outdoor not stated in results.",
+        "url": "https://www.centrosupera.com/rafaelflorido/",
+        "source": "https://www.centrosupera.com/rafaelflorido/wp-content/uploads/sites/22/2025/12/tarifarios-A5-Almería-2026.pdf",
+        "lengthM": null
+      },
+      {
+        "name": "Centro Deportivo Municipal Jairo Ruiz - Distrito 6 (Supera, Los Ángeles)",
+        "distanceKm": null,
+        "note": "Second municipal Supera centre on the same price list; pool length not stated in results.",
+        "url": "https://centrosupera.com/distrito6/",
+        "source": "https://www.centrosupera.com/rafaelflorido/wp-content/uploads/sites/22/2025/12/tarifarios-A5-Almería-2026.pdf",
+        "lengthM": null
+      },
+      {
+        "name": "Ego Sport Center (former Ismael Moratón sports complex)",
+        "distanceKm": null,
+        "note": "Central Almería; keeps the 25 m indoor pool built for the Mediterranean Games. Private sports club; access terms not stated.",
+        "url": null,
+        "source": "https://architizer.com/projects/ego-sport-center",
+        "lengthM": 25
+      },
+      {
+        "name": "Piscina Cubierta, Universidad de Almería",
+        "distanceKm": null,
+        "note": "Indoor university pool with its own usage rules; public access terms not confirmed.",
+        "url": null,
+        "source": "https://www.ual.es/download_file/159953/102097",
+        "lengthM": null
+      },
+      {
+        "name": "Outdoor 50 m pool (facility not named in source)",
+        "distanceKm": null,
+        "note": "Training-camp listing describes a 50 m outdoor pool in Almería with 8 lanes; which complex it is and whether the public can use it is unconfirmed.",
+        "url": null,
+        "source": "https://www.o-sports.pt/en/training-camps/swimming/almeria--swimming/outdoor-50m-pool",
+        "lengthM": 50
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Playa de El Palmeral (city seafront)",
+        "distanceKm": null,
+        "note": "Start/finish beach of the city's Travesía Aguas Abiertas Carlos Tejada, so it is the established open-water venue in town.",
+        "url": null,
+        "source": "https://www.planomato.com/es/almeria/p/vi-travesia-aguas-abiertas-almeria-carlos-tejada"
+      },
+      {
+        "name": "Cabo de Gata coves (Genoveses, Mónsul)",
+        "distanceKm": null,
+        "note": "Large sheltered bay at Genoveses and volcanic coves near San José, about 45 minutes from the city; no organised swim group found.",
+        "url": null,
+        "source": "https://www.hola.com/viajes/20260825919793/playa-genoveses-cabo-gata-almeria/"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14.8,
+      "summerC": 25.4,
+      "source": "https://seatemperature.info/spain/almeria-water-temperature.html"
+    }
   }
 }

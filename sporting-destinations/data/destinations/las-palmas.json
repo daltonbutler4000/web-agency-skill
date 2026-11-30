@@ -529,6 +529,48 @@
       "website": "https://www.meetup.com/gran-canaria-learn-by-expeditions-hiking-workshops/",
       "source": "https://www.meetup.com/gran-canaria-learn-by-expeditions-hiking-workshops/",
       "note": "About 10 EUR per outing plus bus fare; participants must be comfortable communicating in English."
+    },
+    {
+      "name": "Club Natación Las Palmas",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Spanish"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://rtvc.es/cn-las-palmas-celbra-sexta-competicion-natacion-adaptada-28-noviembre-2025/",
+      "note": "City swimming club reported organising its sixth adapted-swimming competition in November 2025; membership and open-water activity not confirmed."
+    },
+    {
+      "name": "Club Natación Metropole (swimming)",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Spanish"
+      ],
+      "visitorsWelcome": null,
+      "cost": "paid",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://cnmetropole.com",
+      "source": "https://www.swimmersguide.com/locations/15009",
+      "note": "Swimming side of the club already listed for its triathlon section; home of the 50 m pool; day admission listed at EUR 12 (2024)."
     }
   ],
   "beaches": [
@@ -670,6 +712,14 @@
     "transport": {
       "value": 7,
       "rationale": "Dense city bus network, the island's interurban hub and a half-hourly airport bus, but bus-only with no rail and no single intermodal station on the scale of Palma's."
+    },
+    "hiking": {
+      "value": 6,
+      "rationale": "Good short crater walks nearby and big mountain days in the island centre, but like Palma the serious trails need a drive and summits are further than the Tramuntana is from Palma."
+    },
+    "swimming": {
+      "value": 9,
+      "rationale": "Reef-sheltered city-beach swimming all year in 19 °C+ water plus a 50 m pool beats Palma, held back only by limited public access to the 50 m pool and no currently confirmed swim group."
     }
   },
   "photo": {
@@ -907,7 +957,36 @@
       "source": "https://www.strava.com/clubs/strava-running-gran-canaria-67312"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "T-Classics Las Canteras crossing",
+      "month": "October",
+      "note": "333 participants. 333 swimmers at the 4th edition in 2017, with a 5th planned for October 2018; nothing newer found.",
+      "url": null,
+      "source": "https://lpamar.laspalmasgc.es/noticias/Veronica-Navarro-and-Alvaro-Cabrera-reign-in-Las-Canteras/?locale=en"
+    },
+    {
+      "name": "San Cristóbal Open Water",
+      "month": null,
+      "note": "Crossing from La Laja beach to the fishing pier reported in 2017; current status unknown.",
+      "url": null,
+      "source": "https://lpamar.laspalmasgc.es/pdflink/en/ca595340-57ca-11e5-a989-0242ac11002b/San-Cristobal-Open-Water.pdf"
+    },
+    {
+      "name": "Gran Canaria SwimRun",
+      "month": "November",
+      "note": "Listed for November 2026 on the Canary Islands tourism calendar; venue not shown in results.",
+      "url": "https://www.hellocanaryislands.com/events/gran-canaria/gran-canaria-swimrun",
+      "source": "https://www.hellocanaryislands.com/events/gran-canaria/gran-canaria-swimrun"
+    },
+    {
+      "name": "Gran Canaria Walking Festival",
+      "month": "October",
+      "note": "15–18 October 2026; registration listed as free, organiser address in Las Palmas de Gran Canaria.",
+      "url": "https://www.avaibooksports.com/inscripcion/gran-canaria-walking-festival-2026/?lang=en",
+      "source": "https://www.avaibooksports.com/inscripcion/gran-canaria-walking-festival-2026/?lang=en"
+    }
+  ],
   "sceneSummary": "The city has the island's broadest local scene: several independent bike shops with workshops (Tri-Ciclos, Napa, Bicicletas Canarias, Bici Guiniguada), Spanish-language coached triathlon groups and island-wide Strava clubs of about 2,200 runners and 2,400 cyclists. The clearly English-speaking layer is hiking Meetups (roughly 800-3,000 members) plus the already-known Running Society; cycling clubs found are small and Spanish-language. Not found: a confirmed specialist running store address, a cyclists' café in the city, a subreddit (Reddit not searchable) or participant numbers for city road races.",
   "transport": {
     "summary": "The city is covered by the Guaguas Municipales urban bus network (46-48 lines, roughly 06:00-23:00), and Global's interurban buses fan out across the island from the San Telmo and Santa Catalina stations. Buses to the southern resorts run about every 20 minutes (around 55 min to Faro de Maspalomas) and there is a night line 5 to the airport and Maspalomas. There is no metro, tram or train.",
@@ -934,5 +1013,123 @@
       "https://www.grancanaria.com/turismo/en/create-your-own-holiday/around-the-island/acabas-de-llegar",
       "https://canarianweekly.com/posts/Gran-Canaria-train-project-takes-a-major-step-forward"
     ]
+  },
+  "hiking": {
+    "overview": "The city itself is urban, but the Bandama volcanic crater with short waymarked loops is close by, and the central summits (Roque Nublo, Pico de las Nieves, Cruz de Tejeda) give full mountain days by car or bus. Local hiking Meetup groups already in the dataset are based here. Searches returned nothing usable on La Isleta/El Confital or the Guiniguada ravine.",
+    "routes": [
+      {
+        "name": "Caldera de Bandama loop from Pico de Bandama",
+        "distanceKm": 3.4,
+        "note": "Short crater walk just outside Las Palmas (3.4 km / 220 m, easy); a rim circuit from Los Hoyos is about 6.2 km / 200 m; one listing says crater access is 8am–5pm.",
+        "url": null,
+        "source": "https://www.komoot.com/highlight/81097",
+        "ascentM": 220
+      },
+      {
+        "name": "Bandama Ridge Trail loop",
+        "distanceKm": 5.75,
+        "note": "Moderate 5.75 km / 250 m loop on the Bandama crater rim.",
+        "url": null,
+        "source": "https://www.komoot.com/highlight/81097",
+        "ascentM": 250
+      },
+      {
+        "name": "Roque Nublo short loop",
+        "distanceKm": 4.7,
+        "note": "Komoot-listed loop of about 4.7 km / 180 m to the island's signature monolith in the central summits; reached by car from every town (drive time not sourced).",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/805/hiking-in-gran-canaria",
+        "ascentM": 180
+      },
+      {
+        "name": "Cruz de Tejeda – Roque Nublo circuit",
+        "distanceKm": 19,
+        "note": "Long central-summits day described as about 19 km with 700 m up / 300 m down and roughly seven hours.",
+        "url": null,
+        "source": "https://www.muchbetteradventures.com/magazine/roque-nublo-hiking-guide/",
+        "ascentM": 700
+      },
+      {
+        "name": "Cruz Grande – Pico de las Nieves",
+        "distanceKm": 15.2,
+        "note": "Out-and-back to the island's high point, listed as 15.2 km and moderate.",
+        "url": null,
+        "source": "https://www.moonhoneytravel.com/gran-canaria-hiking/",
+        "ascentM": null
+      },
+      {
+        "name": "GR 131 Gran Canaria (Faro de Maspalomas – Puerto de las Nieves/Agaete)",
+        "distanceKm": 77,
+        "note": "Coast-to-coast long-distance route; the Cicerone guide describes it in 5 stages totalling 77 km (other sources say 80–90 km), with stages Faro de Maspalomas–Ayagaures, Ayagaures–Tunte, Tunte–Cruz de Tejeda.",
+        "url": null,
+        "source": "https://www.cicerone.co.uk/gr131-canary-islands",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "The strongest swim town on the island: Las Canteras is a 3 km city beach whose La Barra reef, about 200 m offshore, blunts the Atlantic swell and creates a lagoon-like stretch swimmable all year in roughly 19–23 °C water. CN Metropole has a 50 m, 8-lane pool (private club, day admission listed) and there are municipal pools at Julio Navarro and Las Rehoyas. Open-water races have been held at Las Canteras and San Cristóbal, though the only editions found are from 2017.",
+    "pools": [
+      {
+        "name": "Club Natación Metropole – Piscina José Feo",
+        "distanceKm": null,
+        "note": "50 x 21 m, 8 lanes per RFEN championship documents; a listing describes two 50 m outdoor saltwater pools plus a 25 m pool; private club, adult day admission listed at EUR 12 (2024).",
+        "url": "https://cnmetropole.com",
+        "source": "https://campeonatos.rfen.es/24-25/master_verano/instrucciones.pdf",
+        "lengthM": 50
+      },
+      {
+        "name": "Piscinas Julio Navarro y Roque Díaz",
+        "distanceKm": null,
+        "note": "Municipal pools, adult admission EUR 5 (January 2022 listing); length not stated in results.",
+        "url": null,
+        "source": "https://www.swimmersguide.com/locations/15010",
+        "lengthM": null
+      },
+      {
+        "name": "Piscina Parque Deportivo Las Rehoyas",
+        "distanceKm": null,
+        "note": "25 m x 12.5 m, 6 lanes, indoor; adult admission EUR 6 (April 2018 listing).",
+        "url": null,
+        "source": "https://www.swimmersguide.com/locations/18471",
+        "lengthM": 25
+      },
+      {
+        "name": "Ciudad Deportiva Gran Canaria",
+        "distanceKm": null,
+        "note": "Cabildo sports complex listed by the tourist board as a swimming training venue; length not stated in results.",
+        "url": null,
+        "source": "https://www.grancanaria.com/turismo/en/sports/training-stage/swimming",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Playa de Las Canteras (behind La Barra reef)",
+        "distanceKm": null,
+        "note": "Reef about 200 m offshore shelters a calm, pool-like area, most pronounced at low tide; you can swim out to the reef from the beach.",
+        "url": null,
+        "source": "https://www.spain.info/en/beach/canteras-palmas-gran-canaria/"
+      },
+      {
+        "name": "La Laja natural pools",
+        "distanceKm": null,
+        "note": "Sea pools on the city's south-eastern shore listed by the tourist board.",
+        "url": null,
+        "source": "https://grancanaria.com/turismo/en/beaches/natural-pools/la-laja"
+      },
+      {
+        "name": "Playa de La Laja – San Cristóbal",
+        "distanceKm": null,
+        "note": "Course of the San Cristóbal Open Water crossing (La Laja beach to the fishing pier, 2017).",
+        "url": null,
+        "source": "https://lpamar.laspalmasgc.es/pdflink/en/ca595340-57ca-11e5-a989-0242ac11002b/San-Cristobal-Open-Water.pdf"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 19,
+      "summerC": 23,
+      "source": "https://weather2travel.com/gran-canaria/las-palmas/climate"
+    }
   }
 }

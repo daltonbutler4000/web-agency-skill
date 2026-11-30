@@ -479,6 +479,25 @@
       "website": null,
       "source": "https://www.facebook.com/dromoizoiscrete/",
       "note": "Heraklion hiking and mountaineering excursion group."
+    },
+    {
+      "name": "EOS Heraklion (Greek Mountaineering Club of Heraklion)",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Organised Sunday hikes, often with two route options (seen for November 2025).",
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://discovercrete.com/blog/two-hikes-organized-by-eos-heraklion",
+      "note": "Outings reported include the Kollita gorges and Kapetaniana; no 2026-27 programme was found."
     }
   ],
   "beaches": [
@@ -600,6 +619,14 @@
     "transport": {
       "value": 7,
       "rationale": "Largest Cretan hub with frequent city and airport buses and island-wide coaches, but split across two stations and with no rail."
+    },
+    "hiking": {
+      "value": 6,
+      "rationale": "Youchtas is a good half-day hill close to the city and Psiloritis and the E4 are reachable, but the big mountain terrain is a longer drive than the Tramuntana is from Palma."
+    },
+    "swimming": {
+      "value": 6,
+      "rationale": "There is a 50 m outdoor pool and a warm summer sea, but no open-water races, swim groups or sheltered swim spots were confirmed."
     }
   },
   "photo": {
@@ -774,7 +801,15 @@
       "source": "https://www.instagram.com/trexerunclub/"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "Minoan Open 2026",
+      "month": "April",
+      "note": "Pool meet on 18-19 April 2026 at a 50 m outdoor 8-lane pool in Heraklion.",
+      "url": null,
+      "source": "https://koe.org.gr/uploads/docs/koi---bulletin--minoan-open-2026-en-1372a.PDF"
+    }
+  ],
   "sceneSummary": "Heraklion has more Strava presence than Chania by count (cyclingcreta team 2,282, Crete MTB 219, health runners 88, plus the Kastrinoi Koursaroi road group), but the big number belongs to a tour operator's customer club and the local groups are Greek-language. Events are solid for runners (Crete Half Marathon reported 6,000+ from 54 countries, Run Greece, Minoikos Athlos). Not found: any confirmed English-speaking local club, expat sport group, Meetup or Instagram run crew, a cycling cafe, or a clearly road-specialist bike shop or dedicated running store in the city (only an outdoor shop, general bike retailers and On dealers).",
   "transport": {
     "summary": "Heraklion has two intercity KTEL stations: Station A in the Old Town by the port and Station B west of the Old Town, between them covering the rest of Crete. A separate urban bus network covers the city and suburbs, including very frequent airport buses. No rail.",
@@ -799,5 +834,77 @@
       "https://santorinidave.com/crete-bus",
       "https://www.welcomepickups.com/crete/heraklion-airport/"
     ]
+  },
+  "hiking": {
+    "overview": "Heraklion's local hill walk is Mount Youchtas (811 m) above Archanes, and the E4 crosses the prefecture from the Timios Stavros shelter on Psiloritis via Youchtas to Archanes. Psiloritis, the Nida Plateau and the Rouvas gorge and oak wood are the mountain day trips; the Psiloritis summit is a long day and can hold snow for months. The Mountaineering Club of Heraklion (EOS) runs organised Sunday hikes.",
+    "routes": [
+      {
+        "name": "Youchtas (Jiouktas) trail, Anemospilia to Pano Archanes",
+        "distanceKm": 11,
+        "note": "About 4 hours via the Minoan peak sanctuary and the 811 m summit, ending at Archanes south of Heraklion.",
+        "url": null,
+        "source": "https://www.cretanbeaches.com/en/what-to-do-in-crete/outdoor-activities-and-adventure/trekking-and-hiking-in-crete/popular-hiking-trails/jiouktas-trail",
+        "ascentM": null
+      },
+      {
+        "name": "E4 European path, Heraklion section (Psiloritis - Youchtas - Archanes)",
+        "distanceKm": null,
+        "note": "Enters the prefecture near the Timios Stavros shelter on the peak of Psiloritis; the Youchtas stage is easy, on dirt roads and vineyard tracks.",
+        "url": null,
+        "source": "https://www.destinationcrete.gr/nature/e4-european-trail/e4-heraklion/",
+        "ascentM": null
+      },
+      {
+        "name": "Nida Plateau E4 loop from Ideon Andron (Psiloritis)",
+        "distanceKm": null,
+        "note": "Komoot-listed challenging loop across the Nida Plateau past a stone shepherd's hut; distance not stated.",
+        "url": null,
+        "source": "https://blog.komoot.fr/guide/101080/mountain-hikes-in",
+        "ascentM": null
+      },
+      {
+        "name": "Rouvas gorge and oak wood (Psiloritis)",
+        "distanceKm": null,
+        "note": "Walk through an oak forest with many springs, about three to four hours.",
+        "url": null,
+        "source": "https://greeka.com/crete/heraklion/sports/hiking",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "A 2026 Hellenic Swimming Federation bulletin lists a meet in Heraklion at a 50 m outdoor 8-lane pool, and the Pankritio sports complex in the Lido district west of the centre includes a swimming pool. No open-water race or swim group was found for Heraklion in these searches. The sea is about 17 C in March and about 27 C in August.",
+    "pools": [
+      {
+        "name": "Heraklion 50 m outdoor competition pool (venue name not confirmed)",
+        "distanceKm": null,
+        "note": "Outdoor, 8 lanes; hosted the Minoan Open on 18-19 April 2026; public access not stated.",
+        "url": null,
+        "source": "https://koe.org.gr/uploads/docs/koi---bulletin--minoan-open-2026-en-1372a.PDF",
+        "lengthM": 50
+      },
+      {
+        "name": "Pankritio Stadium complex pool (Lido district)",
+        "distanceKm": null,
+        "note": "The complex includes an indoor gym and swimming pool; length and public access not stated.",
+        "url": null,
+        "source": "https://Www.wikipedia.org/wiki/Pankritio_Stadium",
+        "lengthM": null
+      },
+      {
+        "name": "University of Crete sport centre",
+        "distanceKm": null,
+        "note": "Appeared in results as a university sport centre; pool details not confirmed.",
+        "url": null,
+        "source": "https://unisport.uoc.gr/en/university-sport-center",
+        "lengthM": null
+      }
+    ],
+    "openWater": [],
+    "seaTemp": {
+      "winterC": null,
+      "summerC": 27,
+      "source": "https://www.seatemperatu.re/europe/crete/heraklion/month/august/"
+    }
   }
 }

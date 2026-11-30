@@ -327,6 +327,25 @@
       "website": null,
       "source": "https://www.facebook.com/samitrekking/",
       "note": "Walking, hiking and bike tours based in Sami (other side of the island)."
+    },
+    {
+      "name": "Nautical Club of Argostoli (Naftikos Omilos Argostoliou)",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Notice lists Argostoli pool hours on weekdays 17:00-19:00 (2022/2023).",
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://docs.google.com/document/d/1J3p09sLPaBysqeiZrH2UCqYt_kW-eJPG/export?format=pdf",
+      "note": "Organises the 'De Bosset' sea swim with the regional unit and municipality."
     }
   ],
   "beaches": [
@@ -472,6 +491,14 @@
     "transport": {
       "value": 3,
       "rationale": "Town itself is walkable but island buses are infrequent and seasonal, the airport link is unreliable and getting off the island needs a bus plus ferry."
+    },
+    "hiking": {
+      "value": 6,
+      "rationale": "Mount Ainos has a handful of marked trails 30 km away and there are easy walks from town, but the network is small and no long-distance route or active club was found."
+    },
+    "swimming": {
+      "value": 5,
+      "rationale": "A municipal pool of unconfirmed length and one local sea swim, with good beaches but no confirmed 50 m pool or swim community."
     }
   },
   "communities": [
@@ -552,7 +579,15 @@
       "source": "https://www.youroverseashome.com/greece/articles/greece-flights-in-2026/"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "'De Bosset' sea swim",
+      "month": "August",
+      "note": "Sea swim next to the De Bosset bridge by the Nautical Club of Argostoli; notice dates conflict (27 Aug 2023 / 28 Aug 2022).",
+      "url": null,
+      "source": "https://docs.google.com/document/d/1J3p09sLPaBysqeiZrH2UCqYt_kW-eJPG/export?format=pdf"
+    }
+  ],
   "sceneSummary": "Very small and mostly commercial: bike-tour/holiday operators (several UK- or Dutch-facing) and rental shops, one local runners club and trail races on Ainos. No Strava club, no Meetup, no expat sports group and no specialist road or running shop were found.",
   "transport": {
     "summary": "Argostoli is the main KTEL Kefalonia depot, but services are sparse: Sami and Poros (the ferry ports) get daily buses, a few a day at best, and most villages one or two. A short car ferry (about 30 min, reported hourly) links Argostoli to Lixouri. Leaving the island means a bus to Poros for the Kyllini ferry (2-4 a day in winter, 3-5 in summer) or to Sami for Ithaca/Patras; a through KTEL bus via Kyllini is listed about 3 times daily.",
@@ -582,5 +617,92 @@
       "https://www.rome2rio.com/s/Argostoli/Lixouri",
       "https://www.rome2rio.com/s/Kastro-Kyllini/Argostoli"
     ]
+  },
+  "hiking": {
+    "overview": "Mount Ainos National Park, about 30 km from Argostoli, has five marked trails ranging from an easy 6.2 km circuit to summit loops of 11-16 km. From town there is the Koutavos lagoon loop, the De Bosset bridge stroll and a route to Ancient Krani and the Cyclopean Walls. No walking club or English-speaking group was found; Sami Trekking (already listed) guides walks.",
+    "routes": [
+      {
+        "name": "Mount Ainos: Environmental Centre to Chionistra circular",
+        "distanceKm": 6.2,
+        "note": "Low-difficulty marked circuit of about 1.5 hours in the national park, about 30 km from Argostoli.",
+        "url": null,
+        "source": "https://visitgreece.gr/experiences/nature/forests/mt-ainos-national-park",
+        "ascentM": null
+      },
+      {
+        "name": "Mount Ainos: park car park to Megas Soros summit",
+        "distanceKm": 9,
+        "note": "Easy-to-medium route to the island's highest point.",
+        "url": null,
+        "source": "https://www.discovergreece.com/experiences/mount-ainos-national-park-kefalonia",
+        "ascentM": null
+      },
+      {
+        "name": "Mount Ainos summit loop (Komoot)",
+        "distanceKm": 11.6,
+        "note": "Moderate summit loop; a longer 15.6 km loop is also listed.",
+        "url": null,
+        "source": "https://www.komoot.com/smarttour/1677358",
+        "ascentM": null
+      },
+      {
+        "name": "Argostoli - Ancient Krani - Cyclopean Walls",
+        "distanceKm": 13.6,
+        "note": "Round trip of about 7 hours starting from Argostoli.",
+        "url": null,
+        "source": "https://www.discovergreece.com/travel-ideas/cover-story/explore-hiking-paths-kefalonia",
+        "ascentM": null
+      },
+      {
+        "name": "Razata - Cyclopean Walls",
+        "distanceKm": 1.5,
+        "note": "Short trail from Razata village near Argostoli.",
+        "url": null,
+        "source": "https://greeka.com/ionian/kefalonia/sports/hiking",
+        "ascentM": null
+      },
+      {
+        "name": "Koutavos lagoon loop",
+        "distanceKm": null,
+        "note": "Coastal path around the Koutavos lagoon at the edge of Argostoli; distance not stated.",
+        "url": null,
+        "source": "https://visitkefaloniaisland.gr/kefalonia-says-walk/",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Argostoli has a municipal swimming pool (heated, upgraded with EU funds) whose length was not confirmed. The Nautical Club of Argostoli has organised a 'De Bosset' sea swim next to the bridge in late August. Sea temperature averages about 15.7 C in February and 26.4 C in August.",
+    "pools": [
+      {
+        "name": "Municipal Swimming Pool of Argostoli",
+        "distanceKm": null,
+        "note": "Heated pool upgraded from energy class E to B in an EU project (2015-2021); length, indoor/outdoor and public hours not confirmed.",
+        "url": null,
+        "source": "https://kohesio.ec.europa.eu/en/projects/Q2769538",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "De Bosset bridge / Argostoli lagoon",
+        "distanceKm": null,
+        "note": "The Nautical Club of Argostoli has held the 'De Bosset' sea swim beside the bridge.",
+        "url": null,
+        "source": "https://docs.google.com/document/d/1J3p09sLPaBysqeiZrH2UCqYt_kW-eJPG/export?format=pdf"
+      },
+      {
+        "name": "Makris Gialos (Lassi)",
+        "distanceKm": null,
+        "note": "Large organised sandy beach near Argostoli.",
+        "url": null,
+        "source": "https://www.athensvoice.gr/life/taxidia/15397/kefalonia-guide/"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 15.7,
+      "summerC": 26.4,
+      "source": "https://seatemperature.net/monthly/argostoli-sea-temperature-in-february-8195"
+    }
   }
 }

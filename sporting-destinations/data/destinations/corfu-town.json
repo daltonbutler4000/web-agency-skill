@@ -359,6 +359,44 @@
       "website": null,
       "source": "https://www.facebook.com/CorfuOutdoor.LeisureActivities/",
       "note": "Hiking, cycling and kayak/SUP trips."
+    },
+    {
+      "name": "NAOK (Corfu nautical club)",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.enimerosi.com/en/tag/Naok",
+      "note": "Has used its seafront site since 1957; hosted the 2023 European Junior Open Water Championships; new outdoor pool planned."
+    },
+    {
+      "name": "Corfu Hiking Association",
+      "sport": "hiking",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.cicerone.co.uk/the-corfu-trail-essential-facts-and-top-tips",
+      "note": "Has marked walking paths mostly in the centre of the island; source page attribution approximate (mentioned in Corfu Trail search results), no contact details found."
     }
   ],
   "beaches": [
@@ -507,6 +545,14 @@
     "transport": {
       "value": 6,
       "rationale": "Workable city bus network, an airport bus and frequent mainland ferries, but split hubs, seasonal island buses and no rail."
+    },
+    "hiking": {
+      "value": 7,
+      "rationale": "A 220 km waymarked island trail walkable year-round plus Pantokrator is comparable to Palma's GR 221 access, but the hills are lower and stages need transport from town."
+    },
+    "swimming": {
+      "value": 5,
+      "rationale": "Sea swimming below the old town and a championship-grade open-water venue, but no confirmed public pool yet and a winter sea as cold as Palma's."
     }
   },
   "communities": [
@@ -624,7 +670,15 @@
       "source": "https://www.youroverseashome.com/greece/articles/greece-flights-in-2026/"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "European Junior Open Water Swimming Championships 2023",
+      "month": "September",
+      "note": "One-off championships held at NAOK, 29 September - 1 October 2023.",
+      "url": null,
+      "source": "https://www.enimerosi.com/en/tag/swim"
+    }
+  ],
   "sceneSummary": "Mid-sized and mixed: a 191-member Strava cycling club, the bilingual Corfu Loves Bicycles advocacy page, The Cycling Route shop community, three local running clubs (one Russian-speaking) and a strong trail calendar. Despite the large British community, no English-speaking run/ride club, hash, Meetup group or triathlon club was found.",
   "transport": {
     "summary": "Blue city buses radiate from San Rocco Square to the suburbs and nearby resorts (Kanoni, Benitses, Dassia/Ipsos, Achilleion); Green KTEL buses from the intercity station serve the rest of the island and mainland Greece, with more services in summer. Ferries to Igoumenitsa run daily from early morning to evening (about 1 h 10-1 h 30 min, several operators) for onward mainland travel.",
@@ -654,5 +708,76 @@
       "https://ferryhopper.com/en/ferry-routes/direct/corfu-igoumenitsa",
       "https://www.gtp.gr/ferries/corfuisland/igoumenitsaport"
     ]
+  },
+  "hiking": {
+    "overview": "The 220 km Corfu Trail runs the length of the island with yellow 'CT' plaques, in about 10 day-stages of 11-22.5 km that can be walked as day hikes with a taxi back. Mount Pantokrator is reached from Old Perithia, and the Corfu Hiking Association has marked further paths, mostly in the centre of the island. The trail can be walked year-round, with spring and autumn best.",
+    "routes": [
+      {
+        "name": "Corfu Trail",
+        "distanceKm": 220,
+        "note": "Waymarked south-to-north traverse of the island (Asprokavos/Arkoudilla to Agios Spiridon), 8-12 days; waymarking is sparse in places.",
+        "url": null,
+        "source": "https://visit.corfu.gr/activities/corfu-trail/",
+        "ascentM": null
+      },
+      {
+        "name": "Palia Perithia - Pantokrator Monastery",
+        "distanceKm": 9,
+        "note": "One-way section of 2-2.5 hours to the top of Mount Pantokrator.",
+        "url": null,
+        "source": "https://www.discovergreece.com/experiences/discover-best-hiking-trails-corfu",
+        "ascentM": null
+      },
+      {
+        "name": "Corfu Trail day stages",
+        "distanceKm": null,
+        "note": "Ten stages of 11-22.5 km, usable as day hikes with a taxi from the end village.",
+        "url": null,
+        "source": "https://www.cicerone.co.uk/the-corfu-trail-essential-facts-and-top-tips",
+        "ascentM": null
+      },
+      {
+        "name": "Nymfes waterfalls walk",
+        "distanceKm": null,
+        "note": "Short side walk, not part of the Corfu Trail.",
+        "url": null,
+        "source": "https://www.discovergreece.com/experiences/discover-best-hiking-trails-corfu",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "No working public pool was confirmed for Corfu town: the nautical club NAOK is only now cleared to build a new outdoor pool on the site of its historic pool (site handover approved, reported September 2026). The sea at NAOK below the old town is used for swimming and hosted the 2023 European Junior Open Water Championships. Winter sea is about 14-16 C.",
+    "pools": [
+      {
+        "name": "NAOK outdoor pool (planned)",
+        "distanceKm": null,
+        "note": "New outdoor pool to be built on the site of NAOK's historic pool; not yet built as of the September 2026 report.",
+        "url": null,
+        "source": "https://www.enimerosi.com/news/110139/facilities-handed-over-to-naok-clearing-way-for-new-swimming-pool",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "NAOK sea front",
+        "distanceKm": null,
+        "note": "Mainly a sports facility rather than a beach but used for swimming; start venue of the 2023 European Junior Open Water Swimming Championships.",
+        "url": null,
+        "source": "https://atcorfu.com/?p=51741"
+      },
+      {
+        "name": "Faliraki and the Old Fortress",
+        "distanceKm": null,
+        "note": "Listed among the town's swimming spots in a town-beaches guide.",
+        "url": null,
+        "source": "https://atcorfu.com/?p=51741"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14.4,
+      "summerC": 25.8,
+      "source": "https://en.climate-data.org/europe/greece/corfu/corfu-714977/"
+    }
   }
 }

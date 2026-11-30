@@ -164,6 +164,13 @@
         "note": "Aggregator listing for 5 Aug 2026; name of the race not shown.",
         "url": null,
         "source": "https://www.trainerday.com/events/greece/kalamata-gr"
+      },
+      {
+        "name": "Kalamata Mountain Run (Kalathi Trail 25k)",
+        "month": "September",
+        "note": "Trail event scheduled for 20 September 2026.",
+        "url": null,
+        "source": "https://itra.run/Races/RaceDetails/Kalathi.Trail.25k/2026/120476"
       }
     ]
   },
@@ -304,6 +311,25 @@
       "website": null,
       "source": "https://cyclingweekly.com/news/ride-greece-messin-in-messenia-5556",
       "note": "Cycle hire and guided rides for novices to experts at the Costa Navarino resort in western Messinia - a drive from Kalamata, not a city club."
+    },
+    {
+      "name": "Nautical Club of Kalamata 'Poseidon'",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://dailynewsofopenwaterswimming.com/?p=123439",
+      "note": "Organiser/sponsor of the 30 km Kalamata-Koroni open-water swimming marathon."
     }
   ],
   "beaches": [
@@ -456,6 +482,14 @@
     "transport": {
       "value": 5,
       "rationale": "Compact walkable city with a real mainland coach link to Athens, but no rail, modest local buses and thin service to the Mani and Messinian coast."
+    },
+    "hiking": {
+      "value": 8,
+      "rationale": "A 2,400 m range with paved mule paths starting 7 km from the centre, a club hut and the E4 beats Palma for proximity, though the summit routes are snowy in winter."
+    },
+    "swimming": {
+      "value": 7,
+      "rationale": "An Olympic-sized outdoor pool, a long town beach on a gulf and a historic 30 km marathon swim match Palma, with a slightly warmer winter sea but no confirmed everyday swim group."
     }
   },
   "communities": [
@@ -547,6 +581,20 @@
       "note": "Listed for 25 October 2026 at Costa Navarino, western Messinia - same regional unit, a drive from Kalamata.",
       "url": "https://running.life/el/event/ironman-703-costa-navarino",
       "source": "https://running.life/el/event/ironman-703-costa-navarino"
+    },
+    {
+      "name": "Swimming Marathon of the Messinian Gulf (Kalamata - Koroni, 30 km)",
+      "month": null,
+      "note": "30 km open-water marathon linked to the Nautical Club of Kalamata; 29th edition reported, year and current status not confirmed.",
+      "url": null,
+      "source": "https://dailynewsofopenwaterswimming.com/?p=177180"
+    },
+    {
+      "name": "Navarino Challenge",
+      "month": "October",
+      "note": "Multi-sport event in Messinia (Costa Navarino) that has included open-water swimming under federation rules; month taken from the 2018 report.",
+      "url": null,
+      "source": "https://www.tanea.gr/2018/10/18/lifearts/trexo/o-athlitismos-enose-mikrous-kai-megalous-sto-6o-navarino-challenge/"
     }
   ],
   "sceneSummary": "A genuinely local scene: Kalamata Running Project (about 2,200 Facebook likes), the Messinia runners' association, the mountaineering club and three or four bike shops, with international sport concentrated at Costa Navarino and Neilson's resort rather than in the city. Not found: any Kalamata Strava club, a road-cycling club, English-speaking groups, or cycling cafes.",
@@ -568,5 +616,84 @@
       "https://www.welcomepickups.com/kalamata/airport-transfer-to-city/",
       "https://www.rome2rio.com/s/Kalamata/Athens"
     ]
+  },
+  "hiking": {
+    "overview": "Taygetos rises directly behind Kalamata: a stone-paved path starts at Kato Selitsa (Verga), about 7 km from the city, and the 2,407 m Profitis Ilias summit is climbed via refuges. The range includes sections of the E4 and the Rindomo gorge. Winter hiking is possible but the high routes can be snow-covered and need gear and experience.",
+    "routes": [
+      {
+        "name": "Kato Selitsa (Verga) to Profitis Ilias chapel (1,300 m)",
+        "distanceKm": null,
+        "note": "Starts about 7 km from Kalamata on a stone-paved path up the western side of Taygetos; about 4 h 15.",
+        "url": null,
+        "source": "https://kalamata.gr/images/guidekal/en/show_sub6258.html?id=21",
+        "ascentM": null
+      },
+      {
+        "name": "Taygetos summit, Profitis Ilias (2,407 m) via the refuge at 1,550 m",
+        "distanceKm": null,
+        "note": "About 1.5 hours to the refuge and a further 2.5 hours to the summit.",
+        "url": null,
+        "source": "https://www.visitgreece.gr/en/experiences/activities/sport-activities/mountaineering-in-taygetos",
+        "ascentM": null
+      },
+      {
+        "name": "Kalamata Mountaineering Club hut (Vasiliki forest) to Profitis Ilias",
+        "distanceKm": null,
+        "note": "The harder southern trailhead to the summit, from the Kalamata club's hut; distance not stated in results.",
+        "url": null,
+        "source": "https://no.wikiloc.com/hiking-trails/taygetos-mountaineering-club-of-kalamata-hut-forest-of-vasiliki-profitis-ilias-taugetos-basilike-pr-23035203",
+        "ascentM": null
+      },
+      {
+        "name": "Rindomo Gorge",
+        "distanceKm": null,
+        "note": "Gorge separating central and southern Taygetos; boulder hiking that needs sturdy shoes and good fitness.",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/62811/hiking-in-the-taiyetos-oros-mountains",
+        "ascentM": null
+      },
+      {
+        "name": "E4 European path, Taygetos sections",
+        "distanceKm": null,
+        "note": "The range includes sections of the E4.",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/62811/hiking-in-the-taiyetos-oros-mountains",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Kalamata's municipal guide lists an Olympic-sized outdoor pool with a 500-seat grandstand and a beginners' pool on Filellinon street. The Nautical Club of Kalamata 'Poseidon' backs a 30 km Messinian Gulf swimming marathon, and the city beach fronts the gulf. Sea temperature averages about 15.9 C in February and 27 C in August.",
+    "pools": [
+      {
+        "name": "Kalamata swimming pool, Filellinon street",
+        "distanceKm": null,
+        "note": "Described as Olympic-sized (taken as 50 m), outdoor, with grandstands for 500, changing rooms and a beginners' pool; the guide is old, so current public access is unconfirmed.",
+        "url": null,
+        "source": "https://kalamata.gr/images/guidekal/en/show_sub9c8a.html?id=23",
+        "lengthM": 50
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Messinian Gulf (Kalamata - Koroni)",
+        "distanceKm": null,
+        "note": "Course of the 30 km open-water swimming marathon linked to the Nautical Club of Kalamata.",
+        "url": null,
+        "source": "https://dailynewsofopenwaterswimming.com/?p=177180"
+      },
+      {
+        "name": "West Kalamata beach, 50 m west of the Aris river mouth",
+        "distanceKm": null,
+        "note": "Listed as a simple sea bathing spot.",
+        "url": null,
+        "source": "https://www.swimcheck.com/en/swimming-spot/14709/dytiki-kalamata-50m-dytika-ekvolis-ari-potamou"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 15.9,
+      "summerC": 27,
+      "source": "https://seatemperature.info/kalamata-water-temperature.html"
+    }
   }
 }

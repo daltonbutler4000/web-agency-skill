@@ -225,6 +225,48 @@
       "website": null,
       "source": "https://www.strava.com/clubs/30841",
       "note": "Licensed tour operator (since 2008) specialising in cycling holidays in Sardinia; about 682 Strava members."
+    },
+    {
+      "name": "CAI Cagliari - Escursionismo",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": "Outings of roughly 10 km, e.g. Sette Fratelli peaks (Jan 2024) and Punta Sebera, about 500 m ascent, grade E (Dec 2023)",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.caicagliari.it/escursionismo/",
+      "source": "https://www.caicagliari.it/escursionismo/wp-content/uploads/sites/2/2023/12/2023_12_17-Is-Cannoneris.pdf",
+      "note": "Hiking section of the Cagliari branch of the Club Alpino Italiano (the cycling section is already listed); programme documents are in Italian. Website URL inferred from the path of its published outing PDFs."
+    },
+    {
+      "name": "ASD Nuoto Club Cagliari",
+      "sport": "swimming",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.unionesarda.it/en/swimming-the-great-story-of-the-cagliari-poetto-the-pride-of-open-water-q5nlu0zh",
+      "note": "Organises the Cagliari-Poetto and Triangolo del Poetto open-water races; activity revived in 2004 by president Cesare Goffi, who also runs the 'Gruppo in Forma' behind the Trofeo Sant'Elia."
     }
   ],
   "beaches": [
@@ -354,6 +396,14 @@
     "transport": {
       "value": 6,
       "rationale": "Good urban bus link into Cagliari but no rail, last buses around 22:00-23:00, reported waits of 25+ minutes on line 30, and every longer trip requires a change in Cagliari."
+    },
+    "hiking": {
+      "value": 5,
+      "rationale": "No trails in town, but the Sette Fratelli forest and its 1,000 m tops are the nearest mountains and the Sella del Diavolo is along the beach; a car is needed and summers are hot."
+    },
+    "swimming": {
+      "value": 6,
+      "rationale": "Same Poetto open water and race scene as Cagliari, but no pool found in the town itself, so lane swimming means travelling to Cagliari's closure-prone facilities."
     }
   },
   "photo": {
@@ -436,7 +486,22 @@
       "source": "https://www.strava.com/clubs/30841"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "Cagliari-Poetto",
+      "month": "September",
+      "note": "Open-water race from Sant'Elia to Poetto run by Nuoto Club Cagliari; 20th edition on 10 September 2023 over 7,000 m. Current-year date not confirmed.",
+      "url": null,
+      "source": "https://www.unionesarda.it/en/swimming-the-great-story-of-the-cagliari-poetto-the-pride-of-open-water-q5nlu0zh"
+    },
+    {
+      "name": "Triangolo del Poetto",
+      "month": "June",
+      "note": "Early-June race at Poetto that opens the Sardinian open-water season (4 June in the edition reported).",
+      "url": null,
+      "source": "https://www.unionesarda.it/sport-sardegna/nuoto-il-4-giugno-al-via-il-triangolo-del-poetto-grande-classico-delle-acque-libere-vwrgaqqf"
+    }
+  ],
   "sceneSummary": "Quartu shares Cagliari's scene rather than having its own: the only Quartu-specific finds were ASD Sardinia Bike School on Strava, Seguimi ASD's 2024 bike festival at Molentargius, and a Triathlonpoint store page. No running club, Facebook sport group, specialist bike shop with confirmed address, or any English-speaking group was found for Quartu itself.",
   "transport": {
     "summary": "Quartu is part of the Cagliari CTM urban network: the QEX (Quartu Express) rapid line links it to Piazza Matteotti in Cagliari in about 25 minutes with 20 intermediate stops, and lines 30, PF and PQ serve the town, Poetto and the coast. There is no train or tram in Quartu itself, so regional and airport trips go via Cagliari; cross-suburb trips (e.g. to Monserrato) need a change and take about an hour.",
@@ -461,5 +526,69 @@
       "https://www.unionesarda.it/news-sardegna/provincia-cagliari/estate-a-quartu-arrivano-i-bus-notturni-vp04wvi9",
       "https://www.rome2rio.com/s/Quartu-Sant-Elena/Monserrato"
     ]
+  },
+  "hiking": {
+    "overview": "Quartu itself is flat coast and lagoon; its hiking is the same set as Cagliari's. The Sella del Diavolo headland is at the far end of Poetto, and the Monti dei Sette Fratelli (Punta Serpeddi 1,069 m) rise behind neighbouring Sinnai and Burcei, which is the nearer side for Quartu. Best in spring, autumn and winter (CAI Cagliari runs Sette Fratelli outings in January); summer is hot.",
+    "routes": [
+      {
+        "name": "Discovering the Sette Fratelli Forest ring tour",
+        "distanceKm": 12.5,
+        "note": "Forest loop in the Monti dei Sette Fratelli starting from the Sinnai side; distance from Quartu not stated in the source.",
+        "url": "https://blog.komoot.nl/smarttour/e994152734/discovering-the-sette-fratelli-forest-ring-tour",
+        "source": "https://blog.komoot.nl/smarttour/e994152734/discovering-the-sette-fratelli-forest-ring-tour",
+        "ascentM": 590
+      },
+      {
+        "name": "Punta Serpeddi loop from Sa Colonia",
+        "distanceKm": null,
+        "note": "Loop to the 1,069 m Punta Serpeddi, a notable peak of the Sette Fratelli area; distance not shown in the result.",
+        "url": "https://blog.komoot.de/smarttour/36427481/punta-serpeddi-loop-from-sa-colonia",
+        "source": "https://blog.komoot.de/smarttour/36427481/punta-serpeddi-loop-from-sa-colonia",
+        "ascentM": null
+      },
+      {
+        "name": "Sette Fratelli peaks (CAI Cagliari outing)",
+        "distanceKm": 10,
+        "note": "Roughly 10 km club hike to the Sette Fratelli summits (6 January 2024) that the club says needs hiking experience.",
+        "url": "https://www.caicagliari.it/escursionismo/wp-content/uploads/sites/2/2023/12/2024_01_06-Settefratelli.pdf",
+        "source": "https://www.caicagliari.it/escursionismo/wp-content/uploads/sites/2/2023/12/2024_01_06-Settefratelli.pdf",
+        "ascentM": null
+      },
+      {
+        "name": "Sella del Diavolo round trip",
+        "distanceKm": 10,
+        "note": "Coastal headland loop at the Cagliari end of the shared Poetto beach.",
+        "url": "https://blog.komoot.de/smarttour/e994143762/sella-del-diavolo-cagliari-round-trip",
+        "source": "https://blog.komoot.de/smarttour/e994143762/sella-del-diavolo-cagliari-round-trip",
+        "ascentM": 160
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Three searches found no public or municipal pool in Quartu Sant'Elena itself, so pool swimmers look to depend on Cagliari's facilities (the 50 m Terramaini pool is in neighbouring Pirri). The town shares Poetto beach, where Cagliari's open-water races are held. Sea temperature as for Cagliari: about 14 C in February, 25-26 C in August.",
+    "pools": [
+      {
+        "name": "Piscina olimpica comunale G.B. Sicbaldi (Terramaini, Pirri - Cagliari)",
+        "distanceKm": null,
+        "note": "Nearest confirmed pool, in the neighbouring comune of Cagliari: 50 m, 8 lanes, municipal; subject to closures (June 2025 electrical fault). No pool in Quartu itself was found.",
+        "url": "https://www.comune.cagliari.it/portale/protected/183890/0/def/ref/DOC182825/",
+        "source": "https://www.comune.cagliari.it/portale/protected/183890/0/def/ref/DOC182825/",
+        "lengthM": 50
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Poetto (Quartu end)",
+        "distanceKm": null,
+        "note": "Quartu's stretch of the long Poetto beach, the bay used for the Triangolo del Poetto and Cagliari-Poetto open-water races.",
+        "url": "https://www.sardegnaturismo.it/en/explore/poetto-di-quartu-santelena",
+        "source": "https://www.sardegnaturismo.it/en/explore/poetto-di-quartu-santelena"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14,
+      "summerC": 26,
+      "source": "https://seatemperature.info/cagliari-water-temperature.html"
+    }
   }
 }

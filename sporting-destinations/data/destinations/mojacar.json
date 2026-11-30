@@ -453,6 +453,14 @@
     "transport": {
       "value": 3,
       "rationale": "Local buses to Vera and Garrucha exist, but no rail, no airport bus and only sparse coaches to Almería."
+    },
+    "hiking": {
+      "value": 6,
+      "rationale": "Sierra Cabrera is right behind the town with a few waymarked PR-A/SL-A routes and good winter weather, but the network is small, the hills are low and summer is too hot."
+    },
+    "swimming": {
+      "value": 5,
+      "rationale": "Long swimmable beaches, a weekly sea-swim group and a provincial open-water race leg, but no public lap pool was found in the town."
     }
   },
   "photo": {
@@ -576,7 +584,15 @@
       "source": "https://libreddit.winscloud.net/r/Malaga/comments/1gp6qku/mtb_question"
     }
   ],
-  "otherEvents": [],
+  "otherEvents": [
+    {
+      "name": "Travesías a Nado Diputación de Almería (provincial open-water circuit)",
+      "month": "July-August",
+      "note": "Four races along the Almería coast in July and August 2026; Mojácar council has hosted a leg of the provincial circuit in the past (theleader.info report, year not shown).",
+      "url": "https://www.planomato.com/es/almeria/p/travesias-nado-diputacion-almeria-2026",
+      "source": "https://www.planomato.com/es/almeria/p/travesias-nado-diputacion-almeria-2026"
+    }
+  ],
   "sceneSummary": "Small scene: a 79-member Strava cycling club, a local Spanish cycling club, Garrucha's road/MTB club and an English-speaking walking group, plus general Almería expat pages. No running club, no specialist bike shop or road-bike rental, no cycling café and no training-camp operator were found; the biggest signal is Titan Desert basing 570 riders there in October 2026.",
   "transport": {
     "summary": "Mojácar has no station, only bus stops (ALSA names the stop at the Parque Comercial on the beach strip). Baraza buses run short hops to Garrucha and Vera (aggregators quote roughly 24-27 a day, unverified), an urban bus links the playa with the hilltop pueblo, and ALSA runs to Almería in about an hour or more with few departures. There is no direct airport bus, so living here without a car is hard.",
@@ -601,5 +617,78 @@
       "https://www.checkmybus.com/almeria-airport/mojacar",
       "https://www.omio.co.uk/coaches/mojacar/almeria-p1yhq"
     ]
+  },
+  "hiking": {
+    "overview": "Sierra Cabrera rises directly behind Mojácar and carries waymarked routes such as the PR-A 370 from neighbouring Turre and the PR-A 435 (Cortijadas de Sierra Cabrera), with a short local path (SL-A 184) around the Mojácar orchards and a loop over Cerro del Judío from the old town. The northern end of Cabo de Gata-Níjar Natural Park is within reach by car. Guides recommend autumn to spring (September-November and March-May); many trailheads need a car.",
+    "routes": [
+      {
+        "name": "Sendero Turre - El Jalí circular (PR-A 370), Sierra Cabrera",
+        "distanceKm": 18.5,
+        "note": "Demanding circular from Turre (the village next to Mojácar) with significant elevation gain and sea views towards Mojácar Playa.",
+        "url": "https://blog.komoot.de/smarttour/e984971867/sendero-turre-el-jali-circular-por-sierra-cabrera-pr-a-370",
+        "source": "https://www.komoot.com/guide/1624761/hiking-around-mojacar",
+        "ascentM": null
+      },
+      {
+        "name": "The Orchards of Mojácar circular (SL-A 184)",
+        "distanceKm": null,
+        "note": "Easy waymarked local loop starting in Mojácar.",
+        "url": "https://www.komoot.com/smarttour/e983805112/the-orchards-of-mojacar-circular-sl-a-184",
+        "source": "https://www.komoot.com/smarttour/e983805112/the-orchards-of-mojacar-circular-sl-a-184",
+        "ascentM": null
+      },
+      {
+        "name": "Cerro del Judío - Mojácar Old Town loop",
+        "distanceKm": null,
+        "note": "Moderate loop from the old town with views of the coast and the Sierra Cabrera foothills.",
+        "url": null,
+        "source": "https://www.komoot.com/guide/1624761/hiking-around-mojacar",
+        "ascentM": null
+      },
+      {
+        "name": "Cabo de Gata Natural Park - Cordel de la Chacona (PR-A 96)",
+        "distanceKm": 12.9,
+        "note": "Moderate route of about 3.5 hours listed as the most popular in the Mojácar area guide; reached by car.",
+        "url": null,
+        "source": "https://www.komoot.com/guide/1624761/hiking-around-mojacar",
+        "ascentM": 210
+      },
+      {
+        "name": "PR-A 435 Cortijadas de Sierra Cabrera",
+        "distanceKm": null,
+        "note": "Waymarked short-distance path through the Sierra Cabrera hamlets; figures not shown in results.",
+        "url": "https://routes.tracestrack.com/route/14553810",
+        "source": "https://routes.tracestrack.com/route/14553810",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "No municipal or public lap pool in Mojácar turned up in searches (only hotel pools), so swimming here means the sea. The Los Bandidos club has a sea-swimming group that meets on Wednesday afternoons (2024 report), and the town council has hosted legs of the Almería provincial open-water circuit. No sea-temperature figure specific to Mojácar was found; Almería city, about 90 km down the coast, averages roughly 15 °C in February and 25 °C in August.",
+    "pools": [],
+    "openWater": [
+      {
+        "name": "Los Bandidos sea-swim group (Mojácar Playa)",
+        "distanceKm": null,
+        "note": "Members of the Los Bandidos club include a group of sea swimmers meeting on Wednesday afternoons, per a March 2024 article; exact beach not stated.",
+        "url": null,
+        "source": "https://euroweeklynews.com/2024/03/18/walk-run-cycle-swim-and-eat-cake/"
+      },
+      {
+        "name": "Playa El Cantal",
+        "distanceKm": null,
+        "note": "Listed as an open-water swim spot; listing advises a tow float and checking conditions.",
+        "url": "https://www.wildopenwater.com/swimspot/playa-el-cantal-almería-andalucía-spain",
+        "source": "https://www.wildopenwater.com/swimspot/playa-el-cantal-almería-andalucía-spain"
+      },
+      {
+        "name": "Playa El Descargador",
+        "distanceKm": null,
+        "note": "Second Mojácar beach listed as an open-water swim spot.",
+        "url": "https://www.wildopenwater.com/swimspot/playa-el-descargador-almería-andalucía-spain",
+        "source": "https://www.wildopenwater.com/swimspot/playa-el-descargador-almería-andalucía-spain"
+      }
+    ],
+    "seaTemp": null
   }
 }

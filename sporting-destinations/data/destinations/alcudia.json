@@ -554,6 +554,36 @@
       "wikipediaTitle": null,
       "note": "Named by Zafiro Hotels for its calm waters as an open-water swimming location. Sand type was not stated in the source; 'white' is an assumption.",
       "source": "https://www.zafirohotels.com/en/magazine/open-water-swimming-well-being-mallorca/"
+    },
+    {
+      "name": "Platja d'Alcúdia",
+      "sand": "white",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "About 7 km long on the Bay of Alcúdia, a few km from the old town; sources say fine, pale sand (colour not stated as 'white') and very shallow water.",
+      "source": "https://www.worldbeachguide.com/spain/platja-dalcudia.htm"
+    },
+    {
+      "name": "Mal Pas beaches (Sant Pere / Sant Joan)",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Two small beaches at Mal Pas, about six minutes' drive (or an easy cycle) from Alcúdia old town; Sant Pere is the finish of the Formentor-Alcúdia swim.",
+      "source": "https://www.lastminute.com/travel-inspiration/europe/majorca/alcudia-beaches"
+    },
+    {
+      "name": "Platja des Coll Baix",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "note": "Remote beach on the La Victòria peninsula reached on foot via the Talaia d'Alcúdia / Coll Baix paths.",
+      "source": "https://www.hoehenrausch.de/en/hikes/mallorca/talaia-d-alcudia/"
     }
   ],
   "property": {
@@ -649,6 +679,14 @@
     "transport": {
       "value": 6,
       "rationale": "Frequent direct bus to Inca and Palma and a direct year-round airport bus, but no rail and seasonal variation in service."
+    },
+    "hiking": {
+      "value": 7,
+      "rationale": "A compact but genuinely good peninsula of waymarked hill and coast paths lies a few km from town, roughly matching Palma's access, with the big Tramuntana routes a drive away."
+    },
+    "swimming": {
+      "value": 7,
+      "rationale": "A 25 m municipal lane pool, a long calm shallow bay and a home 7 km sea crossing offset the lack of a 50 m pool, putting it level with Palma."
     }
   },
   "photo": {
@@ -774,6 +812,13 @@
       "note": "21st edition of the open-water crossing, listed for 1 September 2026.",
       "url": "https://www.mallorca.com/en/events/xxi-travesia-a-nado-aguas-abiertas-alcudia-2026-fba897",
       "source": "https://www.mallorca.com/en/events/xxi-travesia-a-nado-aguas-abiertas-alcudia-2026-fba897"
+    },
+    {
+      "name": "Travesía a Nado Aguas Abiertas Alcúdia (XXI edition 2026)",
+      "month": "September",
+      "note": "7 km sea crossing from Formentor beach to Sant Pere beach (Mal Pas, Alcúdia); listed for 1 September 2026 at 08:30; free entry via elitechip.net; organised by the Patronat Municipal d'Esports d'Alcúdia.",
+      "url": "https://www.mallorca.com/es/eventos/xxi-travesia-a-nado-aguas-abiertas-alcudia-2026-fba897",
+      "source": "https://www.mallorca.com/es/eventos/xxi-travesia-a-nado-aguas-abiertas-alcudia-2026-fba897"
     }
   ],
   "sceneSummary": "Alcúdia is an event and training-camp town: Ironman 70.3 (3,200+), the 8,500-rider Mallorca 312 next door, an open-water crossing, a Hürzeler station and several rental shops and cycling cafés. The resident club scene looks thin and local - CC Alcúdia has about 34 Strava members with Sunday and Tue/Thu rides - and the rest are commercial tour operators (SportActive, Luxcom, HC Bike Tours). No running club, triathlon club or expat sport group was found.",
@@ -795,5 +840,68 @@
       "https://www.tib.org/en/noticia-detall/-/asset_publisher/QlcrPuDmEcDV/content/id/3012143",
       "https://tib.org/en/-/extended-tib-service-in-the-bay-of-alc%C3%BAdia"
     ]
+  },
+  "hiking": {
+    "overview": "The hiking is concentrated on the La Victòria peninsula a few km north-east of the old town: the Talaia d'Alcúdia (444 m) and Penya des Migdia loop, with a descent option to Coll Baix beach. Beyond that the area around the bays is flat, and the main Tramuntana and the GR 221 start at Pollença. Same seasonal pattern as the rest of the island: walkable year-round, very hot in summer.",
+    "routes": [
+      {
+        "name": "Talaia d'Alcúdia and Penya des Migdia circuit (La Victòria peninsula)",
+        "distanceKm": 12.7,
+        "note": "Full loop of the Alcúdia peninsula, about 4 h 40 min; variants via the Coll Baix refuge are 12.3-12.6 km with 570-580 m.",
+        "url": "https://www.komoot.com/fr-fr/smarttour/e999146518/talaia-d-alcudia-et-penya-des-migdia-circuit-autour-de-la-peninsule-d-alcudia",
+        "source": "https://www.komoot.com/fr-fr/smarttour/e999146518/talaia-d-alcudia-et-penya-des-migdia-circuit-autour-de-la-peninsule-d-alcudia",
+        "ascentM": 510
+      },
+      {
+        "name": "Mirador Penya des Migdia and Talaia d'Alcúdia from the Ermita de la Victòria",
+        "distanceKm": 4.5,
+        "note": "Short version from La Victòria, about 2 hours, rated easy by the source.",
+        "url": "https://planetoutdoor.de/touren/wandern/wandern-spanien-mirador-penya-des-migdia-und-talaia-d-alcudia",
+        "source": "https://planetoutdoor.de/touren/wandern/wandern-spanien-mirador-penya-des-migdia-und-talaia-d-alcudia",
+        "ascentM": 310
+      },
+      {
+        "name": "Talaia d'Alcúdia to Platja des Coll Baix",
+        "distanceKm": null,
+        "note": "T2 mountain path from the Racó de ses Barreres car park via La Victòria and Penya Roja to the 444 m summit and down to Coll Baix beach; ascent about 2 h 30 min.",
+        "url": "https://www.hoehenrausch.de/en/hikes/mallorca/talaia-d-alcudia/",
+        "source": "https://www.hoehenrausch.de/en/hikes/mallorca/talaia-d-alcudia/",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Alcúdia has a municipal sports centre (CDM Alcúdia) with a 25 m lane pool and a very long, shallow, calm beach on the Bay of Alcúdia. The town's sports board organises a free 7 km open-water crossing from Formentor to Sant Pere beach (Mal Pas) each September. No 50 m pool and no regular open-water group were found.",
+    "pools": [
+      {
+        "name": "CDM Alcúdia (Gesport Balear)",
+        "distanceKm": null,
+        "note": "Municipal sports and swimming centre on Via de Corneli Àtic with two pools, incl. a 25 m lane pool described as heated; lanes can be reserved and caps are compulsory.",
+        "url": null,
+        "source": "https://www.mallorca.com/es/directorio/empresa/gesport-balear-alcudia-cdm-alcudia-alcudia",
+        "lengthM": 25
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Platja d'Alcúdia",
+        "distanceKm": null,
+        "note": "About 7 km of beach on the Bay of Alcúdia with very shallow water a long way out.",
+        "url": null,
+        "source": "https://www.worldbeachguide.com/spain/platja-dalcudia.htm"
+      },
+      {
+        "name": "Platja de Sant Pere (Mal Pas)",
+        "distanceKm": null,
+        "note": "Finish of the 7 km Formentor-Alcúdia open-water crossing; Mal Pas is about six minutes' drive from the old town.",
+        "url": null,
+        "source": "https://www.mallorca.com/es/eventos/xxi-travesia-a-nado-aguas-abiertas-alcudia-2026-fba897"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 14,
+      "summerC": 26,
+      "source": "https://www.seatemperatu.re/europe/mallorca/month/february/"
+    }
   }
 }

@@ -624,6 +624,14 @@
     "transport": {
       "value": 6,
       "rationale": "Frequent buses to the capital and an hourly direct airport bus, but everything is Global buses, journeys to Las Palmas take about an hour and evening service thins out."
+    },
+    "hiking": {
+      "value": 6,
+      "rationale": "A GR long-distance path from the lighthouse and ravine walks close by, but hot dry terrain and no greener mountain trails on the doorstep."
+    },
+    "swimming": {
+      "value": 7,
+      "rationale": "Warm sea all year, a cheap heated 25 m municipal pool and a big open-water race, but no 50 m pool and exposed beaches rather than sheltered swim spots."
     }
   },
   "photo": {
@@ -799,6 +807,27 @@
       "note": "500 participants. 15th edition in 2026 drew more than 500 swimmers.",
       "url": null,
       "source": "https://diariodeavisos.elespanol.com/2026/09/maspalomas-open-water-2026-reune-a-mas-de-500-nadadores-en-su-15a-edicion/"
+    },
+    {
+      "name": "Maspalomas Open Water Gran Canaria",
+      "month": "September",
+      "note": "500 participants. 15th edition on 12 Sept 2026 with a record 500+ swimmers, finishing at the Faro de Maspalomas; the 7,400 m distance counts for the Canary Islands Open Water Cup.",
+      "url": "https://www.hellocanaryislands.com/events/gran-canaria/maspalomas-open-water/",
+      "source": "https://diariodeavisos.elespanol.com/2026/09/maspalomas-open-water-2026-reune-a-mas-de-500-nadadores-en-su-15a-edicion/"
+    },
+    {
+      "name": "Gran Canaria SwimRun",
+      "month": "November",
+      "note": "Listed for November 2026 on the Canary Islands tourism calendar; venue not shown in results.",
+      "url": "https://www.hellocanaryislands.com/events/gran-canaria/gran-canaria-swimrun",
+      "source": "https://www.hellocanaryislands.com/events/gran-canaria/gran-canaria-swimrun"
+    },
+    {
+      "name": "Gran Canaria Walking Festival",
+      "month": "October",
+      "note": "15–18 October 2026; registration listed as free, organiser address in Las Palmas de Gran Canaria.",
+      "url": "https://www.avaibooksports.com/inscripcion/gran-canaria-walking-festival-2026/?lang=en",
+      "source": "https://www.avaibooksports.com/inscripcion/gran-canaria-walking-festival-2026/?lang=en"
     }
   ],
   "sceneSummary": "The scene here is commercial and visitor-driven rather than club-based: rental/guided-ride operators (Free Motion, Life On 2 Wheels, Gran Canaria Cycling, Bike 10Mil) and big international events (Transgrancanaria 6,000+ runners, Epic Gran Canaria 680 riders from 28 countries, Maspalomas Open Water 500+ swimmers). The only resident group found is ItalyTeam-Gran Canaria, an Italian amateur cycling group. Not found: any local run club or crew, a specialist running shop nearer than Vecindario, or a self-declared cycling café in the resort.",
@@ -823,5 +852,101 @@
       "https://sites.google.com/view/lpabus",
       "https://moovitapp.com/index/en/public_transit-lines-Gran_Canaria-2782-859390"
     ]
+  },
+  "hiking": {
+    "overview": "The GR 131 coast-to-coast route starts at the Faro de Maspalomas and climbs to Ayagaures, and the Fataga and Ayagaures ravines just inland have waymarked loops. Terrain is arid and shadeless, so it suits winter far better than summer; the pine-forest summits are a drive away. No local walking club was found.",
+    "routes": [
+      {
+        "name": "GR 131 stage 1: Faro de Maspalomas – Ayagaures",
+        "distanceKm": 18,
+        "note": "First stage of the GR 131 starts at the Maspalomas lighthouse: about 18 km with +500 m net ascent, via Presa de la Gambuesa and Pico de la Bandera.",
+        "url": null,
+        "source": "https://www.loc.wiki/hiking-trails/gran-canaria-gr131-coast-to-coast-crossing-in-6-days-161152421",
+        "ascentM": 500
+      },
+      {
+        "name": "GR 131 Gran Canaria (Faro de Maspalomas – Puerto de las Nieves/Agaete)",
+        "distanceKm": 77,
+        "note": "Coast-to-coast long-distance route; the Cicerone guide describes it in 5 stages totalling 77 km (other sources say 80–90 km), with stages Faro de Maspalomas–Ayagaures, Ayagaures–Tunte, Tunte–Cruz de Tejeda.",
+        "url": null,
+        "source": "https://www.cicerone.co.uk/gr131-canary-islands",
+        "ascentM": null
+      },
+      {
+        "name": "Arteara loop from Presa de Fataga",
+        "distanceKm": 10.2,
+        "note": "Loop of 10.2 km / 230 m (about 3 h) past the Arteara archaeological site in the Fataga ravine north of Maspalomas.",
+        "url": null,
+        "source": "https://www.visorando.com/en/walk-boucle-entre-canyon-et-site-archeologiqu/",
+        "ascentM": 230
+      },
+      {
+        "name": "Ayagaures, its dams and canyons",
+        "distanceKm": null,
+        "note": "Visorando walk around the Ayagaures reservoirs inland of Maspalomas, described as accessible with no particular difficulty; distance not shown in results.",
+        "url": null,
+        "source": "https://www.visorando.com/en/walk-ayagaures-ses-barrages-et-ses-canyons/",
+        "ascentM": null
+      },
+      {
+        "name": "Roque Nublo short loop",
+        "distanceKm": 4.7,
+        "note": "Komoot-listed loop of about 4.7 km / 180 m to the island's signature monolith in the central summits; reached by car from every town (drive time not sourced).",
+        "url": null,
+        "source": "https://blog.komoot.de/guide/805/hiking-in-gran-canaria",
+        "ascentM": 180
+      },
+      {
+        "name": "Cruz de Tejeda – Roque Nublo circuit",
+        "distanceKm": 19,
+        "note": "Long central-summits day described as about 19 km with 700 m up / 300 m down and roughly seven hours.",
+        "url": null,
+        "source": "https://www.muchbetteradventures.com/magazine/roque-nublo-hiking-guide/",
+        "ascentM": 700
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "Municipal pools at El Tablero (25 m, outdoor, heated) and San Fernando serve lane swimmers; no 50 m pool was found in the south. Sea swimming is on long open Atlantic beaches rather than sheltered bays, in about 19 °C (Feb) to 23 °C (Aug) water. The Maspalomas Open Water crossing (15th edition, 500+ swimmers, September 2026) finishes at the lighthouse.",
+    "pools": [
+      {
+        "name": "Piscina El Tablero (Maspalomas municipal)",
+        "distanceKm": null,
+        "note": "25 m x 12.5 m, 6 lanes, outdoor, heated; public, adult admission listed at EUR 2 (April 2018 listing).",
+        "url": null,
+        "source": "https://www.swimmersguide.com/locations/23521",
+        "lengthM": 25
+      },
+      {
+        "name": "Piscina Ernesto Hernández, San Fernando de Maspalomas",
+        "distanceKm": null,
+        "note": "Municipal pool by the Estadio Municipal de Maspalomas; passes (bonos) sold at the sports office; length not stated in results.",
+        "url": null,
+        "source": "https://www.swimmersguide.com/locations/17550",
+        "lengthM": null
+      },
+      {
+        "name": "Ciudad Deportiva Vicente del Bosque, Castillo del Romeral",
+        "distanceKm": null,
+        "note": "Pool listed in the same municipality on Swimmers Guide; details not shown in results.",
+        "url": null,
+        "source": "https://www.swimmersguide.com/locations/23494",
+        "lengthM": null
+      }
+    ],
+    "openWater": [
+      {
+        "name": "Maspalomas / Playa del Inglés coast (Maspalomas Open Water course)",
+        "distanceKm": null,
+        "note": "Open Atlantic beach used for the annual Maspalomas Open Water crossing finishing at the Faro de Maspalomas; no buoyed swim lane or sheltered bay confirmed.",
+        "url": null,
+        "source": "https://rtvc.es/miguel-angel-santana-y-laura-rodriguez-se-coronan-15a-maspalomas-open-water-gran-canaria-12-septiembre-2026/"
+      }
+    ],
+    "seaTemp": {
+      "winterC": 19,
+      "summerC": 23,
+      "source": "https://www.weather2travel.com/gran-canaria/climate"
+    }
   }
 }

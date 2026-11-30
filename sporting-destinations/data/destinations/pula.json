@@ -176,6 +176,27 @@
       "website": null,
       "source": "https://www.breakingtravelnews.com/news/article/forte-village-signs-degasperi-for-new-triathlon-academy/",
       "note": "Resort academy fronted by Ironman winner Alessandro Degasperi, free for resort guests; a travel-agency guide lists a 24-25 Oct 2026 edition plus a cycling academy. Resort guests only."
+    },
+    {
+      "name": "CAI Cagliari - Escursionismo",
+      "sport": "hiking",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [
+        "Italian"
+      ],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": "Outings of roughly 10 km, e.g. Sette Fratelli peaks (Jan 2024) and Punta Sebera, about 500 m ascent, grade E (Dec 2023)",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.caicagliari.it/escursionismo/",
+      "source": "https://www.caicagliari.it/escursionismo/wp-content/uploads/sites/2/2023/12/2023_12_17-Is-Cannoneris.pdf",
+      "note": "Hiking section of the Cagliari branch of the Club Alpino Italiano (the cycling section is already listed); programme documents are in Italian. Website URL inferred from the path of its published outing PDFs."
     }
   ],
   "beaches": [
@@ -306,6 +327,14 @@
     "transport": {
       "value": 4,
       "rationale": "A single roughly hourly bus line to Cagliari with no rail and no local network makes it a long way short of Palma."
+    },
+    "hiking": {
+      "value": 6,
+      "rationale": "Extensive numbered forest trails and a 979 m summit start in the town's own hinterland, better placed than Cagliari, but it is hot in summer and less dramatic or varied than the Tramuntana."
+    },
+    "swimming": {
+      "value": 4,
+      "rationale": "Good beaches and the same sea as Cagliari, but no pool, swim club, marked swim area or open-water event was found in the town."
     }
   },
   "photo": {
@@ -394,5 +423,60 @@
       "https://moovitapp.com/index/en/dir/Pula-city_14262-city_14385-1262",
       "https://getbybus.com/en/bus-cagliari-airport-to-pula"
     ]
+  },
+  "hiking": {
+    "overview": "Pula backs onto the state forests of Is Cannoneris, Pixinamanna and Pantaleo in the Sulcis mountains (Gutturu Mannu regional park area), with many trails listed under the comune itself. Loops of 10-20 km climb through holm-oak forest to Punta Sebera at 979 m, and the WWF Monte Arcosu reserve is in the same massif. CAI Cagliari hikes here in December, so winter is prime season; the Nora Mountain Trail race uses these hills in April.",
+    "routes": [
+      {
+        "name": "Is Cannoneris - Punta Sebera loop from Perda Sterria",
+        "distanceKm": 11.4,
+        "note": "Moderate loop of about 3 h 23 min in the Is Cannoneris forest above Pula.",
+        "url": "https://blog.komoot.de/guide/2716265/hiking-in-foresta-pantaleo-is-cannoneris",
+        "source": "https://blog.komoot.de/guide/2716265/hiking-in-foresta-pantaleo-is-cannoneris",
+        "ascentM": 360
+      },
+      {
+        "name": "Punta Sebera via Gola Calamixi (CAI Cagliari outing)",
+        "distanceKm": 10,
+        "note": "Grade E club hike of about 6 hours to the 979 m summit, run on 17 December 2023.",
+        "url": "https://www.caicagliari.it/escursionismo/wp-content/uploads/sites/2/2023/12/2023_12_17-Is-Cannoneris.pdf",
+        "source": "https://www.caicagliari.it/escursionismo/wp-content/uploads/sites/2/2023/12/2023_12_17-Is-Cannoneris.pdf",
+        "ascentM": 500
+      },
+      {
+        "name": "Foresta di Pixinamanna ring tour",
+        "distanceKm": 19.4,
+        "note": "Long loop of about 5 h 36 min, rated hard, in the Pixinamanna forest in Pula's hinterland.",
+        "url": "https://blog.komoot.de/smarttour/e993816472/foresta-di-pixinamanna-ring-tour",
+        "source": "https://blog.komoot.de/smarttour/e993816472/foresta-di-pixinamanna-ring-tour",
+        "ascentM": 390
+      },
+      {
+        "name": "Pula - Is Cannoneris - Sa Galanza (212)",
+        "distanceKm": 19.6,
+        "note": "Numbered trail of about 6 h 29 min, rated medium, listed under Pula.",
+        "url": "https://sitytrail.com/en/trails/3120735-Pula--is-cannonerisxsa-galanza-x212x",
+        "source": "https://sitytrail.com/en/trails/3120735-Pula--is-cannonerisxsa-galanza-x212x",
+        "ascentM": null
+      },
+      {
+        "name": "Pula - Pantaleo - Is Cannoneris",
+        "distanceKm": 14,
+        "note": "Trail of about 5 h 22 min, rated medium, between the Pantaleo and Is Cannoneris forests (SityTrail figures as summarised in the search result).",
+        "url": "https://sitytrail.com/en/trails/3120738-Pula--pantaleoxis-cannoneris-x202x",
+        "source": "https://sitytrail.com/en/trails/3120738-Pula--pantaleoxis-cannoneris-x202x",
+        "ascentM": null
+      }
+    ]
+  },
+  "swimming": {
+    "overview": "No public pool was found in Pula (or in the searches covering nearby Sarroch and Capoterra); the nearest confirmed pool is Cagliari's 50 m Terramaini pool. No open-water swim race, marked swim lane or swim group in Pula or Nora turned up either, so swimming here means the town's own beaches (Nora, Su Guventeddu, Santa Margherita, already in the beach data). Sea temperatures as for Cagliari on the same gulf: about 14 C in February, 25-26 C in August.",
+    "pools": [],
+    "openWater": [],
+    "seaTemp": {
+      "winterC": 14,
+      "summerC": 26,
+      "source": "https://seatemperature.info/cagliari-water-temperature.html"
+    }
   }
 }
