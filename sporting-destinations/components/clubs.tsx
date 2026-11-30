@@ -13,8 +13,8 @@ import { NativeSelect, NativeSelectOption } from "@/components/ui/native-select"
 import { Textarea } from "@/components/ui/textarea";
 import { SourceLink } from "@/components/source-badge";
 
-const SPORT_ICON: Record<Sport, typeof Bike> = { cycling: Bike, running: Footprints, triathlon: Waves, swimming: Waves, trail: Mountain, multi: Users, other: Users };
-export const SPORTS: Sport[] = ["running", "cycling", "triathlon", "swimming", "trail", "multi", "other"];
+const SPORT_ICON: Record<Sport, typeof Bike> = { cycling: Bike, running: Footprints, triathlon: Waves, swimming: Waves, trail: Mountain, hiking: Mountain, multi: Users, other: Users };
+export const SPORTS: Sport[] = ["running", "cycling", "triathlon", "swimming", "trail", "hiking", "multi", "other"];
 const COST_LABEL = { free: "Free", paid: "Membership / paid", commercial: "Commercial operator", unknown: "Cost unknown" };
 
 function Chip({ children, tone = "muted" }: { children: React.ReactNode; tone?: "muted" | "good" | "plain" }) {

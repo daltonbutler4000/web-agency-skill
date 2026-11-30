@@ -68,6 +68,8 @@ export function DestinationCard({ r, bench }: { r: Ranked; bench: Ranked | null 
         <div className="grid grid-cols-2 gap-x-5 gap-y-2.5">
           <ScoreBar label="Road cycling" value={scores.cycling} benchmark={b?.cycling} />
           <ScoreBar label="Running" value={scores.running} benchmark={b?.running} />
+          <ScoreBar label="Hiking" value={scores.hiking} benchmark={b?.hiking} />
+          <ScoreBar label="Swimming" value={scores.swimming} benchmark={b?.swimming} />
           <ScoreBar label="Sporting community" value={scores.community} benchmark={b?.community} />
           <ScoreBar label="Weather" value={r.weather} benchmark={bench && !isBench ? bench.weather : null} />
           <ScoreBar label="Beach quality" value={scores.beaches} benchmark={b?.beaches} />

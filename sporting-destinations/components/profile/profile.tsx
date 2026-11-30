@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useMemo } from "react";
 import { ArrowLeft, Bus, Check, ExternalLink, Minus, Plane, Plus } from "lucide-react";
 import type { Beach, Destination, NamedItem, Place, Range } from "@/lib/types";
-import { CATEGORIES, MONTHS } from "@/lib/scoring";
+import { beachScore, CATEGORIES, MONTHS } from "@/lib/scoring";
 import { liveClimateAvailable, useWithClimate } from "@/lib/climate";
 import { BENCHMARK_ID, MAX_COMPARE, useMoney, useStore } from "@/lib/store";
 import { useRanked } from "@/hooks/use-ranked";
@@ -18,7 +18,7 @@ import { Delta, ScoreBar, ScoreRing } from "@/components/score";
 import { SourceLink, StatusBadge } from "@/components/source-badge";
 import { CurrencyToggle } from "@/components/site-header";
 
-const SECTIONS = [["overview", "Overview"], ["cycling", "Cycling"], ["running", "Running"], ["community", "Community"], ["climate", "Climate"], ["beaches", "Beaches"], ["affordability", "Affordability"], ["town", "Town life"], ["research", "My research"]] as const;
+const SECTIONS = [["overview", "Overview"], ["cycling", "Cycling"], ["running", "Running"], ["hiking", "Hiking & swimming"], ["community", "Community"], ["climate", "Climate"], ["beaches", "Beaches"], ["affordability", "Affordability"], ["town", "Town life"], ["research", "My research"]] as const;
 const SAND: Record<Beach["sand"], { label: string; swatch: string }> = {
   white: { label: "White sand", swatch: "#f3ead7" }, golden: { label: "Golden sand", swatch: "#dcae5f" }, "black-volcanic": { label: "Black volcanic sand", swatch: "#3a3632" },
   pebble: { label: "Pebble", swatch: "#a9a59c" }, rocky: { label: "Rocky", swatch: "#7c6f62" }, mixed: { label: "Mixed / dark sand", swatch: "#b79c79" }, unknown: { label: "Sand type not confirmed", swatch: "transparent" },
@@ -269,6 +269,34 @@ export function Profile({ destination, others }: { destination: Destination; oth
           </div>
         </Section>
 
+        <Section id="hiking" title="Hiking and swimming" kicker="Trails, pools and open water">
+          <div className="grid gap-8 lg:grid-cols-2">
+            <div className="space-y-4">
+              <h3 className="text-lg font-semibold">Hiking</h3>
+              <RatingNote value={d.ratings?.hiking?.value} rationale={d.ratings?.hiking?.rationale} mine={n.myRatings.hiking} />
+              <Prose text={d.hiking?.overview} />
+              <Sub title="Trails and day hikes" count={d.hiking?.routes.length ?? 0}>
+                <ItemList items={(d.hiking?.routes ?? []).map((x) => ({ ...x, distances: [x.distanceKm ? `${x.distanceKm} km` : null, x.ascentM ? `+${x.ascentM} m` : null].filter(Boolean).join(" · ") || null, distanceKm: null }))} verified={v} empty="No hiking routes sourced yet." />
+              </Sub>
+            </div>
+            <div className="space-y-4">
+              <h3 className="text-lg font-semibold">Swimming</h3>
+              <RatingNote value={d.ratings?.swimming?.value} rationale={d.ratings?.swimming?.rationale} mine={n.myRatings.swimming} />
+              <Prose text={d.swimming?.overview} />
+              {d.swimming?.seaTemp && (d.swimming.seaTemp.winterC != null || d.swimming.seaTemp.summerC != null) && (
+                <p className="flex flex-wrap items-baseline gap-x-2 text-sm"><span className="font-medium">Sea temperature:</span> {d.swimming.seaTemp.winterC != null ? `about ${d.swimming.seaTemp.winterC}°C in winter` : ""}{d.swimming.seaTemp.winterC != null && d.swimming.seaTemp.summerC != null ? ", " : ""}{d.swimming.seaTemp.summerC != null ? `${d.swimming.seaTemp.summerC}°C in summer` : ""} <SourceLink url={d.swimming.seaTemp.source} verified={v} /></p>
+              )}
+              <Sub title="Pools" count={d.swimming?.pools.length ?? 0}>
+                <ItemList items={(d.swimming?.pools ?? []).map((x) => ({ ...x, distances: x.lengthM ? `${x.lengthM} m` : null }))} verified={v} empty="No pools sourced yet." />
+              </Sub>
+              <Sub title="Open-water swimming" count={d.swimming?.openWater.length ?? 0}>
+                <ItemList items={d.swimming?.openWater ?? []} verified={v} empty="No open-water spots sourced yet." />
+              </Sub>
+            </div>
+          </div>
+          <p className="mt-6 text-xs text-muted-foreground">Hiking and swimming clubs are listed under <a href="#community" className="underline">Community</a>.</p>
+        </Section>
+
         <Section id="community" title="Sporting community" kicker="Clubs, crews and groups" aside={<AddClubButton destinationId={d.id} />}>
           <div className="space-y-8">
             <RatingNote value={d.ratings?.community?.value} rationale={d.ratings?.community?.rationale} mine={n.myRatings.community} />
@@ -342,7 +370,18 @@ export function Profile({ destination, others }: { destination: Destination; oth
 
         <Section id="beaches" title="Beaches" kicker="Within easy reach">
           <div className="space-y-5">
-            <RatingNote value={d.ratings?.beach?.value} rationale={d.ratings?.beach?.rationale} mine={n.myRatings.beach} />
+            {beachScore(d) != null ? (
+              <div className="flex flex-wrap items-center gap-2 rounded-xl bg-muted px-3.5 py-2.5 text-xs leading-relaxed">
+                <StatusBadge status="estimate" />
+                <span><span className="tnum font-semibold">{beachScore(d)}/10</span> calculated from the beaches listed below: sand type (white and golden score highest), natural or artificial, and distance from the centre.{d.ratings?.beach ? ` Editorial view: ${d.ratings.beach.value}/10. ${d.ratings.beach.rationale}` : ""}</span>
+                {n.myRatings.beach != null && <span className="tnum rounded-full bg-card px-2 py-0.5 font-medium">My rating: {n.myRatings.beach}/10</span>}
+              </div>
+            ) : (
+              <>
+                <RatingNote value={d.ratings?.beach?.value} rationale={d.ratings?.beach?.rationale} mine={n.myRatings.beach} />
+                <p className="text-[11px] text-muted-foreground">Fewer than two beaches are listed, so the score uses the editorial rating instead of the calculation.</p>
+              </>
+            )}
             {d.beaches?.length ? (
               <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
                 {d.beaches.map((b, i) => (

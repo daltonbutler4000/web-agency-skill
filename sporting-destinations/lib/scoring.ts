@@ -1,13 +1,15 @@
 import type { Destination, RatingKey } from "./types";
 
-/** The eleven ranking categories that the sliders control. */
+/** The ranking categories that the sliders control. */
 export const CATEGORIES = [
   { key: "cycling", label: "Road cycling", short: "Cycling", basis: "subjective" },
   { key: "running", label: "Running", short: "Running", basis: "subjective" },
+  { key: "hiking", label: "Hiking", short: "Hiking", basis: "subjective" },
+  { key: "swimming", label: "Swimming", short: "Swimming", basis: "subjective" },
   { key: "community", label: "International sporting community", short: "Community", basis: "subjective" },
   { key: "winterSun", label: "Winter sunshine", short: "Winter sun", basis: "computed" },
   { key: "summerClimate", label: "Summer climate", short: "Summer", basis: "computed" },
-  { key: "beaches", label: "Sandy beaches", short: "Beaches", basis: "subjective" },
+  { key: "beaches", label: "Sandy beaches", short: "Beaches", basis: "computed" },
   { key: "propertyAffordability", label: "Property affordability", short: "Buy price", basis: "computed" },
   { key: "rentalAffordability", label: "Rental affordability", short: "Rent price", basis: "computed" },
   { key: "townLife", label: "Town and city life", short: "Town life", basis: "subjective" },
@@ -29,6 +31,8 @@ const RATING_FOR: Partial<Record<CategoryKey, RatingKey>> = {
   townLife: "townLife",
   accessibility: "accessibility",
   transport: "transport",
+  hiking: "hiking",
+  swimming: "swimming",
 };
 
 const clamp01 = (n: number) => Math.max(0, Math.min(1, n));
@@ -75,6 +79,28 @@ export function rentalScore(d: Destination): number | null {
   return v == null ? null : r1(10 * clamp01((20 - v) / 14));
 }
 
+const SAND_VALUE: Record<string, number> = { white: 10, golden: 9, mixed: 6, unknown: 6, "black-volcanic": 4, pebble: 3, rocky: 2 };
+
+/**
+ * Beach quality calculated from the listed beaches, for someone who wants white or golden sand:
+ * each beach is worth its sand type (white 10 … rocky 2), minus 0.5 if artificial, scaled down with distance
+ * (full value within 3 km, half at 15 km or more; unknown distance counts as 8 km).
+ * The score is 70% the best beach and 30% the average of the best three. Needs at least two listed beaches.
+ */
+export function beachScore(d: Destination): number | null {
+  const list = d.beaches ?? [];
+  if (list.length < 2) return null;
+  const values = list
+    .map((b) => {
+      const dist = b.distanceKm ?? 8;
+      const near = dist <= 3 ? 1 : dist >= 15 ? 0.5 : 1 - ((dist - 3) / 12) * 0.5;
+      return Math.max(0, (SAND_VALUE[b.sand] ?? 6) - (b.origin === "artificial" ? 0.5 : 0)) * near;
+    })
+    .sort((a, b) => b - a);
+  const top3 = values.slice(0, 3);
+  return r1(0.7 * values[0] + 0.3 * avg(top3));
+}
+
 export type MyRatings = Partial<Record<RatingKey, number>>;
 
 /** Category scores, 0–10, or null when there is no data. My own ratings override editorial ones. */
@@ -91,12 +117,15 @@ export function getScores(d: Destination, mine?: MyRatings): Scores {
     community: rated("community"),
     winterSun: winterSunScore(d),
     summerClimate: summerClimateScore(d),
-    beaches: rated("beaches"),
+    // Calculated from the beach list where there is one; otherwise the editorial rating. My own rating wins over both.
+    beaches: mine?.beach ?? beachScore(d) ?? rated("beaches"),
     propertyAffordability: propertyScore(d),
     rentalAffordability: rentalScore(d),
     townLife: rated("townLife"),
     accessibility: rated("accessibility"),
     transport: rated("transport"),
+    hiking: rated("hiking"),
+    swimming: rated("swimming"),
   };
 }
 
@@ -175,14 +204,14 @@ export interface Profile {
   builtin?: boolean;
 }
 
-const W = (cycling: number, running: number, community: number, winterSun: number, summerClimate: number, beaches: number, propertyAffordability: number, rentalAffordability: number, townLife: number, accessibility: number, transport: number): Weights => ({
-  cycling, running, community, winterSun, summerClimate, beaches, propertyAffordability, rentalAffordability, townLife, accessibility, transport,
+const W = (cycling: number, running: number, community: number, winterSun: number, summerClimate: number, beaches: number, propertyAffordability: number, rentalAffordability: number, townLife: number, accessibility: number, transport: number, hiking: number, swimming: number): Weights => ({
+  cycling, running, community, winterSun, summerClimate, beaches, propertyAffordability, rentalAffordability, townLife, accessibility, transport, hiking, swimming,
 });
 
 export const PRESETS: Profile[] = [
-  { id: "relocation", name: "Permanent relocation", description: "Year-round living: community, town life and purchase price matter most.", builtin: true, weights: W(8, 7, 9, 7, 7, 6, 9, 4, 9, 7, 6) },
-  { id: "winter", name: "Winter escape", description: "A few months from November to March: warmth, riding and a fair rent.", builtin: true, weights: W(8, 6, 7, 10, 0, 5, 0, 8, 6, 7, 5) },
-  { id: "holiday", name: "Sporting holiday", description: "A week or two of riding and running with people to join.", builtin: true, weights: W(10, 8, 9, 6, 4, 6, 0, 3, 5, 8, 3) },
+  { id: "relocation", name: "Permanent relocation", description: "Year-round living: community, town life and purchase price matter most.", builtin: true, weights: W(8, 7, 9, 7, 7, 6, 9, 4, 9, 7, 6, 5, 5) },
+  { id: "winter", name: "Winter escape", description: "A few months from November to March: warmth, riding and a fair rent.", builtin: true, weights: W(8, 6, 7, 10, 0, 5, 0, 8, 6, 7, 5, 4, 3) },
+  { id: "holiday", name: "Sporting holiday", description: "A week or two of riding and running with people to join.", builtin: true, weights: W(10, 8, 9, 6, 4, 6, 0, 3, 5, 8, 3, 5, 5) },
 ];
 
 /** Club counts shown on cards. Only researched (sourced) clubs count; my own additions are shown separately. */

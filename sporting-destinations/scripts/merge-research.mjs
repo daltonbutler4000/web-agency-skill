@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Merges a "shops and transport" research file into the destination JSON files without duplicating entries.
 // Usage: node scripts/merge-research.mjs <file.json> [...]
+// Also accepts hiking/swimming files: { towns: { <id>: { hiking, swimming } }, clubs: [...], events: [...], beaches: [...] }.
 // File shape: { places: [{ towns: [id], name, type, note, lat, lon, url, source }], transport: { <id>: {...} } }
 import fs from "node:fs";
 import path from "node:path";
@@ -11,7 +12,7 @@ const TYPES = ["shop", "repair", "rental", "cafe", "running-shop", "outdoor-shop
 const stats = {};
 for (const f of process.argv.slice(2)) {
   const r = JSON.parse(fs.readFileSync(f, "utf8"));
-  const ids = new Set([...(r.places ?? []).flatMap((p) => p.towns ?? []), ...Object.keys(r.transport ?? {})]);
+  const ids = new Set([...[...(r.places ?? []), ...(r.clubs ?? []), ...(r.events ?? []), ...(r.beaches ?? [])].flatMap((p) => p.towns ?? []), ...Object.keys(r.transport ?? {}), ...Object.keys(r.towns ?? {})]);
   for (const id of ids) {
     const file = path.join(DIR, id + ".json");
     if (!fs.existsSync(file)) { console.error("unknown destination", id); continue; }
@@ -31,6 +32,41 @@ for (const f of process.argv.slice(2)) {
       d.ratings ??= {};
       d.ratings.transport = typeof t.rating?.value === "number" ? { value: t.rating.value, rationale: t.rating.rationale ?? "" } : null;
       st.transport = d.ratings.transport?.value ?? "-";
+    }
+    const item = (x) => ({ name: x.name, distanceKm: x.distanceKm ?? null, note: x.note ?? null, url: http(x.url), source: http(x.source) });
+    const hs = r.towns?.[id];
+    d.ratings ??= {};
+    const rate = (x) => (typeof x?.value === "number" ? { value: x.value, rationale: x.rationale ?? "" } : null);
+    if (hs?.hiking) {
+      d.hiking = { overview: hs.hiking.overview ?? null, routes: (hs.hiking.routes ?? []).filter((x) => x?.name).map((x) => ({ ...item(x), ascentM: x.ascentM ?? null })) };
+      d.ratings.hiking = rate(hs.hiking.rating);
+      st.hiking = d.ratings.hiking?.value ?? "-";
+    }
+    if (hs?.swimming) {
+      const w = hs.swimming;
+      d.swimming = { overview: w.overview ?? null, pools: (w.pools ?? []).filter((x) => x?.name).map((x) => ({ ...item(x), lengthM: x.lengthM ?? null })), openWater: (w.openWater ?? []).filter((x) => x?.name).map(item), seaTemp: w.seaTemp ? { winterC: w.seaTemp.winterC ?? null, summerC: w.seaTemp.summerC ?? null, source: http(w.seaTemp.source) } : null };
+      d.ratings.swimming = rate(w.rating);
+      st.swimming = d.ratings.swimming?.value ?? "-";
+    }
+    d.clubs ??= [];
+    for (const c of r.clubs ?? []) {
+      if (!(c.towns ?? []).includes(id) || !c.name || d.clubs.some((x) => norm(x.name) === norm(c.name))) continue;
+      d.clubs.push({ name: c.name, sport: c.sport ?? "other", community: c.community ?? "unknown", englishSpeaking: c.englishSpeaking === "confirmed" ? "confirmed" : "unknown", languages: c.languages ?? [], visitorsWelcome: c.visitorsWelcome ?? null, cost: c.cost ?? "unknown", meetings: c.meetings ?? null, meetingPoint: c.meetingPoint?.name ? { name: c.meetingPoint.name, lat: c.meetingPoint.lat ?? null, lon: c.meetingPoint.lon ?? null } : null, distancePace: c.distancePace ?? null, social: c.social ?? null, strava: http(c.strava), instagram: http(c.instagram), facebook: http(c.facebook), website: http(c.website), source: http(c.source), note: c.note ?? null });
+      st.clubs = (st.clubs ?? 0) + 1;
+    }
+    d.otherEvents ??= [];
+    const allEvents = [...(d.cycling?.events ?? []), ...(d.running?.events ?? []), ...d.otherEvents];
+    for (const e of r.events ?? []) {
+      if (!(e.towns ?? []).includes(id) || !e.name || allEvents.some((x) => norm(x.name) === norm(e.name))) continue;
+      const ev = { name: e.name, month: e.month ?? null, note: [e.participants ? `${e.participants} participants` : null, e.note].filter(Boolean).join(". ") || null, url: http(e.url), source: http(e.source) };
+      (e.sport === "trail" && d.running ? d.running.events : d.otherEvents).push(ev);
+    }
+    d.beaches ??= [];
+    const SAND = ["white", "golden", "black-volcanic", "pebble", "rocky", "mixed"];
+    for (const b of r.beaches ?? []) {
+      if (!(b.towns ?? []).includes(id) || !b.name || d.beaches.some((x) => norm(x.name) === norm(b.name))) continue;
+      d.beaches.push({ name: b.name, sand: SAND.includes(b.sand) ? b.sand : "unknown", origin: ["natural", "artificial"].includes(b.origin) ? b.origin : "unknown", distanceKm: b.distanceKm ?? null, lat: b.lat ?? null, lon: b.lon ?? null, note: b.note ?? null, source: http(b.source) });
+      st.beaches = (st.beaches ?? 0) + 1;
     }
     fs.writeFileSync(file, JSON.stringify(d, null, 2) + "\n");
   }

@@ -15,6 +15,8 @@ import { Textarea } from "@/components/ui/textarea";
 const RATINGS: { key: RatingKey; label: string }[] = [
   { key: "cycling", label: "Road cycling" },
   { key: "running", label: "Running" },
+  { key: "hiking", label: "Hiking" },
+  { key: "swimming", label: "Swimming" },
   { key: "community", label: "Sporting community" },
   { key: "beach", label: "Beaches" },
   { key: "townLife", label: "Town life" },

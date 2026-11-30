@@ -75,7 +75,7 @@ export interface NamedItem {
   source: string | null;
 }
 
-export type Sport = "running" | "cycling" | "triathlon" | "swimming" | "trail" | "multi" | "other";
+export type Sport = "running" | "cycling" | "triathlon" | "swimming" | "trail" | "hiking" | "multi" | "other";
 
 export interface Club {
   name: string;
@@ -149,7 +149,7 @@ export interface Rating {
   rationale: string;
 }
 
-export type RatingKey = "cycling" | "running" | "community" | "beach" | "townLife" | "accessibility" | "transport";
+export type RatingKey = "cycling" | "running" | "community" | "beach" | "townLife" | "accessibility" | "transport" | "hiking" | "swimming";
 
 export interface Transport {
   summary: string | null;
@@ -228,6 +228,13 @@ export interface Destination {
     pros: string[];
     cons: string[];
   };
+  hiking?: { overview: string | null; routes: (NamedItem & { ascentM?: number | null })[] } | null;
+  swimming?: {
+    overview: string | null;
+    pools: (NamedItem & { lengthM?: number | null })[];
+    openWater: NamedItem[];
+    seaTemp: { winterC: number | null; summerC: number | null; source: string | null } | null;
+  } | null;
   /** Public transport and living without a car. */
   transport?: Transport | null;
   /** Editorial 0–10 ratings. Always labelled "subjective" in the UI. */

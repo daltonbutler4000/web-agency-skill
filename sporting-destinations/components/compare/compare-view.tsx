@@ -138,6 +138,27 @@ export function CompareView({ destinations: base }: { destinations: Destination[
               ))}
             </tr>
             <tr>
+              <th className="px-4 py-3 text-left align-top font-medium">Hiking<div className="mt-1"><StatusBadge status="subjective" /></div></th>
+              {sel.map((r) => (
+                <ScoreCell key={r.d.id} value={r.scores.hiking} color={color(r.d.id)}>
+                  {r.d.hiking && <div>{r.d.hiking.routes.length} routes listed</div>}
+                </ScoreCell>
+              ))}
+            </tr>
+            <tr>
+              <th className="px-4 py-3 text-left align-top font-medium">Swimming<div className="mt-1"><StatusBadge status="subjective" /></div></th>
+              {sel.map((r) => {
+                const sw = r.d.swimming;
+                const fifty = sw?.pools.some((p) => (p.lengthM ?? 0) >= 50);
+                return (
+                  <ScoreCell key={r.d.id} value={r.scores.swimming} color={color(r.d.id)}>
+                    {sw && <div>{sw.pools.length} pools{fifty ? ", incl. 50 m" : ""} · {sw.openWater.length} sea spots</div>}
+                    {sw?.seaTemp?.winterC != null && <div>Sea {sw.seaTemp.winterC}°C winter{sw.seaTemp.summerC != null ? `, ${sw.seaTemp.summerC}°C summer` : ""}</div>}
+                  </ScoreCell>
+                );
+              })}
+            </tr>
+            <tr>
               <th className="px-4 py-3 text-left align-top font-medium">Sporting facilities<div className="mt-1 text-[11px] font-normal text-muted-foreground">Sourced places only; a low count may mean “not researched yet”.</div></th>
               {sel.map((r) => {
                 const pl = [...(r.d.cycling?.places ?? []), ...(r.d.pois?.items ?? [])];
@@ -178,7 +199,7 @@ export function CompareView({ destinations: base }: { destinations: Destination[
               })}
             </tr>
             <tr>
-              <th className="px-4 py-3 text-left align-top font-medium">Beach quality<div className="mt-1"><StatusBadge status="subjective" /></div></th>
+              <th className="px-4 py-3 text-left align-top font-medium">Beach quality<div className="mt-1 text-[11px] font-normal text-muted-foreground">Calculated from listed beaches where there are two or more.</div></th>
               {sel.map((r) => {
                 const types = [...new Set((r.d.beaches ?? []).map((b) => SAND_LABEL[b.sand]))];
                 return (
