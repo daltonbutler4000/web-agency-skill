@@ -1,0 +1,176 @@
+{
+  "id": "port-de-soller",
+  "name": "Port de Sóller",
+  "region": "Mallorca",
+  "country": "Spain",
+  "lat": 39.7958,
+  "lon": 2.695,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Port de Sóller",
+  "summary": "Port de Sóller is a small harbour village on Mallorca's mountainous north-west coast, at the foot of the island's biggest climbs: Puig Major starts in Sóller and the Coll de Sóller separates the valley from Palma. Research here was cut short, so no clubs, shops or beaches could be sourced; treat this entry as largely incomplete.",
+  "population": null,
+  "airport": {
+    "name": "Palma de Mallorca Airport",
+    "code": "PMI",
+    "distanceKm": 35,
+    "driveMinutes": 40,
+    "ukFlights": "year-round direct",
+    "source": null,
+    "note": null
+  },
+  "cycling": {
+    "overview": "The Sóller valley sits inside the Serra de Tramuntana, so every ride starts with a climb: Puig Major, the island's longest, begins in Sóller, and the Coll de Sóller is the old road over to Palma. That makes it superb for climbers but with little flat riding from the door.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Puig Major (from Sóller)",
+        "distanceKm": 14.3,
+        "elevationGainM": 864,
+        "avgGradientPct": 6.1,
+        "summitM": null,
+        "distanceFromTownKm": 5,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder: 14.3 km, 6.1%, 864 m ascent. Rouleur gives 14.59 km at 5.9% (max 8.8%); Tour Magazin 15.7 km with 850 m gain. Distance from the port to the start is approximate, not from the source.",
+        "source": "https://climbfinder.com/en/climbs/puig-major-soller"
+      },
+      {
+        "name": "Coll de Sóller (from Sóller)",
+        "distanceKm": 8.9,
+        "elevationGainM": null,
+        "avgGradientPct": 5.3,
+        "summitM": 506,
+        "distanceFromTownKm": 6,
+        "lat": 39.735,
+        "lon": 2.693,
+        "note": "Climbfinder's Sóller-side version: 8.9 km at 5.3%. Rouleur lists 7.35 km at 5.7% (max 12.3%) with a 506 m summit. Distance from the port is approximate, not from the source.",
+        "source": "https://climbfinder.com/en/regions/mallorca"
+      },
+      {
+        "name": "Sa Calobra (Coll dels Reis)",
+        "distanceKm": 9.4,
+        "elevationGainM": 668,
+        "avgGradientPct": 7,
+        "summitM": 722,
+        "distanceFromTownKm": null,
+        "lat": 39.826,
+        "lon": 2.809,
+        "note": "Rouleur: 9.4 km at 7% (max 11.8%), summit 722 m. Cyclefiesta lists 10.3 km at 6.5% with 668 m gain. Reached from Sóller over Puig Major.",
+        "source": "https://www.rouleur.cc/en-us/blogs/rouleur-explore/the-best-cycling-climbs-in-mallorca"
+      },
+      {
+        "name": "Coll de sa Batalla",
+        "distanceKm": 7.9,
+        "elevationGainM": null,
+        "avgGradientPct": 4.9,
+        "summitM": 575,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Rouleur: 7.9 km at 4.9% (max 8.5%). Cyclefiesta: 7.8 km at 5.1%, 590 m.",
+        "source": "https://www.rouleur.cc/en-us/blogs/rouleur-explore/the-best-cycling-climbs-in-mallorca"
+      }
+    ],
+    "places": [],
+    "groupRides": [],
+    "events": []
+  },
+  "running": {
+    "overview": "Not researched: no running clubs, routes, shops or events specific to Sóller or its port were found before the search budget ran out.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [],
+    "trail": null,
+    "tracks": [],
+    "events": []
+  },
+  "clubs": [],
+  "beaches": [],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 5169,
+      "period": "Apr 2026",
+      "status": "estimate",
+      "note": "Figure for Sóller municipality from an idealista news article on living in Sóller; older than the latest report and not checked against idealista's price-report page. Realadvisor's model gives 5,811 for Jul 2026, with flats in the port postcode (07108) around 7,189.",
+      "source": "https://www.idealista.com/ca/news/node/847061"
+    },
+    "rentPerSqmEur": {
+      "value": 19.1,
+      "period": "2025",
+      "status": "estimate",
+      "note": "Balearic Islands-wide idealista average (2025 annual report), not a Sóller figure; no municipal rent figure found.",
+      "source": "https://www.mallorcadiario.com/precio-alquiler-baleares-subio-8-5-por-ciento-2025"
+    },
+    "twoBedEur": {
+      "low": 330000,
+      "high": 540000,
+      "status": "estimate",
+      "note": "75 m² at between 5,169 €/m² -15% (municipality) and Realadvisor's 7,189 €/m² for flats in the port postcode",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 460000,
+      "high": 755000,
+      "status": "estimate",
+      "note": "105 m² at between 5,169 €/m² -15% and 7,189 €/m²",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 1200,
+      "high": 1650,
+      "status": "estimate",
+      "note": "2-bed per month, derived from the Balearic-wide 19.1 €/m² x 75 m², +/-15%; local year-round supply may differ substantially.",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate only: at about 5,200 €/m² for the municipality, and more in the port itself, roughly €205,000 equates to 30-40 m², so at best a studio or very small apartment.",
+    "listingLinks": [
+      {
+        "label": "Idealista — homes for sale in Sóller",
+        "url": "https://www.idealista.com/en/venta-viviendas/soller-balears-illes/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": null,
+    "internationalCommunity": null,
+    "dining": null,
+    "coworking": [],
+    "seasonality": null,
+    "seasonalityNote": "Not researched.",
+    "remoteWork": null,
+    "pros": [
+      "Puig Major and Coll de Sóller start in the valley",
+      "Inside the Serra de Tramuntana"
+    ],
+    "cons": [
+      "No clubs or sporting community could be sourced",
+      "Little flat riding or running from the door",
+      "Port flats can exceed 7,000 €/m² on one model"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 8,
+      "rationale": "Island's longest climb from the valley floor and the Tramuntana all around, but almost no flat riding or sourced cycling services."
+    },
+    "running": null,
+    "community": null,
+    "beach": null,
+    "townLife": null,
+    "accessibility": {
+      "value": 6,
+      "rationale": "Roughly 40 minutes' drive from Palma airport, which has year-round UK flights; public transport not researched."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Port_de_S%C3%B3ller.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Port_de_S%C3%B3ller.JPG/960px-Port_de_S%C3%B3ller.JPG",
+    "width": 2272,
+    "height": 1704,
+    "credit": "BuzzWoof",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_de_S%C3%B3ller.JPG"
+  }
+}

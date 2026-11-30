@@ -1,0 +1,376 @@
+{
+  "id": "torrox",
+  "name": "Torrox",
+  "region": "Andalusia",
+  "country": "Spain",
+  "lat": 36.729,
+  "lon": -3.953,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Torrox",
+  "summary": "Torrox is a fast-growing municipality of about 22,500 (over 30% foreign, from 90 nationalities) split between a white hill village and Torrox Costa, whose flat 6 km seafront promenade is the best running strip on this stretch of coast. The 17.5 km climb to Cómpeta starts from the seafront and prices are about 20% below neighbouring Nerja, but no Torrox-based sports club could be found - the scene is shared with Nerja.",
+  "population": {
+    "value": 22523,
+    "year": 2026,
+    "source": "https://euroweeklynews.com/2026/09/20/torrox-knocks-nerja-off-the-top-after-55-years-as-90-nationalities-push-population-to-22523/",
+    "note": null
+  },
+  "airport": {
+    "name": "Málaga-Costa del Sol Airport",
+    "code": "AGP",
+    "distanceKm": 60,
+    "driveMinutes": 45,
+    "ukFlights": "year-round direct",
+    "source": null,
+    "note": null
+  },
+  "cycling": {
+    "overview": "The Cómpeta climb (17.5 km at 3.9%, 2nd category) starts directly from Torrox Costa, and the popular 33 km Nerja - Frigiliana - Torrox loop passes through. Komoot also lists an easy, nearly flat 47.9 km coastal loop (Torrox - El Peñoncillo viewpoint) and a 136 km Puerto del Sol - Puerto de Sábar day. Bike shops and guided rides are in Nerja, about 8 km east; the Nerja and Torrox Coasters group stops for breakfast in Torrox Pueblo.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Cómpeta (from Torrox Costa)",
+        "distanceKm": 17.5,
+        "elevationGainM": null,
+        "avgGradientPct": 3.9,
+        "summitM": 649,
+        "distanceFromTownKm": 0,
+        "lat": 36.834,
+        "lon": -3.974,
+        "note": "2nd-category climb; steepest section about 8.3-8.4%. Coordinates are Cómpeta village.",
+        "source": "https://climbfinder.com/en/climbs/competa-torrox-costa"
+      },
+      {
+        "name": "La Venta de Frigiliana (from Nerja)",
+        "distanceKm": 11.6,
+        "elevationGainM": null,
+        "avgGradientPct": 4.2,
+        "summitM": null,
+        "distanceFromTownKm": 8,
+        "lat": null,
+        "lon": null,
+        "note": "Steepest 100 m about 13.9%.",
+        "source": "https://climbfinder.com/en/climbs/la-venta-de-frigiliana-nerja"
+      },
+      {
+        "name": "Nerja - Frigiliana - Torrox loop",
+        "distanceKm": 33,
+        "elevationGainM": 660,
+        "avgGradientPct": null,
+        "summitM": null,
+        "distanceFromTownKm": 0,
+        "lat": null,
+        "lon": null,
+        "note": "Not a single climb: the area's most popular loop (Komoot), with a demanding ascent then a fast descent to Torrox Costa and a flat coastal return.",
+        "source": "https://www.komoot.com/smarttour/19372977"
+      },
+      {
+        "name": "Puerto del Sol (as part of a long loop from Nerja)",
+        "distanceKm": null,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": 1085,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Komoot lists a 136 km / 1,730 m loop Puerto del Sol - Puerto de Sábar; a rider describes the climb as a steady 6-8%. Summit height is unconfirmed (another listing says 750 m for a pass of the same name).",
+        "source": "https://www.komoot.com/guide/1555709/road-cycling-routes-around-nerja"
+      }
+    ],
+    "places": [
+      {
+        "name": "Cycle Nerja",
+        "type": "rental",
+        "note": "Rental and tailored tours covering Nerja, Torrox and Frigiliana; linked to the Cycle Málaga group. A third-party listing mentions 3 days' notice and a 3-day minimum.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://nerjatoday.com/travel-directory/cycle-nerja-bike-rental"
+      },
+      {
+        "name": "X-Bike Nerja",
+        "type": "shop",
+        "note": "Rental of carbon/aluminium road bikes (incl. Di2), MTB and e-MTB; guided tours, mechanic service and home delivery. Avenida Ciudad de Pescia 17, Nerja. About 8 km from Torrox Costa.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://tripaligner.com/countries/spain-39/destinations/velez-malaga-8731/places/x-bike-nerja-6553415"
+      }
+    ],
+    "groupRides": [
+      {
+        "name": "Nerja and Torrox Coasters weekly ride",
+        "schedule": null,
+        "note": "Weekly social ride, about 50-80 km, with a breakfast stop in Torrox on the featured route; day/time not stated (2023 article).",
+        "source": "https://euroweeklynews.com/2023/03/07/nerja-and-torrox-coasters-get-bike-lovers-out-on-the-beautiful-coast-of-axarquia/"
+      }
+    ],
+    "events": []
+  },
+  "running": {
+    "overview": "Torrox Costa has a long, flat, palm-lined seafront promenade running west to El Morche (about 6 km per Komoot), with listed running loops from 4 to 15 km, including out to the Torrox lighthouse. No Torrox running club or race was found; the nearest track and athletics club are in Nerja.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Torrox Costa promenade (Ferrara - El Morche)",
+        "distanceKm": 6,
+        "note": "Flat seafront promenade; Komoot segment of about 6 km.",
+        "source": "https://www.komoot.com/highlight/3782498"
+      },
+      {
+        "name": "Torrox Costa Promenade - Torrox Lighthouse loop from El Morche",
+        "distanceKm": 14.7,
+        "note": "Moderate Komoot running loop.",
+        "source": "https://www.komoot.com/smarttour/40643023"
+      },
+      {
+        "name": "Torrox Costa - El Morche coastal path",
+        "distanceKm": 6.5,
+        "note": "Wikiloc walk: Playa del Sillón - Playa Ferrara - Las Lindes - Playa Ferrara.",
+        "source": "https://no.wikiloc.com/walking-trails/torrox-costa-el-morche-coastal-path-154992962"
+      }
+    ],
+    "trail": null,
+    "tracks": [],
+    "events": []
+  },
+  "clubs": [
+    {
+      "name": "Nerja and Torrox Coasters",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": "Weekly rides (day and time not stated in the source)",
+      "meetingPoint": null,
+      "distancePace": "Riders should be comfortable with roughly 50-80 km; road insurance required",
+      "social": "Breakfast/café stop mid-ride (e.g. Torrox Pueblo)",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://euroweeklynews.com/2023/03/07/nerja-and-torrox-coasters-get-bike-lovers-out-on-the-beautiful-coast-of-axarquia/",
+      "note": "Social road-cycling group covering the Axarquía coast, featured in the English-language expat press in March 2023 (example ride: Nerja - Frigiliana - Torrox Pueblo). Very probably English-speaking but the source snippet does not state the language explicitly, and no website/Facebook link or 2026 confirmation was found."
+    },
+    {
+      "name": "Axarquía Hash House Harriers (AH3)",
+      "sport": "running",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Every second Sunday at rotating venues around the Axarquía (per a 2015 article)",
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": "Classic hash format: hares lay a flour trail, social afterwards",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "http://ah3.es",
+      "source": "https://euroweeklynews.com/2015/06/05/hashing-the-hare/",
+      "note": "Only source is a 2015 English-language article that points to ah3.es; the site could not be opened and current activity is unconfirmed."
+    },
+    {
+      "name": "Running Costa del Sol",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.correrjuntos.com/blog/en/find-runners-malaga",
+      "note": "Described in a March 2026 Málaga running guide as a group covering the coastal strip from Torremolinos to Nerja with meet-ups at varying locations; not Nerja-based and details unverified."
+    },
+    {
+      "name": "X-Bike Nerja (guided rides)",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": {
+        "name": "X-Bike Nerja, Avenida Ciudad de Pescia 17, Nerja",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://tripaligner.com/countries/spain-39/destinations/velez-malaga-8731/places/x-bike-nerja-6553415",
+      "note": "Bike shop offering guided tours at all levels alongside road/MTB/e-MTB rental; a commercial service, not a club. In Nerja, about 8 km from Torrox Costa."
+    },
+    {
+      "name": "Cycle Nerja (tailored tours)",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://nerjatoday.com/travel-directory/cycle-nerja-bike-rental",
+      "note": "Rental and tailored-tour business covering Nerja, Torrox and Frigiliana; commercial, not a club."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Playa de Ferrara (Torrox Costa)",
+      "sand": "mixed",
+      "origin": "unknown",
+      "distanceKm": 0,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Main Torrox Costa beach, about 1.35-1.4 km long, backed by the promenade. Sand type was not stated in the sources seen (this coast is generally dark sand).",
+      "source": "https://www.inspain.org/es/malaga/torrox/playas/ferrara/"
+    },
+    {
+      "name": "Playa de El Morche",
+      "sand": "mixed",
+      "origin": "unknown",
+      "distanceKm": 3,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Western end of the promenade; about 2 km of palm-lined seafront towards the Carraca dunes. Sand type not confirmed.",
+      "source": "https://www.komoot.com/highlight/377394"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 3190,
+      "period": "Sep 2026",
+      "status": "verified",
+      "note": "idealista figure (+7.5% y/y) as reported by El Español; Málaga province 4,317 €/m². The idealista report itself could not be opened. RealAdvisor's model: 2,851 €/m² (municipality, Aug 2026), 3,112 €/m² (Torrox Costa postcode 29793, Sep 2026).",
+      "source": "https://www.elespanol.com/malaga/20261015/gran-subida-vivienda-malaga-no-costa-municipios-disparan/1003744413698_0.amp.html"
+    },
+    "rentPerSqmEur": {
+      "value": 11.8,
+      "period": "Sep 2026",
+      "status": "estimate",
+      "note": "Not idealista: RealAdvisor model gives 142 €/m²/year for flats in postcode 29793 (Torrox Costa), i.e. about 11.8 €/m²/month. Enalquiler shows about €880/month for 60-90 m² (Jun 2026).",
+      "source": "https://realadvisor.es/es/precios-viviendas/29793-torrox"
+    },
+    "twoBedEur": {
+      "low": 200000,
+      "high": 280000,
+      "status": "estimate",
+      "note": "derived from 3,190 €/m² x 75 m²",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 280000,
+      "high": 390000,
+      "status": "estimate",
+      "note": "derived from 3,190 €/m² x 105 m²",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 800,
+      "high": 1100,
+      "status": "estimate",
+      "note": "2-bed per month; from ~11.8 €/m² x 75 m² and enalquiler's ~€880 for 60-90 m²",
+      "source": null
+    },
+    "roomRentEur": {
+      "low": 350,
+      "high": 500,
+      "status": "estimate",
+      "note": "Rough guess; no source",
+      "source": null
+    },
+    "budget180kGbp": "Estimate: at about 3,190 €/m², €205,000 covers roughly 64 m² - a 1-bed or compact 2-bed apartment in Torrox Costa, with somewhat more space likely in the pueblo or inland urbanisations.",
+    "listingLinks": [
+      {
+        "label": "Idealista - homes for sale in Torrox",
+        "url": "https://www.idealista.com/en/venta-viviendas/torrox-malaga/"
+      },
+      {
+        "label": "Idealista - long-term rentals in Torrox",
+        "url": "https://www.idealista.com/en/alquiler-viviendas/torrox-malaga/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "More residential and lower-key than Nerja; Torrox Costa is a strip of apartment blocks along the promenade, with the old pueblo a few kilometres inland.",
+    "internationalCommunity": "Foreign residents are over 30% of the population (one report says 40%), from 90 nationalities - mainly British, German and Moroccan; Torrox has historically had one of Spain's largest German communities.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "mixed",
+    "seasonalityNote": "A large year-round resident (often retired, northern-European) population keeps it going in winter, but it is quiet. Specific closures not verified.",
+    "remoteWork": "Cheaper than Nerja with a large foreign resident base, but small-town amenities; no coworking space was verified.",
+    "pros": [
+      "Flat 6 km seafront promenade for running",
+      "Cómpeta climb starts from the seafront",
+      "About 20% cheaper per m² than Nerja",
+      "Large international resident community",
+      "Closer to Málaga airport than Nerja"
+    ],
+    "cons": [
+      "No Torrox-based running, cycling or triathlon club found",
+      "Bike shops, track and guided rides are in Nerja",
+      "International community skews German/retired rather than sporty-anglophone",
+      "Beach sand type not confirmed - this coast is generally dark sand",
+      "No rail link"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 7,
+      "rationale": "Same terrain as Nerja with the Cómpeta climb from the door and flatter coastal options, but services are a short ride away in Nerja."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "The long flat promenade is excellent for daily running, but no club, track or events were found in the town."
+    },
+    "community": {
+      "value": 4,
+      "rationale": "No Torrox-based sports club found; it shares Nerja's social cycling group and the Axarquía hash, neither confirmed as English-speaking or currently active."
+    },
+    "beach": {
+      "value": 5,
+      "rationale": "Long, accessible promenade-backed beaches, but sand colour was not confirmed and this coast is typically dark sand."
+    },
+    "townLife": {
+      "value": 4,
+      "rationale": "A quiet residential/resort municipality; lively life is in Nerja or Málaga."
+    },
+    "accessibility": {
+      "value": 6,
+      "rationale": "About 60 km / 45 minutes by road to Málaga airport with year-round UK flights; no train (from general knowledge, not verified this session)."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Tp2.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Tp2.jpg",
+    "width": 614,
+    "height": 461,
+    "credit": null,
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tp2.jpg"
+  }
+}

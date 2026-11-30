@@ -1,0 +1,298 @@
+{
+  "id": "port-de-pollenca",
+  "name": "Port de Pollença",
+  "region": "Mallorca",
+  "country": "Spain",
+  "lat": 39.9078,
+  "lon": 3.0837,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Port de Pollença",
+  "summary": "Port de Pollença is a small bay-side resort in Mallorca's north-east and one of the island's main bases for visiting road cyclists, with the Coll de Femenia and the road to Formentor close by. Research here was cut short, so club and shop coverage is thin: the confirmed sporting scene is commercial (guided-ride and cycling-holiday operators) rather than resident clubs.",
+  "population": {
+    "value": 17801,
+    "year": 2025,
+    "source": "https://www.majorcadailybulletin.com/news/local/2025/12/02/138557/balearic-population-booms-mallorca-heading-one-million-but-940-fewer-britons-spain.html",
+    "note": null
+  },
+  "airport": {
+    "name": "Palma de Mallorca Airport",
+    "code": "PMI",
+    "distanceKm": 60,
+    "driveMinutes": 50,
+    "ukFlights": "year-round direct",
+    "source": null,
+    "note": null
+  },
+  "cycling": {
+    "overview": "A classic base for cycling holidays: UK operators run guided weeks from here with English-speaking ride captains, and local shops organise group rides that are a good way to learn the area. The Tramuntana starts on the doorstep via the Coll de Femenia, leading on to Lluc, Sa Calobra and Puig Major, and the Formentor lighthouse road begins at the edge of town.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Coll de Femenia",
+        "distanceKm": 7.7,
+        "elevationGainM": null,
+        "avgGradientPct": 5.5,
+        "summitM": 540,
+        "distanceFromTownKm": 9,
+        "lat": null,
+        "lon": null,
+        "note": "Cyclefiesta figures. Distance from Port de Pollença to the start is approximate, not from the source.",
+        "source": "https://www.cyclefiesta.com/multimedia/climbs/mallorca/mallorca.htm"
+      },
+      {
+        "name": "Cap de Formentor lighthouse road",
+        "distanceKm": null,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Featured by Rouleur among Mallorca's best cycling climbs; statistics not captured.",
+        "source": "https://www.rouleur.cc/en-us/blogs/rouleur-explore/the-best-cycling-climbs-in-mallorca"
+      },
+      {
+        "name": "Sa Calobra (Coll dels Reis)",
+        "distanceKm": 9.4,
+        "elevationGainM": 668,
+        "avgGradientPct": 7,
+        "summitM": 722,
+        "distanceFromTownKm": 35,
+        "lat": 39.826,
+        "lon": 2.809,
+        "note": "Rouleur: 9.4 km at 7% (max 11.8%), summit 722 m. Cyclefiesta lists 10.3 km at 6.5% with 668 m gain. Distance from town is approximate, not from the source.",
+        "source": "https://www.rouleur.cc/en-us/blogs/rouleur-explore/the-best-cycling-climbs-in-mallorca"
+      },
+      {
+        "name": "Coll de sa Batalla",
+        "distanceKm": 7.9,
+        "elevationGainM": null,
+        "avgGradientPct": 4.9,
+        "summitM": 575,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Rouleur: 7.9 km at 4.9% (max 8.5%). Cyclefiesta: 7.8 km at 5.1%, 590 m.",
+        "source": "https://www.rouleur.cc/en-us/blogs/rouleur-explore/the-best-cycling-climbs-in-mallorca"
+      },
+      {
+        "name": "Puig Major (from Sóller)",
+        "distanceKm": 14.3,
+        "elevationGainM": 864,
+        "avgGradientPct": 6.1,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder: 14.3 km, 6.1%, 864 m ascent. Usually reached from the north via Lluc.",
+        "source": "https://climbfinder.com/en/climbs/puig-major-soller"
+      }
+    ],
+    "places": [
+      {
+        "name": "Pro Cycle Cafe",
+        "type": "cafe",
+        "note": "Named in a travel guide as the start of group rides at 09:00 on Tue, Thu and Sat. The same guide says most bike-shop staff in the port speak very good English.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.lastminute.com/travel-inspiration/europe/majorca/bike-rental-pollenca"
+      }
+    ],
+    "groupRides": [
+      {
+        "name": "Pro Cycle Cafe group rides",
+        "schedule": "Tue, Thu, Sat 09:00",
+        "note": "From a secondary travel guide; confirm with the shop.",
+        "source": "https://www.lastminute.com/travel-inspiration/europe/majorca/bike-rental-pollenca"
+      }
+    ],
+    "events": []
+  },
+  "running": {
+    "overview": "Running is flat and scenic rather than organised: the seafront Passeig de Colom and the Pine Walk give several kilometres of traffic-free running, and a cycle/walking track links the port with Pollença town. No running club or social run group based in the port was found.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Pine Walk and Passeig de Colom seafront",
+        "distanceKm": 7,
+        "note": "Nearly 7 km of seaside running along the Passeig de Colom and the Pine Walk, starting about 2 km north of the port.",
+        "source": "https://greatruns.com/?p=28266"
+      },
+      {
+        "name": "Pollença to Port de Pollença cycle/walking track",
+        "distanceKm": 5,
+        "note": "Track running the full 5 km between the town and the port, described on the local forum as a popular running route; quiet lanes towards Alcúdia and Llenaire also recommended.",
+        "source": "https://forum.puertopollensa.com/goto/post?id=98357"
+      }
+    ],
+    "trail": null,
+    "tracks": [],
+    "events": []
+  },
+  "clubs": [
+    {
+      "name": "Sportive Breaks (Mallorca Weekenders / cycling holidays)",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://sportivebreaks.com/cycling-breaks/weekenders/mallorca-weekender",
+      "source": "https://sportivebreaks.com/cycling-breaks/weekenders/mallorca-weekender",
+      "note": "UK cycling-holiday operator running paid guided trips with English-speaking ride captains, based in Playa de Muro and Port de Pollença. A holiday business, not a resident club."
+    },
+    {
+      "name": "SunVelo",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://road.cc/content/forum/228426-mallorca-organised-day-rides-near-pollensa",
+      "note": "Recommended in an old road.cc forum thread on organised day rides near Pollensa as 'exclusively English speaking' though more expensive. Unverified user comment; current status not confirmed."
+    },
+    {
+      "name": "Pro Cycle Cafe group rides",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": "Tue, Thu, Sat 09:00",
+      "meetingPoint": {
+        "name": "Pro Cycle Cafe, Port de Pollença",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.lastminute.com/travel-inspiration/europe/majorca/bike-rental-pollenca",
+      "note": "Shop-led group rides listed in a travel guide; schedule not confirmed with the shop."
+    }
+  ],
+  "beaches": [],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 5271,
+      "period": "Mar 2026",
+      "status": "estimate",
+      "note": "Average asking price for Pollença municipality (town and port together) from an estate agent's market report citing API Baleares, idealista and ministry data; up 7.3% on July 2025. Realadvisor's model gives 5,336 for Aug 2026. No idealista report page was reached.",
+      "source": "https://www.balearic-properties.com/en/north-mallorca-property-market-2026"
+    },
+    "rentPerSqmEur": {
+      "value": 19.1,
+      "period": "2025",
+      "status": "estimate",
+      "note": "Balearic Islands-wide idealista average (2025 annual report), not a Pollença figure; no municipal rent figure found.",
+      "source": "https://www.mallorcadiario.com/precio-alquiler-baleares-subio-8-5-por-ciento-2025"
+    },
+    "twoBedEur": {
+      "low": 335000,
+      "high": 455000,
+      "status": "estimate",
+      "note": "Derived from 5,271 €/m² x 75 m² (about 395,000), +/-15%",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 470000,
+      "high": 635000,
+      "status": "estimate",
+      "note": "Derived from 5,271 €/m² x 105 m² (about 553,000), +/-15%",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 1200,
+      "high": 1650,
+      "status": "estimate",
+      "note": "2-bed per month, derived from the Balearic-wide 19.1 €/m² x 75 m², +/-15%; year-round rentals in a resort may differ substantially.",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate only: at about 5,300 €/m², roughly €205,000 equates to under 40 m², so at best a studio or very small one-bed apartment; a typical two-bed is well out of range.",
+    "listingLinks": [
+      {
+        "label": "Idealista — homes for sale in Pollença",
+        "url": "https://www.idealista.com/en/venta-viviendas/pollenca-balears-illes/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": null,
+    "internationalCommunity": "A long-standing English-language community forum (forum.puertopollensa.com) points to a sizeable British visitor and resident presence; no figures found.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "seasonal",
+    "seasonalityNote": "Resort town; what stays open in winter was not researched.",
+    "remoteWork": null,
+    "pros": [
+      "Tramuntana climbs and the Formentor road from the door",
+      "Established English-speaking guided-ride operators",
+      "Flat traffic-free seafront and Pine Walk for running"
+    ],
+    "cons": [
+      "No resident running, triathlon or cycling club could be confirmed",
+      "About 5,300 €/m² asking prices",
+      "Roughly an hour from Palma and the airport",
+      "Resort seasonality"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 9,
+      "rationale": "A leading visiting-cyclist base with Femenia, Formentor and the northern Tramuntana on the doorstep."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Pleasant flat seafront and a 5 km track to Pollença, but no clubs, track or events were found."
+    },
+    "community": {
+      "value": 6,
+      "rationale": "English-speaking guided-ride businesses are confirmed, but no resident club was found, so the year-round community is unknown."
+    },
+    "beach": null,
+    "townLife": {
+      "value": 5,
+      "rationale": "Small seasonal resort rather than a year-round town; editorial judgement with limited sourcing."
+    },
+    "accessibility": {
+      "value": 6,
+      "rationale": "About an hour's drive from Palma airport, which has year-round UK flights; local public transport not researched."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Porto-pollensa.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Porto-pollensa.jpg/960px-Porto-pollensa.jpg",
+    "width": 1600,
+    "height": 1200,
+    "credit": "No machine-readable author provided. Ryanl~commonswiki assumed (based on copyrig",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porto-pollensa.jpg"
+  }
+}

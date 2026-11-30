@@ -1,0 +1,427 @@
+{
+  "id": "nerja",
+  "name": "Nerja",
+  "region": "Andalusia",
+  "country": "Spain",
+  "lat": 36.745,
+  "lon": -3.876,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Nerja",
+  "summary": "A pretty, heavily international resort town of about 21,700 at the eastern end of the Costa del Sol, squeezed between the sea and the Sierras de Tejeda, Almijara y Alhama. Climbing starts at the edge of town (Frigiliana, Cómpeta, the N-340 coast road towards Cerro Gordo), there is a road-bike rental shop and a social cycling group, but property is expensive and the beaches are dark, coarse sand.",
+  "population": {
+    "value": 21693,
+    "year": 2026,
+    "source": "https://euroweeklynews.com/2026/09/20/torrox-knocks-nerja-off-the-top-after-55-years-as-90-nationalities-push-population-to-22523/",
+    "note": null
+  },
+  "airport": {
+    "name": "Málaga-Costa del Sol Airport",
+    "code": "AGP",
+    "distanceKm": 70,
+    "driveMinutes": 50,
+    "ukFlights": "year-round direct",
+    "source": null,
+    "note": null
+  },
+  "cycling": {
+    "overview": "Road riding from Nerja means going up: the signature 33 km loop via Frigiliana and Torrox packs in about 660 m of climbing, the 17.5 km climb to Cómpeta starts next door in Torrox Costa, and a cycling guide lists a 75 km / 1,500 m route from Nerja to Arenas. The N-340 east towards Maro and the Cerro Gordo viewpoint is the classic coastal ride. X-Bike Nerja rents carbon road bikes and runs guided rides, and the Nerja and Torrox Coasters group rides weekly.",
+    "roadQuality": null,
+    "traffic": "A visiting rider recommends the old N-340 coast road out of Nerja as a good first ride; traffic levels were not otherwise verified.",
+    "climbs": [
+      {
+        "name": "La Venta de Frigiliana (from Nerja)",
+        "distanceKm": 11.6,
+        "elevationGainM": null,
+        "avgGradientPct": 4.2,
+        "summitM": null,
+        "distanceFromTownKm": 0,
+        "lat": null,
+        "lon": null,
+        "note": "Steepest 100 m about 13.9%.",
+        "source": "https://climbfinder.com/en/climbs/la-venta-de-frigiliana-nerja"
+      },
+      {
+        "name": "Cómpeta (from Torrox Costa)",
+        "distanceKm": 17.5,
+        "elevationGainM": null,
+        "avgGradientPct": 3.9,
+        "summitM": 649,
+        "distanceFromTownKm": 8,
+        "lat": 36.834,
+        "lon": -3.974,
+        "note": "2nd-category climb; steepest section about 8.3-8.4%. Coordinates are Cómpeta village.",
+        "source": "https://climbfinder.com/en/climbs/competa-torrox-costa"
+      },
+      {
+        "name": "Nerja - Frigiliana - Torrox loop",
+        "distanceKm": 33,
+        "elevationGainM": 660,
+        "avgGradientPct": null,
+        "summitM": null,
+        "distanceFromTownKm": 0,
+        "lat": null,
+        "lon": null,
+        "note": "Not a single climb: the area's most popular loop (Komoot), with a demanding ascent then a fast descent to Torrox Costa and a flat coastal return.",
+        "source": "https://www.komoot.com/smarttour/19372977"
+      },
+      {
+        "name": "Puerto del Sol (as part of a long loop from Nerja)",
+        "distanceKm": null,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": 1085,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Komoot lists a 136 km / 1,730 m loop Puerto del Sol - Puerto de Sábar; a rider describes the climb as a steady 6-8%. Summit height is unconfirmed (another listing says 750 m for a pass of the same name).",
+        "source": "https://www.komoot.com/guide/1555709/road-cycling-routes-around-nerja"
+      }
+    ],
+    "places": [
+      {
+        "name": "X-Bike Nerja",
+        "type": "shop",
+        "note": "Rental of carbon/aluminium road bikes (incl. Di2), MTB and e-MTB; guided tours, mechanic service and home delivery. Avenida Ciudad de Pescia 17, Nerja.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://tripaligner.com/countries/spain-39/destinations/velez-malaga-8731/places/x-bike-nerja-6553415"
+      },
+      {
+        "name": "Cycle Nerja",
+        "type": "rental",
+        "note": "Rental and tailored tours covering Nerja, Torrox and Frigiliana; linked to the Cycle Málaga group. A third-party listing mentions 3 days' notice and a 3-day minimum.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://nerjatoday.com/travel-directory/cycle-nerja-bike-rental"
+      },
+      {
+        "name": "Next Level Cycling",
+        "type": "rental",
+        "note": "Guided day trips (La Herradura, Almuñécar, Nerja) and road/MTB rental.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://oneworld365.org/company/next-level-cycling"
+      }
+    ],
+    "groupRides": [
+      {
+        "name": "Nerja and Torrox Coasters weekly ride",
+        "schedule": null,
+        "note": "Weekly social ride, about 50-80 km, with a breakfast stop; day/time not stated (2023 article).",
+        "source": "https://euroweeklynews.com/2023/03/07/nerja-and-torrox-coasters-get-bike-lovers-out-on-the-beautiful-coast-of-axarquia/"
+      }
+    ],
+    "events": []
+  },
+  "running": {
+    "overview": "The local athletics club (Club Nerja de Atletismo, 'Cueva de Nerja-UMA') is a serious track-and-field outfit that hosts Andalusian and national championships at the town's Enrique López Cuenca stadium and organises a trail race in the hills behind town. Komoot lists running routes around Nerja; the town itself is hilly and broken by cliffs, so there is no long continuous promenade like Torrox Costa's 6 km one a few kilometres west.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Torrox Costa promenade (nearest long flat seafront, about 8 km west)",
+        "distanceKm": 6,
+        "note": "Komoot segment of about 6 km from Torrox Costa to El Morche.",
+        "source": "https://www.komoot.com/highlight/3782498"
+      }
+    ],
+    "trail": "The Club Nerja de Atletismo organised a trail-running day on the local mountain routes in autumn 2026, and the Andalusian athletics federation has held trail training camps in Nerja; the Sierra Almijara rises directly behind the town.",
+    "tracks": [
+      {
+        "name": "Estadio / Ciudad Deportiva Enrique López Cuenca (athletics track)",
+        "lat": null,
+        "lon": null,
+        "source": "https://www.rfeacontent.es/competi/calendario2025/IT_Cto.ESP_ESP_sub14EQU_Nerja.pdf"
+      }
+    ],
+    "events": [
+      {
+        "name": "Nerja trail race (organised by Club Nerja de Atletismo)",
+        "month": "November",
+        "distances": null,
+        "url": null,
+        "source": "https://euroweeklynews.com/2026/11/03/local-mountain-routes-buzz-with-energy-as-nerja-celebrates-a-triumphant-day-of-trail-running/"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Nerja and Torrox Coasters",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": "Weekly rides (day and time not stated in the source)",
+      "meetingPoint": null,
+      "distancePace": "Riders should be comfortable with roughly 50-80 km; road insurance required",
+      "social": "Breakfast/café stop mid-ride (e.g. Torrox Pueblo)",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://euroweeklynews.com/2023/03/07/nerja-and-torrox-coasters-get-bike-lovers-out-on-the-beautiful-coast-of-axarquia/",
+      "note": "Social road-cycling group covering the Axarquía coast, featured in the English-language expat press in March 2023 (example ride: Nerja - Frigiliana - Torrox Pueblo). Very probably English-speaking but the source snippet does not state the language explicitly, and no website/Facebook link or 2026 confirmation was found."
+    },
+    {
+      "name": "Club Nerja de Atletismo (Cueva de Nerja-UMA)",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": {
+        "name": "Estadio Enrique López Cuenca, Nerja",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://euroweeklynews.com/2026/11/03/local-mountain-routes-buzz-with-energy-as-nerja-celebrates-a-triumphant-day-of-trail-running/",
+      "note": "Competitive track-and-field club (42 medals at an Andalusian championship held in Nerja, per Nerja Today) that also organises the local trail race. Training schedule and openness to adult recreational/English-speaking runners unknown."
+    },
+    {
+      "name": "Axarquía Hash House Harriers (AH3)",
+      "sport": "running",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Every second Sunday at rotating venues around the Axarquía (per a 2015 article)",
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": "Classic hash format: hares lay a flour trail, social afterwards",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "http://ah3.es",
+      "source": "https://euroweeklynews.com/2015/06/05/hashing-the-hare/",
+      "note": "Only source is a 2015 English-language article that points to ah3.es; the site could not be opened and current activity is unconfirmed."
+    },
+    {
+      "name": "Running Costa del Sol",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.correrjuntos.com/blog/en/find-runners-malaga",
+      "note": "Described in a March 2026 Málaga running guide as a group covering the coastal strip from Torremolinos to Nerja with meet-ups at varying locations; not Nerja-based and details unverified."
+    },
+    {
+      "name": "X-Bike Nerja (guided rides)",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": {
+        "name": "X-Bike Nerja, Avenida Ciudad de Pescia 17, Nerja",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://tripaligner.com/countries/spain-39/destinations/velez-malaga-8731/places/x-bike-nerja-6553415",
+      "note": "Bike shop offering guided tours at all levels alongside road/MTB/e-MTB rental; a commercial service, not a club."
+    },
+    {
+      "name": "Next Level Cycling",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": "Easy, Medium and Expert tour levels",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://oneworld365.org/company/next-level-cycling",
+      "note": "Guided road and MTB day trips around La Herradura, Almuñécar and Nerja, with bike rental. Commercial operator."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Playa Burriana",
+      "sand": "mixed",
+      "origin": "unknown",
+      "distanceKm": 1.5,
+      "lat": 36.752,
+      "lon": -3.867,
+      "wikipediaTitle": null,
+      "note": "Nerja's largest beach, about 700-800 m long; dark sand per Spain.info, coarse sand/fine shingle or gravel per other guides.",
+      "source": "https://Spain.info/en/beach/burriana/"
+    },
+    {
+      "name": "Playa El Playazo",
+      "sand": "black-volcanic",
+      "origin": "unknown",
+      "distanceKm": 2,
+      "lat": 36.745,
+      "lon": -3.895,
+      "wikipediaTitle": null,
+      "note": "The longest beach, about 1.7-1.8 km, west of town; described as dark/black sand.",
+      "source": "https://www.andalucia.com/nerja/beaches.htm"
+    },
+    {
+      "name": "Playa Calahonda",
+      "sand": "mixed",
+      "origin": "natural",
+      "distanceKm": 0.2,
+      "lat": 36.745,
+      "lon": -3.873,
+      "wikipediaTitle": null,
+      "note": "Small cove (about 225 m) below the Balcón de Europa; dark sand mixed with pebbles.",
+      "source": "https://clubvillamar.com/blog/spain/beaches-in-nerja"
+    },
+    {
+      "name": "Playa de Maro",
+      "sand": "pebble",
+      "origin": "natural",
+      "distanceKm": 5,
+      "lat": 36.754,
+      "lon": -3.838,
+      "wikipediaTitle": null,
+      "note": "About 275 m cove of gravel/shingle below Maro.",
+      "source": "https://ruralidays.co.uk/travel/beaches/best-beaches-in-nerja-maro"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 3952,
+      "period": "Aug 2026",
+      "status": "verified",
+      "note": "idealista figure as quoted by Euro Weekly News (up 38% from 2,866 €/m² in Oct 2021); the idealista report itself could not be opened. RealAdvisor's model agrees closely (3,892 €/m², Jul 2026).",
+      "source": "https://euroweeklynews.com/2026/09/05/expensive-being-a-guiri-home-prices-in-competa-frigiliana-and-nerja-jump-more-than-30-in-five-years/"
+    },
+    "rentPerSqmEur": null,
+    "twoBedEur": {
+      "low": 250000,
+      "high": 350000,
+      "status": "estimate",
+      "note": "derived from 3,952 €/m² x 75 m²",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 350000,
+      "high": 480000,
+      "status": "estimate",
+      "note": "derived from 3,952 €/m² x 105 m²",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 900,
+      "high": 1300,
+      "status": "estimate",
+      "note": "2-bed per month. No reliable Nerja rent-per-m² was found (enalquiler's Nerja data is clearly unreliable); range is extrapolated from neighbouring Torrox (~880 €/month for 60-90 m²) plus a premium. Year-round lets are likely scarce in a holiday-rental town.",
+      "source": null
+    },
+    "roomRentEur": {
+      "low": 400,
+      "high": 600,
+      "status": "estimate",
+      "note": "Rough guess; no source",
+      "source": null
+    },
+    "budget180kGbp": "Estimate: at about 3,950 €/m², €205,000 covers only around 50 m² at the town average - realistically a studio or small 1-bed apartment, or an older flat away from the centre and seafront.",
+    "listingLinks": [
+      {
+        "label": "Idealista - homes for sale in Nerja",
+        "url": "https://www.idealista.com/en/venta-viviendas/nerja-malaga/"
+      },
+      {
+        "label": "Idealista - long-term rentals in Nerja",
+        "url": "https://www.idealista.com/en/alquiler-viviendas/nerja-malaga/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A long-established international resort town: 56% of views of Nerja homes for sale on idealista came from abroad (Swedes first, then British and Dutch).",
+    "internationalCommunity": "Large northern-European resident and second-home community, served by English-language local media (Nerja Today, Euro Weekly News) and expat groups such as U3A.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "mixed",
+    "seasonalityNote": "A resident town of about 21,700 with a strong tourist season; winter is quieter but the town stays open. Specific closures not verified.",
+    "remoteWork": "Attractive setting and an international crowd, but high housing costs and scarce long lets; no coworking space was verified.",
+    "pros": [
+      "Climbs from the door (Frigiliana, Cómpeta) and the scenic N-340 coast road",
+      "Road-bike rental, mechanic and guided rides in town",
+      "Social cycling group (Nerja and Torrox Coasters) and a hash in the wider Axarquía",
+      "Athletics track and a strong local athletics club",
+      "Málaga airport about 50 minutes away with year-round UK flights"
+    ],
+    "cons": [
+      "Most expensive of these four towns - the budget buys a studio or small 1-bed",
+      "Beaches are dark, coarse sand or pebble",
+      "No flat continuous promenade for running in the town itself",
+      "English-speaking clubs found only through older articles (2015-2023)",
+      "No rail link; airport transfer is by road"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 7,
+      "rationale": "Proper climbing from the door, a scenic coast road and good rental/guiding, though the terrain offers little flat riding and the coastal corridor is narrow."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Track, trail access and a strong athletics club, but hilly streets and no long seafront path in town."
+    },
+    "community": {
+      "value": 5,
+      "rationale": "An international social cycling group and a regional hash exist, but their English-speaking status and current activity could not be confirmed from recent sources."
+    },
+    "beach": {
+      "value": 5,
+      "rationale": "Attractive coves and one large beach, but sand is dark and coarse or pebbly rather than white/golden."
+    },
+    "townLife": {
+      "value": 6,
+      "rationale": "Lively international town of about 21,700 that stays open year-round, though tourism-driven and small."
+    },
+    "accessibility": {
+      "value": 6,
+      "rationale": "Roughly 70 km / 50 minutes by road to Málaga airport with year-round UK flights; no train (distance and flights from general knowledge, not verified this session)."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Nerja.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Nerja.jpg/960px-Nerja.jpg",
+    "width": 5100,
+    "height": 3400,
+    "credit": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nerja.jpg"
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "id": "alcudia",
+  "name": "Alcúdia",
+  "region": "Mallorca",
+  "country": "Spain",
+  "lat": 39.853,
+  "lon": 3.121,
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 14.9,
+        "tempNightC": 8.2,
+        "sunshineHoursPerDay": 8,
+        "rainfallMm": 62,
+        "rainyDays": 7,
+        "windKmh": 13.9
+      },
+      {
+        "month": 2,
+        "tempDayC": 15.7,
+        "tempNightC": 8.4,
+        "sunshineHoursPerDay": 8.7,
+        "rainfallMm": 50,
+        "rainyDays": 6.3,
+        "windKmh": 13.2
+      },
+      {
+        "month": 3,
+        "tempDayC": 17.2,
+        "tempNightC": 10.1,
+        "sunshineHoursPerDay": 9.9,
+        "rainfallMm": 38,
+        "rainyDays": 7.4,
+        "windKmh": 14.5
+      },
+      {
+        "month": 4,
+        "tempDayC": 19.1,
+        "tempNightC": 11.9,
+        "sunshineHoursPerDay": 10.8,
+        "rainfallMm": 48,
+        "rainyDays": 7.3,
+        "windKmh": 12.9
+      },
+      {
+        "month": 5,
+        "tempDayC": 22.9,
+        "tempNightC": 15.3,
+        "sunshineHoursPerDay": 12.2,
+        "rainfallMm": 38,
+        "rainyDays": 6.9,
+        "windKmh": 11.6
+      },
+      {
+        "month": 6,
+        "tempDayC": 27.5,
+        "tempNightC": 19.5,
+        "sunshineHoursPerDay": 13.2,
+        "rainfallMm": 22,
+        "rainyDays": 4.4,
+        "windKmh": 10.4
+      },
+      {
+        "month": 7,
+        "tempDayC": 30.9,
+        "tempNightC": 22.5,
+        "sunshineHoursPerDay": 13.7,
+        "rainfallMm": 5,
+        "rainyDays": 1.3,
+        "windKmh": 10.6
+      },
+      {
+        "month": 8,
+        "tempDayC": 30.4,
+        "tempNightC": 22.8,
+        "sunshineHoursPerDay": 12.4,
+        "rainfallMm": 22,
+        "rainyDays": 3.7,
+        "windKmh": 10.7
+      },
+      {
+        "month": 9,
+        "tempDayC": 27,
+        "tempNightC": 20.2,
+        "sunshineHoursPerDay": 10.4,
+        "rainfallMm": 65,
+        "rainyDays": 9.8,
+        "windKmh": 10.6
+      },
+      {
+        "month": 10,
+        "tempDayC": 23.6,
+        "tempNightC": 16.7,
+        "sunshineHoursPerDay": 9.4,
+        "rainfallMm": 61,
+        "rainyDays": 7.9,
+        "windKmh": 11.3
+      },
+      {
+        "month": 11,
+        "tempDayC": 18.9,
+        "tempNightC": 12.9,
+        "sunshineHoursPerDay": 7.6,
+        "rainfallMm": 67,
+        "rainyDays": 9,
+        "windKmh": 13.5
+      },
+      {
+        "month": 12,
+        "tempDayC": 16.7,
+        "tempNightC": 9.8,
+        "sunshineHoursPerDay": 7.7,
+        "rainfallMm": 34,
+        "rainyDays": 6.4,
+        "windKmh": 11.3
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 39.753952,
+      "lon": 3.1293464,
+      "elevationM": 16
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.853&longitude=3.121&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-11-30",
+      "status": "verified"
+    }
+  },
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Alcúdia",
+  "summary": "Alcúdia and its port sit on a long sandy bay in Mallorca's north-east, next to Playa de Muro, a hub for cycling holidays and triathlon training camps. Research here was cut short, so no resident clubs could be confirmed; the sourced sporting scene is commercial operators and camps.",
+  "population": null,
+  "airport": {
+    "name": "Palma de Mallorca Airport",
+    "code": "PMI",
+    "distanceKm": 58,
+    "driveMinutes": 50,
+    "ukFlights": "year-round direct",
+    "source": null,
+    "note": null
+  },
+  "cycling": {
+    "overview": "The Alcúdia / Playa de Muro strip is a base for guided cycling weeks and triathlon camps, with flat roads across the bay and the northern Tramuntana (Coll de Femenia, Coll de sa Batalla, Sa Calobra) within a day ride. Bike rental and repair are available in Port d'Alcúdia.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Coll de Femenia",
+        "distanceKm": 7.7,
+        "elevationGainM": null,
+        "avgGradientPct": 5.5,
+        "summitM": 540,
+        "distanceFromTownKm": 14,
+        "lat": null,
+        "lon": null,
+        "note": "Cyclefiesta figures. Distance from Alcúdia to the start is approximate, not from the source.",
+        "source": "https://www.cyclefiesta.com/multimedia/climbs/mallorca/mallorca.htm"
+      },
+      {
+        "name": "Coll de sa Batalla",
+        "distanceKm": 7.9,
+        "elevationGainM": null,
+        "avgGradientPct": 4.9,
+        "summitM": 575,
+        "distanceFromTownKm": 28,
+        "lat": null,
+        "lon": null,
+        "note": "Rouleur: 7.9 km at 4.9% (max 8.5%). Cyclefiesta: 7.8 km at 5.1%, 590 m. Distance from Alcúdia is approximate, not from the source.",
+        "source": "https://www.rouleur.cc/en-us/blogs/rouleur-explore/the-best-cycling-climbs-in-mallorca"
+      },
+      {
+        "name": "Sa Calobra (Coll dels Reis)",
+        "distanceKm": 9.4,
+        "elevationGainM": 668,
+        "avgGradientPct": 7,
+        "summitM": 722,
+        "distanceFromTownKm": 40,
+        "lat": 39.826,
+        "lon": 2.809,
+        "note": "Rouleur: 9.4 km at 7% (max 11.8%), summit 722 m. Cyclefiesta lists 10.3 km at 6.5% with 668 m gain. Distance from Alcúdia is approximate, not from the source.",
+        "source": "https://www.rouleur.cc/en-us/blogs/rouleur-explore/the-best-cycling-climbs-in-mallorca"
+      },
+      {
+        "name": "Puig Major (from Sóller)",
+        "distanceKm": 14.3,
+        "elevationGainM": 864,
+        "avgGradientPct": 6.1,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder: 14.3 km, 6.1%, 864 m ascent.",
+        "source": "https://climbfinder.com/en/climbs/puig-major-soller"
+      }
+    ],
+    "places": [
+      {
+        "name": "Wheels Sport",
+        "type": "rental",
+        "note": "Bike rental and repair shop in Port d'Alcúdia, with a second store in Can Picafort; both have a repair centre.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.seemallorca.com/activities/cycling/wheels-sport-bike-shops-mallorca"
+      }
+    ],
+    "groupRides": [],
+    "events": []
+  },
+  "running": {
+    "overview": "Not researched in detail: no running clubs, routes or events specific to Alcúdia were found before the search budget ran out. The neighbouring Playa de Muro is named as a calm-water open-water swimming spot.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [],
+    "trail": null,
+    "tracks": [],
+    "events": []
+  },
+  "clubs": [
+    {
+      "name": "Sportive Breaks (Mallorca Weekenders / cycling holidays)",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://sportivebreaks.com/cycling-breaks/weekenders/mallorca-weekender",
+      "source": "https://sportivebreaks.com/cycling-breaks/weekenders/mallorca-weekender",
+      "note": "UK cycling-holiday operator running paid guided trips with English-speaking ride captains, based in Playa de Muro (next to Port d'Alcúdia) and Port de Pollença. A holiday business, not a resident club."
+    },
+    {
+      "name": "Trientrenos TriathlonWeek (training camp)",
+      "sport": "triathlon",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": "Annual week-long camp; the 2024 edition ran 10-17 March in Alcúdia",
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.moncloa.com/2023/11/30/triathlonweek-2024-semana-de-entrenamiento-para-todos-los-publicos-en-alcudia-2316701/",
+      "note": "Spanish-run triathlon and cycling training week open to all levels; a camp rather than a local club. Later editions not confirmed."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Playa de Muro",
+      "sand": "white",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Named by Zafiro Hotels for its calm waters as an open-water swimming location. Sand type was not stated in the source; 'white' is an assumption.",
+      "source": "https://www.zafirohotels.com/en/magazine/open-water-swimming-well-being-mallorca/"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 5185,
+      "period": "Sep 2026",
+      "status": "estimate",
+      "note": "Indomio asking-price table for Alcúdia (up 5.9%). Sources disagree widely: Engel & Völkers gives 3,784 €/m² for flats (Jul 2026) and Realadvisor's model 5,214-6,059. No idealista report page was reached.",
+      "source": "https://www.indomio.es/mercado-inmobiliario/illes-balears/"
+    },
+    "rentPerSqmEur": {
+      "value": 19.1,
+      "period": "2025",
+      "status": "estimate",
+      "note": "Balearic Islands-wide idealista average (2025 annual report), not an Alcúdia figure; no municipal rent figure found.",
+      "source": "https://www.mallorcadiario.com/precio-alquiler-baleares-subio-8-5-por-ciento-2025"
+    },
+    "twoBedEur": {
+      "low": 285000,
+      "high": 445000,
+      "status": "estimate",
+      "note": "75 m² at between Engel & Völkers' 3,784 €/m² flat average and Indomio's 5,185 €/m² +15%",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 400000,
+      "high": 625000,
+      "status": "estimate",
+      "note": "105 m² at between 3,784 €/m² and 5,185 €/m² +15%",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 1200,
+      "high": 1650,
+      "status": "estimate",
+      "note": "2-bed per month, derived from the Balearic-wide 19.1 €/m² x 75 m², +/-15%; year-round rentals in a resort may differ substantially.",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate only: at 3,800-5,200 €/m², roughly €205,000 equates to about 40-54 m², so a studio or small one-bed apartment; a two-bed would be unusual at this budget.",
+    "listingLinks": [
+      {
+        "label": "Idealista — homes for sale in Alcúdia",
+        "url": "https://www.idealista.com/en/venta-viviendas/alcudia-balears-illes/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": null,
+    "internationalCommunity": "Alcúdia appears in a Majorca Daily Bulletin list of Mallorcan municipalities where the Spanish-born population fell in 2025, implying a growing foreign-born share; no figures captured.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "seasonal",
+    "seasonalityNote": "The port and beach strip are resort areas; what stays open in winter was not researched.",
+    "remoteWork": null,
+    "pros": [
+      "Next to Playa de Muro's cycling-holiday and triathlon-camp scene",
+      "Calm bay for open-water swimming",
+      "Northern Tramuntana climbs within a day ride"
+    ],
+    "cons": [
+      "No resident clubs could be confirmed",
+      "Property sources disagree widely (about 3,800-6,000 €/m²)",
+      "Roughly an hour from Palma and the airport",
+      "Resort seasonality"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 8,
+      "rationale": "Strong cycling-holiday base with flat bay roads and the northern Tramuntana within reach, slightly further from the climbs than Port de Pollença."
+    },
+    "running": null,
+    "community": {
+      "value": 5,
+      "rationale": "Only commercial operators and camps were confirmed; resident English-speaking clubs are unknown rather than known to be absent."
+    },
+    "beach": null,
+    "townLife": {
+      "value": 5,
+      "rationale": "Resort-driven and seasonal next to a historic old town; editorial judgement with limited sourcing."
+    },
+    "accessibility": {
+      "value": 6,
+      "rationale": "About an hour's drive from Palma airport, which has year-round UK flights; local public transport not researched."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Alcudia_6745.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Alcudia_6745.jpg/960px-Alcudia_6745.jpg",
+    "width": 1949,
+    "height": 1299,
+    "credit": "Mike Lehmann, Mike Switzerland 15:53, 5 November 2006 (UTC)",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alcudia_6745.jpg"
+  }
+}

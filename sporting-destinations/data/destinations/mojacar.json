@@ -1,0 +1,318 @@
+{
+  "id": "mojacar",
+  "name": "Mojácar",
+  "region": "Andalusia",
+  "country": "Spain",
+  "lat": 37.13,
+  "lon": -1.84,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Mojácar",
+  "summary": "A small white hill village above a long strip of beach resort, with a sizeable British expat community and the one clearly documented English-speaking multi-sport club on this coast, Los Bandidos (running, road cycling, sea swimming, triathlon). Quiet roads into the Sierra Cabrera and up to Bédar start nearby, but the town is small, seasonal and about an hour from the nearest airport.",
+  "population": {
+    "value": 7642,
+    "year": 2025,
+    "source": "https://citypopulation.de/en/spain/andalucia/almería/04064__mojácar",
+    "note": null
+  },
+  "airport": {
+    "name": "Almería Airport",
+    "code": "LEI",
+    "distanceKm": 90,
+    "driveMinutes": 60,
+    "ukFlights": null,
+    "source": null,
+    "note": null
+  },
+  "cycling": {
+    "overview": "Mojácar was awarded a 'Bike Territory' cycling-tourism certification in June 2026, pitched at both leisure riders and training camps. Komoot lists about 50 road rides from Mojácar Pueblo and Playa, such as an 86.7 km moderate loop to Villaricos and Cala Cristal, and the climate is promoted as rideable year-round. The main local climb is the Puerto de Bédar from Los Gallardos; the Los Bandidos club runs cycling groups three days a week.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Puerto de Bédar (from Los Gallardos)",
+        "distanceKm": 10,
+        "elevationGainM": 487,
+        "avgGradientPct": 4.9,
+        "summitM": 614,
+        "distanceFromTownKm": 12,
+        "lat": null,
+        "lon": null,
+        "note": "Steepest section about 10.8%. Distance from Mojácar to the start is approximate.",
+        "source": "https://climbfinder.com/en/climbs/puerto-de-bedar-los-gallardos"
+      },
+      {
+        "name": "Alto de Bédar (from El Marchal, back side)",
+        "distanceKm": 2.78,
+        "elevationGainM": 211,
+        "avgGradientPct": 7.6,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Short steep segment on the Lubrín side.",
+        "source": "https://bikeclimbs.com/climb/spain/andalusia/lubrin/el-marchal/alto-de-bedar-desde-el-marchal"
+      }
+    ],
+    "places": [
+      {
+        "name": "Hoppy e-bike rental (promenade)",
+        "type": "rental",
+        "note": "Town-hall-backed electric city-bike hire along the promenade, launched June 2026 - not road bikes. No dedicated road-bike shop in Mojácar was found.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://euroweeklynews.com/2026/06/08/hoppy-travels-explore-mojacar-with-new-electric-bike-rental-service/"
+      },
+      {
+        "name": "Cycle Fiesta - Cabo de Gata self-guided holiday (starts in Mojácar)",
+        "type": "rental",
+        "note": "Tour operator: 6-day self-guided holiday with bike hire included (hybrids/e-bikes), listed at €1,190. Not a local shop.",
+        "lat": null,
+        "lon": null,
+        "url": "https://cyclefiesta.com/cycling-holidays/cabo-de-gata.htm",
+        "source": "https://cyclefiesta.com/cycling-holidays/cabo-de-gata.htm"
+      }
+    ],
+    "groupRides": [
+      {
+        "name": "Los Bandidos cycling group",
+        "schedule": "Tue, Thu & Sun (times not stated)",
+        "note": "Per a March 2024 report; confirm via the club's Facebook page.",
+        "source": "https://euroweeklynews.com/2024/03/18/walk-run-cycle-swim-and-eat-cake/"
+      }
+    ],
+    "events": []
+  },
+  "running": {
+    "overview": "Running life revolves around the flat 5 km Paseo Marítimo along Mojácar Playa, which is the regular course of the Los Bandidos club. Club members race across the province (Vera Christmas race, Turre 10K, Cross Mar de Pulpí, Almería half marathon). Komoot lists running trails around the town.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Paseo Marítimo de Mojácar",
+        "distanceKm": 5,
+        "note": "Seafront promenade; the standard Los Bandidos 5 km walk/jog/run course.",
+        "source": "https://euroweeklynews.com/2024/03/18/walk-run-cycle-swim-and-eat-cake/"
+      }
+    ],
+    "trail": "Komoot lists running trails around Mojácar; the Indalo hash runs trails in surrounding villages. No trail races in the municipality were confirmed.",
+    "tracks": [],
+    "events": [
+      {
+        "name": "Turre 10K (firefighters' challenge)",
+        "month": "February",
+        "distances": "10k",
+        "url": null,
+        "source": "https://euroweeklynews.com/2020/02/17/costa-almeria-runners-el-bandido-ladies-take-five-podium-places-at-turre-firefighters-10-kilometre-challenge/"
+      },
+      {
+        "name": "Vera Christmas race",
+        "month": "December",
+        "distances": null,
+        "url": null,
+        "source": "https://euroweeklynews.com/2019/12/16/mojacars-el-bandido-runners-storm-vera-christmas-race-on-costa-almeria/"
+      },
+      {
+        "name": "Cross Mar de Pulpí",
+        "month": "March",
+        "distances": null,
+        "url": null,
+        "source": "https://www.euroweeklynews.com/2020/03/02/the-costa-almerias-el-bandido-runners-strike-again-at-the-vi-cross-mar-de-pulpi/"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Los Bandidos (formerly El Bandido Runners)",
+      "sport": "multi",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": "Per a March 2024 report: walk/jog/run Wednesdays on the 5 km Mojácar Paseo Marítimo; cycling group Tue, Thu & Sun; sea swimmers Wednesday afternoons. A 2020 report gave runs Wed & Sat 08:00 (09:00 in winter). Exact current times not confirmed.",
+      "meetingPoint": {
+        "name": "Mojácar Playa seafront (2020 report: Best Indalo Hotel)",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": "5 km promenade walk/jog/run, all speeds",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://euroweeklynews.com/2024/03/18/walk-run-cycle-swim-and-eat-cake/",
+      "note": "Founded June 2018 by Kevin Rowe; described in the English-language press as an expat club open to all ages, nationalities and abilities, residents and holidaymakers. Has grown from running into road cycling, sea swimming and triathlon. Has a Facebook page (URL not seen). Latest source is 2024 - confirm it is still active. Earlier schedule source: https://euroweeklynews.com/2020/06/29/expat-club-el-bandido-runners-celebrates-second-anniversary-in-spains-costa-almeria-holiday-resort-mojacar/"
+    },
+    {
+      "name": "Indalo Hash House Harriers (Costa Almería)",
+      "sport": "running",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": "Hashes on Sundays around 11:00 at rotating villages (Sorbas, Lubrín, Sopalmo, Vera, Albox etc.) per old postings; current schedule not confirmed",
+      "meetingPoint": null,
+      "distancePace": "Separate walkers' and runners' trails",
+      "social": "Meets at a village bar or square",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://euroweeklynews.com/2020/03/09/costa-almeria-indalo-hash-house-harriers-dressed-to-impress-for-international-womens-day/",
+      "note": "Newest sources found are from 2020 (about 20 hashers at a Lubrín meet, newcomers welcomed) plus undated English-language club postings on Angloinfo (https://angloinfo.com/costa-del-sol/discussions/sport-leisure). Could not confirm the chapter is still active in 2026."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Playa El Cantal",
+      "sand": "mixed",
+      "origin": "unknown",
+      "distanceKm": 3,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Busy Mojácar Playa beach; sources describe dark grey medium-grain sand, or gravel and sand.",
+      "source": "https://www.inspain.org/en/almeria/mojacar/beaches/el-cantal"
+    },
+    {
+      "name": "Playa de Macenas",
+      "sand": "mixed",
+      "origin": "natural",
+      "distanceKm": 5,
+      "lat": 37.0795,
+      "lon": -1.8517,
+      "wikipediaTitle": null,
+      "note": "Unspoilt, quiet beach of grey sand and rocks on the Carboneras road.",
+      "source": "https://www.inspain.org/en/almeria/mojacar/beaches/macenas"
+    },
+    {
+      "name": "Playa Marina de la Torre",
+      "sand": "mixed",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Listed among Mojácar's beaches and noted for water sports; sand type not confirmed.",
+      "source": "https://www.andalucia.com/mojacar/beaches"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 2711,
+      "period": "Jul 2026",
+      "status": "verified",
+      "note": "idealista: most expensive municipality in Almería province. Other portals are lower (RealAdvisor 2,327 €/m² Aug 2026; Fotocasa 1,888 €/m² for Mojácar Pueblo, Oct 2026). Read from a search summary of the idealista page.",
+      "source": "https://www.idealista.com/valoracion-de-inmuebles/almeria-provincia"
+    },
+    "rentPerSqmEur": {
+      "value": 10.3,
+      "period": "Jul 2026",
+      "status": "verified",
+      "note": "idealista figure quoted alongside the sale price for Mojácar; read from a search summary.",
+      "source": "https://www.idealista.com/valoracion-de-inmuebles/almeria-provincia"
+    },
+    "twoBedEur": {
+      "low": 170000,
+      "high": 240000,
+      "status": "estimate",
+      "note": "derived from 2,711 €/m² x 75 m²; village flats cheaper, beachfront dearer",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 240000,
+      "high": 340000,
+      "status": "estimate",
+      "note": "derived from 2,711 €/m² x 105 m²",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 700,
+      "high": 950,
+      "status": "estimate",
+      "note": "2-bed per month, derived from 10.3 €/m² x 75 m²; long-term supply in a holiday-let town is likely thin",
+      "source": null
+    },
+    "roomRentEur": {
+      "low": 300,
+      "high": 450,
+      "status": "estimate",
+      "note": "Rough guess; no source and very little room-rental market expected",
+      "source": null
+    },
+    "budget180kGbp": "Estimate: about €205,000 buys roughly 75 m² at the idealista average - a typical 2-bed apartment in Mojácar Playa, or something a little larger in the pueblo where other portals show lower prices.",
+    "listingLinks": [
+      {
+        "label": "Idealista - homes for sale in Mojácar",
+        "url": "https://www.idealista.com/en/venta-viviendas/mojacar-almeria/"
+      },
+      {
+        "label": "Idealista - long-term rentals in Mojácar",
+        "url": "https://www.idealista.com/en/alquiler-viviendas/mojacar-almeria/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A small resort municipality (about 7,600 registered residents) split between the hilltop pueblo and the beach strip about 3 km below.",
+    "internationalCommunity": "Strong English-speaking expat presence relative to its size: an English-language local press covers the town weekly, and the expat-founded Los Bandidos sports club and the regional hash both operate here.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "seasonal",
+    "seasonalityNote": "A beach-resort town; winter is quiet. What exactly closes was not verified.",
+    "remoteWork": "Sunny and affordable compared with the Málaga coast, but small, an hour from an airport, and no coworking space was found.",
+    "pros": [
+      "Confirmed English-speaking multi-sport club (run, road cycling, sea swim, triathlon)",
+      "Flat 5 km seafront promenade and quiet inland roads",
+      "'Bike Territory' cycling-tourism certification (2026)",
+      "A 2-bed apartment is realistic on the budget"
+    ],
+    "cons": [
+      "About an hour from Almería airport; UK flights not verified",
+      "Small and seasonal",
+      "No road-bike shop or running shop found",
+      "Beaches are grey sand/gravel rather than white or golden"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 6,
+      "rationale": "Quiet roads, the Bédar climb close by and a year-round climate, but only modest mountains nearby and no road-bike shop found."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "A flat 5 km promenade and an active social running club, but no track or shops documented."
+    },
+    "community": {
+      "value": 6,
+      "rationale": "One well-documented English-speaking multi-sport club plus a regional hash, though the latest sources are 2024 and 2020 respectively."
+    },
+    "beach": {
+      "value": 5,
+      "rationale": "Long, accessible beaches on the doorstep, but sources describe grey sand, gravel and rocks rather than golden sand."
+    },
+    "townLife": {
+      "value": 4,
+      "rationale": "A small resort town of under 8,000 with strong seasonality."
+    },
+    "accessibility": {
+      "value": 3,
+      "rationale": "Roughly an hour's drive to Almería airport, whose UK connectivity was not verified."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/El_pueblo_de_Moj%C3%A1car_-_compacto_-_panoramio.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/El_pueblo_de_Moj%C3%A1car_-_compacto_-_panoramio.jpg/960px-El_pueblo_de_Moj%C3%A1car_-_compacto_-_panoramio.jpg",
+    "width": 4320,
+    "height": 2432,
+    "credit": "INDALOMANIA",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_pueblo_de_Moj%C3%A1car_-_compacto_-_panoramio.jpg"
+  }
+}

@@ -1,0 +1,493 @@
+{
+  "id": "chania",
+  "name": "Chania",
+  "region": "Crete",
+  "country": "Greece",
+  "lat": 35.5138,
+  "lon": 24.018,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Chania",
+  "summary": "Chania is western Crete's main town: a Venetian harbour city of roughly 110,000 with the White Mountains (Lefka Ori) rising directly behind it, so long road climbs to Theriso and the Omalos plateau start almost from the door. The sporting scene is real but local-language: a road-running association that stages the Crete Marathon, a mountain-running club, two road-cycling teams and a handful of commercial bike-tour outfits; no confirmed English-speaking running or cycling club was found. UK flights are essentially seasonal, which is the main drawback for year-round living.",
+  "population": {
+    "value": 111375,
+    "year": 2021,
+    "source": null,
+    "note": null
+  },
+  "airport": {
+    "name": "Chania International Airport \"Ioannis Daskalogiannis\"",
+    "code": "CHQ",
+    "distanceKm": 14,
+    "driveMinutes": 25,
+    "ukFlights": "seasonal direct",
+    "source": "https://www.britishairways.com/content/en/tc/flights/greece/crete/chania",
+    "note": null
+  },
+  "cycling": {
+    "overview": "Chania is the base most visiting road cyclists choose on Crete (Edelweiss's Crete road-cycling guide says many riders pick Chania rather than Heraklion). The White Mountains sit immediately south: the Theriso gorge road climbs about 13 km from the edge of town, and the Omalos plateau (head of the Samaria Gorge) is a ~19 km climb from the foothills. West of town the coast road runs to Kissamos/Kastelli, and east to Souda Bay and the Akrotiri peninsula. Komoot lists 200+ road routes in the regional unit. Services for road riders are thinner than in Mallorca: forum reports say hire fleets are mostly hard-tail MTBs with road-bike hire 'a lot more limited'.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Theriso Gorge (from Chania)",
+        "distanceKm": 13,
+        "elevationGainM": 648,
+        "avgGradientPct": 5,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": 35.4056,
+        "lon": 23.9856,
+        "note": "Climbfinder: steepest 100 m at 11.6%, seven hairpins; climb starts on the southern edge of Chania. Coordinates are Theriso village (approximate).",
+        "source": "https://climbfinder.com/en/climbs/theriso-gorge-chania"
+      },
+      {
+        "name": "Omalos full climb (Omalos plateau / Samaria Gorge road)",
+        "distanceKm": 19.04,
+        "elevationGainM": 959,
+        "avgGradientPct": 5,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Figures from bikeclimbs.com 'Omalos full climb' (starts in Platanias municipality, south-west of Chania). PJAMM lists a longer 16.7 mi / 4.2% / 4,054 ft version from a lower start.",
+        "source": "https://bikeclimbs.com/climb/greece/region-of-crete/chania-regional-unit/municipality-of-platanias/omalos-full-climb"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sports Tours Hellas",
+        "type": "rental",
+        "note": "Site title: 'Bike rental & Bike tours in Chania, Crete'. Road-bike availability not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.sportstourshellas.com/",
+        "source": "https://www.sportstourshellas.com/"
+      },
+      {
+        "name": "Hellas Bike (Agia Marina)",
+        "type": "rental",
+        "note": "Guided bike-trekking and mountain-bike tours from a shopping centre in Agia Marina, west of Chania; MTB-focused.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.pinkbike.com/directory/6467/hellas-bike/"
+      },
+      {
+        "name": "Ride Around Chania",
+        "type": "rental",
+        "note": "Guided small-group city bike tours (leisure, not road riding).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.tripadvisor.co.uk/Attraction_Review-g189415-d33004246-Reviews-Ride_Around_Chania-Chania_Town_Chania_Prefecture_Crete.html"
+      }
+    ],
+    "groupRides": [
+      {
+        "name": "Talos and Kydon cycling teams (Chania)",
+        "schedule": null,
+        "note": "An older guest blog post on Cretan Wild says both local teams organise rides several days per week with male and female riders of all ages; current days/times not found.",
+        "source": "https://cretanwild.gr/blog/cycling-in-crete/"
+      }
+    ],
+    "events": [
+      {
+        "name": "Regional road race in Platanias (co-hosted by Cycling Club of Chania TALOS-ANEK Lines)",
+        "month": "May",
+        "note": "Reported for May 2025; a federation-style road race, not a gran fondo.",
+        "url": null,
+        "source": "https://www.discovercrete.com/blog/spring-cycling-tour-in-platanias"
+      }
+    ]
+  },
+  "running": {
+    "overview": "Road running is organised around the Chania Health Runners Association (S.D.Y.H.), which stages the Crete Marathon each April and a 5 km Night Run of Chania. Trail running is the stronger suit: the Arkalos mountain-running club maintains trails around Nerokourou and Malaxa just outside town and organises races in Sfakia, the mountaineering club EOS Chanion runs the Samaria Run at Omalos, and Komoot lists 340+ running trails in the region. No parkrun (parkrun does not operate in Greece). Running shops and promenade routes were not verified in this research pass.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [],
+    "trail": "Strong trail scene: Arkalos mountain-running club (trail maintenance at Nerokourou/Malaxa near Chania; Sfakia Vertical Run, Sfakia Aradena Trail, Sfakia Sky Marathon), EOS Chanion's Samaria Run at Omalos, and a Chania Trail Event (3rd edition reported). Guided trail runs are sold commercially by Cretan Wild.",
+    "tracks": [
+      {
+        "name": "National Sports Center of Chania",
+        "lat": null,
+        "lon": null,
+        "source": "https://crete-marathon.gr/wp-content/uploads/2025/06/proclamation_crete_marathon_2026_en.pdf"
+      }
+    ],
+    "events": [
+      {
+        "name": "Crete Marathon (Chania)",
+        "month": "April",
+        "distances": "42k/10k/5k/2.5k",
+        "url": "https://crete-marathon.gr/",
+        "source": "https://visitgreece.gr/events/sports/crete-marathon-2026/"
+      },
+      {
+        "name": "Night Run of Chania (Nychterinos Dromos Chanion)",
+        "month": null,
+        "distances": "5k",
+        "url": "https://sdyh.gr/",
+        "source": "https://runnermagazine.gr/wp-content/uploads/2024/11/prokiryxi-10oy-nychterinoy-dromoy-chanion-2024.docx.pdf"
+      },
+      {
+        "name": "Chania Trail Event",
+        "month": null,
+        "distances": null,
+        "url": null,
+        "source": "https://tornosnews.gr/en/featured/chania-in-the-spotlight-with-the-3rd-chania-trail-event-and-a-boost-to-sports-to.html"
+      },
+      {
+        "name": "Samaria Run (Omalos)",
+        "month": null,
+        "distances": "includes a 7k Omalos Run",
+        "url": "https://www.eoshanion.gr/en/",
+        "source": "https://www.eoshanion.gr/en/samaria-run-information/rules-omalos-run-7km"
+      },
+      {
+        "name": "Sfakia Vertical Run (Loutro to Anopoli)",
+        "month": "October",
+        "distances": null,
+        "url": null,
+        "source": "https://athletopia.com/?p=7129"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Syllogos Dromeon Ygeias Chanion (S.D.Y.H.) - Chania Health Runners Association",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://sdyh.gr/",
+      "source": "https://runnermagazine.gr/wp-content/uploads/2024/11/prokiryxi-10oy-nychterinoy-dromoy-chanion-2024.docx.pdf",
+      "note": "Organiser of the Crete Marathon (since 2015) and the Night Run of Chania. Training schedule not found; club site could not be fetched."
+    },
+    {
+      "name": "Arkalos mountain running club (Chania)",
+      "sport": "trail",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.argophilia.com/news/arkalos-mountain-running-club-environmental-cleanup/248968/",
+      "note": "Chania-based club promoting mountain running; does trail clean-ups around Nerokourou and Malaxa and organises the Sfakia Vertical Run and Sfakia Aradena Trail. Regular group-run days/times not confirmed."
+    },
+    {
+      "name": "Cycling Club of Chania TALOS - ANEK Lines",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.discovercrete.com/blog/spring-cycling-tour-in-platanias",
+      "note": "Co-hosted a regional road race in Platanias in May 2025. An older Cretan Wild blog post says the Talos team runs organised rides several days a week; current schedule not found."
+    },
+    {
+      "name": "Kydon cycling team (Chania)",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://cretanwild.gr/blog/cycling-in-crete/",
+      "note": "Named alongside Talos in an older (c. 2020-era) guest blog post as organising rides several days per week with riders of all ages; verify it is still active."
+    },
+    {
+      "name": "Orizontas sports club (Chania)",
+      "sport": "multi",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://crete.direct/cs/news/flashnews-432790",
+      "note": "A June 2026 news item reports a Chania athlete finishing a half-iron triathlon representing this club; whether it has a triathlon section is unconfirmed. No dedicated Chania triathlon club was found."
+    },
+    {
+      "name": "EOS Chanion (Greek Mountaineering Club of Chania)",
+      "sport": "other",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.eoshanion.gr/en/",
+      "source": "https://www.eoshanion.gr/en/samaria-run-information/rules-omalos-run-7km",
+      "note": "Mountaineering/hiking association; organises the Samaria Run trail race and a programme of hikes. Site has an English section, but language of club outings not confirmed."
+    },
+    {
+      "name": "Happy Wanderers of Crete",
+      "sport": "other",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Sunday walks (time not stated)",
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": "Walk followed by lunch at a taverna",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.youroverseashome.com/articles/your-home-from-home-in-chania-greece/",
+      "note": "Hiking (not running) group described in an expat-oriented article about Chania; the same article names the Facebook groups 'Living in Chania' and 'Expats in Chania/Crete' as the main expat hubs."
+    },
+    {
+      "name": "Cretan Wild",
+      "sport": "trail",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://cretanwild.gr/",
+      "source": "https://www.airbnb.com/experiences/3863244",
+      "note": "Outdoor guiding company; an Airbnb 'Run through Chania's streets and beaches' experience is led by an ultra runner who also leads trail runs with Cretan Wild. Website and listing are in English but guiding language was not explicitly confirmed."
+    },
+    {
+      "name": "Sports Tours Hellas",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.sportstourshellas.com/",
+      "source": "https://www.sportstourshellas.com/",
+      "note": "Bike rental and bike tours in Chania; road-specific guided rides not confirmed."
+    },
+    {
+      "name": "Hellas Bike (Agia Marina)",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.pinkbike.com/directory/6467/hellas-bike/",
+      "note": "Guided bike-trekking and mountain-bike tours, ~9 km west of Chania; MTB rather than road."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Nea Chora",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": 1,
+      "lat": 35.5133,
+      "lon": 24.0056,
+      "wikipediaTitle": null,
+      "note": "Town beach just west of the old harbour. NOT verified against a source in this research pass (general knowledge).",
+      "source": null
+    },
+    {
+      "name": "Chrissi Akti (Golden Beach)",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": 3,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Sandy suburban beach west of town. NOT verified against a source in this research pass (general knowledge).",
+      "source": null
+    },
+    {
+      "name": "Agii Apostoli",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": 4,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Sheltered sandy coves and a pine park west of town. NOT verified against a source in this research pass (general knowledge).",
+      "source": null
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 3102,
+      "period": "Q2 2026",
+      "status": "estimate",
+      "note": "Spitogatos average asking sale price for the Chania REGIONAL UNIT (wider than the municipality; highest in Crete), as reported by Proto Thema. Municipality-level figure not found; Spitogatos pages could not be fetched.",
+      "source": "https://en.protothema.gr/2026/08/19/housing-how-much-prices-have-risen-on-the-greek-islands-crete-leads-with-50-over-five-years/"
+    },
+    "rentPerSqmEur": {
+      "value": 12,
+      "period": "2026",
+      "status": "estimate",
+      "note": "LOW CONFIDENCE. No published average found. Rough midpoint of a small sample of Spitogatos asking rents for flats in Chania seen in search results (about 8-16 EUR/m2/month excluding outliers).",
+      "source": "https://www.spitogatos.gr/en/to_rent-apartments/center-chania"
+    },
+    "twoBedEur": {
+      "low": 190000,
+      "high": 280000,
+      "status": "estimate",
+      "note": "Derived: ~75 m2 at ~3,100 EUR/m2 (regional-unit asking average) = ~233,000, +/- 20%.",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 265000,
+      "high": 390000,
+      "status": "estimate",
+      "note": "Derived: ~105 m2 at ~3,100 EUR/m2 = ~326,000, +/- 20%.",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 700,
+      "high": 1100,
+      "status": "estimate",
+      "note": "2-bed per month, derived from the low-confidence ~12 EUR/m2 rent estimate x 75 m2. Summer short-let pressure can make year-round lets scarce.",
+      "source": null
+    },
+    "roomRentEur": {
+      "low": 350,
+      "high": 500,
+      "status": "estimate",
+      "note": "Derived as roughly 45% of the 2-bed rent estimate; no direct source.",
+      "source": null
+    },
+    "budget180kGbp": "Estimate: at the ~3,100 EUR/m2 regional asking average, ~205,000 EUR buys roughly 65 m2 - a 1-bed or compact 2-bed apartment in or near Chania town; larger or sea-view homes at this budget mean older stock or moving inland/away from the coast.",
+    "listingLinks": [
+      {
+        "label": "Spitogatos - apartments to rent in Chania centre",
+        "url": "https://www.spitogatos.gr/en/to_rent-apartments/center-chania"
+      },
+      {
+        "label": "Spitogatos - homes to rent in Chania prefecture",
+        "url": "https://www.spitogatos.gr/en/to_rent-homes/prefecture-chania"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A working regional city with a university presence and a heavily visited Venetian old town; livelier year-round than a pure resort, but far smaller and more seasonal than Palma.",
+    "internationalCommunity": "There is a visible expat community: an expat-oriented article cites the Facebook groups 'Living in Chania' (~10,000 members) and 'Expats in Chania/Crete' (~5,900 members) and a Sunday hiking group, 'Happy Wanderers of Crete'. No English-speaking running or cycling club was found.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "mixed",
+    "seasonalityNote": "The town itself functions year-round, but direct UK flights are largely April-October and beach-resort strips west of town wind down in winter (not verified in detail in this pass).",
+    "remoteWork": null,
+    "pros": [
+      "White Mountains climbs (Theriso, Omalos) start from the edge of town",
+      "Strong trail-running scene and an established April marathon",
+      "Sizeable expat community with active Facebook groups",
+      "Highest-demand property market in Crete, but still cheaper per m2 than Palma"
+    ],
+    "cons": [
+      "No confirmed English-speaking running or cycling club; clubs are Greek-language and schedules are not published in English",
+      "Direct UK flights appear to be seasonal (April-October)",
+      "Road-bike hire and road-specific services are limited compared with Mallorca",
+      "Most expensive regional unit in Crete for property; asking prices up sharply over five years"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 7,
+      "rationale": "Long 13-19 km mountain climbs from the door and quiet interior roads, but thin road-cycling services and no visiting-rider scene comparable to Mallorca."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Good trail running, an established marathon and a road-running association, but no parkrun and promenade/track provision was not verified."
+    },
+    "community": {
+      "value": 3,
+      "rationale": "Several local clubs exist but none is confirmed English-speaking; the international element is general expat groups and a hiking group, so openness to English speakers is unknown rather than poor."
+    },
+    "beach": {
+      "value": 7,
+      "rationale": "Sandy golden town beaches within 1-4 km of the centre (from general knowledge, not source-verified in this pass)."
+    },
+    "townLife": {
+      "value": 7,
+      "rationale": "Attractive, lively harbour city of ~110k with year-round life, though markedly seasonal compared with Palma."
+    },
+    "accessibility": {
+      "value": 5,
+      "rationale": "Airport ~14 km away, but direct UK flights are seasonal; winter travel generally means connecting via Athens."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Aerial_view_of_the_Old_Venetian_Harbour_in_Chania%2C_Greece.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Aerial_view_of_the_Old_Venetian_Harbour_in_Chania%2C_Greece.jpg/960px-Aerial_view_of_the_Old_Venetian_Harbour_in_Chania%2C_Greece.jpg",
+    "width": 5464,
+    "height": 3640,
+    "credit": "dronepicr",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Old_Venetian_Harbour_in_Chania,_Greece.jpg"
+  }
+}

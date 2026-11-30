@@ -1,0 +1,206 @@
+{
+  "id": "fontane-bianche",
+  "name": "Fontane Bianche",
+  "region": "Sicily",
+  "country": "Italy",
+  "lat": 36.964,
+  "lon": 15.213,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Fontane Bianche",
+  "summary": "A beach frazione of Siracusa about 15 km south of the city, made up largely of holiday villas around a sandy bay. It works as a quiet base for coastal rides toward Avola and the Avola Antica hairpins, but it has no sporting clubs or services of its own and is assumed to be very seasonal. Most facts for this place were inherited from Siracusa because the search budget ran out.",
+  "population": null,
+  "airport": {
+    "name": "Catania-Fontanarossa Airport",
+    "code": "CTA",
+    "distanceKm": null,
+    "driveMinutes": null,
+    "ukFlights": null,
+    "source": null,
+    "note": null
+  },
+  "cycling": {
+    "overview": "Komoot lists a roughly 62 km / 750 m loop from Fontane Bianche taking in the hairpins to Avola Antica, and a 39.6 km / 670 m \"Descent to Avola\" loop from neighbouring Cassibile. Riding is rolling coast and Hyblaean foothills; shops, rental and any clubs are in Siracusa.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Hairpins to Avola Antica (from Avola)",
+        "distanceKm": 7,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "About 7 km of regular gradient up to the old town site above Avola; used in Komoot loops such as about 62 km / 750 m from Fontane Bianche.",
+        "source": "https://www.komoot.com/guide/628156/cycling-around-avola"
+      },
+      {
+        "name": "Montagna from Avola",
+        "distanceKm": 9,
+        "elevationGainM": null,
+        "avgGradientPct": 4.9,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder Siracusa region list: 5.6 mi at 4.9%.",
+        "source": "https://climbfinder.com/us/regions/siracusa"
+      }
+    ],
+    "places": [],
+    "groupRides": [],
+    "events": []
+  },
+  "running": {
+    "overview": "No running infrastructure, clubs or events specific to Fontane Bianche were found; the track and coastal path are in Siracusa.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [],
+    "trail": null,
+    "tracks": [],
+    "events": []
+  },
+  "clubs": [
+    {
+      "name": "Sicily Sport Tours",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://wanderlog.com/place/details/4696365/sicily-sport-tours",
+      "note": "Siracusa bike rental/tour business; reviewers report hiring a road bike for a week and praise the equipment. Languages not confirmed. Based in Siracusa, not Fontane Bianche."
+    },
+    {
+      "name": "SiracusAtletica",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://calendario.fidal.it/files/IN%20PISTA%202024.pdf",
+      "note": "FIDAL athletics club (code SR248) that organises track meets in Siracusa. No amateur training schedule or contact details found. Placeolum (Palazzolo Acreide) also appears in FIDAL results. Based in Siracusa."
+    }
+  ],
+  "beaches": [],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 1338,
+      "period": "Jul 2026",
+      "status": "estimate",
+      "note": "Wikicasa ZONE figure for Cassibile / Fontane Bianche (asking, +35% y/y), not immobiliare.it (its page could not be opened). Caasa cites OMI zone averages of about 1,049 (apartments) and 1,757 (detached houses) for Fontane Bianche. Siracusa city average about 1,342 (idealista Q3 2026).",
+      "source": "https://www.wikicasa.it/quotazione-immobili/siracusa/zona-cassibile-fontane-bianche/"
+    },
+    "rentPerSqmEur": {
+      "value": 8.52,
+      "period": "Jul 2026",
+      "status": "estimate",
+      "note": "Wikicasa zone figure for Cassibile / Fontane Bianche. The stock is mostly holiday homes, so year-round lets may be scarce and summer lets priced very differently.",
+      "source": "https://www.wikicasa.it/quotazione-immobili/siracusa/zona-cassibile-fontane-bianche/"
+    },
+    "twoBedEur": {
+      "low": 85000,
+      "high": 115000,
+      "status": "estimate",
+      "note": "Derived: ~75 m² x €/m² asking figure, +/-15%",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 119000,
+      "high": 162000,
+      "status": "estimate",
+      "note": "Derived: ~105 m² x €/m² asking figure, +/-15%",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 540,
+      "high": 730,
+      "status": "estimate",
+      "note": "2-bed per month; derived: ~75 m² x €/m²/month, +/-15%.",
+      "source": null
+    },
+    "roomRentEur": {
+      "low": 270,
+      "high": 400,
+      "status": "estimate",
+      "note": "Rough derivation only (about half of a derived 2-bed rent); no room-rent source was found",
+      "source": null
+    },
+    "budget180kGbp": "Estimate: at about EUR 1,340/m² (zone asking average), EUR 205,000 notionally buys around 150 m²; in practice that points to a small detached or terraced holiday villa (detached-house values run nearer EUR 1,750/m², so about 115 m²) or a large apartment.",
+    "listingLinks": [
+      {
+        "label": "Caasa — apartments for sale, Siracusa zona Fontane Bianche",
+        "url": "https://www.caasa.it/siracusa/siracusa-zona-fontane-bianche/appartamento/in-vendita.html"
+      },
+      {
+        "label": "Immobiliare.it — homes for sale in Siracusa",
+        "url": "https://www.immobiliare.it/vendita-case/siracusa/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A holiday-home settlement, not a town (editorial judgement).",
+    "internationalCommunity": "None identified.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "seasonal",
+    "seasonalityNote": "Not verified by a source in this session; a beach frazione of holiday villas should be assumed largely shut outside summer.",
+    "remoteWork": "Only for those wanting isolation; services and company are in Siracusa.",
+    "pros": [
+      "Low prices for a villa near a sandy bay",
+      "Quiet coastal roads toward Avola and Hyblaean foothill climbs",
+      "Siracusa within a short drive"
+    ],
+    "cons": [
+      "No clubs, shops or sporting services of its own",
+      "Assumed highly seasonal",
+      "Car-dependent",
+      "Beach details not verified in this session"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 6,
+      "rationale": "Same rolling terrain as Siracusa with quieter roads and the Avola Antica hairpins nearby; no services on site."
+    },
+    "running": {
+      "value": 4,
+      "rationale": "Nothing specific found; you would run local roads and drive to Siracusa for track or company."
+    },
+    "community": null,
+    "beach": null,
+    "townLife": {
+      "value": 2,
+      "rationale": "Holiday settlement with little year-round life."
+    },
+    "accessibility": null
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Siracusa_fontane_bianche.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Siracusa_fontane_bianche.jpg/960px-Siracusa_fontane_bianche.jpg",
+    "width": 1024,
+    "height": 768,
+    "credit": "fab.",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siracusa_fontane_bianche.jpg"
+  }
+}

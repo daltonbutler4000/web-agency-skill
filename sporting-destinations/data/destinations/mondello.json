@@ -1,0 +1,382 @@
+{
+  "id": "mondello",
+  "name": "Mondello",
+  "region": "Sicily",
+  "country": "Italy",
+  "lat": 38.2,
+  "lon": 13.325,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Mondello",
+  "summary": "Palermo's Liberty-era seaside suburb, on a sandy bay between Monte Pellegrino and Monte Gallo, with the Favorita park (and its parkrun) between it and the city. It gives beach living with a big city about 10 km away, but it is seasonal in feel and is Palermo's most expensive zone. Sporting community is the same as Palermo's; the half marathon, a 6-hour ultra and the Mondello Cup triathlon all start here.",
+  "population": null,
+  "airport": {
+    "name": "Palermo Falcone-Borsellino Airport (Punta Raisi)",
+    "code": "PMO",
+    "distanceKm": null,
+    "driveMinutes": null,
+    "ukFlights": null,
+    "source": "https://www.kayak.co.uk/flight-routes/United-Kingdom-GB0/Palermo-Punta-Raisi-PMO.direct.ksp",
+    "note": null
+  },
+  "cycling": {
+    "overview": "Monte Pellegrino is the home climb, and the coast road via Addaura runs at its foot toward Palermo. West, Komoot loops go via Sferracavallo to Capaci and Carini. The Favorita park offers traffic-light riding toward the city. Rental and guided rides come from Palermo operators (Sicicla runs coast / Mondello / Favorita tours).",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Monte Pellegrino (Belvedere, from Arenella)",
+        "distanceKm": 9.8,
+        "elevationGainM": 409,
+        "avgGradientPct": 4.2,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": 38.166,
+        "lon": 13.354,
+        "note": "Climbfinder: steepest 100 m 7.8%, 13 hairpins, some cobbled sections; rated 3rd category. Coordinates are the approximate summit area.",
+        "source": "https://climbfinder.com/en/climbs/belvedere-di-monte-pellegrino-arenella"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sicicla (road bike rental and tours, Palermo)",
+        "type": "rental",
+        "note": "Based in central Palermo; runs Palermo coast, Mondello and Favorita rides",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.sicicla.com/",
+        "source": "https://www.sicicla.com/excursions/the-coast-of-palermo-mondello-and-the-favorita-park/"
+      }
+    ],
+    "groupRides": [],
+    "events": []
+  },
+  "running": {
+    "overview": "Flat seafront running along the bay (Komoot loops of about 3.4 km and 6 km), rugged trails in the Capo Gallo reserve, and wooded paths in the Favorita with a Saturday parkrun. The Palermo International Half Marathon starts from Mondello.",
+    "shops": [],
+    "parkruns": [
+      {
+        "name": "Favorita parkrun",
+        "url": "https://www.parkrun.it/favorita/",
+        "lat": null,
+        "lon": null,
+        "source": "https://www.parkrun.it/favorita/"
+      }
+    ],
+    "coastalRoutes": [
+      {
+        "name": "Mondello beach / seafront loop",
+        "distanceKm": 6,
+        "note": "Flat seafront loop; a shorter 3.4 km version is also listed (user-made Komoot routes)",
+        "source": "https://www.komoot.com/guide/3528627/running-trails-around-palermo"
+      },
+      {
+        "name": "Mondello seafront loop from Capo Gallo reserve",
+        "distanceKm": 6.35,
+        "note": "Rated moderate on Komoot",
+        "source": "https://www.komoot.com/guide/163673/running-trails-around-nature-reserve-capo-gallo"
+      }
+    ],
+    "trail": "Monte Gallo Semaforo loop from Mondello: about 9.6 km with significant elevation gain on rugged coastal paths (Komoot).",
+    "tracks": [],
+    "events": [
+      {
+        "name": "Palermo International Half Marathon",
+        "month": "October",
+        "distances": "21k",
+        "url": "https://www.finishers.com/en/event/semi-marathon-de-palerme",
+        "source": "https://www.finishers.com/en/event/semi-marathon-de-palerme"
+      },
+      {
+        "name": "6 ore di Mondello (ultramarathon, ASD Palermo Running)",
+        "month": null,
+        "distances": "6-hour",
+        "url": "https://www.balarm.it/eventi/6-ore-di-mondello-ultramaratona-podistica-con-l-asd-palermo-running-95315",
+        "source": "https://www.balarm.it/eventi/6-ore-di-mondello-ultramaratona-podistica-con-l-asd-palermo-running-95315"
+      },
+      {
+        "name": "Vivicittà Palermo (Parco della Favorita)",
+        "month": null,
+        "distances": null,
+        "url": "https://www.blogsicilia.it/palermo/anche-tre-over-80-vivicitta-gara-finita-riapre-parco-favorita/1246955/",
+        "source": "https://www.blogsicilia.it/palermo/anche-tre-over-80-vivicitta-gara-finita-riapre-parco-favorita/1246955/"
+      },
+      {
+        "name": "Mondello Cup (sprint triathlon, Now Team ASD)",
+        "month": null,
+        "distances": "sprint triathlon",
+        "url": "https://livesicilia.it/mondello-cup-gara-triathlon-palermo/",
+        "source": "https://livesicilia.it/mondello-cup-gara-triathlon-palermo/"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "parkrun Palermo (Foro Italico, Favorita and Uditore events)",
+      "sport": "running",
+      "community": "mixed",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "Italian",
+        "English"
+      ],
+      "visitorsWelcome": true,
+      "cost": "free",
+      "meetings": "Sat 09:00 (all three events)",
+      "meetingPoint": {
+        "name": "Foro Italico (Foro Umberto I) / Parco della Favorita (Viale Rocca) / Parco Uditore",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": "5 km, all paces",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.parkrun.it/",
+      "source": "https://greatruns.com/sicily-parkrun-palermo/",
+      "note": "English: a parkrun-tourist visitor report (c. 2023, parkruntourist.substack.com) says the run director spoke very good English and gave the briefing in English then Italian; it was not possible to pin down which of the three events, and fields are small. Still active in 2026: Foro Italico has a UK club visit report dated 14 Mar 2026 and a 31 Oct 2026 listing; Uditore and Favorita appear in a 2026 Italian race calendar. The official parkrun.it pages could not be opened from this session, so re-check before travelling."
+    },
+    {
+      "name": "ASD Palermo Running",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.balarm.it/eventi/6-ore-di-mondello-ultramaratona-podistica-con-l-asd-palermo-running-95315",
+      "note": "Organiser of the \"6 ore di Mondello\" ultramarathon (start at the former Charleston lido, Mondello). No training schedule found."
+    },
+    {
+      "name": "Now Team ASD",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://livesicilia.it/mondello-cup-gara-triathlon-palermo/",
+      "note": "Organises the Mondello Cup sprint triathlon (8th edition in 2024); runs a triathlon project with ASD podistica H13.30 and Waterpolo Palermo. No training schedule found."
+    },
+    {
+      "name": "Extrema A.S.D.",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.balarm.it/eventi/eventi-sportivi-e-giochi/triathlon-olimpico-citta-di-palermo-doppia-gara-e-tante-emozioni-a-mondello-75541",
+      "note": "Organiser of the Triathlon Olimpico Città di Palermo at Mondello; the sources found are several years old."
+    },
+    {
+      "name": "Aruncina Runclub",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": "Wednesdays (time and place not stated in source)",
+      "meetingPoint": null,
+      "distancePace": "easy runs, beginner-friendly",
+      "social": "Social run crew combining sport and local culture; took part in the Wings for Life run (2025)",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.balarm.it/news/training-club-is-the-new-social-palermo-il-fitness-e-il-ritorno-al-reale-delle-community-160062",
+      "note": "Described as founded so that anyone can approach running in a relaxed way. Language not stated (Italian assumed, unconfirmed). Article undated; check the club Instagram for current details."
+    },
+    {
+      "name": "Trail Running - Palermo (Strava club)",
+      "sport": "trail",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "free",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/trailrunning",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/trailrunning",
+      "note": "About 85 members, open to join on Strava; language and meeting details not seen."
+    },
+    {
+      "name": "Sicicla (Sicicla Ecotourism)",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": {
+        "name": "Rental store, Discesa dei Giudici, Palermo",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.sicicla.com/",
+      "source": "https://www.sicicla.com/excursions/the-coast-of-palermo-mondello-and-the-favorita-park/",
+      "note": "Road bike rental (alloy and full-carbon; a booking-platform listing showed about EUR 60/day for carbon) plus guided and self-guided tours incl. Palermo coast, Mondello, Favorita and Monte Pellegrino MTB. Tour language not confirmed here."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Mondello",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": 0,
+      "lat": 38.201,
+      "lon": 13.324,
+      "wikipediaTitle": "Mondello",
+      "note": "Long bay beach in front of the village; described by visitors as beautiful but very chaotic in July and August. Sand colour was not confirmed by a source in this session.",
+      "source": "https://www.komoot.com/highlight/2178310"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 2387,
+      "period": "Jul 2026",
+      "status": "estimate",
+      "note": "Wikicasa zone figure for Mondello / Addaura / Capo Gallo (asking price, +18% y/y, the dearest zone in Palermo). Not an immobiliare.it figure: the immobiliare.it zone page could not be opened. Palermo municipality average is about 1,565 (Immobiliare.it Insights, H1 2026). RealAdvisor gives about 1,679 for Via Partanna Mondello (Sep 2026).",
+      "source": "https://www.wikicasa.it/quotazione-immobili/palermo/zona-mondello-addaura-capo-gallo/"
+    },
+    "rentPerSqmEur": {
+      "value": 9.7,
+      "period": "H1 2026",
+      "status": "estimate",
+      "note": "Palermo MUNICIPALITY figure (Immobiliare.it Insights via La Sicilia); no zone-level rent for Mondello was found. Mondello long lets are likely dearer and many homes are let seasonally.",
+      "source": "https://www.lasicilia.it/news/economia/3072003/mattone-in-sicilia-palermo-spinge-sull-acceleratore-catania-frena-tra-stasi-dei-prezzi-e-calo-dei-volumi.html"
+    },
+    "twoBedEur": {
+      "low": 152000,
+      "high": 206000,
+      "status": "estimate",
+      "note": "Derived: ~75 m² x €/m² asking figure, +/-15%",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 213000,
+      "high": 288000,
+      "status": "estimate",
+      "note": "Derived: ~105 m² x €/m² asking figure, +/-15%",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 620,
+      "high": 840,
+      "status": "estimate",
+      "note": "2-bed per month; derived: ~75 m² x €/m²/month, +/-15%. Uses the Palermo municipality rent figure; Mondello itself is likely higher.",
+      "source": null
+    },
+    "roomRentEur": {
+      "low": 310,
+      "high": 460,
+      "status": "estimate",
+      "note": "Rough derivation only (about half of a derived 2-bed rent); no room-rent source was found",
+      "source": null
+    },
+    "budget180kGbp": "Estimate: at about EUR 2,390/m² (zone asking average), EUR 205,000 buys roughly 85 m², i.e. a modest 2-bed apartment in the Mondello / Partanna / Addaura area rather than a villa; cheaper per m² toward Partanna.",
+    "listingLinks": [
+      {
+        "label": "Immobiliare.it — homes for sale in Palermo (filter by Mondello zone)",
+        "url": "https://www.immobiliare.it/vendita-case/palermo/"
+      },
+      {
+        "label": "Wikicasa — Mondello, Addaura, Capo Gallo price report",
+        "url": "https://www.wikicasa.it/quotazione-immobili/palermo/zona-mondello-addaura-capo-gallo/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A beach suburb rather than a town: busy with Palermitans in summer and at weekends, much quieter in winter; the city proper supplies the culture.",
+    "internationalCommunity": "No distinct international community identified; see Palermo.",
+    "dining": "Seafront fish restaurants and summer lidos (editorial judgement, not sourced).",
+    "coworking": [],
+    "seasonality": "mixed",
+    "seasonalityNote": "Residential year-round as part of Palermo, but beach clubs and much of the bustle are summer-only (editorial judgement).",
+    "remoteWork": "Workable as a base if you are happy to go into Palermo for coworking and company; no coworking found in Mondello itself.",
+    "pros": [
+      "Sandy bay on the doorstep",
+      "Monte Pellegrino, Capo Gallo trails and the Favorita parkrun close by",
+      "Big-city services about 10 km away",
+      "Hosts the half marathon start, a 6-hour ultra and a sprint triathlon"
+    ],
+    "cons": [
+      "Palermo's most expensive zone",
+      "Very crowded in July and August, quiet in winter",
+      "No English-speaking club confirmed",
+      "Traffic on the roads into the city"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 6,
+      "rationale": "Monte Pellegrino from the door and coast roads west, but traffic and the lack of a visible road scene keep it well below Palma."
+    },
+    "running": {
+      "value": 7,
+      "rationale": "Seafront, Capo Gallo trails and Favorita parkrun nearby; clubs and track are Palermo's."
+    },
+    "community": {
+      "value": 4,
+      "rationale": "Same as Palermo: parkrun and commercial tours are the only confirmed English-friendly options."
+    },
+    "beach": {
+      "value": 8,
+      "rationale": "A long sandy bay at the door; marked down for summer crowding."
+    },
+    "townLife": {
+      "value": 6,
+      "rationale": "Seasonal suburb feel, rescued by having Palermo next door."
+    },
+    "accessibility": {
+      "value": 8,
+      "rationale": "Palermo airport is on the same (west) side of the city; winter UK frequency not confirmed."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Il_golfo_di_Mondello.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Il_golfo_di_Mondello.jpg/960px-Il_golfo_di_Mondello.jpg",
+    "width": 2738,
+    "height": 1740,
+    "credit": "Andrea Calcagno from PALERMO, Italia",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il_golfo_di_Mondello.jpg"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "quartu-sant-elena",
+  "name": "Quartu Sant'Elena",
+  "region": "Sardinia",
+  "country": "Italy",
+  "lat": 39.241,
+  "lon": 9.183,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Quartu Sant'Elena",
+  "summary": "Quartu Sant'Elena is the large residential neighbour of Cagliari, sharing the eastern end of Poetto beach and noticeably cheaper per square metre than the capital. It works as a base for the same running and riding as Cagliari, with the coast road east towards Villasimius on the doorstep; no Quartu-specific clubs were confirmed.",
+  "population": null,
+  "airport": {
+    "name": "Cagliari Elmas Airport",
+    "code": "CAG",
+    "distanceKm": 15,
+    "driveMinutes": 25,
+    "ukFlights": null,
+    "source": "https://www.unionesarda.it/en/sardinia/flights-from-cagliari-this-winter-paris-and-geneva-among-the-new-arrivals-drp0uv9f",
+    "note": null
+  },
+  "cycling": {
+    "overview": "Shares the Cagliari riding area: flat lagoon and seafront roads, the coast road east towards Villasimius, and the Sette Fratelli hills reached via the SS125 towards Burcei (a Komoot route from Quartu climbs that way). Research was cut short by the session web-search limit, so this section is incomplete.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "SS125 towards Burcei / Sette Fratelli",
+        "distanceKm": null,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Komoot lists a ride from Quartu via the SS125 towards Burcei (about 12 km with 740 m of ascent, user-generated data); exact climb profile not confirmed.",
+        "source": "https://www.komoot.com/guide/3253110/road-cycling-routes-in-monti-dei-sette-fratelli"
+      }
+    ],
+    "places": [],
+    "groupRides": [],
+    "events": [
+      {
+        "name": "Ride for Women",
+        "month": null,
+        "note": "Charity cycle ride between Cagliari and Quartu.",
+        "url": null,
+        "source": "https://www.unionesarda.it/en/sardinia/a-cycle-ride-between-cagliari-and-quartu-against-violence-against-women-v6bfmrog"
+      }
+    ]
+  },
+  "running": {
+    "overview": "The Poetto seafront continues into Quartu as far as Margine Rosso, and a Komoot loop follows the Terramaini canal from Quartu. Clubs and events are essentially those of Cagliari next door. No parkrun was found in Sardinia.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Poetto di Quartu seafront",
+        "distanceKm": null,
+        "note": "Eastern end of the 8 km Poetto beach, which passes into Quartu at Margine Rosso.",
+        "source": "https://siviaggia.it/idee-di-viaggio/sardegna-migliori-spiagge-vicino-cagliari/244799/"
+      },
+      {
+        "name": "Terramaini canal loop from Quartu",
+        "distanceKm": 13.2,
+        "note": "Komoot loop run along the canal.",
+        "source": "https://www.komoot.com/smarttour/e1270934681/at-the-terramaini-canal-from-quartu-sant-elena-loop-run"
+      }
+    ],
+    "trail": null,
+    "tracks": [],
+    "events": []
+  },
+  "clubs": [
+    {
+      "name": "Suncity RunClub",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": "Sunday mornings (exact time and place not stated in the source)",
+      "meetingPoint": null,
+      "distancePace": "About 5 km, open to all; the group keeps to the pace of the slowest runner",
+      "social": "Stretching, cool-down and refreshments after the run",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.unionesarda.it/en/sardinia/suncity-runclub-the-running-community-taking-cagliari-by-storm-e77crp8h",
+      "note": "Informal community founded by two young people from Cagliari; no English-language operation confirmed, Instagram handle not retrieved. Based in neighbouring Cagliari; listed here as the nearest open social run."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Poetto (Quartu end / Margine Rosso)",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": 3,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": "Poetto",
+      "note": "Quartu's share of the long Poetto sand beach.",
+      "source": "https://siviaggia.it/idee-di-viaggio/sardegna-migliori-spiagge-vicino-cagliari/244799/"
+    },
+    {
+      "name": "Mari Pintau",
+      "sand": "pebble",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "\"Painted sea\": pebbly and rocky seabed, good for snorkelling, on the coast road towards Villasimius.",
+      "source": "https://www.spiagge.it/magazine/migliori-spiagge-cagliari/"
+    },
+    {
+      "name": "Cala Regina",
+      "sand": "pebble",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Wild cove of pebbles and rock, quoted as about 27 km from Cagliari.",
+      "source": "https://siviaggia.it/idee-di-viaggio/sardegna-migliori-spiagge-vicino-cagliari/244799/"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 2081,
+      "period": "Jul 2026",
+      "status": "estimate",
+      "note": "RealAdvisor model estimate (apartments 1,837, houses 2,250 EUR/m2); the immobiliare.it page for Quartu could not be retrieved. mercato-immobiliare.info shows apartment zones from about 1,610 (Sant'Andrea) to 3,015 EUR/m2 (Margine Rosso).",
+      "source": "https://realadvisor.it/it/mercato-immobiliare/comune-quartu-sant-elena-it"
+    },
+    "rentPerSqmEur": {
+      "value": 12,
+      "period": "Jul 2026",
+      "status": "estimate",
+      "note": "Derived from RealAdvisor apartment rent of 144 EUR/m2/year; not an immobiliare.it figure.",
+      "source": "https://realadvisor.it/it/mercato-immobiliare/comune-quartu-sant-elena-it"
+    },
+    "twoBedEur": {
+      "low": 121000,
+      "high": 226000,
+      "status": "estimate",
+      "note": "75 m2 at the zone range 1,610-3,015 EUR/m2; about 138,000-156,000 at the average.",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 169000,
+      "high": 317000,
+      "status": "estimate",
+      "note": "105 m2 at the same range.",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 800,
+      "high": 1050,
+      "status": "estimate",
+      "note": "2-bed per month from about 12 EUR/m2; RealAdvisor average apartment rent 1,017 EUR/month.",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate: about EUR 205,000 buys roughly 100 m2 at the Quartu average, i.e. a 3-bed flat in the town or a 2-bed nearer the sea at Margine Rosso.",
+    "listingLinks": [
+      {
+        "label": "Immobiliare.it - homes for sale in Quartu Sant'Elena",
+        "url": "https://www.immobiliare.it/vendita-case/cagliari-provincia/quartu/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": null,
+    "internationalCommunity": "No international or English-speaking community was found in the research.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "year-round",
+    "seasonalityNote": "Residential town contiguous with Cagliari; holds a Blue Flag for its coast.",
+    "remoteWork": null,
+    "pros": [
+      "Cheaper per m2 than Cagliari",
+      "Direct access to Poetto beach",
+      "Cagliari's clubs, events and airport close by"
+    ],
+    "cons": [
+      "Dormitory-town feel; most city life is in Cagliari",
+      "No Quartu-specific clubs confirmed",
+      "Research incomplete for this town"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 6,
+      "rationale": "Same terrain as Cagliari with slightly quicker access to the eastern coast road and Sette Fratelli; no documented club scene."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Poetto seafront and canal paths; events and clubs are in Cagliari."
+    },
+    "community": null,
+    "beach": {
+      "value": 8,
+      "rationale": "Shares the long Poetto sand beach; coves further east are mostly pebble and rock."
+    },
+    "townLife": {
+      "value": 5,
+      "rationale": "Large year-round residential town but relies on Cagliari for cosmopolitan life."
+    },
+    "accessibility": {
+      "value": 7,
+      "rationale": "Cagliari airport is across the metropolitan area, roughly 25 minutes by car."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Quartu_sant%27elena%2C_parrocchiale_di_sant%27elena%2C_esterno_01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Quartu_sant%27elena%2C_parrocchiale_di_sant%27elena%2C_esterno_01.jpg/960px-Quartu_sant%27elena%2C_parrocchiale_di_sant%27elena%2C_esterno_01.jpg",
+    "width": 4480,
+    "height": 3648,
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quartu_sant%27elena,_parrocchiale_di_sant%27elena,_esterno_01.jpg"
+  }
+}

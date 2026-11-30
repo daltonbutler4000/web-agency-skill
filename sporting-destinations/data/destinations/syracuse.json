@@ -1,0 +1,293 @@
+{
+  "id": "syracuse",
+  "name": "Syracuse",
+  "region": "Sicily",
+  "country": "Italy",
+  "lat": 37.0755,
+  "lon": 15.2866,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Syracuse, Sicily",
+  "summary": "A historic city of about 115,000 centred on the island of Ortigia, with flat coastal riding and running and the limestone Hyblaean plateau inland. Property is cheap outside Ortigia. No cycling or running club with a public schedule could be confirmed, and research for this town was cut short by the search limit, so several sections are thin.",
+  "population": {
+    "value": 115636,
+    "year": 2025,
+    "source": "https://www.citypopulation.de/en/italy/sicilia/089__siracusa",
+    "note": null
+  },
+  "airport": {
+    "name": "Catania-Fontanarossa Airport",
+    "code": "CTA",
+    "distanceKm": null,
+    "driveMinutes": null,
+    "ukFlights": null,
+    "source": null,
+    "note": null
+  },
+  "cycling": {
+    "overview": "Komoot describes Siracusa road routes as generally well paved and easy, with harder loops inland onto the Hyblaean plateau (Palazzolo Acreide, Pantalica, Cassaro) and south via Cassibile to the Avola Antica hairpins. Climbs are moderate (4-9 km at 4-9%) rather than mountain passes; Etna is a long drive north. Several rental and guided-tour businesses operate from the city.",
+    "roadQuality": "Komoot's guide describes the area's road routes as generally well-paved.",
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Hairpins to Avola Antica (from Avola)",
+        "distanceKm": 7,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "About 7 km of regular gradient up to the old town site above Avola; used in Komoot loops such as about 62 km / 750 m from Fontane Bianche.",
+        "source": "https://www.komoot.com/guide/628156/cycling-around-avola"
+      },
+      {
+        "name": "Montagna from Avola",
+        "distanceKm": 9,
+        "elevationGainM": null,
+        "avgGradientPct": 4.9,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder Siracusa region list: 5.6 mi at 4.9%.",
+        "source": "https://climbfinder.com/us/regions/siracusa"
+      },
+      {
+        "name": "Via Tangi",
+        "distanceKm": 4,
+        "elevationGainM": null,
+        "avgGradientPct": 8.9,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Steepest of the listed Siracusa-province climbs (2.5 mi at 8.9%); exact location not checked.",
+        "source": "https://climbfinder.com/us/regions/siracusa"
+      },
+      {
+        "name": "Palazzolo Acreide from Falabia",
+        "distanceKm": 7.9,
+        "elevationGainM": null,
+        "avgGradientPct": 5.3,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Hyblaean plateau climb, 4.9 mi at 5.3%.",
+        "source": "https://climbfinder.com/us/regions/siracusa"
+      },
+      {
+        "name": "Monte Lauro from Palazzolo Acreide",
+        "distanceKm": 13.4,
+        "elevationGainM": null,
+        "avgGradientPct": 3.7,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "8.3 mi at 3.7% to the high point of the Hyblaean mountains.",
+        "source": "https://climbfinder.com/us/regions/siracusa"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sicily Sport Tours",
+        "type": "rental",
+        "note": "Road bike hire reported by reviewers",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://wanderlog.com/place/details/4696365/sicily-sport-tours"
+      }
+    ],
+    "groupRides": [],
+    "events": []
+  },
+  "running": {
+    "overview": "The Pista Ciclabile Rossana Maiorca, a flat cycle/pedestrian path on the old Targia - Siracusa coastal railway line (about 7 km per one source), is the main traffic-free run, plus laps of Ortigia. The Campo Scuola \"Pippo Di Natale\" athletics track has been resurfaced and reopened. A Siracusa City Marathon has been held in past years but no 2026 date was found.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Pista Ciclabile Rossana Maiorca",
+        "distanceKm": 7,
+        "note": "Flat path on a former railway line along the coast north of the centre; sources conflict on length (7 km appears the reliable figure)",
+        "source": "https://www.balarm.it/news/allenamento-a-cielo-aperto-in-sicilia-la-guida-pratica-e-chic-tra-luoghi-stile-e-beauty-170556"
+      }
+    ],
+    "trail": null,
+    "tracks": [
+      {
+        "name": "Campo Scuola \"Pippo Di Natale\"",
+        "lat": null,
+        "lon": null,
+        "source": "https://siracusaoggi.it/atletica-taglio-del-nastro-per-la-pista-del-di-natale-qui-gli-allenamenti-invernali-dei-campioni-italiani/?print=pdf"
+      }
+    ],
+    "events": []
+  },
+  "clubs": [
+    {
+      "name": "SiracusAtletica",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://calendario.fidal.it/files/IN%20PISTA%202024.pdf",
+      "note": "FIDAL athletics club (code SR248) that organises track meets in Siracusa. No amateur training schedule or contact details found. Placeolum (Palazzolo Acreide) also appears in FIDAL results."
+    },
+    {
+      "name": "Sicily Sport Tours",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://wanderlog.com/place/details/4696365/sicily-sport-tours",
+      "note": "Siracusa bike rental/tour business; reviewers report hiring a road bike for a week and praise the equipment. Languages not confirmed."
+    },
+    {
+      "name": "Maremonti Tours (Siracusa coastal bike tour)",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.ebookers.ie/things-to-do/siracusa-coastal-bike-tour.a51975880.activity-details",
+      "note": "Guided coastal ride south to the fishing harbour of Ognina with an English-speaking guide, bike and helmet (listed at about EUR 90). Leisure pace, not a training group."
+    }
+  ],
+  "beaches": [],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 1342,
+      "period": "Q3 2026",
+      "status": "estimate",
+      "note": "idealista figure for the city of Siracusa as reported by Milano Finanza (Oct 2026), NOT immobiliare.it: no immobiliare.it figure could be retrieved. Cross-checks: Caasa/mercato-immobiliare.info apartments about 1,325 (Aug 2026). Ortigia is far above the city average.",
+      "source": "https://www.milanofinanza.it/news/case-prezzi-in-salita-2720032"
+    },
+    "rentPerSqmEur": {
+      "value": 9.7,
+      "period": "Aug 2026",
+      "status": "estimate",
+      "note": "Average asking rent for apartments in Siracusa from Caasa listings (mercato-immobiliare.info); not an immobiliare.it figure.",
+      "source": "https://www.mercato-immobiliare.info/sicilia/siracusa/siracusa/quotazione-appartamento.html"
+    },
+    "twoBedEur": {
+      "low": 86000,
+      "high": 116000,
+      "status": "estimate",
+      "note": "Derived: ~75 m² x €/m² asking figure, +/-15%",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 120000,
+      "high": 162000,
+      "status": "estimate",
+      "note": "Derived: ~105 m² x €/m² asking figure, +/-15%",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 620,
+      "high": 840,
+      "status": "estimate",
+      "note": "2-bed per month; derived: ~75 m² x €/m²/month, +/-15%.",
+      "source": null
+    },
+    "roomRentEur": {
+      "low": 310,
+      "high": 460,
+      "status": "estimate",
+      "note": "Rough derivation only (about half of a derived 2-bed rent); no room-rent source was found",
+      "source": null
+    },
+    "budget180kGbp": "Estimate: at about EUR 1,340/m² city average, EUR 205,000 notionally buys 150 m² in the modern city, i.e. a large 3-4 bed apartment; in Ortigia expect far less space for the money (no Ortigia zone figure was retrieved).",
+    "listingLinks": [
+      {
+        "label": "Immobiliare.it — homes for sale in Siracusa",
+        "url": "https://www.immobiliare.it/vendita-case/siracusa/"
+      },
+      {
+        "label": "Immobiliare.it — Siracusa market page",
+        "url": "https://www.immobiliare.it/mercato-immobiliare/sicilia/siracusa/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A real provincial capital with a major tourist draw in Ortigia; lively most of the year (editorial judgement).",
+    "internationalCommunity": "Not researched: the session web-search budget ran out before this could be checked.",
+    "dining": "Strong restaurant and market scene concentrated in Ortigia (editorial judgement, not sourced).",
+    "coworking": [],
+    "seasonality": "mixed",
+    "seasonalityNote": "A working city year-round, with Ortigia much busier in the tourist season (editorial judgement).",
+    "remoteWork": "Not researched: the session web-search budget ran out before this could be checked.",
+    "pros": [
+      "Low property prices outside Ortigia",
+      "Flat traffic-free coastal path and a reopened athletics track",
+      "Rental and guided-ride businesses in town",
+      "Year-round city of over 100,000"
+    ],
+    "cons": [
+      "No mountain climbs at the door; Hyblaean climbs are moderate",
+      "No club with a public schedule or English-speaking group confirmed",
+      "No parkrun",
+      "Beaches, airport details and expat scene not verified in this session"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 6,
+      "rationale": "Pleasant, mostly well-paved rolling terrain and moderate Hyblaean climbs, but nothing like the Tramuntana and no confirmed club scene."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Ortigia laps, a flat ex-railway coastal path and a track; no parkrun or confirmed open club."
+    },
+    "community": null,
+    "beach": null,
+    "townLife": {
+      "value": 7,
+      "rationale": "Substantial historic city with year-round life, smaller and less cosmopolitan than Palma."
+    },
+    "accessibility": null
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ortigia_%28SR%29.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Ortigia_%28SR%29.jpg/960px-Ortigia_%28SR%29.jpg",
+    "width": 5325,
+    "height": 3550,
+    "credit": "AndreaCT78",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ortigia_(SR).jpg"
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "id": "maspalomas",
+  "name": "Maspalomas",
+  "region": "Gran Canaria",
+  "country": "Spain",
+  "lat": 27.7606,
+  "lon": -15.586,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Maspalomas",
+  "summary": "Maspalomas / Playa del Inglés is the island's sunny southern resort strip and its road-cycling hub: the Fataga road to Pico de las Nieves starts here, Free Motion runs graded guided rides from its Playa del Inglés bike centre, and the dunes beach is among the best natural golden-sand beaches in the Canaries. The trade-off is that it is a purpose-built holiday resort — expensive per m², dominated by tourist complexes, with no confirmed resident English-speaking sports club.",
+  "population": {
+    "value": 54000,
+    "year": 2024,
+    "source": null,
+    "note": "Approximate figure for the whole municipality of San Bartolomé de Tirajana, from general knowledge; not verified against a source in this session; no town-level figure found."
+  },
+  "airport": {
+    "name": "Gran Canaria Airport",
+    "code": "LPA",
+    "distanceKm": 32,
+    "driveMinutes": 25,
+    "ukFlights": "year-round direct",
+    "source": "https://airmundo.com/en/gran-canaria-airport/public-transport/",
+    "note": "Sources give ~32 km and about 20 min on the GC-1. UK-flight frequency is from general knowledge; not verified against a source in this session."
+  },
+  "cycling": {
+    "overview": "The south coast is Gran Canaria's cycling base: dry and sunny almost all winter, with the 44 km climb to Pico de las Nieves starting in town via Fataga, the Ayagaures and Palmitos loops as easy-day options, and the Soria valley and west-coast roads beyond Arguineguín. Free Motion's bike centre in Playa del Inglés runs graded guided rides daily in season, and Gran Canaria Bike Week and Epic Gran Canaria both use Maspalomas.",
+    "roadQuality": null,
+    "traffic": "The coastal GC-500 and resort streets are busy; the valley and mountain roads inland are quiet. (Editorial judgement, not sourced.)",
+    "climbs": [
+      {
+        "name": "Pico de las Nieves (from Maspalomas via Fataga/Ayacata)",
+        "distanceKm": 44.3,
+        "elevationGainM": 2101,
+        "avgGradientPct": 4.7,
+        "summitM": 1938,
+        "distanceFromTownKm": 3,
+        "lat": 27.962,
+        "lon": -15.572,
+        "note": "Climbfinder: steepest 100 m 11.8%. Summit height as listed by CycleFiesta (1,938 m road top). distanceFromTownKm = approx. distance to the START of the climb in Maspalomas; estimate.",
+        "source": "https://climbfinder.com/en/climbs/pico-de-las-nieves-maspalomas"
+      },
+      {
+        "name": "Pico de las Nieves (from Telde, east side)",
+        "distanceKm": 25.2,
+        "elevationGainM": null,
+        "avgGradientPct": 7.1,
+        "summitM": 1938,
+        "distanceFromTownKm": 45,
+        "lat": 27.962,
+        "lon": -15.572,
+        "note": "Climbfinder 25.2 km @ 7.1%; CycleFiesta lists 26.2 km @ 6.8% with 1,346 m gain. Steeper, harder side; used by the annual Escalada al Pico de las Nieves. Distance to start in Telde is an estimate.",
+        "source": "https://climbfinder.com/us/climbs/pico-de-las-nieves-telde"
+      },
+      {
+        "name": "Valley of the Tears (VOTT, GC-606 from near La Aldea)",
+        "distanceKm": 12.6,
+        "elevationGainM": 1070,
+        "avgGradientPct": 8.4,
+        "summitM": null,
+        "distanceFromTownKm": 60,
+        "lat": null,
+        "lon": null,
+        "note": "PJAMM figures; Rouvy describes a longer 19 km / 1,200 m / 6.3% version. Remote west-side climb; distance from town is a rough estimate to the foot of the climb.",
+        "source": "https://pjammcycling.com/climb/3369.Valley-of-Tears"
+      },
+      {
+        "name": "Soria (Arguineguín valley, from Lomo Galeón)",
+        "distanceKm": 21.3,
+        "elevationGainM": 398,
+        "avgGradientPct": 3.1,
+        "summitM": null,
+        "distanceFromTownKm": 14,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder snippet figures (21.3 km, 3.1%, 398 m ascent — length and gain look inconsistent, treat as approximate). Gentle valley road from the coast at Arguineguín toward Soria; Eat Sleep Cycle describes it as linking Arguineguín to the Tauro pass.",
+        "source": "https://climbfinder.com/en/regions/gran-canaria"
+      }
+    ],
+    "places": [
+      {
+        "name": "Free Motion Bikecenter (Playa del Inglés)",
+        "type": "rental",
+        "note": "Described on Trailforks as the biggest full-service bike centre on Gran Canaria (Cannondale road bikes, MTB, e-bikes); guided road tours leave from the shop. Address listed as Avenida de Alféreces Provisionales 6-8.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.free-motion.com/en/gran-canaria/",
+        "source": "https://www.trailforks.com/directory/7674/"
+      },
+      {
+        "name": "Bici Bike Vintage (Maspalomas)",
+        "type": "rental",
+        "note": "MTB / e-bike / city-bike rental and guided tours; not a road-cycling specialist.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/en/multiadventure/bici-bike-vintage--e19750697"
+      },
+      {
+        "name": "Cycle Classic Tours (CCT) bike rental — Arguineguín shop",
+        "type": "rental",
+        "note": "Road-bike rental paid/collected at the shop in Arguineguín; book 3+ days ahead, 3-day minimum, no deliveries. Street address not found.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.cctbikerental.com/",
+        "source": "https://www.cctbikerental.com/?p=11298"
+      },
+      {
+        "name": "Eat Sleep Cycle — Gran Canaria bike hire",
+        "type": "rental",
+        "note": "Road/gravel hire and guided tours; the hire page showed a booking window of 1 Jan–28 Feb 2026, so it appears to be a seasonal (winter) operation. Base location on the island not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.eatsleepcycle.com/bike-hire/bike-rental-gran-canaria",
+        "source": "https://www.eatsleepcycle.com/bike-hire/bike-rental-gran-canaria"
+      }
+    ],
+    "groupRides": [
+      {
+        "name": "Free Motion guided road tours (Cappuccino / Hobby / Sport groups)",
+        "schedule": "Tours start 09:15–09:30 at the Playa del Inglés shop (check-in 30 min before); exact days per route on the booking pages",
+        "note": "Paid guided group rides graded by level; Hobby groups ~18–22 km/h; ~650–1,600 m climbing per ride.",
+        "source": "https://www.free-motion.com/en/gran-canaria/tours/road_bike-ayagaures_-_palmitos/16787398"
+      },
+      {
+        "name": "Free guided bike ride from Maspalomas Lighthouse",
+        "schedule": "Mon, Wed, Fri 09:30, October–March (not over Christmas)",
+        "note": "Event-listing only; operator not named and listing not opened — verify before relying on it. May be a leisure/e-bike ride rather than road cycling.",
+        "source": "https://happeningnext.com/event/free-guided-bike-ride-eid3a0dvkjqgf"
+      }
+    ],
+    "events": [
+      {
+        "name": "Gran Canaria Bike Week",
+        "month": "November–December",
+        "note": "2026 edition 29 Nov–6 Dec; Maspalomas time trial on 3 Dec and final stage starting/finishing in Maspalomas on 6 Dec (one listing still showed dates 'to be confirmed').",
+        "url": "https://worldsmarathons.com/marathon/gran-canaria-bike-week",
+        "source": "https://www.engelvoelkers.com/es/en/resources/regional/sports-events-in-gran-canaria-2026-calendar-key-competitions-and-complete-guide"
+      },
+      {
+        "name": "Epic Gran Canaria (gran fondo)",
+        "month": "February",
+        "note": "9th edition 6–8 Feb 2026: 680 cyclists from 28 countries. 2027 date not found (pre-registration open).",
+        "url": "https://cycling-friendly.com/items/event-epic-gran-canaria/",
+        "source": "https://www.granfondoguide.com/Contents/Index/8985/the-ninth-epic-gran-canaria-sees-a-surge-in-participation-reaching-680-cyclists-from-28-countries"
+      },
+      {
+        "name": "Escalada al Pico de las Nieves",
+        "month": "May",
+        "note": "Mass-start hill climb from Telde to the island summit (30 May edition reported by RTVC).",
+        "url": null,
+        "source": "https://rtvc.es/telde-acoge-este-domingo-la-salida-a-la-escalada-al-pico-de-las-nieves/"
+      }
+    ]
+  },
+  "running": {
+    "overview": "Flat seafront running on the Paseo de las Meloneras to the lighthouse and along the Playa del Inglés promenade, plus firm sand at low tide along the dunes. No local run club or track was found; trail running starts in the barrancos behind the resort.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Paseo de las Meloneras – Maspalomas Lighthouse loop",
+        "distanceKm": 10.3,
+        "note": "Komoot loop from Maspalomas, suitable for all levels.",
+        "source": "https://www.komoot.com/guide/102285/running-trails-in-gran-canaria"
+      }
+    ],
+    "trail": "Barrancos behind the south coast (Fataga, Ayagaures, Pilancones Natural Park) give dry, rocky trail running; the Transgrancanaria ultra crosses the island each February/March.",
+    "tracks": [],
+    "events": [
+      {
+        "name": "The North Face Transgrancanaria",
+        "month": "February–March",
+        "distances": "5 km to 126 km",
+        "url": "https://transgrancanaria.net/en/",
+        "source": "https://transgrancanaria.net/en/the-north-face-transgrancanaria-2027-has-its-official-dates-february-24-28/"
+      },
+      {
+        "name": "Mogán Sunset Run 5K (Arguineguín)",
+        "month": "August",
+        "distances": "5k (2 x 2.5 km coastal laps) + youth races",
+        "url": "https://www.moganenmovimiento.com/sunset-run/",
+        "source": "https://www.lacanaria.es/mogan-revives-the-arguineguin-popular-race-with-a-five-kilometer-event/"
+      },
+      {
+        "name": "Anfi Challenge Mogán Gran Canaria (triathlon, Anfi del Mar)",
+        "month": "April",
+        "distances": "half distance + standard/short distance (check official site)",
+        "url": "https://challengefamily.com/races/challenge-mogan-gran-canaria/",
+        "source": "https://running.life/es/carrera/challenge-mogan-gran-canaria"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Free Motion guided road rides",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English",
+        "German"
+      ],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": "Tours leave 09:15–09:30 from the shop; days vary by route",
+      "meetingPoint": {
+        "name": "Free Motion Bikecenter, Av. Alféreces Provisionales, Playa del Inglés",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": "Cappuccino (social) to Sport groups; Hobby ~18–22 km/h; ~650–1,600 m climbing",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.free-motion.com/en/gran-canaria/",
+      "source": "https://www.free-motion.com/en/gran-canaria/tours/road_bike-ayagaures_-_palmitos/16787398",
+      "note": "Guided-ride company, not a club. Language basis: tours are sold on English- and German-language pages, and a BikeRadar forum reply says riders are mostly German and speak good English (thread undated). The forum poster knew of no other regular expat group ride in Maspalomas."
+    },
+    {
+      "name": "Gran Canaria Tri, Bike & Run",
+      "sport": "multi",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://maspalomas24h.uk/Article/10441/Cyclinglands-TV-projects-Gran-Canaria-as-the-European-epicenter-of-triathlon",
+      "note": "Named as an association promoting triathlon/cycling/running on the island alongside the tourist board; base and activities not confirmed — a lead, not a verified club."
+    },
+    {
+      "name": "STRAVA Running Gran Canaria",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "free",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/strava-running-gran-canaria-67312?hl=en-GB",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/strava-running-gran-canaria-67312?hl=en-GB",
+      "note": "Online Strava club for runners/hikers living on the island ('RUN FREE!'); no confirmed in-person meet-ups."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Playa de Maspalomas (dunes & lighthouse)",
+      "sand": "golden",
+      "origin": "natural",
+      "distanceKm": 1.5,
+      "lat": 27.737,
+      "lon": -15.585,
+      "wikipediaTitle": "Maspalomas Dunes",
+      "note": "Long natural golden beach backed by the Maspalomas dunes, running from the Faro to Playa del Inglés. Sand type from general knowledge; not verified against a source in this session.",
+      "source": "https://www.komoot.com/guide/102285/running-trails-in-gran-canaria"
+    },
+    {
+      "name": "Playa del Inglés",
+      "sand": "golden",
+      "origin": "natural",
+      "distanceKm": 2,
+      "lat": 27.756,
+      "lon": -15.566,
+      "wikipediaTitle": "Playa del Inglés",
+      "note": "~3 km resort beach continuing north-east from the dunes. Sand type from general knowledge; not verified against a source in this session.",
+      "source": "https://www.idealista.com/en/press-room/property-price-reports/sale/canarias/las-palmas/san-bartolome-de-tirajana/"
+    },
+    {
+      "name": "Playa de Meloneras",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": 2.5,
+      "lat": 27.737,
+      "lon": -15.607,
+      "wikipediaTitle": null,
+      "note": "Small beach west of the lighthouse on the Paseo de las Meloneras; partly rocky/pebbly at low tide. Details from general knowledge; not verified against a source in this session.",
+      "source": "https://www.komoot.com/guide/102285/running-trails-in-gran-canaria"
+    },
+    {
+      "name": "Playa de Anfi del Mar",
+      "sand": "white",
+      "origin": "artificial",
+      "distanceKm": 14,
+      "lat": 27.772,
+      "lon": -15.697,
+      "wikipediaTitle": null,
+      "note": "Man-made resort cove; Gran Canaria Info reports white sand imported from the Caribbean. Venue of the Anfi Challenge Mogán triathlon.",
+      "source": "https://gran-canaria-info.com/en/news/tag/tauro"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 4719,
+      "period": "Apr 2026",
+      "status": "estimate",
+      "note": "Idealista asking price for the whole municipality of San Bartolomé de Tirajana, April 2026 (latest month surfaced; page not fetchable from this session). Idealista zones in the same report: Maspalomas-Meloneras 5,399 €/m², Playa del Inglés 5,406 €/m², San Bartolomé Interior 3,827 €/m². Maspalomas and Playa del Inglés sit in the ~5,400 €/m² zones.",
+      "source": "https://www.idealista.com/en/press-room/property-price-reports/sale/canarias/las-palmas/san-bartolome-de-tirajana/"
+    },
+    "rentPerSqmEur": {
+      "value": 21.1,
+      "period": "Sep 2026",
+      "status": "verified",
+      "note": "Idealista Canarias rental report, municipality of San Bartolomé de Tirajana (all-time high 21.6 €/m² in Jan 2026; idealista changed methodology in July 2026). Asking rents are inflated by short/medium-term lets.",
+      "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/canarias/report/"
+    },
+    "twoBedEur": {
+      "low": 330000,
+      "high": 420000,
+      "status": "estimate",
+      "note": "Derived: ~75 m² at 4,700–5,400 €/m² (municipal vs coastal-zone asking price), rounded.",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 470000,
+      "high": 580000,
+      "status": "estimate",
+      "note": "Derived: ~105 m² at 4,700–5,400 €/m², rounded; detached villas cost far more.",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 1300,
+      "high": 1800,
+      "status": "estimate",
+      "note": "2-bed per month, derived from 21.1 €/m² x ~75 m² (≈1,580 €) with a band; long-term supply is thin.",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate: ~€205,000 at roughly 4,700–5,400 €/m² asking buys about 38–44 m² — typically a studio or small 1-bed apartment/bungalow in an older holiday complex (often with community fees and tourist-use rules), not a 2-bed. Inland San Bartolomé (~3,800 €/m²) stretches to ~55 m².",
+    "listingLinks": [
+      {
+        "label": "Idealista — homes for sale in San Bartolomé de Tirajana",
+        "url": "https://www.idealista.com/en/venta-viviendas/san-bartolome-de-tirajana-las-palmas/"
+      },
+      {
+        "label": "Idealista — rentals in San Bartolomé de Tirajana",
+        "url": "https://www.idealista.com/en/alquiler-viviendas/san-bartolome-de-tirajana-las-palmas/"
+      },
+      {
+        "label": "Idealista — rentals in Playa del Inglés",
+        "url": "https://www.idealista.com/en/alquiler-viviendas/san-bartolome-de-tirajana/playa-del-ingles/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "International in the sense of visitors — a purpose-built resort of hotels, bungalow complexes and shopping centres rather than a town with its own civic life. (Editorial judgement.)",
+    "internationalCommunity": "Large numbers of northern-European winter visitors and long-stayers; the one forum report found says the guided-ride scene is mostly German riders who speak good English. No organised resident English-speaking sports community was confirmed.",
+    "dining": "Plentiful but tourist-oriented; open year-round because winter is high season.",
+    "coworking": [],
+    "seasonality": "year-round",
+    "seasonalityNote": "Busy all year (winter is peak), but the bustle is resort tourism rather than local life.",
+    "remoteWork": "Workable (good weather, fast access to the airport) but no coworking space was found here in this session; the island's coworking scene is in Las Palmas.",
+    "pros": [
+      "Best cycling base on the island — Fataga/Pico de las Nieves from the door",
+      "Daily graded guided rides from Free Motion",
+      "Outstanding natural golden beach and dunes",
+      "Reliable winter sun",
+      "Airport ~25 min"
+    ],
+    "cons": [
+      "Resort, not a real town",
+      "Among the highest €/m² on the island (~5,400 in the coastal zones)",
+      "£180k buys only a studio/1-bed in a holiday complex",
+      "No confirmed English-speaking club; guided rides are paid",
+      "Hot, busy coastal roads"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 9,
+      "rationale": "A 2,100 m climb to the island summit starts in town, with easier valley loops, bike centres and guided rides; coastal traffic is the only drawback."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Good promenade and beach running and nearby trails, but no club, track or regular events found in town."
+    },
+    "community": {
+      "value": 6,
+      "rationale": "Big visiting-cyclist scene with English-friendly commercial guided rides, but no confirmed resident English-speaking club."
+    },
+    "beach": {
+      "value": 9,
+      "rationale": "Kilometres of natural golden sand and dunes within 2 km."
+    },
+    "townLife": {
+      "value": 5,
+      "rationale": "Lively year-round but resort bustle rather than cosmopolitan town life."
+    },
+    "accessibility": {
+      "value": 8,
+      "rationale": "~32 km / 25 min from an airport with year-round UK flights; buses along the GC-1."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Aerial_image_of_the_coast_of_Gran_Canaria.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Aerial_image_of_the_coast_of_Gran_Canaria.jpg/960px-Aerial_image_of_the_coast_of_Gran_Canaria.jpg",
+    "width": 1024,
+    "height": 768,
+    "credit": "JUAN RAMON RODRIGUEZ SOSA",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_coast_of_Gran_Canaria.jpg"
+  }
+}

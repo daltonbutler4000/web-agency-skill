@@ -1,0 +1,455 @@
+{
+  "id": "alghero",
+  "name": "Alghero",
+  "region": "Sardinia",
+  "country": "Italy",
+  "lat": 40.558,
+  "lon": 8.319,
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 13.6,
+        "tempNightC": 8.8,
+        "sunshineHoursPerDay": 7.6,
+        "rainfallMm": 68,
+        "rainyDays": 9.9,
+        "windKmh": 16.3
+      },
+      {
+        "month": 2,
+        "tempDayC": 14.3,
+        "tempNightC": 8.7,
+        "sunshineHoursPerDay": 8.7,
+        "rainfallMm": 69,
+        "rainyDays": 8.3,
+        "windKmh": 15
+      },
+      {
+        "month": 3,
+        "tempDayC": 15.8,
+        "tempNightC": 9.7,
+        "sunshineHoursPerDay": 10,
+        "rainfallMm": 48,
+        "rainyDays": 8.1,
+        "windKmh": 15.6
+      },
+      {
+        "month": 4,
+        "tempDayC": 18.6,
+        "tempNightC": 11.5,
+        "sunshineHoursPerDay": 11.4,
+        "rainfallMm": 44,
+        "rainyDays": 7.6,
+        "windKmh": 13.8
+      },
+      {
+        "month": 5,
+        "tempDayC": 21.9,
+        "tempNightC": 14.8,
+        "sunshineHoursPerDay": 12,
+        "rainfallMm": 55,
+        "rainyDays": 7.7,
+        "windKmh": 13
+      },
+      {
+        "month": 6,
+        "tempDayC": 27.2,
+        "tempNightC": 19.3,
+        "sunshineHoursPerDay": 13.7,
+        "rainfallMm": 16,
+        "rainyDays": 3.5,
+        "windKmh": 11.4
+      },
+      {
+        "month": 7,
+        "tempDayC": 30.3,
+        "tempNightC": 22.1,
+        "sunshineHoursPerDay": 13.9,
+        "rainfallMm": 5,
+        "rainyDays": 1.6,
+        "windKmh": 11.6
+      },
+      {
+        "month": 8,
+        "tempDayC": 30.1,
+        "tempNightC": 22.3,
+        "sunshineHoursPerDay": 12.6,
+        "rainfallMm": 18,
+        "rainyDays": 2.7,
+        "windKmh": 11.3
+      },
+      {
+        "month": 9,
+        "tempDayC": 26.5,
+        "tempNightC": 19.9,
+        "sunshineHoursPerDay": 10.9,
+        "rainfallMm": 50,
+        "rainyDays": 6.4,
+        "windKmh": 12.4
+      },
+      {
+        "month": 10,
+        "tempDayC": 22.7,
+        "tempNightC": 16.5,
+        "sunshineHoursPerDay": 9.2,
+        "rainfallMm": 68,
+        "rainyDays": 8.8,
+        "windKmh": 13.1
+      },
+      {
+        "month": 11,
+        "tempDayC": 18.2,
+        "tempNightC": 12.9,
+        "sunshineHoursPerDay": 7.7,
+        "rainfallMm": 104,
+        "rainyDays": 11.9,
+        "windKmh": 15.1
+      },
+      {
+        "month": 12,
+        "tempDayC": 15.2,
+        "tempNightC": 10.1,
+        "sunshineHoursPerDay": 7.6,
+        "rainfallMm": 71,
+        "rainyDays": 9.9,
+        "windKmh": 15.1
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 40.597538,
+      "lon": 8.274399,
+      "elevationM": 20
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.558&longitude=8.319&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-11-30",
+      "status": "verified"
+    }
+  },
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Alghero",
+  "summary": "A walled Catalan-heritage seaside town in north-west Sardinia with fine pale-sand beaches from the town lido to Le Bombarde, and the celebrated Alghero-Bosa coast road for cycling. It hosts an Ironman 70.3 and a September half marathon, but the expat scene is small and largely seasonal and UK flights are seasonal.",
+  "population": null,
+  "airport": {
+    "name": "Alghero-Fertilia Airport",
+    "code": "AHO",
+    "distanceKm": 10,
+    "driveMinutes": 15,
+    "ukFlights": "seasonal direct",
+    "source": "https://www.flightconnections.com/flights-from-stn-to-aho",
+    "note": null
+  },
+  "cycling": {
+    "overview": "Komoot describes Alghero as a year-round road-cycling destination with a mild climate. The signature ride is the rolling coastal road to Bosa (about 50 km one way), with inland returns over Villanova Monteleone or Montresta/Monte Mannu; the Ironman 70.3 bike course runs through the Porto Conte park to Capo Caccia. No local road club or specialist road shop was confirmed.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Alghero-Bosa coastal road (SP105/SP49)",
+        "distanceKm": 50,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": null,
+        "distanceFromTownKm": 0,
+        "lat": null,
+        "lon": null,
+        "note": "Continuous up-and-down coastal road rather than a single climb; a Komoot loop using it is 55 km with about 1,000 m of climbing.",
+        "source": "https://www.italia.it/en/sardinia/things-to-do/coastal-cycle-road-alghero-bosa-sardinia"
+      },
+      {
+        "name": "Villanova Monteleone from Alghero",
+        "distanceKm": null,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Komoot ring tour from Alghero: 57.4 km with about 910 m of gain; climb profile itself not confirmed.",
+        "source": "https://www.komoot.com/smarttour/e1016805874/the-climb-of-villanova-monteleone-from-alghero-ring-tour"
+      },
+      {
+        "name": "Monte Mannu (from Bosa via Montresta)",
+        "distanceKm": null,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": 600,
+        "distanceFromTownKm": 45,
+        "lat": null,
+        "lon": null,
+        "note": "Steady 4-5% climbing towards Montresta then up the east side of Monte Mannu to about 600 m; part of a 62 km / 1,200 m loop from Bosa.",
+        "source": "https://no.wikiloc.com/cycling-trails/shardana-bike-monte-mannu-loop-tour-62km-1200m-6384444"
+      }
+    ],
+    "places": [],
+    "groupRides": [],
+    "events": [
+      {
+        "name": "Ironman 70.3 Sardegna (Alghero)",
+        "month": "May",
+        "note": "90 km bike leg through the Porto Conte park to Capo Caccia; local press says the next edition is in 2027.",
+        "url": null,
+        "source": "https://www.unionesarda.it/sport/ironman-grande-successo-ad-alghero-arrivederci-al-2027-dagcdbvr"
+      },
+      {
+        "name": "UltraBiking Sardinia",
+        "month": null,
+        "note": "Non-stop ultracycling event of about 800 km and 14,000 m of climbing starting from Alghero.",
+        "url": null,
+        "source": "https://www.unionesarda.it/sport-sardegna/parte-da-alghero-la-ultrabiking-sardinia-800km-senza-soste-yev9xh4j"
+      }
+    ]
+  },
+  "running": {
+    "overview": "Running centres on the seafront along the Lido di San Giovanni towards Maria Pia and on the wide gravel trails of the Porto Conte regional park. ASD Alghero Marathon organises the CRAI Alghero Half Marathon each autumn. No parkrun was found in Sardinia.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Lido di San Giovanni seafront to Maria Pia",
+        "distanceKm": 3,
+        "note": "The town beach runs about 3 km from the marina to Maria Pia; distance is the beach length, not a measured route.",
+        "source": "https://www.spiagge.it/magazine/spiagge-piu-belle-alghero/"
+      }
+    ],
+    "trail": "Porto Conte Regional Natural Park is the favoured trail area, with a smooth, wide gravel main trail through forest to coastal views.",
+    "tracks": [],
+    "events": [
+      {
+        "name": "CRAI Alghero Half Marathon",
+        "month": "September",
+        "distances": "21k/10k",
+        "url": null,
+        "source": "https://calendario.fidal.it/files/REGOLAMENTO AHM 2026.pdf"
+      },
+      {
+        "name": "Alguerunway",
+        "month": null,
+        "distances": null,
+        "url": null,
+        "source": "https://www.unionesarda.it/news-sardegna/sassari-provincia/alguerunway-tutti-in-pista-per-i-piccoli-ricoverati-in-pediatria-oqxsygyp"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "ASD Alghero Marathon",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "paid",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://calendario.fidal.it/files/REGOLAMENTO AHM 2026.pdf",
+      "note": "Founded 2007; organises the CRAI Alghero Half Marathon (27 Sep 2026, 21 km start at Scalo Tarantiello) and has run an open 5 km at a town festival. Regular training schedule not found."
+    },
+    {
+      "name": "Alghero Bike ASD",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.federciclismo.it/download/5383/2024/272228/n-15-del-12-marzo-2024.pdf",
+      "note": "Federciclismo-affiliated club seen organising MTB outings and youth races in 2024; road riding not confirmed."
+    },
+    {
+      "name": "Saddle Skedaddle - Sardinia Coastal Explorer",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.skedaddle.com/uk/classicroad/holiday/Classic_Road_Rides/Italy_-_Sardinia_-_Coastal_Explorer_-_Road_Cycling_Holiday/137/view.rails",
+      "source": "https://www.skedaddle.com/uk/classicroad/holiday/Classic_Road_Rides/Italy_-_Sardinia_-_Coastal_Explorer_-_Road_Cycling_Holiday/137/view.rails",
+      "note": "UK tour operator running an 8-day guided road holiday that includes the Alghero-Bosa coast road; a visiting tour, not a resident club. Guide language not explicitly confirmed."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Lido di San Giovanni",
+      "sand": "white",
+      "origin": "unknown",
+      "distanceKm": 1,
+      "lat": 40.571,
+      "lon": 8.317,
+      "wikipediaTitle": null,
+      "note": "Wide sandy town beach facing Capo Caccia, shallow water.",
+      "source": "https://www.sardegnaturismo.it/en/explore/lido-san-giovanni"
+    },
+    {
+      "name": "Maria Pia",
+      "sand": "white",
+      "origin": "natural",
+      "distanceKm": 3,
+      "lat": 40.583,
+      "lon": 8.3,
+      "wikipediaTitle": null,
+      "note": "Very fine white sand backed by dunes and pine wood, shallow for a long way out.",
+      "source": "https://www.spiagge.it/magazine/spiagge-piu-belle-alghero/"
+    },
+    {
+      "name": "Le Bombarde",
+      "sand": "white",
+      "origin": "natural",
+      "distanceKm": 8,
+      "lat": 40.586,
+      "lon": 8.259,
+      "wikipediaTitle": null,
+      "note": "The best-known beach of the Alghero coast, lively with clear water.",
+      "source": "https://www.sardegnaturismo.it/it/node/15115"
+    },
+    {
+      "name": "Lazzaretto",
+      "sand": "white",
+      "origin": "natural",
+      "distanceKm": 9,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Group of coves next to Le Bombarde, named after an 18th-century quarantine station; sand colour not explicitly stated in the sources.",
+      "source": "https://www.spiagge.it/magazine/spiagge-piu-belle-alghero/"
+    },
+    {
+      "name": "Mugoni",
+      "sand": "white",
+      "origin": "natural",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Sheltered, calm bay in Porto Conte backed by pines; sand colour not explicitly stated in the sources.",
+      "source": "https://www.alpitour.it/racconti/spiagge-alghero"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 2958,
+      "period": "Jul 2026",
+      "status": "estimate",
+      "note": "RealAdvisor model estimate (+8-12% y/y). The immobiliare.it page was only available with April 2024 data: 2,677 EUR/m2.",
+      "source": "https://realadvisor.it/it/mercato-immobiliare/comune-alghero-it"
+    },
+    "rentPerSqmEur": {
+      "value": 11.7,
+      "period": "Jul 2026",
+      "status": "estimate",
+      "note": "Derived from RealAdvisor apartment rent of 140 EUR/m2/year. The older immobiliare.it figure (April 2024) was 14.36 EUR/m2/month.",
+      "source": "https://realadvisor.it/it/mercato-immobiliare/comune-alghero-it"
+    },
+    "twoBedEur": {
+      "low": 190000,
+      "high": 255000,
+      "status": "estimate",
+      "note": "75 m2 at roughly 2,550-3,400 EUR/m2 around the 2,958 average.",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 265000,
+      "high": 357000,
+      "status": "estimate",
+      "note": "105 m2 on the same basis.",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 880,
+      "high": 1080,
+      "status": "estimate",
+      "note": "2-bed per month from 11.7-14.4 EUR/m2; RealAdvisor average apartment rent 915-948 EUR/month. Year-round lets compete with summer holiday lets.",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate: about EUR 205,000 buys roughly 70 m2 at the town average - a compact 2-bed flat outside the old town; central and seafront streets are priced well above that.",
+    "listingLinks": [
+      {
+        "label": "Immobiliare.it - Alghero market report (links to listings)",
+        "url": "https://www.immobiliare.it/en/mercato-immobiliare/sardegna/alghero/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A tourist town with a historic centre; English is not widely spoken outside tourist areas according to nomad guides.",
+    "internationalCommunity": "Small expat and digital-nomad presence, mostly seasonal, with few formal meetups; guides point to \"Alghero Expats\" and \"Sardinia Expats\" Facebook groups.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "mixed",
+    "seasonalityNote": "Ryanair cut Alghero flights by about 15% for winter 2026/27 and the Stansted route is seasonal; expat/nomad community described as mainly seasonal.",
+    "remoteWork": "Nomad guides report fast internet (around 266 Mbps down) but disagree on coworking: one names The Sandbox Alghero, another says none is available - check before relying on it.",
+    "pros": [
+      "Pale-sand beaches from the town to Le Bombarde",
+      "Alghero-Bosa coast road from the door",
+      "Airport about 15 minutes away",
+      "Ironman 70.3 and a half marathon"
+    ],
+    "cons": [
+      "UK flights seasonal and winter schedule reduced",
+      "Small, seasonal international community",
+      "No confirmed English-speaking club or road group ride",
+      "Prices rising quickly (RealAdvisor +8-12% y/y)"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 7,
+      "rationale": "Superb quiet coastal road to Bosa and rolling inland loops, but modest summit heights and no confirmed club or road-shop infrastructure."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Flat seafront and Porto Conte park trails with one established half marathon; small club scene."
+    },
+    "community": {
+      "value": 3,
+      "rationale": "Only local clubs found and a small seasonal expat presence; English-speaking sporting groups unknown."
+    },
+    "beach": {
+      "value": 8,
+      "rationale": "Several fine pale-sand beaches within 10 km including a 3 km town lido."
+    },
+    "townLife": {
+      "value": 6,
+      "rationale": "Attractive lived-in historic town, but smaller and markedly quieter out of season."
+    },
+    "accessibility": {
+      "value": 5,
+      "rationale": "Airport very close, but UK flights are seasonal and Ryanair reduced the winter 2026/27 programme."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Alghero_-_Panorama_%2802%29.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Alghero_-_Panorama_%2802%29.jpg/960px-Alghero_-_Panorama_%2802%29.jpg",
+    "width": 5184,
+    "height": 3456,
+    "credit": "Gianni Careddu",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alghero_-_Panorama_(02).jpg"
+  }
+}

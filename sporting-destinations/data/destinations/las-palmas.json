@@ -1,0 +1,487 @@
+{
+  "id": "las-palmas",
+  "name": "Las Palmas",
+  "region": "Gran Canaria",
+  "country": "Spain",
+  "lat": 28.13,
+  "lon": -15.4363,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Las Palmas",
+  "summary": "Gran Canaria's capital is a real year-round Atlantic city of roughly 380,000 with a 3 km city beach, a big remote-worker scene and by far the best town life on the island. For a road cyclist it is the weaker base: the famous southern climbs and the organised visiting-cyclist scene are 50 km away, the north is cloudier and greener, and rides start with city traffic. Runners get the Las Canteras promenade and the island's most visible social run crew.",
+  "population": {
+    "value": 380000,
+    "year": 2024,
+    "source": null,
+    "note": "Approximate municipal population, from general knowledge; not verified against a source in this session."
+  },
+  "airport": {
+    "name": "Gran Canaria Airport",
+    "code": "LPA",
+    "distanceKm": 20,
+    "driveMinutes": 25,
+    "ukFlights": "year-round direct",
+    "source": "https://www.worldtravelguide.net/guides/europe/spain/canary-islands/gran-canaria/gran-canaria-airport/",
+    "note": "Sources give 19–25 km and 20–30 min by car. UK-flight frequency is from general knowledge; not verified against a source in this session (LPA is a major winter-sun airport)."
+  },
+  "cycling": {
+    "overview": "Las Palmas sits on the cooler, cloudier, greener north-east corner. Riding from the door means climbing straight out of the city toward the centre of the island or using the busy coast roads; the island summit (Pico de las Nieves, ~1,940 m) is reachable but the classic sunny-south loops (Fataga, Soria, Ayagaures) and the guided-ride hub at Playa del Inglés are ~50 km down the GC-1. North-side climbs from the city (Bandama, Santa Brígida/San Mateo/Cruz de Tejeda, Teror) exist but their statistics were not verified in this session.",
+    "roadQuality": null,
+    "traffic": "Urban traffic for the first kilometres; quieter once in the hills. (Editorial judgement, not sourced.)",
+    "climbs": [
+      {
+        "name": "Pico de las Nieves (from Maspalomas via Fataga/Ayacata)",
+        "distanceKm": 44.3,
+        "elevationGainM": 2101,
+        "avgGradientPct": 4.7,
+        "summitM": 1938,
+        "distanceFromTownKm": null,
+        "lat": 27.962,
+        "lon": -15.572,
+        "note": "Climbfinder: steepest 100 m 11.8%. Summit height as listed by CycleFiesta (1,938 m road top). distanceFromTownKm = approx. distance to the START of the climb in Maspalomas; estimate.",
+        "source": "https://climbfinder.com/en/climbs/pico-de-las-nieves-maspalomas"
+      },
+      {
+        "name": "Pico de las Nieves (from Telde, east side)",
+        "distanceKm": 25.2,
+        "elevationGainM": null,
+        "avgGradientPct": 7.1,
+        "summitM": 1938,
+        "distanceFromTownKm": 15,
+        "lat": 27.962,
+        "lon": -15.572,
+        "note": "Climbfinder 25.2 km @ 7.1%; CycleFiesta lists 26.2 km @ 6.8% with 1,346 m gain. Steeper, harder side; used by the annual Escalada al Pico de las Nieves. Distance to start in Telde is an estimate.",
+        "source": "https://climbfinder.com/us/climbs/pico-de-las-nieves-telde"
+      },
+      {
+        "name": "Valley of the Tears (VOTT, GC-606 from near La Aldea)",
+        "distanceKm": 12.6,
+        "elevationGainM": 1070,
+        "avgGradientPct": 8.4,
+        "summitM": null,
+        "distanceFromTownKm": 75,
+        "lat": null,
+        "lon": null,
+        "note": "PJAMM figures; Rouvy describes a longer 19 km / 1,200 m / 6.3% version. Remote west-side climb; distance from town is a rough estimate to the foot of the climb.",
+        "source": "https://pjammcycling.com/climb/3369.Valley-of-Tears"
+      }
+    ],
+    "places": [
+      {
+        "name": "Free Motion (Las Palmas shop)",
+        "type": "rental",
+        "note": "Airbnb/Komoot listings place a Free Motion bike rental at C. León y Castillo 323, Las Palmas; services/hours not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.komoot.com/highlight/690149"
+      },
+      {
+        "name": "Eat Sleep Cycle — Gran Canaria bike hire",
+        "type": "rental",
+        "note": "Road/gravel hire and guided tours; the hire page showed a booking window of 1 Jan–28 Feb 2026, so it appears to be a seasonal (winter) operation. Base location on the island not confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.eatsleepcycle.com/bike-hire/bike-rental-gran-canaria",
+        "source": "https://www.eatsleepcycle.com/bike-hire/bike-rental-gran-canaria"
+      }
+    ],
+    "groupRides": [],
+    "events": [
+      {
+        "name": "Fiesta de la Bici (Las Palmas de Gran Canaria)",
+        "month": "September",
+        "note": "City leisure ride, 20 Sept 2026.",
+        "url": null,
+        "source": "https://rtvc.es/las-palmas-de-gran-canaria-acoge-la-fiesta-de-la-bici-20-de-septiembre-de-2026/"
+      },
+      {
+        "name": "Escalada al Pico de las Nieves",
+        "month": "May",
+        "note": "Mass-start hill climb from Telde to the island summit (30 May edition reported by RTVC).",
+        "url": null,
+        "source": "https://rtvc.es/telde-acoge-este-domingo-la-salida-a-la-escalada-al-pico-de-las-nieves/"
+      },
+      {
+        "name": "Gran Canaria Bike Week",
+        "month": "November–December",
+        "note": "2026 edition 29 Nov–6 Dec; Maspalomas time trial on 3 Dec and final stage starting/finishing in Maspalomas on 6 Dec (one listing still showed dates 'to be confirmed').",
+        "url": "https://worldsmarathons.com/marathon/gran-canaria-bike-week",
+        "source": "https://www.engelvoelkers.com/es/en/resources/regional/sports-events-in-gran-canaria-2026-calendar-key-competitions-and-complete-guide"
+      },
+      {
+        "name": "Epic Gran Canaria (gran fondo)",
+        "month": "February",
+        "note": "9th edition 6–8 Feb 2026: 680 cyclists from 28 countries. 2027 date not found (pre-registration open).",
+        "url": "https://cycling-friendly.com/items/event-epic-gran-canaria/",
+        "source": "https://www.granfondoguide.com/Contents/Index/8985/the-ninth-epic-gran-canaria-sees-a-surge-in-participation-reaching-680-cyclists-from-28-countries"
+      }
+    ]
+  },
+  "running": {
+    "overview": "The Las Canteras promenade (about 2.5–3 km, traffic-free) is the centre of the city's running; it links via the isthmus to Alcaravaneras for a ~9 km loop, and La Isleta gives hillier running. The free Running Society crew meets three times a week, and the city hosts the island's main road races.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Paseo de Las Canteras",
+        "distanceKm": 3,
+        "note": "Traffic-free seafront promenade, 2.5–3 km end to end; out-and-back gives 5–6 km.",
+        "source": "https://www.correrjuntos.com/cities/las-palmas"
+      },
+      {
+        "name": "Las Canteras & Las Alcaravaneras beaches loop",
+        "distanceKm": 8.9,
+        "note": "Komoot loop linking both city beaches; all levels.",
+        "source": "https://www.komoot.com/smarttour/e1021209043/las-canteras-and-las-alcaravaneras-beaches-loop"
+      },
+      {
+        "name": "La Isleta peninsula",
+        "distanceKm": null,
+        "note": "Hillier running north of the port/Las Canteras.",
+        "source": "https://greatruns.com/gran-canaria-isleta-peninsula-las-palmas/"
+      }
+    ],
+    "trail": "La Isleta has a mountain race (Sept 2026) and the LPA Trail offers 19/11/5 km; bigger trail terrain (Bandama, the cumbre) is a short drive inland.",
+    "tracks": [
+      {
+        "name": "Gran Canaria sports stadium / Ciudad Deportiva (named by the tourist board as a public training base; exact facility not confirmed)",
+        "lat": null,
+        "lon": null,
+        "source": "https://grancanaria.com/turismo/en/sports/training-stage/running"
+      }
+    ],
+    "events": [
+      {
+        "name": "Gran Canaria Maratón (Las Palmas de Gran Canaria)",
+        "month": "January (unconfirmed)",
+        "distances": null,
+        "url": null,
+        "source": "https://marathon-index.com/races/gran-canaria-marathon/"
+      },
+      {
+        "name": "Media Maratón Fundación Puertos de Las Palmas",
+        "month": "January",
+        "distances": "21k",
+        "url": null,
+        "source": "https://rtvc.es/exito-media-maraton-fundacion-puertos-las-palmas-mas-2000-participantes-25-enero-2026/"
+      },
+      {
+        "name": "San Silvestre Las Palmas de Gran Canaria",
+        "month": "December",
+        "distances": null,
+        "url": "https://www.hellocanaryislands.com/events/gran-canaria/san-silvestre-las-palmas-de-gran-canaria/",
+        "source": "https://rtvc.es/san-silvestre-las-palmas-de-gran-canaria-objetivo-10-000-corredores-4-noviembre-2025/"
+      },
+      {
+        "name": "LPA Trail",
+        "month": null,
+        "distances": "19k/11k/5k",
+        "url": null,
+        "source": "https://www.correrjuntos.com/cities/las-palmas"
+      },
+      {
+        "name": "Carrera de montaña La Isleta",
+        "month": "September",
+        "distances": null,
+        "url": null,
+        "source": "https://gotrail.run/es/carrera/carrera-los-alfares-la-atalaya-de-santa-brigida"
+      },
+      {
+        "name": "The North Face Transgrancanaria",
+        "month": "February–March",
+        "distances": "5 km to 126 km",
+        "url": "https://transgrancanaria.net/en/",
+        "source": "https://transgrancanaria.net/en/the-north-face-transgrancanaria-2027-has-its-official-dates-february-24-28/"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Running Society (Las Palmas)",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "free",
+      "meetings": "Tue 19:00 (5K), Thu speed session, Sat 09:30 (8K) — confirm on Instagram",
+      "meetingPoint": {
+        "name": "Parque Santa Catalina (Tuesday run); Thursday at Parque Romano",
+        "lat": 28.141,
+        "lon": -15.43
+      },
+      "distancePace": "5K / 8K, all levels",
+      "social": "Saturday run ends with coffee (Calima coffee)",
+      "strava": null,
+      "instagram": "https://www.instagram.com/wearerunningsociety/",
+      "facebook": null,
+      "website": null,
+      "source": "https://runningcrews.com/blog/running-society-las-palmas",
+      "note": "Free crew started Dec 2024, ~50 members; no fees or registration, runs announced on Instagram; an open Strava club exists (URL not seen). Instagram bio is in English ('Running, Coffee & Good Vibes… All levels welcome') but the language runs are led in is not stated."
+    },
+    {
+      "name": "Running Tours LPGC",
+      "sport": "running",
+      "community": "mixed",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": {
+        "name": "Parque de Santa Catalina (per tour listings)",
+        "lat": 28.141,
+        "lon": -15.43
+      },
+      "distancePace": "Las Canteras run 3–5 km, 60–75 min, all levels",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://runningtourslpgc.com/en",
+      "source": "https://runningtourslpgc.com/en",
+      "note": "Paid guided runs with local runners, from €30 per person; site has an English version but language of guiding not confirmed here."
+    },
+    {
+      "name": "STRAVA Running Gran Canaria",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "free",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/strava-running-gran-canaria-67312?hl=en-GB",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/strava-running-gran-canaria-67312?hl=en-GB",
+      "note": "Online Strava club for runners/hikers living on the island ('RUN FREE!'); no confirmed in-person meet-ups."
+    },
+    {
+      "name": "Club Ciclista Bluepower Canarias",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": "https://www.facebook.com/ClubCiclistabluepowerCanarias/",
+      "website": null,
+      "source": "https://www.facebook.com/ClubCiclistabluepowerCanarias/",
+      "note": "Las Palmas-based club with a children's cycling school and an adult section; Facebook page in Spanish, no ride schedule seen."
+    },
+    {
+      "name": "Club Natación Metropole — triathlon section",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "paid",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://cnmetropole.com/",
+      "source": "https://cnmetropole.com/triatlon-doble-alegria-en-el-anfi-challenge-con-el-podio-de-cesar-vera-y-karim-balli",
+      "note": "Long-established Las Palmas swimming club whose triathlon section races the Anfi Challenge Mogán; membership terms and training times not researched."
+    },
+    {
+      "name": "Gran Canaria Tri, Bike & Run",
+      "sport": "multi",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://maspalomas24h.uk/Article/10441/Cyclinglands-TV-projects-Gran-Canaria-as-the-European-epicenter-of-triathlon",
+      "note": "Named as an association promoting triathlon/cycling/running on the island alongside the tourist board; base and activities not confirmed — a lead, not a verified club."
+    },
+    {
+      "name": "Live it up, Las Palmas!",
+      "sport": "other",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.flatio.com/blog/nelleke-meijer-founder-of-live-it-up-las-palmas-on-their-growing-community-spain-s-digital-nomad-visa-commitment-dating-renting-accommodation-and-more",
+      "note": "Not a sports club: a community/events platform for digital nomads, remote workers, expats and locals (claims a 10,000+ network). Likely route into informal international sports groups; sports activities not confirmed."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Playa de Las Canteras",
+      "sand": "golden",
+      "origin": "natural",
+      "distanceKm": 1,
+      "lat": 28.14,
+      "lon": -15.436,
+      "wikipediaTitle": "Playa de Las Canteras",
+      "note": "~3 km urban beach with a traffic-free promenade, sheltered by a natural reef; darker sand toward the surf end (La Cícer). Sand type from general knowledge; not verified against a source in this session.",
+      "source": "https://www.correrjuntos.com/cities/las-palmas"
+    },
+    {
+      "name": "Playa de Las Alcaravaneras",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": 2,
+      "lat": 28.129,
+      "lon": -15.428,
+      "wikipediaTitle": null,
+      "note": "City beach on the port side, calm water; linked to Las Canteras in a ~9 km running loop.",
+      "source": "https://www.komoot.com/smarttour/e1021209043/las-canteras-and-las-alcaravaneras-beaches-loop"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 2865,
+      "period": "Oct 2026",
+      "status": "verified",
+      "note": "Idealista asking price, city of Las Palmas de Gran Canaria (+0.8% m/m, +8.8% y/y; all-time high 2,922 €/m² in June 2026). Figure read from search-result extracts of the idealista page (site not fetchable from this session). Beach districts (Las Canteras/Guanarteme) are well above the city average; Ciudad Alta below.",
+      "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/canarias/las-palmas/las-palmas-de-gran-canaria/"
+    },
+    "rentPerSqmEur": {
+      "value": 14.6,
+      "period": "Sep 2026",
+      "status": "verified",
+      "note": "Idealista Canarias rental report (+4.6% y/y; high 14.8 €/m² in July 2026). Idealista's national report shows 14.7 €/m² for Oct 2026.",
+      "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/canarias/report/"
+    },
+    "twoBedEur": {
+      "low": 180000,
+      "high": 260000,
+      "status": "estimate",
+      "note": "Derived: ~75 m² x 2,865 €/m² ≈ 215,000 €, with a band for district; near Las Canteras expect more.",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 260000,
+      "high": 360000,
+      "status": "estimate",
+      "note": "Derived: ~105 m² x 2,865 €/m² ≈ 300,000 €, with a band.",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 950,
+      "high": 1300,
+      "status": "estimate",
+      "note": "2-bed per month: 14.6 €/m² x ~75 m² ≈ 1,095 €; Enalquiler shows ~1,204 €/month for 60–90 m² homes (July 2026).",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate: ~€205,000 at the city-average 2,865 €/m² asking price buys about 70 m² — a 2-bed flat in an average district (e.g. Ciudad Alta or parts of the centre), or a smaller 1-bed nearer Las Canteras/Guanarteme where prices run well above average.",
+    "listingLinks": [
+      {
+        "label": "Idealista — rentals in Las Palmas de Gran Canaria",
+        "url": "https://www.idealista.com/en/alquiler-viviendas/las-palmas-de-gran-canaria-las-palmas/"
+      },
+      {
+        "label": "Idealista — price report, Las Palmas de Gran Canaria",
+        "url": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/canarias/las-palmas/las-palmas-de-gran-canaria/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A proper port city and regional capital with year-round restaurants, culture and nightlife; marketed as 'the nomad city'.",
+    "internationalCommunity": "One of the most established remote-worker communities in the Canaries; the Live it up, Las Palmas! platform claims a 10,000+ network of nomads, expats and locals. Day-to-day life is Spanish-speaking.",
+    "dining": "Wide year-round choice around Las Canteras/Guanarteme, Triana and Vegueta; work-friendly cafés (e.g. Mr. Kale in Triana) are noted by remote-work guides.",
+    "coworking": [
+      {
+        "name": "Coworking Canary Islands",
+        "url": null,
+        "source": "https://www.hellocanaryislands.com/experiences/cafes-and-meeting-places-for-remote-workers-on-gran-canaria/"
+      },
+      {
+        "name": "Emeté by AirNest (La Isleta)",
+        "url": "https://www.getcroissant.com/coworking-spaces/canary-islands/la-isleta-puerto-canteras/emete",
+        "source": "https://www.getcroissant.com/coworking-spaces/canary-islands/la-isleta-puerto-canteras/emete"
+      },
+      {
+        "name": "Living Room Coworking",
+        "url": null,
+        "source": "https://onecoworking.com/blog/best-cafes-to-work-in-las-palmas-de-gran-canaria-a-curated-list"
+      }
+    ],
+    "seasonality": "year-round",
+    "seasonalityNote": "Working city; nothing closes for a season. Winter is the busiest period for nomads; the north-east can sit under cloud ('panza de burro') in summer (general knowledge).",
+    "remoteWork": "Very good: several coworking spaces, a large nomad community and city services; rents are the lowest of the six towns (idealista 14.6 €/m²).",
+    "pros": [
+      "Real year-round city with culture and people to meet",
+      "Las Canteras beach and promenade on the doorstep",
+      "Largest international/remote-worker community on the island",
+      "Cheapest property of the six towns (2,865 €/m² asking)",
+      "Free social run crew three times a week"
+    ],
+    "cons": [
+      "Classic southern cycling roads and guided rides are ~50 km away",
+      "Cloudier and windier than the south",
+      "City traffic at the start and end of every ride",
+      "No confirmed English-speaking cycling club or group ride"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 7,
+      "rationale": "Serious climbing is reachable from the door, but city traffic, cloudier weather and distance from the southern classics hold it below the south coast."
+    },
+    "running": {
+      "value": 8,
+      "rationale": "Traffic-free 3 km promenade, beach loops, La Isleta trails, the island's main races and an active free run crew."
+    },
+    "community": {
+      "value": 6,
+      "rationale": "Large international remote-worker scene and an open, free run crew, but no sports club with confirmed English-speaking sessions and no cycling group found."
+    },
+    "beach": {
+      "value": 7,
+      "rationale": "Las Canteras is a long golden city beach right in town; fewer alternatives within 10 km."
+    },
+    "townLife": {
+      "value": 9,
+      "rationale": "Cosmopolitan year-round capital of ~380k, comparable to Palma."
+    },
+    "accessibility": {
+      "value": 9,
+      "rationale": "Airport ~20 km / 25 min with year-round UK flights (4+ hour flight) and island bus hub."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Canteras_EM1B2907_%2840642755393%29.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Canteras_EM1B2907_%2840642755393%29.jpg/960px-Canteras_EM1B2907_%2840642755393%29.jpg",
+    "width": 7302,
+    "height": 5477,
+    "credit": "Bengt Nyman from Vaxholm, Sweden",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canteras_EM1B2907_(40642755393).jpg"
+  }
+}

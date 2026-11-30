@@ -1,0 +1,465 @@
+{
+  "id": "heraklion",
+  "name": "Heraklion",
+  "region": "Crete",
+  "country": "Greece",
+  "lat": 35.3387,
+  "lon": 25.1442,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Heraklion",
+  "summary": "Heraklion is Crete's capital and largest city (about 180,000), a busy, unpretty but genuinely year-round working city with the island's main airport on its doorstep. For a cyclist the draw is the 45 km Skinakas climb on Psiloritis and the Lasithi plateau to the east; for a runner there is a ~6 km traffic-free seafront promenade, the Venetian walls and a new free monthly 5k that aims to become Greece's first parkrun. Clubs exist (health runners, marathon club, a cycling club) but none is confirmed English-speaking.",
+  "population": {
+    "value": 179302,
+    "year": 2021,
+    "source": null,
+    "note": null
+  },
+  "airport": {
+    "name": "Heraklion International Airport \"Nikos Kazantzakis\"",
+    "code": "HER",
+    "distanceKm": 4,
+    "driveMinutes": 15,
+    "ukFlights": "seasonal direct",
+    "source": "https://www.kayak.co.uk/flight-routes/United-Kingdom-GB0/Heraklion-N-Kazantzakis-Apt--HER.direct.ksp",
+    "note": null
+  },
+  "cycling": {
+    "overview": "Heraklion sits between Psiloritis (Mount Ida) to the south-west and the Dikti range / Lasithi plateau to the south-east. The headline ride is Skinakas observatory from Gazi, just west of the city - around 45 km of climbing that CyclingCreta calls Crete's greatest road climb - reached via Anogia. Komoot lists 145+ road routes in the regional unit and a 'super climb' from Heraklion to Anogia; the wine country around Archanes gives shorter rolling loops. Cycling guides suggest Heraklion/Hersonissos as the base for Lasithi and Dikti, and Chania for the west. Guided options in the city itself are mostly e-bike sightseeing tours; road-oriented rental is available at Ammoudara and from Cretan Sports Cycling.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Skinakas Observatory from Gazi",
+        "distanceKm": 45.4,
+        "elevationGainM": 1716,
+        "avgGradientPct": 4.3,
+        "summitM": 1750,
+        "distanceFromTownKm": 7,
+        "lat": 35.2119,
+        "lon": 24.8989,
+        "note": "Mycols figures (max 8.8%). CyclingCreta gives 45.5 km with 1,952 m of total uphill; Climbfinder 28.1 mi at 4%, steepest section 10.4%. Summit height and distance from town are approximate.",
+        "source": "https://mycols.app/en/climb/skinakas-gazi"
+      },
+      {
+        "name": "Anogia - Skinakas",
+        "distanceKm": 20.9,
+        "elevationGainM": 1046,
+        "avgGradientPct": 5,
+        "summitM": 1750,
+        "distanceFromTownKm": null,
+        "lat": 35.2119,
+        "lon": 24.8989,
+        "note": "Upper half of the Skinakas climb, from Anogia village (Bikemap route figures; average gradient computed from them).",
+        "source": "https://www.bikemap.net/en/r/4826354"
+      }
+    ],
+    "places": [
+      {
+        "name": "Cretan Sports Cycling",
+        "type": "rental",
+        "note": "Heraklion bike rental and self-guided tours (e.g. Heraklion to Chania via the Old National Highway per a Tripadvisor review).",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.tripadvisor.com/ShowUserReviews-g189417-d7276716-r466101957-Cretan_Sports_Cycling-Heraklion_Crete.html"
+      },
+      {
+        "name": "CyclingCreta (Ammoudara / Heraklion)",
+        "type": "rental",
+        "note": "Bike rental and routes at Ammoudara and Heraklion; also runs the Lyttos Beach Bike Center at Analipsi, Hersonissos (MTB-led, road options on request) and self-guided multi-day tours.",
+        "lat": null,
+        "lon": null,
+        "url": "https://cyclingcreta.gr/",
+        "source": "https://cyclingcreta.gr/blog/bike-regions/heraklion/"
+      }
+    ],
+    "groupRides": [],
+    "events": [
+      {
+        "name": "Kazantzakeia (Panhellenic development road races, organised by POH Kastro)",
+        "month": "October",
+        "note": "30th edition held 15-16 October 2022 incl. a criterium at Nea Alikarnassos; youth/development racing rather than a sportive. Current dates not confirmed.",
+        "url": null,
+        "source": "https://skaikritis.gr/30a-kazantzakeia-panellinioi-anaptyxiakoi-podilatikoi-agones-sto-irakleio"
+      },
+      {
+        "name": "Lyttos Test Triathlon (Hersonissos)",
+        "month": null,
+        "note": "Unofficial test triathlon run by CyclingCreta with a Hersonissos beach hotel; ~25 km east of the city.",
+        "url": "https://cyclingcreta.gr/sporting-events-crete/lyttos-test-triathlon/",
+        "source": "https://cyclingcreta.gr/sporting-events-crete/lyttos-test-triathlon/"
+      }
+    ]
+  },
+  "running": {
+    "overview": "The best everyday running is the traffic-free seafront promenade (about 6 km one way, per Great Runs), the stone-paved harbour mole by the Koules fortress and the circuit of the Venetian walls. Since December 2025 a free monthly 5 km 'Parkrun Heraklion' has been held on the walls with the stated aim of making Heraklion the first Greek city in the global parkrun network (it is not an official parkrun yet). The race calendar is solid: Run Greece Heraklion in spring, the Knossos Run to Archanes in March and the Phaistos-Knossos 'Minoikos Athlos' ultra in December.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Heraklion seafront promenade (airport side to the El. Venizelou bridge over the Giofiros)",
+        "distanceKm": 6,
+        "note": "Lengthy traffic-free promenade, about 6 km one way.",
+        "source": "https://greatruns.com/greek-islands-crete/"
+      },
+      {
+        "name": "Harbour mole / Koules fortress",
+        "distanceKm": null,
+        "note": "Wide stone-paved running area with water views.",
+        "source": "https://greatruns.com/greek-islands-crete/"
+      },
+      {
+        "name": "Venetian Walls circuit",
+        "distanceKm": 5,
+        "note": "Course of the monthly free 5 km run, starting at Jesus Gate.",
+        "source": "https://www.discovercrete.com/blog/erkhetai-to-2o-parkrun-heraklion-sta-enetika-tikhi"
+      }
+    ],
+    "trail": "Semi-mountain running close to the city: the Knossos Run climbs the Minoan path from Knossos to Mount Juktas (Giouchtas) and finishes in Archanes.",
+    "tracks": [],
+    "events": [
+      {
+        "name": "Run Greece Heraklion",
+        "month": null,
+        "distances": null,
+        "url": "https://www.run-greece.gr/en/erakleio-20/organizations",
+        "source": "https://www.discovercrete.com/blog/heraklion-ready-to-welcome-run-greece-2026"
+      },
+      {
+        "name": "Knossos Run (Knossos - Juktas - Archanes)",
+        "month": "March",
+        "distances": "half marathon / ~23k semi-mountain",
+        "url": "https://cretanmarathon.gr/",
+        "source": "https://itra.run/Races/RaceDetails/10th.Knossos.Run.10th.Knossos.Run.Half.Marathon/2025/101005"
+      },
+      {
+        "name": "Minoikos Athlos (Phaistos to Knossos ultra)",
+        "month": "December",
+        "distances": null,
+        "url": "https://running.life/el/event/minoikos-athlos",
+        "source": "https://running.life/el/event/minoikos-athlos"
+      },
+      {
+        "name": "Parkrun Heraklion - Run Around the Venetian Walls (unofficial, monthly)",
+        "month": "monthly",
+        "distances": "5k",
+        "url": null,
+        "source": "https://www.discovercrete.com/blog/an-institution-in-the-making-parkrun-heraklion"
+      },
+      {
+        "name": "International Crete Half Marathon (Arkalochori)",
+        "month": null,
+        "distances": "21k",
+        "url": null,
+        "source": "https://ahotu.com/event/crete-half-marathon"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Parkrun Heraklion (Run Around the Venetian Walls) - unofficial monthly community 5k",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "free",
+      "meetings": "Monthly, Sundays 09:00 (held 21 Dec 2025, 25 Jan 2026, 1 Mar 2026; later dates not found)",
+      "meetingPoint": {
+        "name": "Jesus Gate (Kainourgia Porta), Venetian Walls",
+        "lat": 35.3335,
+        "lon": 25.1335
+      },
+      "distancePace": "5 km, open to all ages and levels",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.discovercrete.com/blog/erkhetai-to-2o-parkrun-heraklion-sta-enetika-tikhi",
+      "note": "NOT part of the official parkrun network (parkrun has no Greek events); organisers state the goal of making Heraklion the first Greek city to join. Monthly, not weekly. Meeting-point coordinates approximate."
+    },
+    {
+      "name": "Heraklion Health Runners Club",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://linktr.ee/myrunteam",
+      "source": "https://linktr.ee/myrunteam",
+      "note": "Coached running team (coach named on its Linktree as Dimitris Manelakis); Linktree links to Instagram and Facebook but the exact URLs could not be read. Likely a paid coached group - unconfirmed."
+    },
+    {
+      "name": "Heraklion Runners",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.athensvoice.gr/epikairotita/athlitismos/951768/running-clubs-poia-einai-kai-pos-eginan-to-neo-social-network-tis-gen-z/",
+      "note": "Named by Athens Voice as one of the best-known social running clubs outside Athens (Gen-Z style 'run club'). Schedule and social handles not found; may or may not be the same group as Heraklion Health Runners Club."
+    },
+    {
+      "name": "Syllogos Marathonodromon Kritis (Cretan Marathon Runners Association, also reported as 'Ikaros')",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": {
+        "name": "Heraklion National Stadium (club address)",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://cretanmarathon.gr/",
+      "source": "https://itra.run/Races/RaceDetails/10th.Knossos.Run.10th.Knossos.Run.Half.Marathon/2025/101005",
+      "note": "Organises the Knossos Run and the Minoikos Athlos ultra; member of the Greek mass-sport/ultra-distance federation. The 'Ikaros' name appears in a separate report of a peace run with the municipality - treat the link between the two names as probable, not certain."
+    },
+    {
+      "name": "Podilatikos Omilos Irakleiou 'POH Kastro' (Heraklion Cycling Club)",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://skaikritis.gr/30a-kazantzakeia-panellinioi-anaptyxiakoi-podilatikoi-agones-sto-irakleio",
+      "note": "Race-oriented federation club; organised the 30th Kazantzakeia road races (Oct 2022) and a community 'cycling walk' in 2017. No group-ride schedule found."
+    },
+    {
+      "name": "A.O. Protathlites Irakleiou (AO Champions of Heraklion)",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.argophilia.com/news/a-23-club-triathlon-federation-of-greece-has-now-been-established/230978/amp",
+      "note": "Listed in 2022 among the founding member clubs of the Triathlon Federation of Greece; current activity and training details not confirmed."
+    },
+    {
+      "name": "ATHLISY (Arkalochori)",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://ahotu.com/event/crete-half-marathon",
+      "note": "Organising club of the International Crete Half Marathon in Arkalochori, in the Heraklion region about 30 km south of the city - not a city club."
+    },
+    {
+      "name": "Cretan Sports Cycling",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.tripadvisor.com/ShowUserReviews-g189417-d7276716-r466101957-Cretan_Sports_Cycling-Heraklion_Crete.html",
+      "note": "Heraklion bike rental and self-guided cycling tours; English-language Tripadvisor reviews but guiding language not explicitly confirmed."
+    },
+    {
+      "name": "CyclingCreta",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://cyclingcreta.gr/",
+      "source": "https://cyclingcreta.gr/blog/bike-regions/heraklion/",
+      "note": "Bike rental at Ammoudara/Heraklion and the Lyttos Beach Bike Center (Hersonissos); guided MTB tours, self-guided multi-day road/touring packages, and a 'Skinakas climb' road route. Site is in English; ride-leading language not explicitly confirmed."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Ammoudara",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": 5,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Long sandy beach strip west of the city (bike rental based here per CyclingCreta). Sand type and distance NOT verified against a source in this pass (general knowledge).",
+      "source": "https://cyclingcreta.gr/blog/bike-regions/heraklion/"
+    },
+    {
+      "name": "Karteros / Amnissos",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": 8,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Sandy beaches east of the airport. NOT verified against a source in this research pass (general knowledge).",
+      "source": null
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 2200,
+      "period": "Q2 2026",
+      "status": "estimate",
+      "note": "Spitogatos average asking sale price for the Heraklion REGIONAL UNIT (wider than the municipality), as reported by Proto Thema. A third-party guide put central city neighbourhoods at ~3,000-3,400 EUR/m2 in May 2025, so the municipality is likely higher than this figure.",
+      "source": "https://en.protothema.gr/2026/08/19/housing-how-much-prices-have-risen-on-the-greek-islands-crete-leads-with-50-over-five-years/"
+    },
+    "rentPerSqmEur": {
+      "value": 10,
+      "period": "May-Sep 2025",
+      "status": "estimate",
+      "note": "Older, third-party figures (not Spitogatos/Indomio directly): ~9.06 EUR/m2/month prefecture average (Sep 2025) and ~9.80-10.73 EUR/m2 in central neighbourhoods (May 2025). Rounded to ~10.",
+      "source": "https://www.jarniascyril.com/?p=15718"
+    },
+    "twoBedEur": {
+      "low": 165000,
+      "high": 250000,
+      "status": "estimate",
+      "note": "Derived: ~75 m2 at 2,200 EUR/m2 (regional-unit average) up to ~3,300 EUR/m2 (central neighbourhoods, 2025 third-party figure).",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 230000,
+      "high": 345000,
+      "status": "estimate",
+      "note": "Derived: ~105 m2 at 2,200-3,300 EUR/m2.",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 650,
+      "high": 900,
+      "status": "estimate",
+      "note": "2-bed per month, derived from ~9-11 EUR/m2 x 75 m2 (2025 third-party figures, rounded up slightly for 2026).",
+      "source": null
+    },
+    "roomRentEur": {
+      "low": 300,
+      "high": 420,
+      "status": "estimate",
+      "note": "Derived as roughly 45% of the 2-bed rent estimate; no direct source. A large student population supports a room market.",
+      "source": null
+    },
+    "budget180kGbp": "Estimate: ~205,000 EUR buys roughly 90 m2 at the regional-unit asking average (a 2-bed, possibly small 3-bed, in an ordinary district or suburb), or about 60-70 m2 in the more expensive central neighbourhoods.",
+    "listingLinks": []
+  },
+  "townLife": {
+    "cosmopolitan": "Crete's capital and administrative, commercial and university centre: a real year-round city rather than a resort, less picturesque than Chania but with more going on in winter.",
+    "internationalCommunity": "An Erasmus student network (ESN) is active and has organised runs around the Koules fortress; no English-speaking sports club or expat sporting group was found in this research pass.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "year-round",
+    "seasonalityNote": "The city runs year-round; it is the resort strips to the east (Hersonissos, Malia) that close in winter. Direct UK flights thin out or stop in winter (not confirmed for winter 2026/27).",
+    "remoteWork": null,
+    "pros": [
+      "Largest city on Crete with year-round life and the island's main airport ~4 km from the centre",
+      "Skinakas / Psiloritis: a 45 km, ~1,700 m road climb starting 7 km from town",
+      "Free monthly 5 km community run on the Venetian walls and a ~6 km traffic-free seafront promenade",
+      "Lower asking prices per m2 than Chania"
+    ],
+    "cons": [
+      "No confirmed English-speaking running or cycling club; clubs are Greek-language with unpublished schedules",
+      "Year-round direct UK flights not confirmed - winter travel likely via Athens",
+      "Guided cycling in the city is mostly e-bike sightseeing; no visiting road-cyclist scene",
+      "Busy urban traffic and a less attractive cityscape than Chania"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 6,
+      "rationale": "A genuinely big mountain climb (Skinakas) and the Lasithi plateau within reach, but a traffic-heavy city to ride out of and little road-cycling infrastructure."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Traffic-free 6 km promenade, the walls circuit, a free monthly 5k and a decent race calendar; no weekly parkrun and tracks/shops unverified."
+    },
+    "community": {
+      "value": 3,
+      "rationale": "Several local clubs and a welcoming free community 5k exist, but no English-speaking sporting community was confirmed - openness to English speakers is unknown rather than poor."
+    },
+    "beach": {
+      "value": 5,
+      "rationale": "Sandy beaches at Ammoudara and Karteros are a short drive from the centre rather than in town (general knowledge, not source-verified in this pass)."
+    },
+    "townLife": {
+      "value": 7,
+      "rationale": "Year-round working city of ~180k with university life, though less charming and less international than Palma."
+    },
+    "accessibility": {
+      "value": 6,
+      "rationale": "Crete's main airport is minutes from the centre with many summer UK routes, but year-round direct UK service was not confirmed."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Venetian_Fortress%2C_Heraklion%2C_Crete.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Venetian_Fortress%2C_Heraklion%2C_Crete.JPG/960px-Venetian_Fortress%2C_Heraklion%2C_Crete.JPG",
+    "width": 4063,
+    "height": 2924,
+    "credit": "Stu's Images",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venetian_Fortress,_Heraklion,_Crete.JPG"
+  }
+}

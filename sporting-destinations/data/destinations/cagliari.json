@@ -1,0 +1,527 @@
+{
+  "id": "cagliari",
+  "name": "Cagliari",
+  "region": "Sardinia",
+  "country": "Italy",
+  "lat": 39.2238,
+  "lon": 9.1217,
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 14,
+        "tempNightC": 7.8,
+        "sunshineHoursPerDay": 8,
+        "rainfallMm": 42,
+        "rainyDays": 7.6,
+        "windKmh": 13.7
+      },
+      {
+        "month": 2,
+        "tempDayC": 14.8,
+        "tempNightC": 8.2,
+        "sunshineHoursPerDay": 9.1,
+        "rainfallMm": 40,
+        "rainyDays": 6.6,
+        "windKmh": 13.4
+      },
+      {
+        "month": 3,
+        "tempDayC": 16.3,
+        "tempNightC": 9.3,
+        "sunshineHoursPerDay": 9.9,
+        "rainfallMm": 48,
+        "rainyDays": 7.7,
+        "windKmh": 14
+      },
+      {
+        "month": 4,
+        "tempDayC": 19.2,
+        "tempNightC": 11.2,
+        "sunshineHoursPerDay": 11.3,
+        "rainfallMm": 35,
+        "rainyDays": 6.8,
+        "windKmh": 13.4
+      },
+      {
+        "month": 5,
+        "tempDayC": 22.9,
+        "tempNightC": 14.6,
+        "sunshineHoursPerDay": 11.9,
+        "rainfallMm": 53,
+        "rainyDays": 6.1,
+        "windKmh": 12.8
+      },
+      {
+        "month": 6,
+        "tempDayC": 28.1,
+        "tempNightC": 19.4,
+        "sunshineHoursPerDay": 13.4,
+        "rainfallMm": 11,
+        "rainyDays": 2.6,
+        "windKmh": 12.1
+      },
+      {
+        "month": 7,
+        "tempDayC": 31.6,
+        "tempNightC": 22.4,
+        "sunshineHoursPerDay": 13.5,
+        "rainfallMm": 1,
+        "rainyDays": 0.3,
+        "windKmh": 13.3
+      },
+      {
+        "month": 8,
+        "tempDayC": 31.1,
+        "tempNightC": 22.4,
+        "sunshineHoursPerDay": 12.7,
+        "rainfallMm": 12,
+        "rainyDays": 2.2,
+        "windKmh": 12
+      },
+      {
+        "month": 9,
+        "tempDayC": 27.7,
+        "tempNightC": 19.9,
+        "sunshineHoursPerDay": 11,
+        "rainfallMm": 31,
+        "rainyDays": 4.8,
+        "windKmh": 11.8
+      },
+      {
+        "month": 10,
+        "tempDayC": 23.5,
+        "tempNightC": 16.5,
+        "sunshineHoursPerDay": 9.4,
+        "rainfallMm": 50,
+        "rainyDays": 6,
+        "windKmh": 11.6
+      },
+      {
+        "month": 11,
+        "tempDayC": 18.6,
+        "tempNightC": 12.6,
+        "sunshineHoursPerDay": 8,
+        "rainfallMm": 74,
+        "rainyDays": 10.4,
+        "windKmh": 11.9
+      },
+      {
+        "month": 12,
+        "tempDayC": 15.6,
+        "tempNightC": 9.4,
+        "sunshineHoursPerDay": 7.9,
+        "rainfallMm": 45,
+        "rainyDays": 6.4,
+        "windKmh": 12.5
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 39.26186,
+      "lon": 9.173553,
+      "elevationM": 33
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.2238&longitude=9.1217&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-11-30",
+      "status": "verified"
+    }
+  },
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Cagliari",
+  "summary": "Sardinia's capital is a year-round working city with an 8 km urban sand beach (Poetto), parks and lagoon paths for running, and an international triathlon pedigree (World Triathlon Championship Series stop). Road cycling starts with flat coastal and lagoon roads, with the Sette Fratelli hills to the east; the confirmed sporting scene is Italian-speaking, with no English-language club found.",
+  "population": null,
+  "airport": {
+    "name": "Cagliari Elmas Airport",
+    "code": "CAG",
+    "distanceKm": 7,
+    "driveMinutes": 15,
+    "ukFlights": null,
+    "source": "https://www.unionesarda.it/en/sardinia/flights-from-cagliari-this-winter-paris-and-geneva-among-the-new-arrivals-drp0uv9f",
+    "note": null
+  },
+  "cycling": {
+    "overview": "Komoot lists road-cycling route collections for Cagliari, including more than 35 low-traffic routes around the city ranging from easy coastal rides to harder inland loops. The nearest real climbing is east of the city in the Monti dei Sette Fratelli (Burcei, SS125 towards Arcu 'e Tidu). No regular road group ride or local road club was confirmed; the CAI Cagliari cycle section runs mainly off-road outings.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Monti dei Sette Fratelli / Burcei area (SS125, Arcu 'e Tidu)",
+        "distanceKm": null,
+        "elevationGainM": null,
+        "avgGradientPct": null,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Main climbing area east of Cagliari; length and gradient of the road climbs were not confirmed. A CAI off-road loop from Sinnai/Burcei quotes 28 km with 1,100 m of climbing and an 11% average ramp.",
+        "source": "https://www.komoot.com/guide/3253110/road-cycling-routes-in-monti-dei-sette-fratelli"
+      }
+    ],
+    "places": [
+      {
+        "name": "Decathlon Cagliari Santa Gilla",
+        "type": "shop",
+        "note": "Via S. Simone 60; general sports store with a bike section, listed as open daily 9:00-21:00. No specialist road-bike shop was confirmed.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.decathlon.it/store-view/negozio-sport-cagliari-santa-gilla-0070256502565",
+        "source": "https://www.decathlon.it/store-view/negozio-sport-cagliari-santa-gilla-0070256502565"
+      }
+    ],
+    "groupRides": [],
+    "events": [
+      {
+        "name": "World Triathlon Championship Series Cagliari",
+        "month": null,
+        "note": "Elite triathlon series stop held in Cagliari (2024 edition documented).",
+        "url": "https://cagliari.triathlon.org",
+        "source": "https://cagliari.triathlon.org"
+      },
+      {
+        "name": "Ride for Women",
+        "month": null,
+        "note": "Charity cycle ride between Cagliari and Quartu organised by Rotary Club Cagliari Nord; one-off style event.",
+        "url": null,
+        "source": "https://www.unionesarda.it/en/sardinia/a-cycle-ride-between-cagliari-and-quartu-against-violence-against-women-v6bfmrog"
+      }
+    ]
+  },
+  "running": {
+    "overview": "Runners use the Poetto seafront and the city parks Monte Urpinu, Monte Claro and Terramaini (the latter along a canal where flamingos are visible). The city hosts the CagliariRespira half marathon in December, the Karalis10, SoloWomenRun and a Cagliari Urban Trail. No parkrun event was found in Sardinia.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Poetto seafront",
+        "distanceKm": 8,
+        "note": "City beach about 8 km long from the Sella del Diavolo to the Quartu boundary; the main flat running stretch.",
+        "source": "https://www.sardegnaturismo.it/it/esplora/poetto"
+      },
+      {
+        "name": "Terramaini canal loop",
+        "distanceKm": 13.2,
+        "note": "Komoot loop run along the Terramaini canal between Quartu Sant'Elena and Cagliari.",
+        "source": "https://www.komoot.com/smarttour/e1270934681/at-the-terramaini-canal-from-quartu-sant-elena-loop-run"
+      }
+    ],
+    "trail": "A Cagliari Urban Trail event is listed by Sardegna Turismo; hill trails are in the Sette Fratelli range east of the city.",
+    "tracks": [],
+    "events": [
+      {
+        "name": "CagliariRespira half marathon",
+        "month": "December",
+        "distances": "21k",
+        "url": null,
+        "source": "https://calendario.fidal.it/files/Regolamento_CR26_21km_20260630.pdf"
+      },
+      {
+        "name": "Karalis10",
+        "month": null,
+        "distances": "10k",
+        "url": null,
+        "source": "https://www.unionesarda.it/en/sardinia/karalis10-is-back-the-appointment-is-in-cagliari-pv88suld"
+      },
+      {
+        "name": "SoloWomenRun Cagliari",
+        "month": null,
+        "distances": null,
+        "url": null,
+        "source": "https://www.unionesarda.it/en/running-and-solidarity-the-twelve-thousand-solowomenrun-in-cagliari-god8i6qy"
+      },
+      {
+        "name": "Cagliari Urban Trail",
+        "month": null,
+        "distances": null,
+        "url": null,
+        "source": "https://www.sardegnaturismo.it/it/node/129351"
+      },
+      {
+        "name": "City of Cagliari Triathlon (Poetto)",
+        "month": null,
+        "distances": null,
+        "url": null,
+        "source": "https://www.unionesarda.it/en/athletes-from-all-over-italy-will-be-at-poetto-beach-for-the-quot-city-of-cagliari-triathlonquot-v8sq5b4r"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Suncity RunClub",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": "Sunday mornings (exact time and place not stated in the source)",
+      "meetingPoint": null,
+      "distancePace": "About 5 km, open to all; the group keeps to the pace of the slowest runner",
+      "social": "Stretching, cool-down and refreshments after the run",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.unionesarda.it/en/sardinia/suncity-runclub-the-running-community-taking-cagliari-by-storm-e77crp8h",
+      "note": "Informal community founded by two young people from Cagliari; no English-language operation confirmed, Instagram handle not retrieved."
+    },
+    {
+      "name": "RunChallenge Cagliari Sant'Elia",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": {
+        "name": "Lazzaretto di Cagliari (Sant'Elia)",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": "Running and walking together, inclusive of people with and without disabilities",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.theoutdoorwall.com/running-club/runchallenge-cagliari-sant'elia",
+      "source": "https://www.theoutdoorwall.com/running-club/runchallenge-cagliari-sant'elia",
+      "note": "Schedule not retrieved."
+    },
+    {
+      "name": "ASD Cagliari Marathon Club",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "paid",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://calendario.fidal.it/files/Regolamento_CR26_21km_20260630.pdf",
+      "note": "FIDAL club that organises the CagliariRespira half marathon; training schedule not found."
+    },
+    {
+      "name": "ASD GS Runners Cagliari",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.fidal.it/upload/sardegna/programmi%202021/programma_maratona%20a%20staffette.pdf",
+      "note": "Named as organiser of a 2021 FIDAL Sardegna relay marathon; current activity not confirmed."
+    },
+    {
+      "name": "Cagliari Atletica Leggera",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.unionesarda.it/sport-sardegna/le-ragazze-della-cagliari-atletica-leggera-argento-ai-tricolori-di-cross-fxcaisko",
+      "note": "Athletics club (national cross-country medal reported); no details on adult/social sessions."
+    },
+    {
+      "name": "ASD Triathlon Cagliari",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://runtoday.it/?p=53510",
+      "note": "Seen only in a race report; no website or schedule found."
+    },
+    {
+      "name": "CAI Cagliari - Cicloescursionismo",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "paid",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.caicagliari.it/cicloescursionismo/",
+      "source": "https://www.caicagliari.it/cicloescursionismo/wp-content/uploads/sites/4/2025/11/2025_11_09-Descrizione-cicloescursione-7-Fratelli.pdf",
+      "note": "Italian Alpine Club cycle-touring section; outings are mainly off-road/MTB with morning meeting points, not road group rides."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Poetto",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": 5,
+      "lat": 39.203,
+      "lon": 9.165,
+      "wikipediaTitle": "Poetto",
+      "note": "About 8 km of urban sand beach from the Sella del Diavolo to Quartu, mixing equipped lidos and free stretches.",
+      "source": "https://www.sardegnaturismo.it/it/esplora/poetto"
+    },
+    {
+      "name": "Calamosca",
+      "sand": "white",
+      "origin": "natural",
+      "distanceKm": 5,
+      "lat": 39.186,
+      "lon": 9.15,
+      "wikipediaTitle": null,
+      "note": "Small sheltered cove of fine pale sand on the other side of the Sella del Diavolo; quieter than Poetto.",
+      "source": "https://www.spiagge.it/magazine/migliori-spiagge-cagliari/"
+    },
+    {
+      "name": "Cala Fighera",
+      "sand": "rocky",
+      "origin": "natural",
+      "distanceKm": 6,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Rocky/pebbly cove next to Calamosca.",
+      "source": "https://www.spiagge.it/magazine/migliori-spiagge-cagliari/"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 2706,
+      "period": "Jun 2026",
+      "status": "verified",
+      "note": "immobiliare.it asking-price average for the municipality, +3.28% year on year; zone range 2,236-3,638 EUR/m2 (highest La Palma/Poetto/Saline, lowest Santa Gilla/Sant'Avendrace). Figure taken from a search-result extract of the page, not a direct fetch.",
+      "source": "https://www.immobiliare.it/mercato-immobiliare/sardegna/cagliari/"
+    },
+    "rentPerSqmEur": {
+      "value": 13.7,
+      "period": "Jun 2026",
+      "status": "estimate",
+      "note": "Midpoint of immobiliare.it zone rents (12.13 EUR/m2/month in Pirri to 15.27 in Bonaria/Monte Urpinu); the municipal average itself was not retrieved. RealAdvisor implies about 11.3 (136 EUR/m2/year, Jul 2026).",
+      "source": "https://www.immobiliare.it/mercato-immobiliare/sardegna/cagliari/"
+    },
+    "twoBedEur": {
+      "low": 168000,
+      "high": 273000,
+      "status": "estimate",
+      "note": "75 m2 at the immobiliare.it zone range 2,236-3,638 EUR/m2; about 203,000 at the city average.",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 235000,
+      "high": 382000,
+      "status": "estimate",
+      "note": "105 m2 at the same zone range; about 284,000 at the city average.",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 900,
+      "high": 1150,
+      "status": "estimate",
+      "note": "2-bed (75 m2) per month from zone rents of 12.13-15.27 EUR/m2; RealAdvisor average apartment rent 1,076 EUR/month.",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate: about EUR 205,000 buys roughly 75 m2 at the city average (a typical 2-bed), more like 90 m2 in cheaper districts such as Sant'Avendrace or Pirri and only 55-60 m2 near Poetto or La Palma.",
+    "listingLinks": [
+      {
+        "label": "Immobiliare.it - Cagliari market report (links to listings)",
+        "url": "https://www.immobiliare.it/mercato-immobiliare/sardegna/cagliari/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "Regional capital and university city with year-round life; not a seasonal resort.",
+    "internationalCommunity": "No organised English-speaking sports or expat group was found in the research; an expat guide describes Sardinia generally as lacking a large English-speaking social scene.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "year-round",
+    "seasonalityNote": "A working city; beach kiosks and lidos at Poetto are the seasonal element.",
+    "remoteWork": null,
+    "pros": [
+      "8 km sand beach inside the city",
+      "Airport very close with direct London flights documented in 2026",
+      "Year-round city life",
+      "Regular free Sunday social run (Suncity RunClub)",
+      "International triathlon events"
+    ],
+    "cons": [
+      "No confirmed English-speaking sports club",
+      "No road group ride or specialist road shop confirmed",
+      "Big mountains are a drive away",
+      "Asking prices rising (+3.3% y/y)"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 6,
+      "rationale": "Varied coastal and inland loops with the Sette Fratelli hills nearby, but no documented road-club scene and far less climbing density than Mallorca."
+    },
+    "running": {
+      "value": 7,
+      "rationale": "Long flat seafront, several parks, a half marathon, 10k and urban trail plus a free weekly social run."
+    },
+    "community": {
+      "value": 3,
+      "rationale": "Several local clubs and one open social run exist, but no English-speaking or international sporting group was found (unknown rather than absent)."
+    },
+    "beach": {
+      "value": 8,
+      "rationale": "About 8 km of sand at Poetto within the city plus the pale-sand cove of Calamosca."
+    },
+    "townLife": {
+      "value": 8,
+      "rationale": "Largest city on the island with year-round university and cultural life, smaller than Palma."
+    },
+    "accessibility": {
+      "value": 8,
+      "rationale": "Airport roughly 15 minutes away with direct London services (BA Gatwick, Ryanair Stansted) listed in 2026; winter UK schedule not confirmed."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cagliari_Panorama_del_Quartiere_di_Castello.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Cagliari_Panorama_del_Quartiere_di_Castello.jpg/960px-Cagliari_Panorama_del_Quartiere_di_Castello.jpg",
+    "width": 3309,
+    "height": 2677,
+    "credit": "Giuseppe Barberis",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cagliari_Panorama_del_Quartiere_di_Castello.jpg"
+  }
+}

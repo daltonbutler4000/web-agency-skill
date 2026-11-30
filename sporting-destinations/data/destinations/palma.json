@@ -1,0 +1,781 @@
+{
+  "id": "palma",
+  "name": "Palma",
+  "region": "Mallorca",
+  "country": "Spain",
+  "lat": 39.5696,
+  "lon": 2.6502,
+  "benchmark": true,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Palma de Mallorca",
+  "summary": "Palma is a year-round Mediterranean city of about 443,000 with a flat seafront promenade for running, the Serra de Tramuntana within riding distance and the island's densest cluster of run crews and brand-led cycling clubs (Rapha, Café du Cycliste, Pas Normal Studios). The trade-off is cost: asking prices are above 5,500 €/m² and rents close to 20 €/m²/month, among the highest of any Spanish provincial capital.",
+  "population": {
+    "value": 443196,
+    "year": 2025,
+    "source": "https://www.majorcadailybulletin.com/news/local/2025/12/02/138557/balearic-population-booms-mallorca-heading-one-million-but-940-fewer-britons-spain.html",
+    "note": null
+  },
+  "airport": {
+    "name": "Palma de Mallorca Airport",
+    "code": "PMI",
+    "distanceKm": 9,
+    "driveMinutes": 15,
+    "ukFlights": "year-round direct",
+    "source": null,
+    "note": null
+  },
+  "cycling": {
+    "overview": "Palma is the practical base for a resident road cyclist: three brand clubhouses/stores in the old town and Santa Catalina (Rapha, Café du Cycliste, Pas Normal Studios) run regular group rides for locals and visitors, and the classic Tramuntana climbs (Coll de Sóller, Puig Major, Sa Calobra, Coll de sa Batalla) are all reachable in a day ride. Café du Cycliste's own riding guides cover loops west of the city such as Sa Creu and Galilea. Getting out of the city itself means some urban riding before the quiet roads start.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Coll de Sóller",
+        "distanceKm": 7.35,
+        "elevationGainM": null,
+        "avgGradientPct": 5.7,
+        "summitM": 506,
+        "distanceFromTownKm": 17,
+        "lat": 39.735,
+        "lon": 2.693,
+        "note": "Rouleur figures (max 12.3%). Other sources give 7.7 km at 5.7% (Cyclefiesta) or 8.9 km at 5.3% from Sóller (Climbfinder). Distance from Palma is an approximate figure, not from the source.",
+        "source": "https://www.rouleur.cc/en-us/blogs/rouleur-explore/the-best-cycling-climbs-in-mallorca"
+      },
+      {
+        "name": "Puig Major (from Sóller)",
+        "distanceKm": 14.3,
+        "elevationGainM": 864,
+        "avgGradientPct": 6.1,
+        "summitM": null,
+        "distanceFromTownKm": 30,
+        "lat": null,
+        "lon": null,
+        "note": "Climbfinder: 14.3 km, 6.1%, 864 m ascent. Rouleur gives 14.59 km at 5.9% (max 8.8%). Distance from Palma is approximate, not from the source.",
+        "source": "https://climbfinder.com/en/climbs/puig-major-soller"
+      },
+      {
+        "name": "Sa Calobra (Coll dels Reis)",
+        "distanceKm": 9.4,
+        "elevationGainM": 668,
+        "avgGradientPct": 7,
+        "summitM": 722,
+        "distanceFromTownKm": 50,
+        "lat": 39.826,
+        "lon": 2.809,
+        "note": "Rouleur: 9.4 km at 7% (max 11.8%), summit 722 m. Cyclefiesta lists 10.3 km at 6.5% with 668 m gain. Distance from Palma is approximate, not from the source.",
+        "source": "https://www.rouleur.cc/en-us/blogs/rouleur-explore/the-best-cycling-climbs-in-mallorca"
+      },
+      {
+        "name": "Coll de sa Batalla",
+        "distanceKm": 7.9,
+        "elevationGainM": null,
+        "avgGradientPct": 4.9,
+        "summitM": 575,
+        "distanceFromTownKm": 38,
+        "lat": null,
+        "lon": null,
+        "note": "Rouleur: 7.9 km at 4.9% (max 8.5%). Cyclefiesta: 7.8 km at 5.1%, 590 m. Distance from Palma is approximate, not from the source.",
+        "source": "https://www.rouleur.cc/en-us/blogs/rouleur-explore/the-best-cycling-climbs-in-mallorca"
+      },
+      {
+        "name": "Coll de Femenia",
+        "distanceKm": 7.7,
+        "elevationGainM": null,
+        "avgGradientPct": 5.5,
+        "summitM": 540,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Cyclefiesta figures; in the north of the island near Pollença.",
+        "source": "https://www.cyclefiesta.com/multimedia/climbs/mallorca/mallorca.htm"
+      }
+    ],
+    "places": [
+      {
+        "name": "Rapha Mallorca Clubhouse",
+        "type": "cafe",
+        "note": "Rapha clubhouse (store and café) at Plaça del Rosari 1, 07001 Palma; base of the Rapha Cycling Club Mallorca chapter.",
+        "lat": 39.57,
+        "lon": 2.65,
+        "url": "https://rapha.cc/clubhouses/mallorca",
+        "source": "https://content.rapha.cc/us/en/clubhouses/mallorca"
+      },
+      {
+        "name": "Café du Cycliste Mallorca",
+        "type": "shop",
+        "note": "Plaça del Rosari 5, 07001 Palma. Store hours reported inconsistently (Mon-Fri 11:00-19:00 or Tue-Sat 11:00-19:00).",
+        "lat": 39.57,
+        "lon": 2.65,
+        "url": "https://www.cafeducycliste.com/pages/mallorca-store",
+        "source": "https://www.cafeducycliste.com/la-gazette/mallorca-store/"
+      },
+      {
+        "name": "Pas Normal Studios Palma",
+        "type": "shop",
+        "note": "Brand store in Santa Catalina that hosts weekly rides.",
+        "lat": null,
+        "lon": null,
+        "url": "https://pasnormalstudios.com/pages/mallorca",
+        "source": "https://pasnormalstudios.com/pages/mallorca"
+      },
+      {
+        "name": "Trek Bicycle Mallorca",
+        "type": "repair",
+        "note": "C/ Gremi de Passamaners 2. Services all makes and models with 24-hour turnaround; also rentals. Listed hours Mon-Fri 10:00-19:30.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.trekbikes.com/store/54012/",
+        "source": "https://www.trekbikes.com/store/54012/"
+      },
+      {
+        "name": "Palma Bicycle Tours (Palma Marina)",
+        "type": "rental",
+        "note": "Av. Gabriel Roca 44, opposite the yacht club; rentals and guided tours.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://seemallorca.com/cycle-hire/bicycle-tours-cycle-hire-centre-and-marina-715688"
+      },
+      {
+        "name": "Ciclos Quintana (S'Arenal / Ses Cadenes)",
+        "type": "rental",
+        "note": "Two shops around the Bay of Palma renting road bikes; repair workshop at the S'Arenal store.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://seemallorca.com/activities/cycling/ciclos-quintana-s-arenal-and-playa-de-palma"
+      }
+    ],
+    "groupRides": [
+      {
+        "name": "Café du Cycliste Cortado Ride",
+        "schedule": "Wed, meet 08:45, roll-out 09:00 (2026 listings on 18 Mar, 15 Apr, 27 May)",
+        "note": "2-4 hours at social/tempo pace with a café stop; helmet mandatory. Longer one-off rides listed too (e.g. Sa Calobra ride, 08:30 meet, 7-8 hours).",
+        "source": "https://www.grouprides.cc/rides/cortado-ride-2026-05-27"
+      },
+      {
+        "name": "Rapha Mallorca weekly rides",
+        "schedule": "Tue, Thu, Sat (times not confirmed)",
+        "note": "Tuesday social ride c. 60-80 km, Thursday tempo c. 2 h, Saturday social 80-120 km and easy 50-70 km. Listings seen cover Dec 2023 - 2025, so check the current schedule. Mostly RCC members only, with some bookable open spots.",
+        "source": "https://events.rapha.cc/rapha-mallorca"
+      },
+      {
+        "name": "Pas Normal Studios Palma weekly rides",
+        "schedule": null,
+        "note": "Women's ride, social ride and fast training ride; days and times change by season and are posted on the Strava club.",
+        "source": "https://pasnormalstudios.com/pages/mallorca"
+      }
+    ],
+    "events": [
+      {
+        "name": "Mallorca 312",
+        "month": "April",
+        "note": "Month inferred from a 'Mallorca 312 warm up ride' listed in Palma on 23 Apr 2026; the event's own page was not checked.",
+        "url": null,
+        "source": "https://www.grouprides.cc/rides/mallorca-312-warm-up-ride-2026-04-23"
+      }
+    ]
+  },
+  "running": {
+    "overview": "Running in Palma centres on the flat, palm-lined Paseo Marítimo and the seafront east towards Portixol and El Molinar, with the Bellver forest offering hillier trail loops above the city. A run-club scene has grown quickly: a run shop with its own club (Hollyday), a midweek community run (Road Runners Mallorca), paid structured training groups (Go Forth Runners, Palma Runners) and several social 5 km crews. The city hosts the island's main road races, including the October marathon.",
+    "shops": [
+      {
+        "name": "Hollyday Running",
+        "url": null,
+        "lat": 39.572,
+        "lon": 2.652,
+        "source": "https://www.mallorca.com/de/verzeichnis/firma/hollyday-running-palma-lv0bxnd8"
+      },
+      {
+        "name": "Decathlon (Plaça de l'Olivar)",
+        "url": null,
+        "lat": 39.574,
+        "lon": 2.653,
+        "source": "https://thecalendarmallorca.com/events/running-clubs-social-runs-mallorca/"
+      }
+    ],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Paseo Marítimo promenade / cathedral loop",
+        "distanceKm": 9.2,
+        "note": "Flat palm-lined seafront loop with cathedral views; a shorter 4.7 km loop from the cathedral is also listed.",
+        "source": "https://www.komoot.com/guide/1540446/running-trails-around-palma"
+      },
+      {
+        "name": "Paseo Marítimo to Portixol and beyond",
+        "distanceKm": 30.4,
+        "note": "Long seafront out-and-back loop via Portixol lighthouse, rated hard on Komoot; can be cut to any length.",
+        "source": "https://www.komoot.com/guide/1540446/running-trails-around-palma"
+      }
+    ],
+    "trail": "Bosc de Bellver, the city's 'green lung', has varied elevation for trail running; Komoot lists a 9.67 km Bellver Castle loop with about 180 m of climbing.",
+    "tracks": [],
+    "events": [
+      {
+        "name": "TUI Palma Marathon Mallorca",
+        "month": "October",
+        "distances": "42k/21k/10k",
+        "url": null,
+        "source": "https://www.timeoutdoors.com/events/tui-palma-marathon-mallorca/marathon"
+      },
+      {
+        "name": "Binter NightRun Mallorca",
+        "month": "May",
+        "distances": null,
+        "url": null,
+        "source": "https://euroweeklynews.com/2026/05/11/palmas-binter-nightrun-transformed-the-city-into-a-huge-open-air-sporting-festival/"
+      },
+      {
+        "name": "Mallorca Half Marathon & 10K Port de Palma (33rd edition)",
+        "month": null,
+        "distances": "21k/10k",
+        "url": null,
+        "source": "https://thecalendarmallorca.com/events/33rd-mallorca-half-marathon-14th-10k-port-de-palma/"
+      },
+      {
+        "name": "Port de Palma Triathlon (Stellantis & You Triatlón Mallorca)",
+        "month": "September",
+        "distances": null,
+        "url": null,
+        "source": "https://trainerday.com/events/es/xii-stellantis-you-port-de-palma-triatlon-mallorca-2026"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Hollyday Run Club",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Sun 09:00, Tue 07:30",
+      "meetingPoint": {
+        "name": "Hollyday Running, Carrer del Sant Esperit 7, 07002 Palma",
+        "lat": 39.572,
+        "lon": 2.652
+      },
+      "distancePace": null,
+      "social": "Runners often gather for coffee at the store afterwards (shop is also a café)",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://trainerday.com/events/spain/palma-de-mallorca",
+      "note": "Run club of a running specialty shop, café and community hub in the city centre. Times from a third-party listing."
+    },
+    {
+      "name": "Road Runners Mallorca",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Wed 19:00",
+      "meetingPoint": {
+        "name": "Entrance of Decathlon, Plaça de l'Olivar, Palma",
+        "lat": 39.574,
+        "lon": 2.653
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://thecalendarmallorca.com/events/running-clubs-social-runs-mallorca/",
+      "note": "Described as a brand new weekly community run bringing together runners from across the island. The listing is in English but the run's language is not stated."
+    },
+    {
+      "name": "Mio Run / Walk Club",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "paid",
+      "meetings": "Sat 09:30-11:00",
+      "meetingPoint": {
+        "name": "MIO Clubs, Calle Velázquez, Palma",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": "Relaxed, all levels (run or walk)",
+      "social": "Ends with coffee or matcha",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://thecalendarmallorca.com/events/mio-run-walk-club-palma/",
+      "note": "Free for MIO Clubs members, EUR 5 for non-members; capped at 20 people."
+    },
+    {
+      "name": "Go Forth Runners (Palma & Inca)",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Tue & Thu in Portixol (Palma time not stated; Inca sessions 18:30)",
+      "meetingPoint": {
+        "name": "Portixol, Palma",
+        "lat": 39.56,
+        "lon": 2.668
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://thecalendarmallorca.com/events/go-forth-runners-inca/",
+      "note": "Group of 300+ runners combining structured training and performance tracking; sign-up via the group. Aimed at people who want to take running more seriously."
+    },
+    {
+      "name": "Run Sip Repeat",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Sun 09:00 (listing dated 19 Oct 2025; current status not confirmed)",
+      "meetingPoint": {
+        "name": "Coco's Deli, Carrer d'Anníbal 23, Santa Catalina",
+        "lat": 39.573,
+        "lon": 2.637
+      },
+      "distancePace": "Easygoing 5 km social run",
+      "social": "Starts and ends at a deli/café",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://mallorca-map.com/en/events-parties/run-sip-repeat-2025-run-in-palma",
+      "note": null
+    },
+    {
+      "name": "Yachties Run Wild",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Wed (2025 listing; time not confirmed)",
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://mallorca-map.com/en/events-parties/yachties-run-wild-2025-running-group-palma",
+      "note": "Women-only running group linked to the yacht-crew community. Listing is from 2025; check it is still running."
+    },
+    {
+      "name": "Palma Runners",
+      "sport": "multi",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.palmarunners.com/",
+      "source": "https://visitpalma.com/en/dir/running/",
+      "note": "Outdoor training provider in central Palma offering running, triathlon, strength, swimming, trail and cycling training; named by Visit Palma as an organiser of group runs."
+    },
+    {
+      "name": "Running Seguro",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://visitpalma.com/en/dir/running/",
+      "note": "Named by Visit Palma as a private organisation running group runs in Palma; no further detail found."
+    },
+    {
+      "name": "Palma Run Community by Facundo",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.airbnb.co.uk/services/6088890",
+      "source": "https://www.airbnb.co.uk/services/6088890",
+      "note": "Bookable run offered as an Airbnb service; details not checked."
+    },
+    {
+      "name": "Superyacht Fitness community 5 km",
+      "sport": "running",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "free",
+      "meetings": null,
+      "meetingPoint": {
+        "name": "Café Poupette, Paseo Marítimo",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": "5 km",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.eventbrite.co.uk/e/palma-5km-run-marathon-4-mental-health-x-superyacht-fitness-tickets-1660593232059",
+      "note": "One-off free community run (Marathon 4 Mental Health x Superyacht Fitness) listed in English on Eventbrite for 10 October, year not shown; not a confirmed weekly club."
+    },
+    {
+      "name": "Rapha Cycling Club (RCC) Mallorca",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "paid",
+      "meetings": "Tue, Thu, Sat (times not confirmed; listings seen cover 2023-2025)",
+      "meetingPoint": {
+        "name": "Rapha Mallorca Clubhouse, Plaça del Rosari 1, Palma",
+        "lat": 39.57,
+        "lon": 2.65
+      },
+      "distancePace": "Tue social 60-80 km; Thu tempo c. 2 h; Sat social 80-120 km or easy 50-70 km",
+      "social": "Rides start from the clubhouse café",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://rapha.cc/clubhouses/mallorca",
+      "source": "https://events.rapha.cc/rapha-mallorca",
+      "note": "Most rides are for RCC members (paid membership); some rides have a limited number of free bookable 'open' spots and open rides/events need no membership. Pages are in English but ride language is not stated."
+    },
+    {
+      "name": "Café du Cycliste Mallorca rides",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": "Cortado Ride, Wed: meet 08:45, roll-out 09:00 (2026 listings)",
+      "meetingPoint": {
+        "name": "Café du Cycliste, Plaça del Rosari 5, Palma",
+        "lat": 39.57,
+        "lon": 2.65
+      },
+      "distancePace": "2-4 hours, social/tempo pace, café stop",
+      "social": "Coffee at the store; riders in Café du Cycliste kit may get coffee on the house",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.cafeducycliste.com/pages/mallorca-store",
+      "source": "https://www.grouprides.cc/rides/cortado-ride-2026-05-27",
+      "note": "Store says it organises regular rides for locals and visitors alike. Helmet mandatory; one listing requires clip-in pedals and a repair kit. Listings are in English; ride language not stated."
+    },
+    {
+      "name": "Pas Normal Studios Mallorca",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Weekly women's ride, social ride and fast training ride; days/times vary by season (posted on Strava)",
+      "meetingPoint": {
+        "name": "Pas Normal Studios Palma store (Santa Catalina)",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/pasnormalstudiosmallorca",
+      "instagram": null,
+      "facebook": null,
+      "website": "https://pasnormalstudios.com/pages/mallorca",
+      "source": "https://pasnormalstudios.com/pages/mallorca",
+      "note": "Strava club showed about 5,276 members. A 2021 Majorca Daily Bulletin piece described the rides as fast and challenging."
+    },
+    {
+      "name": "TEMPO Cycle Club",
+      "sport": "cycling",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": false,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/tempocyclehub",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/tempocyclehub",
+      "note": "Palma-based private cycling community; membership is by invitation. Strava page showed only 3 members."
+    },
+    {
+      "name": "Linden Coaching",
+      "sport": "triathlon",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English",
+        "Swedish"
+      ],
+      "visitorsWelcome": null,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.trainingpeaks.com/coach/linden-coaching",
+      "note": "Palma-based triathlon and cycling coach working in English and Swedish, beginners to pros. Individual coaching; group sessions not confirmed."
+    },
+    {
+      "name": "Club Marathon Mallorca",
+      "sport": "multi",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://running.life/es/carrera/stellantisyou-port-de-palma-triathlon-mallorca",
+      "note": "Organises the Port de Palma triathlon (start/finish at Moll de Troneras) under the Balearic triathlon federation's technical direction. Whether it offers member training was not confirmed."
+    },
+    {
+      "name": "Mallorca Open Swim",
+      "sport": "swimming",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://openwaterpedia.com/wiki/Mallorca_Open_Swim",
+      "note": "Island-wide open-water swimming group founded by Boris Nowalski offering swim routes around Mallorca; regular Palma meet-ups not confirmed."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Can Pere Antoni",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": 2,
+      "lat": 39.564,
+      "lon": 2.661,
+      "wikipediaTitle": null,
+      "note": "The city beach, about 750 m long, beside the seafront promenade; sources put it 0.5-2 km from the centre.",
+      "source": "https://www.seemallorca.com/beaches/palma-city-beach-can-pere-antoni-mallorca-palma-centre-and-marina-664478"
+    },
+    {
+      "name": "Ciutat Jardí (Ciudad Jardín)",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": 5,
+      "lat": 39.552,
+      "lon": 2.688,
+      "wikipediaTitle": null,
+      "note": "Golden-sand neighbourhood beach about 450 m long between Es Molinar and Cala Gamba.",
+      "source": "https://www.mallorca.com/en/guide/beaches/ciutat-jardi"
+    },
+    {
+      "name": "Cala Major",
+      "sand": "white",
+      "origin": "unknown",
+      "distanceKm": 4,
+      "lat": 39.553,
+      "lon": 2.606,
+      "wikipediaTitle": null,
+      "note": "Soft pale sand west of the city; one source says it was renovated by regenerating with fine sand.",
+      "source": "https://www.zafirohotels.com/en/magazine/a-guide-to-discovering-the-best-beaches-in-palma-de-mallorca/"
+    },
+    {
+      "name": "Playa de Palma",
+      "sand": "golden",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Long resort beach east of the city between Can Pastilla and El Arenal. Sand type was not stated in the source; 'golden' is an assumption.",
+      "source": "https://www.seemallorca.com/palma/beaches/"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 5522,
+      "period": "Aug 2026",
+      "status": "estimate",
+      "note": "idealista asking price for used homes in Palma as reported by que.es (0.6% below a May 2026 record of 5,554). Not the Oct 2026 report; other reports of earlier 2026 months conflict (5,152 in April, 5,257 in June per idealista news).",
+      "source": "https://www.que.es/2026/09/12/precio-vivienda-palma-agosto/"
+    },
+    "rentPerSqmEur": {
+      "value": 19.6,
+      "period": "Oct 2026",
+      "status": "verified",
+      "note": "idealista figure reported via mallorca.com/Europa Press: up 7.6% year on year, third most expensive provincial capital in Spain. Brains RE gives 19.38 for Q3 2026.",
+      "source": "https://www.mallorca.com/en/magazin/news/palma-rent-rise"
+    },
+    "twoBedEur": {
+      "low": 350000,
+      "high": 480000,
+      "status": "estimate",
+      "note": "Derived from 5,522 €/m² x 75 m² (about 414,000), +/-15%",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 490000,
+      "high": 670000,
+      "status": "estimate",
+      "note": "Derived from 5,522 €/m² x 105 m² (about 580,000), +/-15%",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 1250,
+      "high": 1700,
+      "status": "estimate",
+      "note": "2-bed per month, derived from 19.6 €/m² x 75 m² (about 1,470), +/-15%",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate only: at about 5,500 €/m², roughly €205,000 equates to around 37 m², so realistically a studio or small one-bed flat, most likely in an outer or less sought-after district rather than the old town or Santa Catalina.",
+    "listingLinks": [
+      {
+        "label": "Idealista — homes for sale in Palma",
+        "url": "https://www.idealista.com/en/venta-viviendas/palma-de-mallorca-balears-illes/"
+      },
+      {
+        "label": "Idealista — homes to rent in Palma",
+        "url": "https://www.idealista.com/en/alquiler-viviendas/palma-de-mallorca-balears-illes/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "The Balearic capital and by far the island's most cosmopolitan place; the Majorca Daily Bulletin describes its population as increasingly multicultural.",
+    "internationalCommunity": "Large foreign-resident and yacht-crew communities, visible in English-language run listings, women's yacht-crew run groups and international cycling brand clubhouses.",
+    "dining": null,
+    "coworking": [
+      {
+        "name": "Palma CoWork",
+        "url": null,
+        "source": "https://esim.holafly.com/digital-nomad/coworking-palma-de-mallorca/"
+      },
+      {
+        "name": "Regus Plaza España",
+        "url": "https://www.regus.com/en/es/balearic-islands/palma/coworking",
+        "source": "https://www.regus.com/en/es/balearic-islands/palma/coworking"
+      },
+      {
+        "name": "Cowork Bit",
+        "url": null,
+        "source": "https://workin.space/en/spain/palma?d=month&t=coworking"
+      },
+      {
+        "name": "Coworking Mallorca",
+        "url": null,
+        "source": "https://workin.space/en/spain/palma?d=month&t=coworking"
+      }
+    ],
+    "seasonality": "year-round",
+    "seasonalityNote": "A working city that does not close in winter.",
+    "remoteWork": "Well suited: several coworking spaces (desks from roughly €110-150 a month in listings seen), and the airport is 15 minutes away.",
+    "pros": [
+      "Year-round city life with the island's biggest choice of run crews and cycling clubs",
+      "Tramuntana climbs within a day ride",
+      "Flat seafront promenade for running from the door",
+      "Airport 15 minutes away"
+    ],
+    "cons": [
+      "Asking prices above 5,500 €/m² and rents near 20 €/m²/month",
+      "English-speaking status of most clubs could not be confirmed from sources",
+      "Urban traffic to cross before the quiet roads",
+      "City beaches are decent rather than outstanding"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 9,
+      "rationale": "Benchmark: world-class road cycling with the Tramuntana within reach and three brand clubhouses running group rides."
+    },
+    "running": {
+      "value": 8,
+      "rationale": "Benchmark: long flat seafront, Bellver trails, several run clubs and the island's main races."
+    },
+    "community": {
+      "value": 9,
+      "rationale": "Benchmark: the island's largest cluster of run crews and international cycling clubs, although only one coach was confirmed English-speaking by a source."
+    },
+    "beach": {
+      "value": 6,
+      "rationale": "Benchmark: decent golden city beaches (Can Pere Antoni, Ciutat Jardí), better ones a drive away."
+    },
+    "townLife": {
+      "value": 9,
+      "rationale": "Benchmark: cosmopolitan year-round city of about 443,000."
+    },
+    "accessibility": {
+      "value": 10,
+      "rationale": "Benchmark: major airport about 15 minutes away."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Kathedrale_von_Palma.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kathedrale_von_Palma.jpg/960px-Kathedrale_von_Palma.jpg",
+    "width": 14699,
+    "height": 8355,
+    "credit": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0 de",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathedrale_von_Palma.jpg"
+  }
+}

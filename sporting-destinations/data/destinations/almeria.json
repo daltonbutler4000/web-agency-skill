@@ -1,0 +1,515 @@
+{
+  "id": "almeria",
+  "name": "Almería",
+  "region": "Andalusia",
+  "country": "Spain",
+  "lat": 36.834,
+  "lon": -2.4637,
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 16.9,
+        "tempNightC": 8.1,
+        "sunshineHoursPerDay": 8.7,
+        "rainfallMm": 22,
+        "rainyDays": 3.6,
+        "windKmh": 10.4
+      },
+      {
+        "month": 2,
+        "tempDayC": 18,
+        "tempNightC": 9.3,
+        "sunshineHoursPerDay": 9.9,
+        "rainfallMm": 13,
+        "rainyDays": 2.6,
+        "windKmh": 12.3
+      },
+      {
+        "month": 3,
+        "tempDayC": 19.4,
+        "tempNightC": 11,
+        "sunshineHoursPerDay": 10.1,
+        "rainfallMm": 49,
+        "rainyDays": 6.9,
+        "windKmh": 11.2
+      },
+      {
+        "month": 4,
+        "tempDayC": 21.5,
+        "tempNightC": 13.4,
+        "sunshineHoursPerDay": 11.2,
+        "rainfallMm": 30,
+        "rainyDays": 5.6,
+        "windKmh": 11.7
+      },
+      {
+        "month": 5,
+        "tempDayC": 25.4,
+        "tempNightC": 17.3,
+        "sunshineHoursPerDay": 12.8,
+        "rainfallMm": 25,
+        "rainyDays": 2.8,
+        "windKmh": 10.7
+      },
+      {
+        "month": 6,
+        "tempDayC": 29.2,
+        "tempNightC": 21.2,
+        "sunshineHoursPerDay": 13.6,
+        "rainfallMm": 5,
+        "rainyDays": 0.9,
+        "windKmh": 10.1
+      },
+      {
+        "month": 7,
+        "tempDayC": 32.2,
+        "tempNightC": 24.2,
+        "sunshineHoursPerDay": 13.5,
+        "rainfallMm": 0,
+        "rainyDays": 0,
+        "windKmh": 9.1
+      },
+      {
+        "month": 8,
+        "tempDayC": 32.3,
+        "tempNightC": 24.5,
+        "sunshineHoursPerDay": 12.5,
+        "rainfallMm": 6,
+        "rainyDays": 0.8,
+        "windKmh": 9.8
+      },
+      {
+        "month": 9,
+        "tempDayC": 28.8,
+        "tempNightC": 21.3,
+        "sunshineHoursPerDay": 11.2,
+        "rainfallMm": 21,
+        "rainyDays": 2.8,
+        "windKmh": 9.8
+      },
+      {
+        "month": 10,
+        "tempDayC": 25,
+        "tempNightC": 17.2,
+        "sunshineHoursPerDay": 9.8,
+        "rainfallMm": 34,
+        "rainyDays": 4.3,
+        "windKmh": 9.4
+      },
+      {
+        "month": 11,
+        "tempDayC": 20.5,
+        "tempNightC": 12,
+        "sunshineHoursPerDay": 9.2,
+        "rainfallMm": 25,
+        "rainyDays": 3.7,
+        "windKmh": 9.7
+      },
+      {
+        "month": 12,
+        "tempDayC": 18.1,
+        "tempNightC": 9.6,
+        "sunshineHoursPerDay": 8.7,
+        "rainfallMm": 20,
+        "rainyDays": 2.4,
+        "windKmh": 9.5
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 36.871704,
+      "lon": -2.486847,
+      "elevationM": 5
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.834&longitude=-2.4637&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-11-30",
+      "status": "verified"
+    }
+  },
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Almería",
+  "summary": "A genuinely Spanish provincial capital of about 205,000 with a long seafront, very dry sunny winters and by far the cheapest property of these four towns. Serious climbing (Velefique, Calar Alto) and the Tabernas desert are a drive or long ride inland, but no English-speaking running or cycling group could be found in the city itself - the nearest confirmed expat sports club is in Mojácar, about an hour away.",
+  "population": {
+    "value": 205468,
+    "year": 2025,
+    "source": "https://www.boe.es/eli/es/rd/2025/12/03/1117",
+    "note": null
+  },
+  "airport": {
+    "name": "Almería Airport",
+    "code": "LEI",
+    "distanceKm": 9,
+    "driveMinutes": 15,
+    "ukFlights": null,
+    "source": null,
+    "note": null
+  },
+  "cycling": {
+    "overview": "Almería is the base for the Sierra de los Filabres giants - the Alto de Velefique and Calar Alto (2,155-2,168 m) - reached through the Tabernas desert, and it hosts the one-day UCI 1.Pro Clásica de Almería. Komoot lists road loops straight from the city centre (e.g. a ~55 km moderate loop from the Central Market), and a single-day Velefique + Calar Alto loop is around 114 km with ~2,960 m of climbing. The big climbs start 40-60 km from the city, so they are long days or a short drive.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Alto de Velefique (from Velefique)",
+        "distanceKm": 14.4,
+        "elevationGainM": 953,
+        "avgGradientPct": 6.6,
+        "summitM": 1820,
+        "distanceFromTownKm": 60,
+        "lat": null,
+        "lon": null,
+        "note": "Hairpin-stacked Vuelta climb; from Tabernas the average drops to 4.6%. Distance from town is approximate.",
+        "source": "https://cyclefiesta.com/multimedia/climbs/andalucia/puerto-de-velefique.htm"
+      },
+      {
+        "name": "Calar Alto (from Gérgal)",
+        "distanceKm": 22.5,
+        "elevationGainM": 1420,
+        "avgGradientPct": 6.3,
+        "summitM": 2168,
+        "distanceFromTownKm": 40,
+        "lat": 37.2236,
+        "lon": -2.5463,
+        "note": "The usual Vuelta side; sources give summit 2,155-2,168 m. Distance from town (to Gérgal) is approximate.",
+        "source": "https://www.cyclefiesta.com/multimedia/climbs/andalucia/calar-alto-gergal.htm"
+      },
+      {
+        "name": "Calar Alto (from Aulago)",
+        "distanceKm": 30.5,
+        "elevationGainM": 1428,
+        "avgGradientPct": 4.7,
+        "summitM": 2168,
+        "distanceFromTownKm": null,
+        "lat": 37.2236,
+        "lon": -2.5463,
+        "note": null,
+        "source": "https://www.cyclefiesta.com/multimedia/climbs/andalucia/calar-alto-aulago.htm"
+      },
+      {
+        "name": "Calar Alto (from Tíjola, north side)",
+        "distanceKm": 33.3,
+        "elevationGainM": 1702,
+        "avgGradientPct": 5.1,
+        "summitM": 2168,
+        "distanceFromTownKm": null,
+        "lat": 37.2236,
+        "lon": -2.5463,
+        "note": "North (Almanzora valley) side - far from the city.",
+        "source": "https://cyclefiesta.com/multimedia/climbs/andalucia/calar-alto-tijola.htm"
+      }
+    ],
+    "places": [
+      {
+        "name": "Almería Bike Tours",
+        "type": "rental",
+        "note": "Road bikes (Shimano Ultegra, aluminium or carbon) and tours; listed at Calle Conde Villamonte 36. One-day road bike rental listed from €30.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/en/multiadventure/almeria-bike-tours--e2076"
+      },
+      {
+        "name": "Aventura Bike",
+        "type": "rental",
+        "note": "Bike rental including road bikes; listed at Avenida Mediterráneo 222.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.yumping.com/en/bike-rental/aventura-bike--e19635219"
+      },
+      {
+        "name": "Bike King",
+        "type": "shop",
+        "note": "Called 'the best bike shop in Almería' in a single third-party review; not otherwise verified.",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://wanderlog.com/place/details/10596886/bike-king"
+      },
+      {
+        "name": "Decathlon Vícar",
+        "type": "repair",
+        "note": "Workshop and rental; in Vícar, west of the city, not in Almería itself.",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.decathlon.es/es/store-view/tienda-de-deportes-v%C3%ADcar-0070050200502",
+        "source": "https://www.decathlon.es/es/store-view/tienda-de-deportes-v%C3%ADcar-0070050200502"
+      }
+    ],
+    "groupRides": [],
+    "events": [
+      {
+        "name": "Clásica de Almería",
+        "month": "February",
+        "note": "UCI 1.Pro one-day professional race (to watch, not ride).",
+        "url": null,
+        "source": "https://profesional.andalucia.org/sites/default/files/2025-01/Cl%C3%A1sica%20de%20Almer%C3%ADa%202025%20-%20Proyecto%20de%20carrera.pdf"
+      },
+      {
+        "name": "La Indomable (Berja)",
+        "month": null,
+        "note": "Cicloturista march organised by Club Ciclista de Berja, west of the city; date not confirmed.",
+        "url": null,
+        "source": "https://www.dipalme.org/Servicios/Informacion/Informacion.nsf/BD010A2212C9C58AC12588FE002DA6E6/%24file/AJL_inform%40_n%C2%BA104.pdf"
+      }
+    ]
+  },
+  "running": {
+    "overview": "A running guide describes weekly group meet-ups along the Paseo Marítimo and out towards Cabo de Gata, and the city's RFEA-certified half marathon (capped at 3,000 runners) is the main road event. Los Bandidos from Mojácar travel in for it and for the Almería sprint triathlon. Komoot has a collection of running routes in the city.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [
+      {
+        "name": "Paseo Marítimo de Almería",
+        "distanceKm": null,
+        "note": "Seafront promenade used for weekly group runs according to a running guide; length not confirmed.",
+        "source": "https://www.correrjuntos.com/cities/almeria"
+      }
+    ],
+    "trail": "Komoot lists running trails around Almería and Huércal de Almería; the Calar Alto half marathon at Gérgal is a nearby mountain race. Details not verified further.",
+    "tracks": [
+      {
+        "name": "Pista de atletismo, Universidad de Almería (UAL)",
+        "lat": null,
+        "lon": null,
+        "source": "https://www2.ual.es/serviciodeportes/uploads/covid/pista-de-atletismo-ual-especial.pdf"
+      }
+    ],
+    "events": [
+      {
+        "name": "Medio Maratón Ciudad de Almería",
+        "month": "April",
+        "distances": "21.1k/10k",
+        "url": null,
+        "source": "https://andaluciarunning.com/wp-content/uploads/Reglamento-Media-Maraton-Almeria-2026.pdf"
+      },
+      {
+        "name": "Medio Maratón Calar Alto (Gérgal)",
+        "month": null,
+        "distances": "21k",
+        "url": null,
+        "source": "https://www.finishers.com/course/semi-marathon-calar-alto-gergal"
+      },
+      {
+        "name": "Triatlón Sprint de Almería",
+        "month": "June",
+        "distances": null,
+        "url": null,
+        "source": "https://euroweeklynews.com/2023/06/05/los-bandidos-take-on-the-16th-almeria-sprint-triathlon/"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "Club Atletismo Almería",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.correrjuntos.com/cities/almeria",
+      "note": "Named as an active local club by a running-guide site; no website, schedule or contact found. Openness to visitors/English speakers unknown."
+    },
+    {
+      "name": "SocialRun Aguadulce",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "free",
+      "meetings": "Wed 20:15",
+      "meetingPoint": {
+        "name": "Parking Pocico, Aguadulce (Roquetas de Mar)",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": "about 5 km, casual",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.correrjuntos.com/blog/grupos-running-aguadulce-socialrun",
+      "note": "In Aguadulce, roughly 10 km west of Almería city, not in the capital. Informal free open meet-up, not a federated club. Listing comes from a running-app site - verify before going."
+    },
+    {
+      "name": "Unión Ciclista Martínez Oliver",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://fundacion-biodiversidad.es/wp-content/uploads/2014/05/fbp_15052011_01.pdf",
+      "note": "Almería cycling club seen only as a race organiser in a 2011 document; current activity and group rides unknown."
+    },
+    {
+      "name": "Los Bandidos (formerly El Bandido Runners)",
+      "sport": "multi",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": "Per a March 2024 report: walk/jog/run Wednesdays on the 5 km Mojácar Paseo Marítimo; cycling group Tue, Thu & Sun; sea swimmers Wednesday afternoons. A 2020 report gave runs Wed & Sat 08:00 (09:00 in winter). Exact current times not confirmed.",
+      "meetingPoint": {
+        "name": "Mojácar Playa seafront (2020 report: Best Indalo Hotel)",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": "5 km promenade walk/jog/run, all speeds",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://euroweeklynews.com/2024/03/18/walk-run-cycle-swim-and-eat-cake/",
+      "note": "Based in Mojácar, about an hour's drive from Almería city - the nearest confirmed English-speaking sports club; members race the Almería half marathon and sprint triathlon. Founded June 2018 by Kevin Rowe; described in the English-language press as an expat club open to all ages, nationalities and abilities, residents and holidaymakers. Has grown from running into road cycling, sea swimming and triathlon. Has a Facebook page (URL not seen). Latest source is 2024 - confirm it is still active. Earlier schedule source: https://euroweeklynews.com/2020/06/29/expat-club-el-bandido-runners-celebrates-second-anniversary-in-spains-costa-almeria-holiday-resort-mojacar/"
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Playa del Zapillo (city beach)",
+      "sand": "mixed",
+      "origin": "unknown",
+      "distanceKm": 2,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Main urban beach along the Paseo Marítimo. Included from general knowledge only - sand type, length and distance were NOT verified this session (search budget ran out).",
+      "source": null
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 1684,
+      "period": "Q2 2026",
+      "status": "estimate",
+      "note": "Tinsa appraisal value for Almería city (+5.79% y/y), not an idealista asking price - the idealista municipal figure could not be retrieved. RealAdvisor's model gives 1,664 €/m² (Aug 2026).",
+      "source": "https://www.tinsa.es/precio-vivienda/andalucia/almeria/"
+    },
+    "rentPerSqmEur": {
+      "value": 9.3,
+      "period": "Jun 2026",
+      "status": "verified",
+      "note": "idealista rental price report, Almería capital (+2.8% y/y); province 8.9 €/m². Figure read from a search summary of the report page, not the page itself.",
+      "source": "https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/alquiler/report/"
+    },
+    "twoBedEur": {
+      "low": 105000,
+      "high": 150000,
+      "status": "estimate",
+      "note": "derived from ~1,684 €/m² x 75 m², +/- for area and condition",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 150000,
+      "high": 210000,
+      "status": "estimate",
+      "note": "derived from ~1,684 €/m² x 105 m²",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 650,
+      "high": 850,
+      "status": "estimate",
+      "note": "2-bed per month, derived from 9.3 €/m² x 75 m²; enalquiler reports average rents of about €780-880/month",
+      "source": null
+    },
+    "roomRentEur": {
+      "low": 250,
+      "high": 400,
+      "status": "estimate",
+      "note": "Rough guess for a university city at this rent level; no source found",
+      "source": null
+    },
+    "budget180kGbp": "Estimate: at roughly 1,650-1,700 €/m², about €205,000 would cover around 120 m² at the city average - i.e. a comfortable 3-bed flat, with choice of neighbourhood. Seafront and new-build stock will cost more per m².",
+    "listingLinks": [
+      {
+        "label": "Idealista - homes for sale in Almería",
+        "url": "https://www.idealista.com/en/venta-viviendas/almeria-almeria/"
+      },
+      {
+        "label": "Idealista - long-term rentals in Almería",
+        "url": "https://www.idealista.com/en/alquiler-viviendas/almeria-almeria/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A working Spanish provincial capital and university city rather than an international one.",
+    "internationalCommunity": "No English-speaking sports or social club based in the city turned up; expat life in the province centres on Mojácar and the Levante coast, plus online groups such as the 'Almería Expats' Facebook group mentioned by one directory.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "year-round",
+    "seasonalityNote": "A city of 205,000 that functions all year; not dependent on resort tourism.",
+    "remoteWork": "Low housing costs and year-round city services suit remote work; no coworking spaces were verified in this research.",
+    "pros": [
+      "Cheapest property of the four towns - a 3-bed flat is realistic on the budget",
+      "Velefique and Calar Alto within a day's ride or short drive",
+      "Year-round Spanish city life with a certified half marathon and seafront promenade",
+      "Airport on the edge of the city"
+    ],
+    "cons": [
+      "No English-speaking run or cycling group found in the city",
+      "Big climbs start 40-60 km away",
+      "UK flight connectivity not verified and likely far thinner than Málaga",
+      "City beach quality not verified"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 7,
+      "rationale": "Velefique and Calar Alto are top-tier climbs and the province hosts a 1.Pro race, but they start 40-60 km from the door and the visiting-cyclist infrastructure is thin compared with Mallorca."
+    },
+    "running": {
+      "value": 6,
+      "rationale": "Seafront promenade, a university track and a certified half marathon, but few clubs could be documented."
+    },
+    "community": {
+      "value": 3,
+      "rationale": "Only Spanish-language local clubs of unknown openness were found in the city; the nearest confirmed English-speaking group is an hour away in Mojácar."
+    },
+    "beach": null,
+    "townLife": {
+      "value": 7,
+      "rationale": "A real year-round city of about 205,000, though provincial rather than cosmopolitan."
+    },
+    "accessibility": {
+      "value": 5,
+      "rationale": "Airport is about 15 minutes away but UK routes were not verified and are believed limited; Málaga is a long drive."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Alcazaba_1%2C_Almeria%2C_Spain.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Alcazaba_1%2C_Almeria%2C_Spain.jpg/960px-Alcazaba_1%2C_Almeria%2C_Spain.jpg",
+    "width": 4559,
+    "height": 2374,
+    "credit": "Jebulon",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alcazaba_1,_Almeria,_Spain.jpg"
+  }
+}

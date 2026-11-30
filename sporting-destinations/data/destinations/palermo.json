@@ -1,0 +1,554 @@
+{
+  "id": "palermo",
+  "name": "Palermo",
+  "region": "Sicily",
+  "country": "Italy",
+  "lat": 38.1157,
+  "lon": 13.3615,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Palermo",
+  "summary": "Sicily's capital is a big, chaotic, genuinely year-round city with three weekly parkruns, a marathon and half marathon, and Monte Pellegrino rising straight from the seafront. Road cycling is possible but compromised by heavy traffic and rough surfaces until you clear the city. Property is cheap by Mediterranean-city standards; no English-speaking sports club was confirmed beyond parkrun and commercial bike-tour firms.",
+  "population": {
+    "value": 628693,
+    "year": 2024,
+    "source": "https://www.istat.it/wp-content/uploads/2026/04/19_Focus_Censimento_Popolazione_-Sicilia_2024.pdf",
+    "note": null
+  },
+  "airport": {
+    "name": "Palermo Falcone-Borsellino Airport (Punta Raisi)",
+    "code": "PMO",
+    "distanceKm": null,
+    "driveMinutes": null,
+    "ukFlights": null,
+    "source": "https://www.kayak.co.uk/flight-routes/United-Kingdom-GB0/Palermo-Punta-Raisi-PMO.direct.ksp",
+    "note": null
+  },
+  "cycling": {
+    "overview": "The signature ride is Monte Pellegrino, a hairpinned climb above the port and Mondello with partly cobbled sections. Komoot lists many road loops from the city (e.g. west along the coast via Sferracavallo to Capaci and Carini, or about 57 km / 710 m loops from Notarbartolo), and short sharp ramps up to Monreale. Bigger mountain riding (Madonie, Piano Battaglia) starts roughly an hour east near Cefalù. No road club with a published group-ride schedule was found; the visible scene is rental/tour companies, FIAB and informal groups.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [
+      {
+        "name": "Monte Pellegrino (Belvedere, from Arenella)",
+        "distanceKm": 9.8,
+        "elevationGainM": 409,
+        "avgGradientPct": 4.2,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": 38.166,
+        "lon": 13.354,
+        "note": "Climbfinder: steepest 100 m 7.8%, 13 hairpins, some cobbled sections; rated 3rd category. Coordinates are the approximate summit area.",
+        "source": "https://climbfinder.com/en/climbs/belvedere-di-monte-pellegrino-arenella"
+      },
+      {
+        "name": "Monreale (from Palermo)",
+        "distanceKm": 2.3,
+        "elevationGainM": 155,
+        "avgGradientPct": 6.9,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": 38.082,
+        "lon": 13.289,
+        "note": "Climbfinder: 1.4 mi, steepest segment 9.2%, 509 ft ascent.",
+        "source": "https://climbfinder.com/en/climbs/monreale-palermo"
+      },
+      {
+        "name": "Via Ignazio Gioè",
+        "distanceKm": 1.5,
+        "elevationGainM": null,
+        "avgGradientPct": 9.9,
+        "summitM": null,
+        "distanceFromTownKm": null,
+        "lat": null,
+        "lon": null,
+        "note": "Short steep ramp; steepest segment 18.8% (Climbfinder).",
+        "source": "https://climbfinder.com/en/climbs/via-ignazio-gioe-palermo"
+      }
+    ],
+    "places": [
+      {
+        "name": "Sicicla (road bike rental and tours)",
+        "type": "rental",
+        "note": "Store on Discesa dei Giudici; alloy and carbon road bikes",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.sicicla.com/",
+        "source": "https://www.sicicla.com/excursions/the-coast-of-palermo-mondello-and-the-favorita-park/"
+      },
+      {
+        "name": "Cronos Bike",
+        "type": "shop",
+        "note": "Via Buonriposo 81/B; family-run shop with workshop, road bikes and repairs (directory listing)",
+        "lat": null,
+        "lon": null,
+        "url": null,
+        "source": "https://www.cylex-italia.it/palermo/cronos-bike-vendita-bici-elettriche-ebike-accessori-abbigliamento-ciclismo-assistenza-e-riparazione-14578708.html"
+      },
+      {
+        "name": "Decathlon Palermo",
+        "type": "shop",
+        "note": "Van Rysel road bikes, clothing and a maintenance workshop",
+        "lat": null,
+        "lon": null,
+        "url": "https://www.decathlon.it/vc/negozio-bici-palermo",
+        "source": "https://www.decathlon.it/vc/negozio-bici-palermo"
+      }
+    ],
+    "groupRides": [
+      {
+        "name": "Critical Mass Palermo",
+        "schedule": "Monthly (day not stated)",
+        "note": "Urban collective ride, not a road training ride",
+        "source": "https://www.prestiaecomande.it/escursioni-in-bici-da-palermo/"
+      }
+    ],
+    "events": [
+      {
+        "name": "Cyclopride Palermo",
+        "month": null,
+        "note": "City bike festival and parade; the sources found are several years old, current status not confirmed",
+        "url": "https://www.balarm.it/articoli/magazine/musica-sport-fotografia-e-street-food-per-la-festa-della-bici-a-palermo-il-cyclopride-18529",
+        "source": "https://www.balarm.it/articoli/magazine/musica-sport-fotografia-e-street-food-per-la-festa-della-bici-a-palermo-il-cyclopride-18529"
+      }
+    ]
+  },
+  "running": {
+    "overview": "Palermo is unusual in southern Europe for having three free Saturday 09:00 parkruns (Foro Italico seafront, Parco della Favorita, Parco Uditore). The Foro Italico lawn gives a flat seafront run of about 4 km, the Favorita has wooded paths of varied length and gradient, and Parco Uditore has close to 2 km of cycle-pedestrian paths. The marathon (15 Nov 2026, two laps from Piazza Ruggero Settimo / Via Libertà) and the International Half (18 Oct 2026, from Mondello) anchor the calendar.",
+    "shops": [],
+    "parkruns": [
+      {
+        "name": "Foro Italico parkrun",
+        "url": "https://www.parkrun.it/foroitalico/",
+        "lat": 38.118,
+        "lon": 13.372,
+        "source": "https://www.withamrc.org.uk/parkrun/parkrun-14-03-2026/"
+      },
+      {
+        "name": "Favorita parkrun",
+        "url": "https://www.parkrun.it/favorita/",
+        "lat": null,
+        "lon": null,
+        "source": "https://www.parkrun.it/favorita/"
+      },
+      {
+        "name": "Uditore parkrun",
+        "url": "https://www.parkrun.it/uditore/",
+        "lat": 38.131,
+        "lon": 13.32,
+        "source": "https://www.raceadvisor.run/calendario"
+      }
+    ],
+    "coastalRoutes": [
+      {
+        "name": "Foro Italico seafront",
+        "distanceKm": 4,
+        "note": "Flat seafront route; Komoot also lists a loop from Palermo Centrale via La Cala and the Foro Italico",
+        "source": "https://www.komoot.com/guide/101571/laufstrecken-in-palermo"
+      },
+      {
+        "name": "Mondello beach loop",
+        "distanceKm": 6,
+        "note": "Seafront loop at Mondello (user-made Komoot route, approximate)",
+        "source": "https://www.komoot.com/guide/3528627/running-trails-around-palermo"
+      }
+    ],
+    "trail": "Monte Gallo / Capo Gallo reserve above Mondello has rugged trail loops (Komoot lists a 9.6 km Monte Gallo Semaforo loop with significant climbing); a \"Trail Running - Palermo\" Strava club exists.",
+    "tracks": [],
+    "events": [
+      {
+        "name": "Maratona di Palermo (Palermo Marathon)",
+        "month": "November",
+        "distances": "42k/21k/relay",
+        "url": "https://www.visitsicily.info/en/evento-new/palermo-marathon-2026/",
+        "source": "https://www.visitsicily.info/en/evento-new/palermo-marathon-2026/"
+      },
+      {
+        "name": "Palermo International Half Marathon",
+        "month": "October",
+        "distances": "21k",
+        "url": "https://www.finishers.com/en/event/semi-marathon-de-palerme",
+        "source": "https://www.finishers.com/en/event/semi-marathon-de-palerme"
+      },
+      {
+        "name": "6 ore di Mondello (ultramarathon, ASD Palermo Running)",
+        "month": null,
+        "distances": "6-hour",
+        "url": "https://www.balarm.it/eventi/6-ore-di-mondello-ultramaratona-podistica-con-l-asd-palermo-running-95315",
+        "source": "https://www.balarm.it/eventi/6-ore-di-mondello-ultramaratona-podistica-con-l-asd-palermo-running-95315"
+      },
+      {
+        "name": "Vivicittà Palermo (Parco della Favorita)",
+        "month": null,
+        "distances": null,
+        "url": "https://www.blogsicilia.it/palermo/anche-tre-over-80-vivicitta-gara-finita-riapre-parco-favorita/1246955/",
+        "source": "https://www.blogsicilia.it/palermo/anche-tre-over-80-vivicitta-gara-finita-riapre-parco-favorita/1246955/"
+      },
+      {
+        "name": "Mondello Cup (sprint triathlon, Now Team ASD)",
+        "month": null,
+        "distances": "sprint triathlon",
+        "url": "https://livesicilia.it/mondello-cup-gara-triathlon-palermo/",
+        "source": "https://livesicilia.it/mondello-cup-gara-triathlon-palermo/"
+      }
+    ]
+  },
+  "clubs": [
+    {
+      "name": "parkrun Palermo (Foro Italico, Favorita and Uditore events)",
+      "sport": "running",
+      "community": "mixed",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "Italian",
+        "English"
+      ],
+      "visitorsWelcome": true,
+      "cost": "free",
+      "meetings": "Sat 09:00 (all three events)",
+      "meetingPoint": {
+        "name": "Foro Italico (Foro Umberto I) / Parco della Favorita (Viale Rocca) / Parco Uditore",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": "5 km, all paces",
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.parkrun.it/",
+      "source": "https://greatruns.com/sicily-parkrun-palermo/",
+      "note": "English: a parkrun-tourist visitor report (c. 2023, parkruntourist.substack.com) says the run director spoke very good English and gave the briefing in English then Italian; it was not possible to pin down which of the three events, and fields are small. Still active in 2026: Foro Italico has a UK club visit report dated 14 Mar 2026 and a 31 Oct 2026 listing; Uditore and Favorita appear in a 2026 Italian race calendar. The official parkrun.it pages could not be opened from this session, so re-check before travelling."
+    },
+    {
+      "name": "Aruncina Runclub",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "unknown",
+      "meetings": "Wednesdays (time and place not stated in source)",
+      "meetingPoint": null,
+      "distancePace": "easy runs, beginner-friendly",
+      "social": "Social run crew combining sport and local culture; took part in the Wings for Life run (2025)",
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.balarm.it/news/training-club-is-the-new-social-palermo-il-fitness-e-il-ritorno-al-reale-delle-community-160062",
+      "note": "Described as founded so that anyone can approach running in a relaxed way. Language not stated (Italian assumed, unconfirmed). Article undated; check the club Instagram for current details."
+    },
+    {
+      "name": "ASD Palermo Running",
+      "sport": "running",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.balarm.it/eventi/6-ore-di-mondello-ultramaratona-podistica-con-l-asd-palermo-running-95315",
+      "note": "Organiser of the \"6 ore di Mondello\" ultramarathon (start at the former Charleston lido, Mondello). No training schedule found."
+    },
+    {
+      "name": "Trail Running - Palermo (Strava club)",
+      "sport": "trail",
+      "community": "unknown",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "free",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": "https://www.strava.com/clubs/trailrunning",
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.strava.com/clubs/trailrunning",
+      "note": "About 85 members, open to join on Strava; language and meeting details not seen."
+    },
+    {
+      "name": "Now Team ASD",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://livesicilia.it/mondello-cup-gara-triathlon-palermo/",
+      "note": "Organises the Mondello Cup sprint triathlon (8th edition in 2024); runs a triathlon project with ASD podistica H13.30 and Waterpolo Palermo. No training schedule found."
+    },
+    {
+      "name": "Extrema A.S.D.",
+      "sport": "triathlon",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.balarm.it/eventi/eventi-sportivi-e-giochi/triathlon-olimpico-citta-di-palermo-doppia-gara-e-tante-emozioni-a-mondello-75541",
+      "note": "Organiser of the Triathlon Olimpico Città di Palermo at Mondello; the sources found are several years old."
+    },
+    {
+      "name": "Toro Training Club (TT Club)",
+      "sport": "other",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": "Tuesdays, functional training; location and time posted weekly on Instagram",
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.balarm.it/news/training-club-is-the-new-social-palermo-il-fitness-e-il-ritorno-al-reale-delle-community-160062",
+      "note": "Community functional-training group, not a running club."
+    },
+    {
+      "name": "FIAB Palermo Ciclabile",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.prestiaecomande.it/escursioni-in-bici-da-palermo/",
+      "note": "Local section of the Italian federation FIAB (everyday and touring cycling rather than road racing). Schedule not found."
+    },
+    {
+      "name": "Sicilia in Bici",
+      "sport": "cycling",
+      "community": "local",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": null,
+      "cost": "unknown",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": null,
+      "source": "https://www.prestiaecomande.it/escursioni-in-bici-da-palermo/",
+      "note": "Informal group of Sicilian cycle-tourers and mountain bikers, per a local cycling guide. The same guide mentions the social group Palermo Bike Tour (open rides) and monthly Critical Mass Palermo rides."
+    },
+    {
+      "name": "Sicicla (Sicicla Ecotourism)",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "unknown",
+      "languages": [],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": {
+        "name": "Rental store, Discesa dei Giudici, Palermo",
+        "lat": null,
+        "lon": null
+      },
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.sicicla.com/",
+      "source": "https://www.sicicla.com/excursions/the-coast-of-palermo-mondello-and-the-favorita-park/",
+      "note": "Road bike rental (alloy and full-carbon; a booking-platform listing showed about EUR 60/day for carbon) plus guided and self-guided tours incl. Palermo coast, Mondello, Favorita and Monte Pellegrino MTB. Tour language not confirmed here."
+    },
+    {
+      "name": "Baja Bikes Palermo",
+      "sport": "cycling",
+      "community": "international",
+      "englishSpeaking": "confirmed",
+      "languages": [
+        "English"
+      ],
+      "visitorsWelcome": true,
+      "cost": "commercial",
+      "meetings": null,
+      "meetingPoint": null,
+      "distancePace": null,
+      "social": null,
+      "strava": null,
+      "instagram": null,
+      "facebook": null,
+      "website": "https://www.bajabikes.eu/en/private-tour-palermo/",
+      "source": "https://www.bajabikes.eu/en/private-tour-palermo/",
+      "note": "Guided city bike tours with an English-speaking guide; sightseeing pace, not road training."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Mondello",
+      "sand": "unknown",
+      "origin": "unknown",
+      "distanceKm": null,
+      "lat": 38.201,
+      "lon": 13.324,
+      "wikipediaTitle": "Mondello",
+      "note": "The city's main beach, in a bay between Monte Pellegrino and Monte Gallo; very crowded in July and August. Sand type and distance were not confirmed by a source in this session.",
+      "source": "https://en.wikipedia.org/wiki/Mondello"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 1565,
+      "period": "H1 2026",
+      "status": "estimate",
+      "note": "Immobiliare.it Insights figure for the municipality of Palermo (first half of 2026, +3.8% y/y) as reported by La Sicilia; the immobiliare.it mercato-immobiliare page itself could not be opened from this session. Other portals differ: RealAdvisor about 1,605 (Jul 2026); idealista Q3 2026 about 1,540 for the city.",
+      "source": "https://www.lasicilia.it/news/economia/3072003/mattone-in-sicilia-palermo-spinge-sull-acceleratore-catania-frena-tra-stasi-dei-prezzi-e-calo-dei-volumi.html"
+    },
+    "rentPerSqmEur": {
+      "value": 9.7,
+      "period": "H1 2026",
+      "status": "estimate",
+      "note": "Immobiliare.it Insights municipality figure (+6.2% y/y) as reported by La Sicilia; idealista also shows 9.7 for Sep 2026. Not read directly from immobiliare.it.",
+      "source": "https://www.lasicilia.it/news/economia/3072003/mattone-in-sicilia-palermo-spinge-sull-acceleratore-catania-frena-tra-stasi-dei-prezzi-e-calo-dei-volumi.html"
+    },
+    "twoBedEur": {
+      "low": 100000,
+      "high": 135000,
+      "status": "estimate",
+      "note": "Derived: ~75 m² x €/m² asking figure, +/-15%",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 140000,
+      "high": 189000,
+      "status": "estimate",
+      "note": "Derived: ~105 m² x €/m² asking figure, +/-15%",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 620,
+      "high": 840,
+      "status": "estimate",
+      "note": "2-bed per month; derived: ~75 m² x €/m²/month, +/-15%.",
+      "source": null
+    },
+    "roomRentEur": {
+      "low": 310,
+      "high": 460,
+      "status": "estimate",
+      "note": "Rough derivation only (about half of a derived 2-bed rent); no room-rent source was found",
+      "source": null
+    },
+    "budget180kGbp": "Estimate: at about EUR 1,565/m², EUR 205,000 notionally buys around 130 m², i.e. a large 3-bed apartment in a good central district, or a smaller renovated flat in the priciest areas (Libertà, Mondello). Asking-price averages; condition varies enormously.",
+    "listingLinks": [
+      {
+        "label": "Immobiliare.it — homes for sale in Palermo",
+        "url": "https://www.immobiliare.it/vendita-case/palermo/"
+      },
+      {
+        "label": "Immobiliare.it — Palermo market page",
+        "url": "https://www.immobiliare.it/mercato-immobiliare/sicilia/palermo/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": "A large, lively regional capital with year-round street life, markets, opera and a strong food culture.",
+    "internationalCommunity": "Small but growing: a March 2026 Il Sole 24 Ore piece calls Palermo Italy's top digital-nomad destination and reviewers describe a small, tight nomad/expat community; several sources flag the low level of English spoken as a barrier to integration.",
+    "dining": "Outstanding and cheap street food and trattoria scene (editorial judgement, not sourced).",
+    "coworking": [
+      {
+        "name": "Beet Community (coliving with a small coworking area)",
+        "url": null,
+        "source": "https://ie.trustpilot.com/review/beetcommunity.com"
+      },
+      {
+        "name": "Regus Palermo",
+        "url": "https://www.regus.com/en-gb/italy/palermo/coworking",
+        "source": "https://www.regus.com/en-gb/italy/palermo/coworking"
+      }
+    ],
+    "seasonality": "year-round",
+    "seasonalityNote": "A working city of over 600,000; not dependent on the tourist season.",
+    "remoteWork": "Promoted as a remote-work hub (Nomad Sicily network, Italy Nomad Fest), with coworking/coliving options; limited English is the recurring complaint.",
+    "pros": [
+      "Three weekly parkruns and a full race calendar",
+      "Low property prices for a major Mediterranean city",
+      "Genuinely year-round city life",
+      "Monte Pellegrino and Mondello on the doorstep"
+    ],
+    "cons": [
+      "Heavy traffic and difficult urban riding",
+      "No English-speaking run or cycling club confirmed",
+      "Limited English among locals",
+      "Airport is well outside the city; winter UK flights not confirmed"
+    ]
+  },
+  "ratings": {
+    "cycling": {
+      "value": 6,
+      "rationale": "Monte Pellegrino and hilly hinterland are reachable, but city traffic and road surfaces make it far weaker than Palma; no visible road-club scene found."
+    },
+    "running": {
+      "value": 7,
+      "rationale": "Three parkruns, Favorita park, a seafront lawn and a marathon/half, though no confirmed athletics track or English-speaking club."
+    },
+    "community": {
+      "value": 4,
+      "rationale": "Only parkrun (with an English briefing reported) and commercial bike tours are confirmed English-friendly; local clubs' openness is unknown."
+    },
+    "beach": {
+      "value": 7,
+      "rationale": "Mondello's sandy bay is within about 10 km, but it is a drive/bus away and packed in summer."
+    },
+    "townLife": {
+      "value": 9,
+      "rationale": "Big, cosmopolitan-leaning, year-round city with deep food and culture."
+    },
+    "accessibility": {
+      "value": 8,
+      "rationale": "Own international airport with direct UK routes listed for easyJet, Ryanair, BA and (seasonally) Jet2; winter UK frequency was not confirmed."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Sicilia_Palermo5_tango7174.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Sicilia_Palermo5_tango7174.jpg",
+    "width": 734,
+    "height": 800,
+    "credit": "Tango7174",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sicilia_Palermo5_tango7174.jpg"
+  }
+}

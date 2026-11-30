@@ -1,0 +1,189 @@
+{
+  "id": "pula",
+  "name": "Pula",
+  "region": "Sardinia",
+  "country": "Italy",
+  "lat": 39.009,
+  "lon": 9.001,
+  "researched": "2026-11-30",
+  "wikipediaTitle": "Pula, Sardinia",
+  "summary": "Pula is a small town on Sardinia's south-west coast, about 35 km from Cagliari, with the Nora archaeological site and the white-sand coves of Santa Margherita di Pula. It is resort-oriented and quiet out of season; the session search limit was reached before clubs, climbs and shops could be researched, so sporting detail here is thin.",
+  "population": null,
+  "airport": {
+    "name": "Cagliari Elmas Airport",
+    "code": "CAG",
+    "distanceKm": 35,
+    "driveMinutes": 40,
+    "ukFlights": null,
+    "source": "https://www.unionesarda.it/en/sardinia/flights-from-cagliari-this-winter-paris-and-geneva-among-the-new-arrivals-drp0uv9f",
+    "note": null
+  },
+  "cycling": {
+    "overview": "Research was cut short by the session web-search limit, so this section is incomplete. No climbs, shops or group rides could be confirmed for Pula.",
+    "roadQuality": null,
+    "traffic": null,
+    "climbs": [],
+    "places": [],
+    "groupRides": [],
+    "events": [
+      {
+        "name": "Challenge Forte Village Sardinia (triathlon)",
+        "month": null,
+        "note": "Middle-distance triathlon based at the Forte Village resort in Santa Margherita di Pula.",
+        "url": null,
+        "source": "https://www.unionesarda.it/sport-sardegna/triathlon-challenge-forte-village-sardinia-al-via-ivyp4pdl"
+      }
+    ]
+  },
+  "running": {
+    "overview": "Confirmed running activity is limited to events: a summer evening Pula FunRun and orienteering stages. Research was cut short by the session web-search limit, so this section is incomplete. No parkrun was found in Sardinia.",
+    "shops": [],
+    "parkruns": [],
+    "coastalRoutes": [],
+    "trail": null,
+    "tracks": [],
+    "events": [
+      {
+        "name": "Pula FunRun",
+        "month": "July",
+        "distances": "6k non-competitive",
+        "url": "https://haid.app/en/events/pula-funrun-2026-mq8veuym",
+        "source": "https://haid.app/en/events/pula-funrun-2026-mq8veuym"
+      },
+      {
+        "name": "Orienteering 4 Research Sardinia",
+        "month": "September-October",
+        "distances": null,
+        "url": null,
+        "source": "https://www.initaly.it/en/articolo/orienteering-4-research-sardinia-2026-calendario-eventi-e-iniziative-12590"
+      }
+    ]
+  },
+  "clubs": [],
+  "beaches": [
+    {
+      "name": "Nora",
+      "sand": "golden",
+      "origin": "natural",
+      "distanceKm": 3,
+      "lat": 38.987,
+      "lon": 9.017,
+      "wikipediaTitle": null,
+      "note": "Golden sand beside the Nora archaeological site, closed off by the Coltellazzo tower headland; shallow water.",
+      "source": "https://www.sardegnaturismo.it/it/esplora/nora"
+    },
+    {
+      "name": "Su Guventeddu",
+      "sand": "golden",
+      "origin": "natural",
+      "distanceKm": 3,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Wide fine-sand beach next to Nora with a gently shelving seabed; popular for kite- and windsurfing, also in winter. Sand colour not explicitly stated.",
+      "source": "https://www.spiagge.it/magazine/migliori-spiagge-pula/"
+    },
+    {
+      "name": "Santa Margherita di Pula (Cala Marina, Cala Bernardini, Cala d'Ostia, Cala Verde)",
+      "sand": "white",
+      "origin": "natural",
+      "distanceKm": 9,
+      "lat": null,
+      "lon": null,
+      "wikipediaTitle": null,
+      "note": "Long stretch of coves of fine white sand with pink granite outcrops and pine woods west of Pula.",
+      "source": "https://www.sardegnaturismo.it/en/places/south/pula"
+    }
+  ],
+  "property": {
+    "pricePerSqmEur": {
+      "value": 2724,
+      "period": "Jul 2026",
+      "status": "estimate",
+      "note": "RealAdvisor model estimate for CAP 09050; the immobiliare.it Pula page was not retrievable. The immobiliare.it province page showed 2,884 EUR/m2 for Pula in April 2024 (then the highest in the province). mercato-immobiliare.info gives 1,680-3,585 EUR/m2 for 60% of apartments on a small sample (about 85 listings).",
+      "source": "https://realadvisor.it/it/mercato-immobiliare/09050-pula"
+    },
+    "rentPerSqmEur": {
+      "value": 11.17,
+      "period": "Apr 2024",
+      "status": "estimate",
+      "note": "Old immobiliare.it province-page figure for Pula; no current figure found. Holiday lets dominate the market.",
+      "source": "https://www.immobiliare.it/en/mercato-immobiliare/sardegna/cagliari-provincia/"
+    },
+    "twoBedEur": {
+      "low": 126000,
+      "high": 269000,
+      "status": "estimate",
+      "note": "75 m2 at 1,680-3,585 EUR/m2; about 204,000 at the 2,724 average.",
+      "source": null
+    },
+    "threeBedEur": {
+      "low": 176000,
+      "high": 376000,
+      "status": "estimate",
+      "note": "105 m2 on the same basis.",
+      "source": null
+    },
+    "longTermRentEur": {
+      "low": 850,
+      "high": 1300,
+      "status": "estimate",
+      "note": "2-bed per month: 11.17 EUR/m2 (2024) gives about 840; RealAdvisor quotes an average apartment rent of 1,289 EUR/month.",
+      "source": null
+    },
+    "roomRentEur": null,
+    "budget180kGbp": "Estimate: about EUR 205,000 buys roughly 75 m2 at the average - a 2-bed flat in Pula town; villas and anything near the Santa Margherita coast or Is Molas cost considerably more.",
+    "listingLinks": [
+      {
+        "label": "Immobiliare.it - homes for sale in Pula",
+        "url": "https://www.immobiliare.it/vendita-case/pula/"
+      }
+    ]
+  },
+  "townLife": {
+    "cosmopolitan": null,
+    "internationalCommunity": "No international or English-speaking community was found in the research.",
+    "dining": null,
+    "coworking": [],
+    "seasonality": "seasonal",
+    "seasonalityNote": "Economy built around summer beach resorts at Santa Margherita di Pula; winter detail not confirmed.",
+    "remoteWork": null,
+    "pros": [
+      "White-sand coves at Santa Margherita di Pula",
+      "Nora archaeological site and beach",
+      "Hosts an international-brand triathlon (Challenge Forte Village)"
+    ],
+    "cons": [
+      "Small resort town, quiet off-season",
+      "No clubs, shops or group rides confirmed",
+      "About 40 minutes from the airport",
+      "Research incomplete for this town"
+    ]
+  },
+  "ratings": {
+    "cycling": null,
+    "running": null,
+    "community": null,
+    "beach": {
+      "value": 9,
+      "rationale": "Golden sand at Nora and a long run of fine white-sand coves at Santa Margherita within about 10 km."
+    },
+    "townLife": {
+      "value": 3,
+      "rationale": "Small, resort-driven town rather than a cosmopolitan year-round centre."
+    },
+    "accessibility": {
+      "value": 6,
+      "rationale": "About 35 km from Cagliari airport; UK winter schedule and public transport not confirmed."
+    }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Pula_Schirme_06.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Pula_Schirme_06.jpg/960px-Pula_Schirme_06.jpg",
+    "width": 4864,
+    "height": 3645,
+    "credit": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pula_Schirme_06.jpg"
+  }
+}

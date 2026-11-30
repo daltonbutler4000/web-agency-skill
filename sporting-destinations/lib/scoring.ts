@@ -1,0 +1,194 @@
+import type { Destination, RatingKey } from "./types";
+
+/** The ten ranking categories that the sliders control. */
+export const CATEGORIES = [
+  { key: "cycling", label: "Road cycling", short: "Cycling", basis: "subjective" },
+  { key: "running", label: "Running", short: "Running", basis: "subjective" },
+  { key: "community", label: "International sporting community", short: "Community", basis: "subjective" },
+  { key: "winterSun", label: "Winter sunshine", short: "Winter sun", basis: "computed" },
+  { key: "summerClimate", label: "Summer climate", short: "Summer", basis: "computed" },
+  { key: "beaches", label: "Sandy beaches", short: "Beaches", basis: "subjective" },
+  { key: "propertyAffordability", label: "Property affordability", short: "Buy price", basis: "computed" },
+  { key: "rentalAffordability", label: "Rental affordability", short: "Rent price", basis: "computed" },
+  { key: "townLife", label: "Town and city life", short: "Town life", basis: "subjective" },
+  { key: "accessibility", label: "Accessibility", short: "Access", basis: "subjective" },
+] as const;
+
+export type CategoryKey = (typeof CATEGORIES)[number]["key"];
+export type Weights = Record<CategoryKey, number>;
+export type Scores = Record<CategoryKey, number | null>;
+
+export const categoryLabel = (k: CategoryKey) => CATEGORIES.find((c) => c.key === k)!.label;
+
+const RATING_FOR: Partial<Record<CategoryKey, RatingKey>> = {
+  cycling: "cycling",
+  running: "running",
+  community: "community",
+  beaches: "beach",
+  townLife: "townLife",
+  accessibility: "accessibility",
+};
+
+const clamp01 = (n: number) => Math.max(0, Math.min(1, n));
+const avg = (a: number[]) => a.reduce((s, x) => s + x, 0) / a.length;
+const r1 = (n: number) => Math.round(n * 10) / 10;
+
+/**
+ * Winter sunshine (Dec–Feb): warm days, long sunshine, few wet days.
+ * 10 ≈ 22 °C days, 8 h sun, no rain. 0 ≈ 10 °C days, 3 h sun, 12 wet days a month.
+ */
+export function winterSunScore(d: Destination): number | null {
+  const m = d.climate?.monthly;
+  if (!m || m.length !== 12) return null;
+  const w = [m[11], m[0], m[1]];
+  const temp = clamp01((avg(w.map((x) => x.tempDayC)) - 10) / 12);
+  const sun = clamp01((avg(w.map((x) => x.sunshineHoursPerDay)) - 3) / 5);
+  const dry = clamp01(1 - avg(w.map((x) => x.rainyDays)) / 12);
+  return r1(10 * (0.5 * temp + 0.3 * sun + 0.2 * dry));
+}
+
+/**
+ * Summer climate (Jun–Sep) judged for training comfort, not for sunbathing:
+ * days above ~28 °C and nights above ~20 °C lose points.
+ */
+export function summerClimateScore(d: Destination): number | null {
+  const m = d.climate?.monthly;
+  if (!m || m.length !== 12) return null;
+  const s = [m[5], m[6], m[7], m[8]];
+  const heat = 1 - clamp01((avg(s.map((x) => x.tempDayC)) - 27) / 8);
+  const nights = 1 - clamp01((avg(s.map((x) => x.tempNightC)) - 19) / 7);
+  const sun = clamp01((avg(s.map((x) => x.sunshineHoursPerDay)) - 7) / 5);
+  return r1(10 * (0.55 * heat + 0.25 * nights + 0.2 * sun));
+}
+
+/** 10 at ≤ €1,000/m², 0 at ≥ €6,000/m² (linear). */
+export function propertyScore(d: Destination): number | null {
+  const v = d.property?.pricePerSqmEur?.value;
+  return v == null ? null : r1(10 * clamp01((6000 - v) / 5000));
+}
+
+/** 10 at ≤ €6/m²/month, 0 at ≥ €20/m²/month (linear). */
+export function rentalScore(d: Destination): number | null {
+  const v = d.property?.rentPerSqmEur?.value;
+  return v == null ? null : r1(10 * clamp01((20 - v) / 14));
+}
+
+export type MyRatings = Partial<Record<RatingKey, number>>;
+
+/** Category scores, 0–10, or null when there is no data. My own ratings override editorial ones. */
+export function getScores(d: Destination, mine?: MyRatings): Scores {
+  const rated = (k: CategoryKey) => {
+    const rk = RATING_FOR[k]!;
+    const own = mine?.[rk];
+    if (own != null) return own;
+    return d.ratings?.[rk]?.value ?? null;
+  };
+  return {
+    cycling: rated("cycling"),
+    running: rated("running"),
+    community: rated("community"),
+    winterSun: winterSunScore(d),
+    summerClimate: summerClimateScore(d),
+    beaches: rated("beaches"),
+    propertyAffordability: propertyScore(d),
+    rentalAffordability: rentalScore(d),
+    townLife: rated("townLife"),
+    accessibility: rated("accessibility"),
+  };
+}
+
+const meanOf = (a: (number | null)[]) => {
+  const v = a.filter((x): x is number => x != null);
+  return v.length ? r1(avg(v)) : null;
+};
+
+/** The two combined scores shown on cards. */
+export const weatherScore = (s: Scores) =>
+  s.winterSun == null || s.summerClimate == null ? meanOf([s.winterSun, s.summerClimate]) : r1(0.6 * s.winterSun + 0.4 * s.summerClimate);
+export const affordabilityScore = (s: Scores) => meanOf([s.propertyAffordability, s.rentalAffordability]);
+
+export interface Overall {
+  /** 0–100, or null if nothing weighted has data. */
+  score: number | null;
+  /** Share of the total slider weight that had data behind it (0–1). */
+  coverage: number;
+  missing: CategoryKey[];
+}
+
+/**
+ * Weighted mean over the categories that have data. A missing category is left out and the remaining
+ * weights are re-normalised, so "unknown" is never treated as a low score.
+ */
+export function overallScore(s: Scores, w: Weights): Overall {
+  let sum = 0, used = 0, total = 0;
+  const missing: CategoryKey[] = [];
+  for (const { key } of CATEGORIES) {
+    const weight = w[key] ?? 0;
+    if (weight <= 0) continue;
+    total += weight;
+    const v = s[key];
+    if (v == null) missing.push(key);
+    else { sum += v * weight; used += weight; }
+  }
+  return { score: used ? Math.round((sum / used) * 10) : null, coverage: total ? used / total : 0, missing };
+}
+
+export interface Explanation {
+  drivers: { key: CategoryKey; score: number; share: number }[];
+  beatsBenchmark: { key: CategoryKey; delta: number }[];
+  trailsBenchmark: { key: CategoryKey; delta: number }[];
+  missing: CategoryKey[];
+  text: string;
+}
+
+/** Plain-language reasons for a destination's rank under the current weights. */
+export function explain(d: Destination, s: Scores, w: Weights, bench: Scores | null, benchName = "Palma"): Explanation {
+  const o = overallScore(s, w);
+  const contrib = CATEGORIES.filter((c) => (w[c.key] ?? 0) > 0 && s[c.key] != null).map((c) => ({ key: c.key, score: s[c.key]!, pts: s[c.key]! * w[c.key] }));
+  const total = contrib.reduce((a, c) => a + c.pts, 0) || 1;
+  const drivers = contrib.filter((c) => c.score >= 6.5).sort((a, b) => b.pts - a.pts).slice(0, 3).map((c) => ({ key: c.key, score: c.score, share: c.pts / total }));
+  const deltas = bench
+    ? CATEGORIES.filter((c) => (w[c.key] ?? 0) > 0 && s[c.key] != null && bench[c.key] != null).map((c) => ({ key: c.key, delta: r1(s[c.key]! - bench[c.key]!), weighted: (s[c.key]! - bench[c.key]!) * w[c.key] }))
+    : [];
+  const beats = deltas.filter((x) => x.delta >= 1).sort((a, b) => b.weighted - a.weighted).slice(0, 3);
+  const trails = deltas.filter((x) => x.delta <= -1).sort((a, b) => a.weighted - b.weighted).slice(0, 3);
+  const names = (keys: CategoryKey[]) => keys.map((k) => categoryLabel(k).toLowerCase()).join(", ").replace(/, ([^,]*)$/, " and $1");
+  const parts: string[] = [];
+  if (drivers.length) parts.push(`Scores well on ${names(drivers.map((x) => x.key))}, which you weight heavily.`);
+  else if (o.score != null) parts.push("No stand-out strength in the categories you weight most.");
+  if (!d.benchmark && bench) {
+    if (beats.length) parts.push(`Ahead of ${benchName} on ${names(beats.map((x) => x.key))}.`);
+    if (trails.length) parts.push(`Behind ${benchName} on ${names(trails.map((x) => x.key))}.`);
+  }
+  if (o.missing.length) parts.push(`No data yet for ${names(o.missing)} — left out of the score, not counted against it.`);
+  return { drivers, beatsBenchmark: beats, trailsBenchmark: trails, missing: o.missing, text: parts.join(" ") };
+}
+
+export interface Profile {
+  id: string;
+  name: string;
+  description?: string;
+  weights: Weights;
+  builtin?: boolean;
+}
+
+const W = (cycling: number, running: number, community: number, winterSun: number, summerClimate: number, beaches: number, propertyAffordability: number, rentalAffordability: number, townLife: number, accessibility: number): Weights => ({
+  cycling, running, community, winterSun, summerClimate, beaches, propertyAffordability, rentalAffordability, townLife, accessibility,
+});
+
+export const PRESETS: Profile[] = [
+  { id: "relocation", name: "Permanent relocation", description: "Year-round living: community, town life and purchase price matter most.", builtin: true, weights: W(8, 7, 9, 7, 7, 6, 9, 4, 9, 7) },
+  { id: "winter", name: "Winter escape", description: "A few months from November to March: warmth, riding and a fair rent.", builtin: true, weights: W(8, 6, 7, 10, 0, 5, 0, 8, 6, 7) },
+  { id: "holiday", name: "Sporting holiday", description: "A week or two of riding and running with people to join.", builtin: true, weights: W(10, 8, 9, 6, 4, 6, 0, 3, 5, 8) },
+];
+
+/** Club counts shown on cards. Only researched (sourced) clubs count; my own additions are shown separately. */
+export function clubCounts(d: Destination) {
+  const clubs = d.clubs ?? [];
+  const runCycle = clubs.filter((c) => ["running", "cycling", "triathlon", "trail", "multi"].includes(c.sport));
+  const international = clubs.filter((c) => c.englishSpeaking === "confirmed" || c.community === "international");
+  return { total: clubs.length, runCycle: runCycle.length, international: international.length, english: clubs.filter((c) => c.englishSpeaking === "confirmed").length };
+}
+
+export const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+export const MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];

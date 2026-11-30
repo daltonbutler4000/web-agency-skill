@@ -1,0 +1,200 @@
+// Shape of data/destinations/<id>.json. Anything unknown is null / [] — never a guess.
+
+/** How much to trust a figure. Shown as a badge next to every data point. */
+export type DataStatus = "verified" | "estimate" | "subjective" | "missing";
+
+export interface SourceRef {
+  url: string | null;
+  label?: string;
+  /** ISO date the figure was last checked against the source. */
+  verified: string;
+  status: DataStatus;
+}
+
+export interface MonthClimate {
+  month: number; // 1–12
+  tempDayC: number;
+  tempNightC: number;
+  sunshineHoursPerDay: number;
+  rainfallMm: number;
+  rainyDays: number;
+  windKmh: number;
+}
+
+export interface Climate {
+  monthly: MonthClimate[];
+  period: string;
+  gridPoint?: { lat: number; lon: number; elevationM: number };
+  method: string;
+  source: SourceRef;
+}
+
+export interface Photo {
+  url: string;
+  thumb?: string;
+  credit: string | null;
+  license: string | null;
+  sourceUrl: string;
+}
+
+export interface Climb {
+  name: string;
+  distanceKm: number | null;
+  elevationGainM: number | null;
+  avgGradientPct: number | null;
+  summitM: number | null;
+  distanceFromTownKm: number | null;
+  lat: number | null;
+  lon: number | null;
+  note: string | null;
+  source: string | null;
+}
+
+export interface Place {
+  name: string;
+  type: "shop" | "repair" | "rental" | "cafe" | "running-shop" | "gym" | "track";
+  note?: string | null;
+  lat: number | null;
+  lon: number | null;
+  url?: string | null;
+  source: string | null;
+}
+
+export interface NamedItem {
+  name: string;
+  schedule?: string | null;
+  month?: string | null;
+  distances?: string | null;
+  distanceKm?: number | null;
+  note?: string | null;
+  url?: string | null;
+  lat?: number | null;
+  lon?: number | null;
+  source: string | null;
+}
+
+export type Sport = "running" | "cycling" | "triathlon" | "swimming" | "trail" | "multi" | "other";
+
+export interface Club {
+  name: string;
+  sport: Sport;
+  community: "international" | "local" | "mixed" | "unknown";
+  englishSpeaking: "confirmed" | "unknown";
+  languages: string[];
+  visitorsWelcome: boolean | null;
+  cost: "free" | "paid" | "commercial" | "unknown";
+  meetings: string | null;
+  meetingPoint: { name: string; lat: number | null; lon: number | null } | null;
+  distancePace: string | null;
+  social: string | null;
+  strava: string | null;
+  instagram: string | null;
+  facebook: string | null;
+  website: string | null;
+  source: string | null;
+  note: string | null;
+  /** Present only on clubs added by me in the browser. */
+  userAdded?: boolean;
+  id?: string;
+}
+
+export type SandType = "white" | "golden" | "black-volcanic" | "pebble" | "rocky" | "mixed" | "unknown";
+
+export interface Beach {
+  name: string;
+  sand: SandType;
+  origin: "natural" | "artificial" | "unknown";
+  distanceKm: number | null;
+  lat: number | null;
+  lon: number | null;
+  note: string | null;
+  source: string | null;
+  photo?: Photo | null;
+}
+
+export interface Figure {
+  value: number;
+  period: string | null;
+  status: "verified" | "estimate";
+  note: string | null;
+  source: string | null;
+}
+
+export interface Range {
+  low: number;
+  high: number;
+  status: "verified" | "estimate";
+  note: string | null;
+  source?: string | null;
+}
+
+export interface Rating {
+  value: number;
+  rationale: string;
+}
+
+export type RatingKey = "cycling" | "running" | "community" | "beach" | "townLife" | "accessibility";
+
+export interface Destination {
+  id: string;
+  name: string;
+  region: string;
+  country: string;
+  lat: number;
+  lon: number;
+  benchmark?: boolean;
+  /** ISO date the research for this file was done. */
+  researched?: string;
+  /** English Wikipedia article title, used by scripts/fetch-photos.mjs. */
+  wikipediaTitle?: string | null;
+  summary?: string | null;
+  photo?: Photo | null;
+  population?: { value: number; year: number | null; source: string | null } | null;
+  airport?: { name: string; code: string | null; distanceKm: number | null; driveMinutes: number | null; ukFlights: string | null; source: string | null } | null;
+  climate?: Climate | null;
+  cycling?: {
+    overview: string | null;
+    roadQuality: string | null;
+    traffic: string | null;
+    climbs: Climb[];
+    places: Place[];
+    groupRides: NamedItem[];
+    events: NamedItem[];
+  };
+  running?: {
+    overview: string | null;
+    shops: NamedItem[];
+    parkruns: NamedItem[];
+    coastalRoutes: NamedItem[];
+    trail: string | null;
+    tracks: NamedItem[];
+    events: NamedItem[];
+  };
+  clubs?: Club[];
+  beaches?: Beach[];
+  property?: {
+    pricePerSqmEur: Figure | null;
+    rentPerSqmEur: Figure | null;
+    twoBedEur: Range | null;
+    threeBedEur: Range | null;
+    longTermRentEur: Range | null;
+    roomRentEur: Range | null;
+    budget180kGbp: string | null;
+    listingLinks: { label: string; url: string }[];
+  };
+  townLife?: {
+    cosmopolitan: string | null;
+    internationalCommunity: string | null;
+    dining: string | null;
+    coworking: { name: string; url: string | null; source: string | null }[];
+    seasonality: "year-round" | "mixed" | "seasonal" | null;
+    seasonalityNote: string | null;
+    remoteWork: string | null;
+    pros: string[];
+    cons: string[];
+  };
+  /** Editorial 0–10 ratings. Always labelled "subjective" in the UI. */
+  ratings?: Partial<Record<RatingKey, Rating | null>>;
+  /** OpenStreetMap points written by scripts/fetch-pois.mjs. */
+  pois?: { fetched: string; source: string; items: Place[] } | null;
+}
