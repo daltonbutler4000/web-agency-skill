@@ -15,7 +15,7 @@ export interface Series {
   monthly?: MonthClimate[] | null;
 }
 
-type Metric = keyof Omit<MonthClimate, "month">;
+type Metric = Exclude<keyof Omit<MonthClimate, "month">, "sunnyDays">;
 
 const axis = { tick: { fill: "var(--muted-foreground)", fontSize: 11 }, axisLine: false, tickLine: false } as const;
 

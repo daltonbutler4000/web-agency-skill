@@ -20,7 +20,7 @@ import { Map, type MapPoint } from "@/components/maps/map";
 import { DestinationCard } from "./destination-card";
 import { DestinationTable } from "./destination-table";
 
-export type SortKey = "overall" | CategoryKey | "weather" | "affordability" | "temp" | "price" | "rent" | "clubs" | "intl" | "online" | "name";
+export type SortKey = "overall" | CategoryKey | "weather" | "affordability" | "temp" | "price" | "rent" | "clubs" | "intl" | "online" | "shops" | "rentals" | "cafes" | "sun" | "name";
 
 const SORTS: { key: SortKey; label: string }[] = [
   { key: "overall", label: "Overall lifestyle score" },
@@ -33,6 +33,10 @@ const SORTS: { key: SortKey; label: string }[] = [
   { key: "clubs", label: "Running & cycling clubs" },
   { key: "intl", label: "International clubs" },
   { key: "online", label: "Online communities found" },
+  { key: "shops", label: "Sports shops found" },
+  { key: "rentals", label: "Bike hire shops found" },
+  { key: "cafes", label: "Cycling cafés found" },
+  { key: "sun", label: "Sunshine per year" },
   { key: "name", label: "Name" },
 ];
 /** Keys where a smaller number is better, so "best first" means ascending. */
@@ -60,6 +64,10 @@ function sortValue(r: Ranked, k: SortKey, month: number): number | string | null
     case "clubs": return r.counts.runCycle;
     case "intl": return r.counts.international;
     case "online": return r.counts.online;
+    case "shops": return r.places.shops;
+    case "rentals": return r.places.rentals;
+    case "cafes": return r.places.cafes;
+    case "sun": return r.sun?.hours ?? null;
     case "name": return r.d.name;
     default: return r.scores[k];
   }

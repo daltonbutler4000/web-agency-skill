@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Fetches 10 years of daily ERA5-based history from the Open-Meteo archive API for a destination's own
 // coordinates and writes monthly averages into data/destinations/<id>.json (`climate`).
-// Usage: node scripts/fetch-climate.mjs [id ...]   (no ids = every destination without climate data)
+// Usage: node scripts/fetch-climate.mjs [id ...]   (no ids = every destination without climate data, then those missing sunny-day counts)
 // Data: Open-Meteo (CC BY 4.0) — https://open-meteo.com/
 import fs from "node:fs";
 import path from "node:path";
@@ -12,12 +12,13 @@ const round = (n, d = 1) => Math.round(n * 10 ** d) / 10 ** d;
 const mean = (a) => a.reduce((s, x) => s + x, 0) / a.length;
 
 const ids = process.argv.slice(2);
-const files = fs.readdirSync(DIR).filter((f) => f.endsWith(".json"));
+const has = (f) => (JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8")).climate ? 1 : 0);
+const files = fs.readdirSync(DIR).filter((f) => f.endsWith(".json")).sort((a, b) => has(a) - has(b));
 for (const f of files) {
   const file = path.join(DIR, f);
   const d = JSON.parse(fs.readFileSync(file, "utf8"));
-  if (ids.length ? !ids.includes(d.id) : d.climate) continue;
-  const url = `https://archive-api.open-meteo.com/v1/archive?latitude=${d.lat}&longitude=${d.lon}&start_date=${START}&end_date=${END}&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean&timezone=auto`;
+  if (ids.length ? !ids.includes(d.id) : d.climate?.monthly?.[0]?.sunnyDays != null) continue;
+  const url = `https://archive-api.open-meteo.com/v1/archive?latitude=${d.lat}&longitude=${d.lon}&start_date=${START}&end_date=${END}&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto`;
   let j = null;
   for (let attempt = 1; attempt <= 6 && !j; attempt++) {
     try {
@@ -33,7 +34,7 @@ for (const f of files) {
   }
   if (!j) { console.error(d.id, "FAILED"); continue; }
   const day = j.daily;
-  const acc = Array.from({ length: 12 }, () => ({ tmax: [], tmin: [], sun: [], wind: [], rain: {}, wet: {} }));
+  const acc = Array.from({ length: 12 }, () => ({ tmax: [], tmin: [], sun: [], wind: [], rain: {}, wet: {}, sunny: {} }));
   day.time.forEach((t, i) => {
     const m = +t.slice(5, 7) - 1, y = t.slice(0, 4), a = acc[m];
     if (day.temperature_2m_max[i] != null) a.tmax.push(day.temperature_2m_max[i]);
@@ -43,6 +44,9 @@ for (const f of files) {
     const p = day.precipitation_sum[i] ?? 0;
     a.rain[y] = (a.rain[y] ?? 0) + p;
     a.wet[y] = (a.wet[y] ?? 0) + (p >= 1 ? 1 : 0);
+    // A "sunny day" has sunshine for at least 60% of its daylight.
+    const sun = day.sunshine_duration[i], light = day.daylight_duration[i];
+    if (sun != null && light) a.sunny[y] = (a.sunny[y] ?? 0) + (sun >= 0.6 * light ? 1 : 0);
   });
   const fresh = JSON.parse(fs.readFileSync(file, "utf8")); // re-read: the file may have been edited while fetching
   fresh.climate = {
@@ -50,7 +54,7 @@ for (const f of files) {
       month: m + 1,
       tempDayC: round(mean(a.tmax)), tempNightC: round(mean(a.tmin)),
       sunshineHoursPerDay: round(mean(a.sun)), rainfallMm: round(mean(Object.values(a.rain)), 0),
-      rainyDays: round(mean(Object.values(a.wet))), windKmh: round(mean(a.wind)),
+      rainyDays: round(mean(Object.values(a.wet))), windKmh: round(mean(a.wind)), sunnyDays: round(mean(Object.values(a.sunny))),
     })),
     period: "2015–2024",
     gridPoint: { lat: j.latitude, lon: j.longitude, elevationM: j.elevation },

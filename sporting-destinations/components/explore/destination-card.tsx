@@ -60,6 +60,11 @@ export function DestinationCard({ r, bench }: { r: Ranked; bench: Ranked | null 
           <Stat label="run & cycle clubs" value={r.counts.runCycle} sub={`${r.counts.online} online groups`} />
           <Stat label="international" value={r.counts.international} sub={`${r.counts.english} English confirmed`} />
         </div>
+        <div className="-mt-1 grid grid-cols-3 gap-2 border-b border-[var(--hairline)] pb-3">
+          <Stat label="sports shops" value={r.places.shops} sub="bike, run, outdoor" />
+          <Stat label="bike hire shops" value={r.places.rentals} />
+          <Stat label="cycling cafés" value={r.places.cafes} />
+        </div>
         <div className="grid grid-cols-2 gap-x-5 gap-y-2.5">
           <ScoreBar label="Road cycling" value={scores.cycling} benchmark={b?.cycling} />
           <ScoreBar label="Running" value={scores.running} benchmark={b?.running} />
@@ -67,7 +72,12 @@ export function DestinationCard({ r, bench }: { r: Ranked; bench: Ranked | null 
           <ScoreBar label="Weather" value={r.weather} benchmark={bench && !isBench ? bench.weather : null} />
           <ScoreBar label="Beach quality" value={scores.beaches} benchmark={b?.beaches} />
           <ScoreBar label="Affordability" value={r.affordability} benchmark={bench && !isBench ? bench.affordability : null} />
-          <ScoreBar label="Year-round town life" value={scores.townLife} benchmark={b?.townLife} className="col-span-2 sm:col-span-1" />
+          <ScoreBar label="Year-round town life" value={scores.townLife} benchmark={b?.townLife} />
+          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 gap-y-1 text-xs" title="Days with sunshine for at least 60% of daylight, 2015–2024 average (modelled). Hours shown where day counts are not loaded yet.">
+            <span className="truncate text-muted-foreground">{r.sun?.sunnyDays != null || !r.sun ? "Sunny days a year" : "Sunshine a year"}</span>
+            <span className={cn("tnum font-medium", !r.sun && "font-normal text-muted-foreground")}>{!r.sun ? "no data" : r.sun.sunnyDays != null ? r.sun.sunnyDays : `${r.sun.hours.toLocaleString("en-GB")} h`}</span>
+            <div className="relative col-span-2 h-1 rounded-full bg-muted">{r.sun && <div className="absolute inset-y-0 left-0 rounded-full bg-[#e0a82e]" style={{ width: `${Math.min(100, r.sun.sunnyDays != null ? (r.sun.sunnyDays / 365) * 100 : (r.sun.hours / 4400) * 100)}%` }} />}</div>
+          </div>
         </div>
         {r.why.text && <p className="line-clamp-3 text-xs leading-relaxed text-muted-foreground">{r.why.text}</p>}
         <div className="mt-auto flex items-center gap-1.5 pt-1">

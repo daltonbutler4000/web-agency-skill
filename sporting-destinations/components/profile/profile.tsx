@@ -324,7 +324,8 @@ export function Profile({ destination, others }: { destination: Destination; oth
                 <ClimateChart title="Rainfall" subtitle="Monthly total, mm" metric="rainfallMm" unit=" mm" digits={0} series={series} zeroBased />
                 <ClimateChart title="Wind" subtitle="Daily mean wind speed, km/h" metric="windKmh" unit=" km/h" series={series} zeroBased />
                 <div className="overflow-x-auto rounded-2xl border border-[var(--hairline)] bg-card p-4 sm:p-5">
-                  <h3 className="mb-3 text-sm font-semibold">{d.name} month by month</h3>
+                  <h3 className="mb-1 text-sm font-semibold">{d.name} month by month</h3>
+                  <p className="mb-3 text-xs text-muted-foreground">{r.sun ? `${r.sun.hours.toLocaleString("en-GB")} hours of sunshine a year${r.sun.sunnyDays != null ? `, about ${r.sun.sunnyDays} sunny days` : ""} (modelled).` : ""}</p>
                   <table className="tnum w-full text-xs">
                     <thead className="text-muted-foreground"><tr><th className="py-1 text-left font-medium">Month</th><th className="text-right font-medium">Day °C</th><th className="text-right font-medium">Night °C</th><th className="text-right font-medium">Sun h</th><th className="text-right font-medium">Rain mm</th><th className="text-right font-medium">Wet days</th><th className="text-right font-medium">Wind km/h</th></tr></thead>
                     <tbody>{d.climate.monthly.map((x, i) => <tr key={i} className={cn("border-t border-[var(--hairline)]", i === state.month && "bg-accent/60 font-medium")}><td className="py-1">{MONTHS[i]}</td><td className="text-right">{x.tempDayC.toFixed(1)}</td><td className="text-right">{x.tempNightC.toFixed(1)}</td><td className="text-right">{x.sunshineHoursPerDay.toFixed(1)}</td><td className="text-right">{x.rainfallMm}</td><td className="text-right">{x.rainyDays.toFixed(1)}</td><td className="text-right">{x.windKmh.toFixed(1)}</td></tr>)}</tbody>

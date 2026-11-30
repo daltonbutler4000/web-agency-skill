@@ -2,7 +2,7 @@
 
 import { useMemo } from "react";
 import type { Destination } from "@/lib/types";
-import { affordabilityScore, clubCounts, explain, getScores, overallScore, weatherScore, type Explanation, type Overall, type Scores } from "@/lib/scoring";
+import { affordabilityScore, clubCounts, placeCounts, sunshinePerYear, explain, getScores, overallScore, weatherScore, type Explanation, type Overall, type Scores } from "@/lib/scoring";
 import { BENCHMARK_ID, useStore, type DestinationNotes } from "@/lib/store";
 
 export interface Ranked {
@@ -14,6 +14,8 @@ export interface Ranked {
   rank: number | null;
   why: Explanation;
   counts: ReturnType<typeof clubCounts>;
+  places: ReturnType<typeof placeCounts>;
+  sun: ReturnType<typeof sunshinePerYear>;
   notes: DestinationNotes;
 }
 
@@ -24,7 +26,7 @@ export function useRanked(destinations: Destination[]): { ranked: Ranked[]; benc
     const rows = destinations.map((d) => {
       const n = notes(d.id);
       const scores = getScores(d, state.useMyRatings ? n.myRatings : undefined);
-      return { d, scores, overall: overallScore(scores, state.weights), weather: weatherScore(scores), affordability: affordabilityScore(scores), counts: clubCounts(d), notes: n };
+      return { d, scores, overall: overallScore(scores, state.weights), weather: weatherScore(scores), affordability: affordabilityScore(scores), counts: clubCounts(d), places: placeCounts(d), sun: sunshinePerYear(d), notes: n };
     });
     const bench = rows.find((r) => r.d.id === BENCHMARK_ID) ?? null;
     const order = [...rows].filter((r) => r.overall.score != null).sort((a, b) => b.overall.score! - a.overall.score!);

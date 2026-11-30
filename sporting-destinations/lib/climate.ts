@@ -22,10 +22,10 @@ const EMPTY: Cache = {};
 const round = (n: number, d = 1) => Math.round(n * 10 ** d) / 10 ** d;
 const mean = (a: number[]) => (a.length ? a.reduce((s, x) => s + x, 0) / a.length : 0);
 
-interface Daily { time: string[]; temperature_2m_max: (number | null)[]; temperature_2m_min: (number | null)[]; precipitation_sum: (number | null)[]; sunshine_duration: (number | null)[]; wind_speed_10m_mean: (number | null)[] }
+interface Daily { time: string[]; temperature_2m_max: (number | null)[]; temperature_2m_min: (number | null)[]; precipitation_sum: (number | null)[]; sunshine_duration: (number | null)[]; wind_speed_10m_mean: (number | null)[]; daylight_duration?: (number | null)[] }
 
 export function aggregate(day: Daily): MonthClimate[] {
-  const acc = Array.from({ length: 12 }, () => ({ tmax: [] as number[], tmin: [] as number[], sun: [] as number[], wind: [] as number[], rain: {} as Record<string, number>, wet: {} as Record<string, number> }));
+  const acc = Array.from({ length: 12 }, () => ({ tmax: [] as number[], tmin: [] as number[], sun: [] as number[], wind: [] as number[], rain: {} as Record<string, number>, wet: {} as Record<string, number>, sunny: {} as Record<string, number> }));
   day.time.forEach((t, i) => {
     const a = acc[+t.slice(5, 7) - 1], y = t.slice(0, 4);
     const push = (list: number[], v: number | null, f = 1) => { if (v != null) list.push(v * f); };
@@ -36,12 +36,14 @@ export function aggregate(day: Daily): MonthClimate[] {
     const p = day.precipitation_sum[i] ?? 0;
     a.rain[y] = (a.rain[y] ?? 0) + p;
     a.wet[y] = (a.wet[y] ?? 0) + (p >= 1 ? 1 : 0);
+    const sun = day.sunshine_duration[i], light = day.daylight_duration?.[i];
+    if (sun != null && light) a.sunny[y] = (a.sunny[y] ?? 0) + (sun >= 0.6 * light ? 1 : 0);
   });
-  return acc.map((a, m) => ({ month: m + 1, tempDayC: round(mean(a.tmax)), tempNightC: round(mean(a.tmin)), sunshineHoursPerDay: round(mean(a.sun)), rainfallMm: round(mean(Object.values(a.rain)), 0), rainyDays: round(mean(Object.values(a.wet))), windKmh: round(mean(a.wind)) }));
+  return acc.map((a, m) => ({ month: m + 1, tempDayC: round(mean(a.tmax)), tempNightC: round(mean(a.tmin)), sunshineHoursPerDay: round(mean(a.sun)), rainfallMm: round(mean(Object.values(a.rain)), 0), rainyDays: round(mean(Object.values(a.wet))), windKmh: round(mean(a.wind)), ...(Object.keys(a.sunny).length ? { sunnyDays: round(mean(Object.values(a.sunny))) } : {}) }));
 }
 
 async function fetchOne(d: Destination) {
-  const url = `https://archive-api.open-meteo.com/v1/archive?latitude=${d.lat}&longitude=${d.lon}&start_date=${START}&end_date=${END}&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean&timezone=auto`;
+  const url = `https://archive-api.open-meteo.com/v1/archive?latitude=${d.lat}&longitude=${d.lon}&start_date=${START}&end_date=${END}&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto`;
   const res = await fetch(url);
   if (!res.ok) throw new Error(String(res.status));
   const j = await res.json();

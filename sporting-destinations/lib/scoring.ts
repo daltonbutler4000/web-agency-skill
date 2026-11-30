@@ -193,5 +193,22 @@ export function clubCounts(d: Destination) {
   return { total: clubs.length, runCycle: runCycle.length, international: international.length, english: clubs.filter((c) => c.englishSpeaking === "confirmed").length, online: (d.communities ?? []).length };
 }
 
+/** Sports businesses found for a town, grouped the way the cards show them. */
+export function placeCounts(d: Destination) {
+  const places = [...(d.cycling?.places ?? []), ...(d.pois?.items ?? [])];
+  const n = (types: string[]) => places.filter((p) => types.includes(p.type)).length;
+  return { shops: n(["shop", "repair", "running-shop", "outdoor-shop"]) + (d.running?.shops.length ?? 0), cafes: n(["cafe"]), rentals: n(["rental"]) };
+}
+
+const DAYS_IN_MONTH = [31, 28.25, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+/** Yearly sunshine: sunny days where the data has them, and total hours. Null without climate data. */
+export function sunshinePerYear(d: Destination): { sunnyDays: number | null; hours: number } | null {
+  const m = d.climate?.monthly;
+  if (!m || m.length !== 12) return null;
+  const hours = Math.round(m.reduce((s, x, i) => s + x.sunshineHoursPerDay * DAYS_IN_MONTH[i], 0));
+  const sunnyDays = m.every((x) => x.sunnyDays != null) ? Math.round(m.reduce((s, x) => s + x.sunnyDays!, 0)) : null;
+  return { sunnyDays, hours };
+}
+
 export const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 export const MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];

@@ -19,6 +19,8 @@ export interface MonthClimate {
   rainfallMm: number;
   rainyDays: number;
   windKmh: number;
+  /** Average number of days in the month with sunshine for at least 60% of daylight. Absent in older files. */
+  sunnyDays?: number;
 }
 
 export interface Climate {
