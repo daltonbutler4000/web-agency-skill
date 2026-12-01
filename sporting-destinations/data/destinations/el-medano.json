@@ -356,6 +356,10 @@
     "swimming": {
       "value": 6,
       "rationale": "The sea is warm year-round and the bay is partly sheltered, but no pool, swim group or race was found in the town itself and the nearest confirmed 50 m pools are a drive away."
+    },
+    "withinHour": {
+      "value": 7,
+      "rationale": "Good beaches and a quick route to high ground and the capital, but the surroundings are arid and the island's best scenery is over the hour."
     }
   },
   "communities": [
@@ -799,6 +803,157 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "El Médano has the island's best natural beaches on its doorstep and the south motorway beside it, so the resort coast is 20-25 minutes one way and Candelaria and Santa Cruz 30-45 the other. Vilaflor and the pine forest are 35 minutes up the hill and the southern edge of the Teide caldera about 55. It is dry, windy, semi-desert country, and the cable car, Masca, Anaga and the northern towns are all 70 minutes or more, so the variety is good rather than outstanding.",
+    "terrain": "A flat, arid coastal platform with volcanic cones (Montaña Roja, 171 m) below a long dry slope; the road through Granadilla and Vilaflor reaches the Teide caldera at about 2,050-2,150 m in around an hour.",
+    "highestPointM": 2150,
+    "highlights": [
+      {
+        "name": "El Médano, Montaña Roja and Playa de La Tejita",
+        "type": "beach",
+        "minutes": 5,
+        "estimated": true,
+        "note": "Montaña Roja nature reserve and the long natural sands of La Tejita, next to town.",
+        "source": null
+      },
+      {
+        "name": "Abades and Porís de Abona",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Low-key coves with clear water on the dry south-east coast.",
+        "source": null
+      },
+      {
+        "name": "Los Cristianos",
+        "type": "town",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Harbour town with two beaches and the ferry port for La Gomera.",
+        "source": null
+      },
+      {
+        "name": "Costa Adeje beaches (El Duque, La Caleta)",
+        "type": "beach",
+        "minutes": 25,
+        "estimated": true,
+        "note": "A chain of sheltered resort beaches plus the old fishing village of La Caleta.",
+        "source": null
+      },
+      {
+        "name": "Barranco del Infierno (Adeje)",
+        "type": "nature",
+        "minutes": 30,
+        "estimated": true,
+        "note": "A permit-controlled gorge walk to a waterfall above Adeje village.",
+        "source": null
+      },
+      {
+        "name": "Güímar: pyramids and the Malpaís de Güímar",
+        "type": "culture",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Stepped stone pyramids and a coastal lava-field nature reserve.",
+        "source": null
+      },
+      {
+        "name": "Candelaria",
+        "type": "town",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Seafront basilica of the Canaries' patron saint and the Guanche king statues.",
+        "source": null
+      },
+      {
+        "name": "Vilaflor (about 1,400 m) and the Corona Forestal pines",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "One of Spain's highest villages, in open Canary pine forest on the Teide road.",
+        "source": null
+      },
+      {
+        "name": "Paisaje Lunar trailhead (above Vilaflor)",
+        "type": "nature",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Walk through pine forest to pale eroded tuff pinnacles.",
+        "source": null
+      },
+      {
+        "name": "Boca Tauce and the Ucanca plain, Teide National Park (about 2,050 m)",
+        "type": "mountain",
+        "minutes": 55,
+        "estimated": true,
+        "note": "Southern entrance to the caldera with lava fields and the Roques de García just beyond.",
+        "source": null
+      },
+      {
+        "name": "Los Gigantes cliffs",
+        "type": "nature",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Sea cliffs up to about 600 m high; boat trips for whales and dolphins.",
+        "source": null
+      },
+      {
+        "name": "Santa Cruz de Tenerife",
+        "type": "city",
+        "minutes": 45,
+        "estimated": true,
+        "note": "The island capital: Auditorio, markets, parks and the island's main shopping and culture.",
+        "source": null
+      },
+      {
+        "name": "San Cristóbal de La Laguna",
+        "type": "city",
+        "minutes": 50,
+        "estimated": true,
+        "note": "UNESCO World Heritage university city with a colonial grid of streets.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Teide cable car base (2,356 m)",
+        "minutes": 70,
+        "note": "Rome2rio gives about 1 h 10 min (55 km) from El Médano to Teide."
+      },
+      {
+        "name": "Masca and the Teno mountains",
+        "minutes": 75,
+        "note": "A hamlet perched in a deep gorge, reached by a famous hairpin road."
+      },
+      {
+        "name": "Anaga Rural Park (Cruz del Carmen, Pico del Inglés)",
+        "minutes": 75,
+        "note": "Misty laurel forest on knife-edge ridges around 1,000 m, a UNESCO Biosphere Reserve."
+      },
+      {
+        "name": "La Gomera by ferry (San Sebastián)",
+        "minutes": 70,
+        "note": "About 20 min to the port at Los Cristianos, then a roughly 50-minute crossing; laurel forest of Garajonay and deep valleys on a second island."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 8,
+        "rationale": "Vilaflor and the caldera rim above 2,000 m within the hour, the cable car just beyond"
+      },
+      "coast": {
+        "value": 7,
+        "rationale": "natural sandy beaches and quiet coves here, resort beaches 20 min away, all on one dry coast"
+      },
+      "towns": {
+        "value": 6,
+        "rationale": "Santa Cruz, La Laguna and Candelaria in range; nearby places are resorts or plain villages"
+      },
+      "nature": {
+        "value": 7,
+        "rationale": "volcanic cones, pine forest and lunar tuff landscapes, but semi-desert throughout"
+      }
     }
   }
 }

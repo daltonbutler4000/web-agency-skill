@@ -876,6 +876,10 @@
     "swimming": {
       "value": 6,
       "rationale": "Several municipal and club pools, a provincial open-water race circuit and a sea marginally warmer than Palma's in winter, but a public 50 m pool and an open-water swim group could not be confirmed."
+    },
+    "withinHour": {
+      "value": 7,
+      "rationale": "Striking and unusual scenery with an outstanding wild coast, but dry and sparse, short on other towns, and with the high mountains just outside the hour."
     }
   },
   "photo": {
@@ -1220,6 +1224,157 @@
       "winterC": 14.8,
       "summerC": 25.4,
       "source": "https://seatemperature.info/spain/almeria-water-temperature.html"
+    }
+  },
+  "withinHour": {
+    "summary": "Within an hour of Almería you get landscapes found nowhere else in Europe: the Tabernas desert badlands (30 minutes), the volcanic coves and wild beaches of Cabo de Gata (30-55 minutes), the Sorbas gypsum karst and the first green valleys of the Almerian Alpujarra. It is varied but almost entirely arid - there is little forest or green countryside, the plain to the west is covered in plastic greenhouses, and the only other towns of note are small (Níjar, Laujar, Carboneras). The big mountains are visible but mostly just out of reach: Calar Alto (2,168 m), Velefique and Puerto de la Ragua are 70-80 minutes away, and there is no second city nearby (Granada is about 1 h 45).",
+    "terrain": "A dry coastal city ringed by bare sierras and desert ramblas: Sierra Alhamilla (Colativí, 1,387 m) is the highest ground comfortably within the hour, the Sierra de Gádor (over 2,200 m) rises to the west with few roads into it, and Calar Alto (2,168 m) is about 75 minutes away.",
+    "highestPointM": 1387,
+    "highlights": [
+      {
+        "name": "Tabernas Desert",
+        "type": "nature",
+        "minutes": 30,
+        "estimated": false,
+        "note": "Badlands and dry ramblas used for the spaghetti westerns, with marked walks and the Oasys MiniHollywood film sets.",
+        "source": "https://asocialnomad.com/spain/best-day-trips-from-almeria/"
+      },
+      {
+        "name": "Cabo de Gata lighthouse, salt flats and Arrecife de las Sirenas",
+        "type": "nature",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Flamingo lagoons, a long empty beach and volcanic sea stacks at the cape itself.",
+        "source": "https://www.andalucia.com/cabodegata/driving-routes"
+      },
+      {
+        "name": "San José, Playa de los Genoveses and Cala de Mónsul",
+        "type": "beach",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Undeveloped fine-sand bays backed by volcanic hills - the best beaches in the region.",
+        "source": "https://www.andalucia.com/cabodegata/driving-routes"
+      },
+      {
+        "name": "Isleta del Moro, Rodalquilar and Las Negras",
+        "type": "beach",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Fishing hamlets, an abandoned gold mine and coves such as El Playazo along the park's east coast.",
+        "source": null
+      },
+      {
+        "name": "Playa de los Muertos and Agua Amarga",
+        "type": "beach",
+        "minutes": 55,
+        "estimated": false,
+        "note": "A long, steep-access pebble beach with turquoise water, and a small white beach village nearby.",
+        "source": "https://www.barcelo.com/guia-turismo/en/spain/almeria/things-to-do/playa-de-los-muertos/"
+      },
+      {
+        "name": "Níjar",
+        "type": "town",
+        "minutes": 30,
+        "estimated": true,
+        "note": "White craft town (pottery, woven rugs) on the slope of the Sierra Alhamilla.",
+        "source": "https://www.idealista.com/en/news/node/818244"
+      },
+      {
+        "name": "Sierra Alhamilla (Baños de Sierra Alhamilla, Colativí 1,387 m)",
+        "type": "mountain",
+        "minutes": 25,
+        "estimated": true,
+        "note": "The nearest real hills: a spa hamlet, holm-oak remnants on top and views over the desert and bay.",
+        "source": null
+      },
+      {
+        "name": "Los Millares",
+        "type": "culture",
+        "minutes": 25,
+        "estimated": true,
+        "note": "One of Europe's most important Copper Age settlements, on a spur above the Andarax valley.",
+        "source": null
+      },
+      {
+        "name": "Sorbas and the Karst en Yesos",
+        "type": "nature",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Cliff-edge village and guided gypsum caves; a half-day trip.",
+        "source": "https://asocialnomad.com/spain/best-day-trips-from-almeria/"
+      },
+      {
+        "name": "Laujar de Andarax and the Almerian Alpujarra",
+        "type": "town",
+        "minutes": 59,
+        "estimated": false,
+        "note": "Green terraced valley of vineyards and villages between the Sierra Nevada and Sierra de Gádor - the nearest properly green landscape.",
+        "source": "https://yatmo.com/world/en/es/almeria/laujar-de-andarax/calle-villaespesa"
+      },
+      {
+        "name": "Aguadulce and Roquetas de Mar",
+        "type": "beach",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Resort seafronts with long promenades west of the city, reached by a cliff road.",
+        "source": null
+      },
+      {
+        "name": "Punta Entinas-Sabinar",
+        "type": "nature",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Protected dunes and lagoons with flamingos between Roquetas and Almerimar.",
+        "source": null
+      },
+      {
+        "name": "Carboneras",
+        "type": "town",
+        "minutes": 50,
+        "estimated": false,
+        "note": "Working fishing town at the north end of Cabo de Gata.",
+        "source": "https://asocialnomad.com/spain/best-day-trips-from-almeria/"
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Calar Alto (2,168 m) and Alto de Velefique",
+        "minutes": 75,
+        "note": "The big Sierra de los Filabres climbs and the observatory; about 75 minutes by car (estimate)."
+      },
+      {
+        "name": "Mojácar",
+        "minutes": 65,
+        "note": "White hilltop village and beach strip up the coast."
+      },
+      {
+        "name": "Guadix",
+        "minutes": 70,
+        "note": "Cave-house town and cathedral on the A-92, with the north face of the Sierra Nevada behind (estimate)."
+      },
+      {
+        "name": "Puerto de la Ragua (2,000 m)",
+        "minutes": 85,
+        "note": "The road pass over the Sierra Nevada, with cross-country skiing in winter (estimate)."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 6,
+        "rationale": "Bare sierras to about 1,400 m within the hour; the 2,000 m climbs (Calar Alto, Velefique, La Ragua) are 70-85 minutes away."
+      },
+      "coast": {
+        "value": 8,
+        "rationale": "Cabo de Gata gives wild sandy bays, volcanic coves and cliffs plus a city beach, though the coast to the west is resort and greenhouses."
+      },
+      "towns": {
+        "value": 5,
+        "rationale": "Almería is itself the city; around it are only small towns such as Níjar, Laujar and Carboneras."
+      },
+      "nature": {
+        "value": 8,
+        "rationale": "Desert badlands, a volcanic coastal park, salt lagoons and gypsum karst are distinctive, but almost everything is arid and treeless."
+      }
     }
   }
 }

@@ -328,6 +328,10 @@
     "swimming": {
       "value": 5,
       "rationale": "Warm sea and small sheltered beaches, but no working public pool until the new 25 m one opens and no swim club or local race found."
+    },
+    "withinHour": {
+      "value": 8,
+      "rationale": "Midway on the motorway, so both the green north and the beach south are reachable, without either being on the doorstep."
     }
   },
   "communities": [
@@ -627,6 +631,157 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "Candelaria sits on the east-coast motorway, so an hour reaches the capital and La Laguna to the north, Anaga's forest, the pine ridge of the island straight above via Arafo, and the southern beaches from El Médano to Costa Adeje. That is a real mix of city, cloud forest, high ridge and sandy coast. The immediate surroundings are a dry, built-up slope with small dark beaches, and Teide's caldera, the north-west towns and Masca are all a bit over the hour.",
+    "terrain": "A steep, dry volcanic slope rising straight from the sea; the Arafo road climbs to the TF-24 ridge at about 2,000 m and on to roughly 2,300 m near Izaña in about an hour.",
+    "highestPointM": 2300,
+    "highlights": [
+      {
+        "name": "Güímar: pyramids and the Malpaís de Güímar",
+        "type": "culture",
+        "minutes": 10,
+        "estimated": true,
+        "note": "Stepped stone pyramids and a coastal lava-field nature reserve.",
+        "source": null
+      },
+      {
+        "name": "Santa Cruz de Tenerife",
+        "type": "city",
+        "minutes": 20,
+        "estimated": true,
+        "note": "The island capital: Auditorio, markets, parks and the island's main shopping and culture.",
+        "source": null
+      },
+      {
+        "name": "San Cristóbal de La Laguna",
+        "type": "city",
+        "minutes": 25,
+        "estimated": true,
+        "note": "UNESCO World Heritage university city with a colonial grid of streets.",
+        "source": null
+      },
+      {
+        "name": "Abades and Porís de Abona",
+        "type": "beach",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Low-key coves with clear water on the dry south-east coast.",
+        "source": null
+      },
+      {
+        "name": "El Médano, Montaña Roja and Playa de La Tejita",
+        "type": "beach",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Natural sandy beaches and a red volcanic cone; the island's wind and kite spot.",
+        "source": null
+      },
+      {
+        "name": "Playa de Las Teresitas (San Andrés)",
+        "type": "beach",
+        "minutes": 30,
+        "estimated": true,
+        "note": "A long sheltered golden-sand beach under the Anaga hills.",
+        "source": null
+      },
+      {
+        "name": "La Crucita and the TF-24 ridge above Arafo (about 2,000 m)",
+        "type": "mountain",
+        "minutes": 45,
+        "estimated": true,
+        "note": "A long hairpin climb from the Güímar valley to the crest of the island.",
+        "source": null
+      },
+      {
+        "name": "Anaga Rural Park (Cruz del Carmen, Pico del Inglés)",
+        "type": "nature",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Misty laurel forest on knife-edge ridges around 1,000 m, a UNESCO Biosphere Reserve.",
+        "source": null
+      },
+      {
+        "name": "La Orotava old town",
+        "type": "town",
+        "minutes": 40,
+        "estimated": true,
+        "note": "The finest historic town on the island, with carved wooden balconies above the valley.",
+        "source": null
+      },
+      {
+        "name": "Puerto de la Cruz",
+        "type": "town",
+        "minutes": 45,
+        "estimated": true,
+        "note": "The old north-coast resort with Lago Martiánez, Playa Jardín and the botanical garden.",
+        "source": null
+      },
+      {
+        "name": "Los Cristianos",
+        "type": "town",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Harbour town with two beaches and the ferry port for La Gomera.",
+        "source": null
+      },
+      {
+        "name": "Costa Adeje beaches (El Duque, La Caleta)",
+        "type": "beach",
+        "minutes": 45,
+        "estimated": true,
+        "note": "A chain of sheltered resort beaches plus the old fishing village of La Caleta.",
+        "source": null
+      },
+      {
+        "name": "Vilaflor (about 1,400 m) and the Corona Forestal pines",
+        "type": "town",
+        "minutes": 60,
+        "estimated": true,
+        "note": "One of Spain's highest villages, in open Canary pine forest on the Teide road.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Teide National Park (El Portillo and cable car)",
+        "minutes": 75,
+        "note": "The caldera is reached by the Arafo road and TF-24; about 65 min to El Portillo, more to the cable car."
+      },
+      {
+        "name": "Los Gigantes cliffs",
+        "minutes": 70,
+        "note": "Sea cliffs up to about 600 m high; boat trips for whales and dolphins."
+      },
+      {
+        "name": "Garachico",
+        "minutes": 75,
+        "note": "A handsome old port half-buried by a 1706 eruption, with lava rock pools."
+      },
+      {
+        "name": "Taganana and Playa de Benijo",
+        "minutes": 65,
+        "note": "A remote village and wild black-sand beaches below the Anaga cliffs."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 8,
+        "rationale": "a direct 2,000 m climb from the valley and Anaga at 45 min, but the Teide caldera is just over the hour"
+      },
+      "coast": {
+        "value": 7,
+        "rationale": "small local dark-sand beaches, with Las Teresitas, El Médano and the Adeje beaches all in range"
+      },
+      "towns": {
+        "value": 8,
+        "rationale": "Santa Cruz, La Laguna, La Orotava and Puerto de la Cruz"
+      },
+      "nature": {
+        "value": 8,
+        "rationale": "lava malpaís, pine ridge and laurel forest, though the local slope is dry and built-up"
+      }
     }
   }
 }

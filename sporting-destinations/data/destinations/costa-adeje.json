@@ -576,6 +576,10 @@
     "swimming": {
       "value": 8,
       "rationale": "A world-class 50 m training pool, a municipal pool, calm protected beaches, a local open-water race and a sea near 19 °C in winter put it above Palma, limited by unconfirmed public access to T3."
+    },
+    "withinHour": {
+      "value": 8,
+      "rationale": "High mountains, cliffs, beaches and a ferry to another island, but short on real towns and green landscape."
     }
   },
   "communities": [
@@ -1078,6 +1082,165 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "Costa Adeje reaches the Teide cable car in about an hour, Masca in about an hour, Los Gigantes in half an hour and El Médano in 25 minutes, with the Barranco del Infierno gorge on the doorstep. The La Gomera ferry leaves from Los Cristianos ten minutes away. It is a strong mix of high mountain, cliffs and beaches, but it is all the arid south-west: the towns are resorts or small villages, and La Laguna, the green north and Anaga sit at or beyond the hour.",
+    "terrain": "A dry volcanic slope backed by the Adeje crags and deep barrancos, climbing through pine forest to the Teide caldera at about 2,050-2,350 m in an hour.",
+    "highestPointM": 2356,
+    "highlights": [
+      {
+        "name": "Barranco del Infierno (Adeje)",
+        "type": "nature",
+        "minutes": 10,
+        "estimated": true,
+        "note": "A permit-controlled gorge walk to a waterfall above Adeje village.",
+        "source": null
+      },
+      {
+        "name": "Los Cristianos",
+        "type": "town",
+        "minutes": 10,
+        "estimated": true,
+        "note": "Harbour town with two beaches and the ferry port for La Gomera.",
+        "source": null
+      },
+      {
+        "name": "Playa de la Arena, Alcalá and Playa San Juan",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Small black-sand beaches and fishing-village seafronts on the sunny west coast.",
+        "source": null
+      },
+      {
+        "name": "Arona village and Roque del Conde (1,001 m)",
+        "type": "mountain",
+        "minutes": 20,
+        "estimated": true,
+        "note": "A table-top summit with a classic half-day hike over the south coast.",
+        "source": null
+      },
+      {
+        "name": "El Médano, Montaña Roja and Playa de La Tejita",
+        "type": "beach",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Natural sandy beaches and a red volcanic cone; the island's wind and kite spot.",
+        "source": null
+      },
+      {
+        "name": "Los Gigantes cliffs",
+        "type": "nature",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Sea cliffs up to about 600 m high; boat trips for whales and dolphins.",
+        "source": null
+      },
+      {
+        "name": "Vilaflor (about 1,400 m) and the Corona Forestal pines",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "One of Spain's highest villages, in open Canary pine forest on the Teide road.",
+        "source": null
+      },
+      {
+        "name": "Santiago del Teide and Chinyero volcano",
+        "type": "nature",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Almond valleys and the lava field of Tenerife's last eruption (1909).",
+        "source": null
+      },
+      {
+        "name": "Boca Tauce and the Ucanca plain, Teide National Park (about 2,050 m)",
+        "type": "mountain",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Southern entrance to the caldera with lava fields and the Roques de García just beyond.",
+        "source": null
+      },
+      {
+        "name": "Teide National Park (Roques de García / cable car base, 2,356 m)",
+        "type": "mountain",
+        "minutes": 60,
+        "estimated": false,
+        "note": "Canarias Lovers gives about 1 h from Costa Adeje to the cable car; Meliá says 1 h 15 min.",
+        "source": "https://canarias-lovers.com/en/national-park-teide-tenerife-attractions-tips/"
+      },
+      {
+        "name": "Masca and the Teno mountains",
+        "type": "nature",
+        "minutes": 60,
+        "estimated": true,
+        "note": "About 37 km but an hour once the hairpins are counted; a hamlet in a deep gorge of the Teno massif.",
+        "source": null
+      },
+      {
+        "name": "La Gomera by ferry (San Sebastián)",
+        "type": "island",
+        "minutes": 60,
+        "estimated": true,
+        "note": "About 10 min to the port at Los Cristianos, then a roughly 50-minute crossing; laurel forest of Garajonay and deep valleys on a second island.",
+        "source": "https://www.directferries.co.uk/los_cristianos_san_sebastian_de_la_gomera_ferry.htm"
+      },
+      {
+        "name": "Candelaria",
+        "type": "town",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Seafront basilica of the Canaries' patron saint and the Guanche king statues.",
+        "source": null
+      },
+      {
+        "name": "Santa Cruz de Tenerife",
+        "type": "city",
+        "minutes": 48,
+        "estimated": false,
+        "note": "The island capital: Auditorio, markets, parks and the island's main shopping and culture.",
+        "source": "https://www.wanderlog.com/drive/between/9885/9826/santa-cruz-de-tenerife-to-adeje-drive"
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "San Cristóbal de La Laguna",
+        "minutes": 60,
+        "note": "UNESCO old town, right at the hour by motorway."
+      },
+      {
+        "name": "Garachico",
+        "minutes": 70,
+        "note": "A handsome old port half-buried by a 1706 eruption, with lava rock pools."
+      },
+      {
+        "name": "Icod de los Vinos (Drago Milenario, Cueva del Viento)",
+        "minutes": 70,
+        "note": "The ancient dragon tree and one of the longest lava tubes in Europe."
+      },
+      {
+        "name": "Puerto de la Cruz",
+        "minutes": 75,
+        "note": "The old north-coast resort with Lago Martiánez, Playa Jardín and the botanical garden."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 9,
+        "rationale": "Teide's caldera above 2,000 m and the Teno road to Masca both at about an hour"
+      },
+      "coast": {
+        "value": 7,
+        "rationale": "a long chain of sheltered beaches, the Gigantes cliffs and El Médano, but few natural coves"
+      },
+      "towns": {
+        "value": 5,
+        "rationale": "resorts and small villages; the capital is 48 min, the historic north out of range"
+      },
+      "nature": {
+        "value": 8,
+        "rationale": "gorges, pine forest, cliffs and volcanic desert, though uniformly dry"
+      }
     }
   }
 }

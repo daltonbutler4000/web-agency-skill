@@ -461,6 +461,10 @@
     "swimming": {
       "value": 5,
       "rationale": "Long swimmable beaches, a weekly sea-swim group and a provincial open-water race leg, but no public lap pool was found in the town."
+    },
+    "withinHour": {
+      "value": 6,
+      "rationale": "A good and varied coastline in a quiet, dry hinterland of low hills; pleasant to explore but without high mountains, greenery or a city within the hour."
     }
   },
   "photo": {
@@ -833,6 +837,165 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "From Mojácar an hour covers a quiet, arid corner: the low Sierra Cabrera behind the village (about 960 m), a long run of beaches north to Vera and Villaricos, the cliff road south to Carboneras, Playa de los Muertos and the northern coves of Cabo de Gata, plus the Sorbas gypsum karst and the edge of the Tabernas desert. The coast is the strong point; the countryside is dry, low and fairly similar in every direction, with no high mountains and no forest. Towns are small - Garrucha, Vera, Bédar, Sorbas - with Águilas and Lorca at the edge of the hour and Almería city just beyond it. The best of Cabo de Gata (San José, Genoveses) and the 2,000 m Filabres climbs are 70-90 minutes away.",
+    "terrain": "Dry coastal hills and ramblas with a wide flat valley around Vera; the highest ground nearby is Cerro de la Mezquita in the Sierra Cabrera at about 962 m, with the Sierra de los Filabres (over 2,000 m) on the horizon but about 90 minutes away.",
+    "highestPointM": 962,
+    "highlights": [
+      {
+        "name": "Sierra Cabrera (Cerro de la Mezquita, 962 m)",
+        "type": "mountain",
+        "minutes": 20,
+        "estimated": true,
+        "note": "The hills directly behind Mojácar and Turre: old Moorish hamlets, signed walks and a short steep road climb with sea views.",
+        "source": "https://www.almerinatura.com/en/natural-areas/sierra-cabrera"
+      },
+      {
+        "name": "Garrucha",
+        "type": "town",
+        "minutes": 10,
+        "estimated": true,
+        "note": "Fishing port known for its red prawns, with an evening fish auction and a seafront promenade.",
+        "source": null
+      },
+      {
+        "name": "Vera and Vera Playa",
+        "type": "town",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Market town with shops and services, and long wide sandy beaches.",
+        "source": null
+      },
+      {
+        "name": "Macenas and the coast road to Carboneras",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Undeveloped coves below a watchtower, then a switchback cliff road with big views.",
+        "source": "https://www.andalucia.org/en/routes-ruta-en-moto-levante-almeriense-costa"
+      },
+      {
+        "name": "Carboneras",
+        "type": "town",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Fishing town with a broad beach at the northern gateway to Cabo de Gata, about 20 km away.",
+        "source": "https://www.andalucia.org/en/routes-ruta-en-moto-levante-almeriense-costa"
+      },
+      {
+        "name": "Playa de los Muertos",
+        "type": "beach",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Long pebble beach with turquoise water under cliffs, 15 minutes beyond Carboneras.",
+        "source": "https://www.barcelo.com/guia-turismo/en/spain/almeria/things-to-do/playa-de-los-muertos/"
+      },
+      {
+        "name": "Agua Amarga",
+        "type": "beach",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Small white beach village inside the Cabo de Gata natural park, with walks to hidden coves.",
+        "source": null
+      },
+      {
+        "name": "Bédar",
+        "type": "town",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Hill village in the Sierra de Bédar with old mining trails and the area's best-known cycling climb.",
+        "source": null
+      },
+      {
+        "name": "Sorbas and the Karst en Yesos",
+        "type": "nature",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Houses hanging over a gorge and guided gypsum caves; sources give 20 minutes to an hour, about 35 km by road.",
+        "source": "https://www.lonelyplanet.com/points-of-interest/cuevas-de-sorbas/1206834"
+      },
+      {
+        "name": "Villaricos and Cuevas del Almanzora",
+        "type": "culture",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Quiet fishing village with Phoenician remains and coves, and an inland town with a castle and cave houses.",
+        "source": null
+      },
+      {
+        "name": "San Juan de los Terreros and the Pulpí Geode",
+        "type": "nature",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Sheltered coves on the Murcia border and a visitable giant gypsum crystal geode in an old mine.",
+        "source": null
+      },
+      {
+        "name": "Tabernas Desert",
+        "type": "nature",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Badlands and western film sets on the A-7/N-340a towards Almería.",
+        "source": null
+      },
+      {
+        "name": "Águilas",
+        "type": "town",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Murcian port town with a castle and a string of coves; a different stretch of coast.",
+        "source": null
+      },
+      {
+        "name": "Lorca",
+        "type": "city",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Historic town of about 95,000 with a large castle and baroque centre, at the limit of the hour.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Almería city",
+        "minutes": 65,
+        "note": "Alcazaba, old town and airport; about 85 km."
+      },
+      {
+        "name": "San José, Genoveses and Mónsul (Cabo de Gata)",
+        "minutes": 75,
+        "note": "The park's finest sandy bays are at its southern end."
+      },
+      {
+        "name": "Vélez-Blanco and Sierra de María",
+        "minutes": 80,
+        "note": "Renaissance castle and a pine-forested 2,000 m sierra - the nearest green mountains (estimate)."
+      },
+      {
+        "name": "Calar Alto and Alto de Velefique (Sierra de los Filabres)",
+        "minutes": 90,
+        "note": "The nearest 2,000 m road climbs (estimate)."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 4,
+        "rationale": "Only low arid sierras under 1,000 m (Cabrera, Bédar) within the hour; the high Filabres are about 90 minutes away."
+      },
+      "coast": {
+        "value": 8,
+        "rationale": "Long sandy and gravel beaches to the north, cliff coves and the northern Cabo de Gata to the south, and Murcian coves at Terreros and Águilas."
+      },
+      "towns": {
+        "value": 5,
+        "rationale": "Pleasant small places - Garrucha, Vera, Bédar, Sorbas, Águilas - with Lorca only at the edge and no real city inside the hour."
+      },
+      "nature": {
+        "value": 6,
+        "rationale": "Gypsum karst, desert badlands and part of Cabo de Gata, but uniformly dry with no forest, lakes or green valleys."
+      }
     }
   }
 }

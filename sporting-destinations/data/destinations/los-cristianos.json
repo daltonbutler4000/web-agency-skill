@@ -412,6 +412,10 @@
     "swimming": {
       "value": 8,
       "rationale": "Calm breakwater-protected bays, a sea near 19 °C in winter, open-water races and 50 m pools nearby beat Palma, though the municipal pool details are unverified and no regular swim group was found."
+    },
+    "withinHour": {
+      "value": 8,
+      "rationale": "Strong mountains and plenty of beach, plus La Gomera by ferry, but few real towns and no green country within the hour."
     }
   },
   "communities": [
@@ -864,6 +868,165 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "An hour from Los Cristianos covers the whole south and west: a long run of resort beaches, the natural sands of El Médano, the Los Gigantes cliffs, the pine forest and village of Vilaflor, the Teide caldera at around 55-65 minutes and Masca at about an hour. Uniquely, the ferry at the harbour reaches La Gomera in about 50 minutes. The landscape is dramatic but dry - barrancos, lava and pine, no green lowlands - and the towns nearby are resorts; the historic north (La Orotava, Garachico) and Anaga are beyond the hour.",
+    "terrain": "An arid volcanic slope cut by barrancos, rising from the coast through Vilaflor (1,400 m) and pine forest to the Teide caldera at about 2,050-2,350 m in roughly an hour.",
+    "highestPointM": 2356,
+    "highlights": [
+      {
+        "name": "Costa Adeje beaches (El Duque, La Caleta)",
+        "type": "beach",
+        "minutes": 10,
+        "estimated": true,
+        "note": "A chain of sheltered resort beaches plus the old fishing village of La Caleta.",
+        "source": null
+      },
+      {
+        "name": "Arona village and Roque del Conde (1,001 m)",
+        "type": "mountain",
+        "minutes": 15,
+        "estimated": true,
+        "note": "A table-top summit with a classic half-day hike over the south coast.",
+        "source": null
+      },
+      {
+        "name": "Barranco del Infierno (Adeje)",
+        "type": "nature",
+        "minutes": 15,
+        "estimated": true,
+        "note": "A permit-controlled gorge walk to a waterfall above Adeje village.",
+        "source": null
+      },
+      {
+        "name": "El Médano, Montaña Roja and Playa de La Tejita",
+        "type": "beach",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Natural sandy beaches and a red volcanic cone; the island's wind and kite spot.",
+        "source": null
+      },
+      {
+        "name": "Playa de la Arena, Alcalá and Playa San Juan",
+        "type": "beach",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Small black-sand beaches and fishing-village seafronts on the sunny west coast.",
+        "source": null
+      },
+      {
+        "name": "Los Gigantes cliffs",
+        "type": "nature",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Sea cliffs up to about 600 m high; boat trips for whales and dolphins.",
+        "source": null
+      },
+      {
+        "name": "Vilaflor (about 1,400 m) and the Corona Forestal pines",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "One of Spain's highest villages, in open Canary pine forest on the Teide road.",
+        "source": null
+      },
+      {
+        "name": "Santiago del Teide and Chinyero volcano",
+        "type": "nature",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Almond valleys and the lava field of Tenerife's last eruption (1909).",
+        "source": null
+      },
+      {
+        "name": "Paisaje Lunar trailhead (above Vilaflor)",
+        "type": "nature",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Walk through pine forest to pale eroded tuff pinnacles.",
+        "source": null
+      },
+      {
+        "name": "Boca Tauce and the Ucanca plain, Teide National Park (about 2,050 m)",
+        "type": "mountain",
+        "minutes": 55,
+        "estimated": true,
+        "note": "Southern entrance to the caldera with lava fields and the Roques de García just beyond.",
+        "source": null
+      },
+      {
+        "name": "Teide National Park (Roques de García / cable car base, 2,356 m)",
+        "type": "mountain",
+        "minutes": 60,
+        "estimated": true,
+        "note": "About an hour via Arona and Vilaflor; sources give 1 h to 1 h 15 min from the neighbouring Adeje/Las Américas area to the cable car.",
+        "source": null
+      },
+      {
+        "name": "Masca and the Teno mountains",
+        "type": "nature",
+        "minutes": 60,
+        "estimated": true,
+        "note": "A hamlet perched in a deep gorge, reached by a famous hairpin road.",
+        "source": null
+      },
+      {
+        "name": "La Gomera by ferry (San Sebastián)",
+        "type": "island",
+        "minutes": 50,
+        "estimated": false,
+        "note": "Ferries by Fred. Olsen and Armas cross from the town harbour in about 50 minutes; a whole second island for a day.",
+        "source": "https://www.directferries.co.uk/los_cristianos_san_sebastian_de_la_gomera_ferry.htm"
+      },
+      {
+        "name": "Santa Cruz de Tenerife",
+        "type": "city",
+        "minutes": 50,
+        "estimated": true,
+        "note": "The island capital: Auditorio, markets, parks and the island's main shopping and culture.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "San Cristóbal de La Laguna",
+        "minutes": 60,
+        "note": "UNESCO old town, right at the hour by motorway."
+      },
+      {
+        "name": "Garachico",
+        "minutes": 75,
+        "note": "A handsome old port half-buried by a 1706 eruption, with lava rock pools."
+      },
+      {
+        "name": "Puerto de la Cruz",
+        "minutes": 75,
+        "note": "The old north-coast resort with Lago Martiánez, Playa Jardín and the botanical garden."
+      },
+      {
+        "name": "Anaga Rural Park (Cruz del Carmen, Pico del Inglés)",
+        "minutes": 80,
+        "note": "Misty laurel forest on knife-edge ridges around 1,000 m, a UNESCO Biosphere Reserve."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 9,
+        "rationale": "Vilaflor, the Teide caldera above 2,000 m and Masca all inside or at the hour"
+      },
+      "coast": {
+        "value": 7,
+        "rationale": "many sheltered resort beaches plus El Médano and the Gigantes cliffs, but little wild or cove coastline"
+      },
+      "towns": {
+        "value": 5,
+        "rationale": "mostly resorts; Vilaflor, Adeje village and Candelaria in range, the historic north is not"
+      },
+      "nature": {
+        "value": 8,
+        "rationale": "gorges, pine forest and volcanic high ground, all on the dry side of the island"
+      }
     }
   }
 }

@@ -446,6 +446,10 @@
     "swimming": {
       "value": 5,
       "rationale": "A municipal pool exists and the sea is calm in summer, but pool details are unconfirmed and no open-water group or race was found in Torrox itself."
+    },
+    "withinHour": {
+      "value": 8,
+      "rationale": "Essentially Nerja's hour shifted 8 km west: just as varied, a little closer to Málaga and the Axarquía interior, a little further from the best coves."
     }
   },
   "photo": {
@@ -771,6 +775,157 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "Torrox Costa is 8 km west of Nerja and shares the same hour: the Sierras de Tejeda and Almijara behind, the Axarquía hill villages, the Maro-Cerro Gordo cliffs and Málaga city. It is slightly closer to Málaga, Lake Viñuela and La Maroma and slightly further from the cove coast and the Costa Tropical; the Cómpeta road starts from the seafront. The immediate coast is a straight, built-up strip of dark sand, so the variety is inland and to the east rather than on the doorstep. Granada, the Alpujarras and the Sierra Nevada lie outside the hour (75-110 minutes).",
+    "terrain": "Steep terraced hills rising from a narrow coastal strip to the Sierra de Almijara and Sierra de Tejeda; highest ground is La Maroma at about 2,069 m, with its trailhead about 45 minutes away.",
+    "highestPointM": 2069,
+    "highlights": [
+      {
+        "name": "Torrox pueblo",
+        "type": "town",
+        "minutes": 8,
+        "estimated": true,
+        "note": "The white hill town 4 km above the resort strip, with a much more Spanish feel.",
+        "source": null
+      },
+      {
+        "name": "Nerja (Balcón de Europa, Burriana)",
+        "type": "town",
+        "minutes": 12,
+        "estimated": true,
+        "note": "Livelier neighbour with coves below the cliffs, bike shops and the athletics track.",
+        "source": null
+      },
+      {
+        "name": "Frigiliana",
+        "type": "town",
+        "minutes": 18,
+        "estimated": true,
+        "note": "White Moorish village and gateway to the Almijara trails.",
+        "source": "https://mylittleworldoftravelling.com/day-trips-from-nerja/"
+      },
+      {
+        "name": "Sierra de Almijara: Río Chíllar and Pico del Cielo (1,508 m)",
+        "type": "mountain",
+        "minutes": 20,
+        "estimated": true,
+        "note": "River gorge walk and a 1,500 m summit starting from Nerja.",
+        "source": "https://en.wikipedia.org/wiki/Sierras_of_Tejeda,_Almijara_and_Alhama_Natural_Park"
+      },
+      {
+        "name": "Acantilados de Maro-Cerro Gordo",
+        "type": "beach",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Protected cliffs and walk-in coves with the clearest water on this coast.",
+        "source": "https://www.andalucia.org/en/natural-spaces-acantilados-de-maro-cerro-gordo"
+      },
+      {
+        "name": "Cómpeta",
+        "type": "town",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Mountain wine village at about 640 m; the climb starts from Torrox Costa.",
+        "source": null
+      },
+      {
+        "name": "Vélez-Málaga and Torre del Mar",
+        "type": "town",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Capital of the Axarquía with a hilltop fortress, and its beach suburb with a long flat promenade.",
+        "source": null
+      },
+      {
+        "name": "Lake Viñuela",
+        "type": "nature",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Reservoir among olive hills under La Maroma.",
+        "source": null
+      },
+      {
+        "name": "Canillas de Aceituno and La Maroma (2,069 m)",
+        "type": "mountain",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Trailhead for the highest peak in Málaga province and the El Saltillo gorge path.",
+        "source": "https://en.wikipedia.org/wiki/La_Maroma"
+      },
+      {
+        "name": "Boquete de Zafarraya",
+        "type": "nature",
+        "minutes": 42,
+        "estimated": true,
+        "note": "Limestone pass onto the high plateau towards Alhama de Granada.",
+        "source": "https://www.rome2rio.com/s/Nerja/Zafarraya"
+      },
+      {
+        "name": "La Herradura and Almuñécar",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Horseshoe bay and the main Costa Tropical town with castle and Roman remains.",
+        "source": null
+      },
+      {
+        "name": "Salobreña",
+        "type": "town",
+        "minutes": 45,
+        "estimated": true,
+        "note": "White town on a rock under a Moorish castle.",
+        "source": null
+      },
+      {
+        "name": "Málaga",
+        "type": "city",
+        "minutes": 45,
+        "estimated": true,
+        "note": "City, museums, old town and airport along the A-7.",
+        "source": "https://esnerja.com/en/getting-here"
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Granada and the Alhambra",
+        "minutes": 80,
+        "note": "About 10 minutes more than from Nerja; roughly 75-90 minutes by motorway."
+      },
+      {
+        "name": "Alhama de Granada",
+        "minutes": 65,
+        "note": "Spa town above a gorge, via the Zafarraya pass."
+      },
+      {
+        "name": "Antequera and El Torcal",
+        "minutes": 65,
+        "note": "Antequera about 65 minutes (estimate); El Torcal nearer 85."
+      },
+      {
+        "name": "Lanjarón and the Alpujarras",
+        "minutes": 75,
+        "note": "Lanjarón about 75 minutes, Pampaneira about 100; the Sierra Nevada ski station is about 1 h 50."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 8,
+        "rationale": "Same 2,069 m massif as Nerja, with the Cómpeta climb from the seafront and La Maroma's trailhead slightly closer."
+      },
+      "coast": {
+        "value": 6,
+        "rationale": "Long straight dark-sand resort beaches at home, with the cove coast and Costa Tropical 25-45 minutes east; one coast, one sand colour."
+      },
+      "towns": {
+        "value": 8,
+        "rationale": "Torrox pueblo, Nerja, Frigiliana, Cómpeta, Vélez-Málaga, Almuñécar, and Málaga city at 45 minutes."
+      },
+      "nature": {
+        "value": 7,
+        "rationale": "Same natural park, reservoir and cliffs as Nerja, but the river gorges and coves are a drive rather than a walk away."
+      }
     }
   }
 }

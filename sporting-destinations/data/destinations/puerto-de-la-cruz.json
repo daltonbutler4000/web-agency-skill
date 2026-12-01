@@ -450,6 +450,10 @@
     "swimming": {
       "value": 7,
       "rationale": "Warm sea, the Lago Martiánez seawater pools and a new 50 m aquatics centre match Palma, but the exposed north coast offers few calm swim spots and public access to the 50 m pool is unconfirmed."
+    },
+    "withinHour": {
+      "value": 9,
+      "rationale": "Mountains and old towns beat Palma's; only the lack of sandy swimming beaches stops it scoring higher."
     }
   },
   "communities": [
@@ -911,6 +915,165 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "From Puerto de la Cruz an hour takes in the whole green north: La Orotava ten minutes up the valley, Teide's cable car at 2,356 m in about an hour, Icod and Garachico to the west, La Laguna, Santa Cruz and the Anaga forest to the east. Sea level to high volcanic desert through banana terraces, pine forest and cloud is as varied as an hour's drive gets in Spain. What is missing is beaches: the coast is black sand, rock pools and surf, and the sandy southern resorts and Masca are 70-80 minutes away.",
+    "terrain": "The Orotava valley rises continuously from the sea to the Teide caldera; the TF-21 reaches about 2,350 m at the cable car base within an hour, under the 3,715 m summit.",
+    "highestPointM": 2356,
+    "highlights": [
+      {
+        "name": "La Orotava old town",
+        "type": "town",
+        "minutes": 10,
+        "estimated": true,
+        "note": "The finest historic town on the island, with carved wooden balconies above the valley.",
+        "source": null
+      },
+      {
+        "name": "Rambla de Castro coastal path (Los Realejos)",
+        "type": "nature",
+        "minutes": 10,
+        "estimated": true,
+        "note": "A palm-filled protected coastal landscape with an old manor and sea views.",
+        "source": null
+      },
+      {
+        "name": "Playa de El Bollullo",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "A black-sand cove below banana plantations, reached on foot.",
+        "source": null
+      },
+      {
+        "name": "La Caldera and Aguamansa pine forest",
+        "type": "nature",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Forest trailheads at about 1,200 m in the upper Orotava valley.",
+        "source": null
+      },
+      {
+        "name": "El Portillo and the Teide caldera edge (about 2,050 m)",
+        "type": "mountain",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Northern gateway to the national park, above the cloud layer and pine belt.",
+        "source": null
+      },
+      {
+        "name": "Teide National Park (Roques de García / cable car base, 2,356 m)",
+        "type": "mountain",
+        "minutes": 60,
+        "estimated": false,
+        "note": "Meliá and Canarias Lovers both give about 1 h (47 km) by the TF-21 from Puerto de la Cruz.",
+        "source": "https://www.melia.com/en/blog/travel/how-visit-teide"
+      },
+      {
+        "name": "Tacoronte and El Sauzal wine country",
+        "type": "town",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Vineyards, guachinche taverns and clifftop viewpoints over the north coast.",
+        "source": null
+      },
+      {
+        "name": "Icod de los Vinos (Drago Milenario, Cueva del Viento)",
+        "type": "town",
+        "minutes": 25,
+        "estimated": true,
+        "note": "The ancient dragon tree and one of the longest lava tubes in Europe.",
+        "source": null
+      },
+      {
+        "name": "Garachico",
+        "type": "town",
+        "minutes": 40,
+        "estimated": false,
+        "note": "A handsome old port half-buried by a 1706 eruption, with lava rock pools.",
+        "source": "https://canarias-lovers.com/en/how-to-get-to-garachico/"
+      },
+      {
+        "name": "Los Silos and Buenavista del Norte (Isla Baja)",
+        "type": "town",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Quiet far-north-west villages at the foot of the Teno massif.",
+        "source": null
+      },
+      {
+        "name": "San Cristóbal de La Laguna",
+        "type": "city",
+        "minutes": 30,
+        "estimated": true,
+        "note": "UNESCO World Heritage university city with a colonial grid of streets.",
+        "source": null
+      },
+      {
+        "name": "Santa Cruz de Tenerife",
+        "type": "city",
+        "minutes": 40,
+        "estimated": true,
+        "note": "The island capital: Auditorio, markets, parks and the island's main shopping and culture.",
+        "source": null
+      },
+      {
+        "name": "Anaga Rural Park (Cruz del Carmen, Pico del Inglés)",
+        "type": "nature",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Misty laurel forest on knife-edge ridges around 1,000 m, a UNESCO Biosphere Reserve.",
+        "source": null
+      },
+      {
+        "name": "Playa de Las Teresitas (San Andrés)",
+        "type": "beach",
+        "minutes": 50,
+        "estimated": true,
+        "note": "A long sheltered golden-sand beach under the Anaga hills.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Masca and the Teno mountains",
+        "minutes": 75,
+        "note": "A hamlet perched in a deep gorge, reached by a famous hairpin road."
+      },
+      {
+        "name": "Los Gigantes cliffs",
+        "minutes": 75,
+        "note": "Sea cliffs up to about 600 m high; boat trips for whales and dolphins."
+      },
+      {
+        "name": "Taganana and Playa de Benijo",
+        "minutes": 70,
+        "note": "A remote village and wild black-sand beaches below the Anaga cliffs."
+      },
+      {
+        "name": "Costa Adeje beaches (El Duque, La Caleta)",
+        "minutes": 75,
+        "note": "The sandy southern resort beaches, by motorway via Santa Cruz or over the west."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 10,
+        "rationale": "a continuous road climb from sea level to 2,356 m under Spain's highest peak"
+      },
+      "coast": {
+        "value": 5,
+        "rationale": "black-sand beaches, rock pools and surf only; no sheltered sandy beaches in the hour"
+      },
+      "towns": {
+        "value": 9,
+        "rationale": "La Orotava, Garachico, Icod, La Laguna and Santa Cruz"
+      },
+      "nature": {
+        "value": 9,
+        "rationale": "banana coast, pine forest, laurel forest and volcanic caldera"
+      }
     }
   }
 }

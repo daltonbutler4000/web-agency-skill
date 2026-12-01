@@ -571,6 +571,10 @@
     "swimming": {
       "value": 6,
       "rationale": "An indoor municipal pool, sheltered coves and a 27-year-old sea race are solid, but there is no 50 m pool, no confirmed swim group and the sea is as cold as Palma's in winter."
+    },
+    "withinHour": {
+      "value": 8,
+      "rationale": "Very varied for a mainland town - high mountains from the door, hill villages, a cove coast and a city within the hour - held below Mallorca mainly by the single dark-sand coastline and slow mountain roads."
     }
   },
   "photo": {
@@ -1011,6 +1015,165 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "It is the opposite of flat: Nerja sits on a narrow coastal shelf with the Sierra de Almijara rising straight behind the town to 1,500-1,800 m, and La Maroma (about 2,069 m, the highest peak in Málaga province) a 50-minute drive from its trailhead. Within an hour you reach white hill villages (Frigiliana in 12 minutes, Cómpeta in 40), a protected cliff-and-cove coast, the subtropical Costa Tropical towns of Almuñécar and Salobreña, a reservoir and limestone pass country inland, and the city of Málaga. What is missing: the beaches are all dark coarse sand or pebble on a single south-facing coast, the high summits are reached on foot rather than by road, and inland roads are slow and winding so the hour does not reach far north. Granada, the Alpujarras and the Sierra Nevada are real day trips but sit just outside the hour (65-100 minutes).",
+    "terrain": "Steep limestone and marble mountains dropping almost directly into the sea, with terraced avocado and mango valleys between; highest ground is La Maroma in the Sierra de Tejeda at about 2,069 m (summit on foot, trailhead about 50 minutes away), with Navachica (1,831 m) and Pico del Cielo (1,508 m) directly above the town.",
+    "highestPointM": 2069,
+    "highlights": [
+      {
+        "name": "Frigiliana",
+        "type": "town",
+        "minutes": 12,
+        "estimated": false,
+        "note": "White Moorish hill village 7 km above Nerja, listed among Spain's most beautiful villages, and the gateway to the Almijara trails.",
+        "source": "https://mylittleworldoftravelling.com/day-trips-from-nerja/"
+      },
+      {
+        "name": "Acantilados de Maro-Cerro Gordo (Maro, Cala del Pino, Cantarriján)",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "About 12 km of protected cliffs up to 75 m with small coves reached on foot or by summer minibus; clear water, good snorkelling and kayaking.",
+        "source": "https://www.andalucia.org/en/natural-spaces-acantilados-de-maro-cerro-gordo"
+      },
+      {
+        "name": "Sierra de Almijara: Río Chíllar, Pico del Cielo (1,508 m), Navachica (1,831 m)",
+        "type": "mountain",
+        "minutes": 10,
+        "estimated": true,
+        "note": "Trailheads start at the edge of town and the Cueva de Nerja; a river gorge walk and a 1,500 m summit with sea views straight from the door.",
+        "source": "https://en.wikipedia.org/wiki/Sierras_of_Tejeda,_Almijara_and_Alhama_Natural_Park"
+      },
+      {
+        "name": "Cueva de Nerja and Maro village",
+        "type": "culture",
+        "minutes": 8,
+        "estimated": true,
+        "note": "Large show cave with prehistoric remains, next to a small farming village above the cliffs.",
+        "source": null
+      },
+      {
+        "name": "El Acebuchal",
+        "type": "town",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Restored 'lost village' in a forested valley of the natural park, reached by a track beyond Frigiliana.",
+        "source": null
+      },
+      {
+        "name": "La Herradura",
+        "type": "beach",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Horseshoe bay between two headlands just over the Granada border; a diving and paddle-boarding spot.",
+        "source": null
+      },
+      {
+        "name": "Almuñécar",
+        "type": "town",
+        "minutes": 25,
+        "estimated": false,
+        "note": "Costa Tropical town with a castle, Roman remains and a long seafront, 22 km east.",
+        "source": "https://www.uber.com/global/en/r/routes/nerja-es-an-es-to-almunecar-es-an-es/"
+      },
+      {
+        "name": "Salobreña",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "White old town stacked on a rock under a Moorish castle, with the Sierra Nevada visible behind on clear days.",
+        "source": null
+      },
+      {
+        "name": "Cómpeta",
+        "type": "town",
+        "minutes": 40,
+        "estimated": false,
+        "note": "Wine village at about 640 m on the mountainside, a classic cycling climb and a base for walks into the Sierra de Almijara.",
+        "source": "https://mylittleworldoftravelling.com/day-trips-from-nerja/"
+      },
+      {
+        "name": "Otívar and the Carretera de la Cabra (A-4050)",
+        "type": "mountain",
+        "minutes": 40,
+        "estimated": true,
+        "note": "The old 'goat road' from Almuñécar to Granada: a quiet, winding climb from the tropical valley up through cliffs to high plateau country above 1,000 m.",
+        "source": "https://dangerousroads.org/europe/spain/7392-a-4050.html"
+      },
+      {
+        "name": "Lake Viñuela and the Axarquía interior",
+        "type": "nature",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Turquoise reservoir ringed by olive hills and white villages, with La Maroma as the backdrop.",
+        "source": null
+      },
+      {
+        "name": "Canillas de Aceituno and La Maroma (2,069 m)",
+        "type": "mountain",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Trailhead village for the highest peak in Málaga province and for the El Saltillo gorge path; the summit is a full day's hike.",
+        "source": "https://en.wikipedia.org/wiki/La_Maroma"
+      },
+      {
+        "name": "Boquete de Zafarraya",
+        "type": "nature",
+        "minutes": 47,
+        "estimated": false,
+        "note": "Dramatic notch in the limestone wall leading to a high farming plateau; Alhama de Granada's gorge and hot springs are another 23 minutes on.",
+        "source": "https://www.rome2rio.com/s/Nerja/Zafarraya"
+      },
+      {
+        "name": "Málaga",
+        "type": "city",
+        "minutes": 55,
+        "estimated": false,
+        "note": "A real city of about 590,000 with the Picasso museum, Alcazaba, old town and airport, about 50 km along the toll-free A-7.",
+        "source": "https://esnerja.com/en/getting-here"
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Granada and the Alhambra",
+        "minutes": 70,
+        "note": "Sources give 62-80 minutes by motorway (A-7 then A-44), up to 90 on summer weekends; a comfortable day trip but not within the hour."
+      },
+      {
+        "name": "Lanjarón, Órgiva and the high Alpujarra villages (Pampaneira, Capileira)",
+        "minutes": 65,
+        "note": "Lanjarón is about 60-65 minutes (estimate) and Órgiva about 70; Pampaneira and Capileira on the south face of the Sierra Nevada are nearer 90."
+      },
+      {
+        "name": "Sierra Nevada ski station (Pradollano, 2,100 m)",
+        "minutes": 100,
+        "note": "About 1 h 40 by car (estimate), so skiing and 3,000 m peaks are a day trip rather than an hour away; the national park boundary itself is nearer an hour."
+      },
+      {
+        "name": "Antequera and El Torcal",
+        "minutes": 70,
+        "note": "Antequera is about 1 h 10 (107 km); the El Torcal limestone landscape is closer to 1 h 30."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 8,
+        "rationale": "A 2,069 m massif and 1,500-1,800 m peaks directly behind town plus the Cómpeta, Frigiliana and Cabra climbs, though the high summits are hikes, not roads."
+      },
+      "coast": {
+        "value": 6,
+        "rationale": "Cliff coves of Maro-Cerro Gordo, La Herradura bay and the Costa Tropical, but it is one south-facing coast of dark sand and pebble with no fine pale-sand beaches."
+      },
+      "towns": {
+        "value": 8,
+        "rationale": "Frigiliana, Cómpeta and the Axarquía villages, Almuñécar and Salobreña, and Málaga city at 55 minutes; Granada is just beyond."
+      },
+      "nature": {
+        "value": 8,
+        "rationale": "A 40,000-hectare natural park with gorges, pine forest and river walks, marine cliffs, a reservoir and subtropical valleys in a very short distance."
+      }
     }
   }
 }

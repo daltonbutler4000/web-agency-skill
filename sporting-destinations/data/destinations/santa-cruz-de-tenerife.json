@@ -585,6 +585,10 @@
     "swimming": {
       "value": 8,
       "rationale": "A 50 m municipal pool, a sheltered city beach, club-run open-water races and a sea about 5 °C warmer than Palma's in winter beat the benchmark, tempered by ongoing pool works."
+    },
+    "withinHour": {
+      "value": 8,
+      "rationale": "Almost Palma-level variety with far higher ground, held back by a thin choice of beaches and Teide sitting just outside the hour."
     }
   },
   "communities": [
@@ -1078,6 +1082,165 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "From the capital an hour covers the whole north-east: the Anaga laurel-forest ridges, the UNESCO city of La Laguna, the wine villages, La Orotava and Puerto de la Cruz, and down the motorway to the southern beaches. It is very varied - cloud forest, pine ridge, dry south and green north - and never flat. What is missing inside the hour is Teide itself (the cable car is about 1 h 20 min) and the Teno/Masca west, and the nearby beaches are few: Las Teresitas plus wild black-sand coves.",
+    "terrain": "Steep volcanic island with no plain at all: the Anaga massif (about 1,000 m) starts at the city edge and the pine-covered TF-24 ridge climbs to about 1,830 m at Chipeque within the hour, with Teide (3,715 m) just beyond.",
+    "highestPointM": 1830,
+    "highlights": [
+      {
+        "name": "Playa de Las Teresitas (San Andrés)",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "A long sheltered golden-sand beach under the Anaga hills.",
+        "source": null
+      },
+      {
+        "name": "San Cristóbal de La Laguna",
+        "type": "city",
+        "minutes": 15,
+        "estimated": true,
+        "note": "UNESCO World Heritage university city with a colonial grid of streets.",
+        "source": null
+      },
+      {
+        "name": "Anaga Rural Park (Cruz del Carmen, Pico del Inglés)",
+        "type": "nature",
+        "minutes": 35,
+        "estimated": false,
+        "note": "Misty laurel forest on knife-edge ridges around 1,000 m, a UNESCO Biosphere Reserve.",
+        "source": "https://lamaletainquieta.com/como-moverse-tenerife/"
+      },
+      {
+        "name": "Taganana and Playa de Benijo",
+        "type": "beach",
+        "minutes": 45,
+        "estimated": true,
+        "note": "A remote village and wild black-sand beaches below the Anaga cliffs.",
+        "source": null
+      },
+      {
+        "name": "Candelaria",
+        "type": "town",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Seafront basilica of the Canaries' patron saint and the Guanche king statues.",
+        "source": null
+      },
+      {
+        "name": "Güímar: pyramids and the Malpaís de Güímar",
+        "type": "culture",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Stepped stone pyramids and a coastal lava-field nature reserve.",
+        "source": null
+      },
+      {
+        "name": "Tacoronte and El Sauzal wine country",
+        "type": "town",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Vineyards, guachinche taverns and clifftop viewpoints over the north coast.",
+        "source": null
+      },
+      {
+        "name": "La Orotava old town",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "The finest historic town on the island, with carved wooden balconies above the valley.",
+        "source": null
+      },
+      {
+        "name": "Puerto de la Cruz",
+        "type": "town",
+        "minutes": 40,
+        "estimated": false,
+        "note": "The old north-coast resort with Lago Martiánez, Playa Jardín and the botanical garden.",
+        "source": "https://lamaletainquieta.com/como-moverse-tenerife/"
+      },
+      {
+        "name": "TF-24 ridge road: La Esperanza forest and Mirador de Chipeque (about 1,830 m)",
+        "type": "mountain",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Pine forest road along the island's spine with views of Teide over the sea of clouds.",
+        "source": null
+      },
+      {
+        "name": "Bajamar and Punta del Hidalgo",
+        "type": "beach",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Sea pools and a rugged north-coast end of the road below Anaga.",
+        "source": null
+      },
+      {
+        "name": "El Médano, Montaña Roja and Playa de La Tejita",
+        "type": "beach",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Natural sandy beaches and a red volcanic cone; the island's wind and kite spot.",
+        "source": null
+      },
+      {
+        "name": "Costa Adeje beaches (El Duque, La Caleta)",
+        "type": "beach",
+        "minutes": 48,
+        "estimated": false,
+        "note": "A chain of sheltered resort beaches plus the old fishing village of La Caleta.",
+        "source": "https://www.wanderlog.com/drive/between/9885/9826/santa-cruz-de-tenerife-to-adeje-drive"
+      },
+      {
+        "name": "Los Cristianos",
+        "type": "town",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Harbour town with two beaches and the ferry port for La Gomera.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Teide cable car base (2,356 m)",
+        "minutes": 80,
+        "note": "About 1 h 20 min by the TF-24 ridge road; the park edge at El Portillo is around 65-70 min."
+      },
+      {
+        "name": "Icod de los Vinos (Drago Milenario, Cueva del Viento)",
+        "minutes": 65,
+        "note": "The ancient dragon tree and one of the longest lava tubes in Europe."
+      },
+      {
+        "name": "Garachico",
+        "minutes": 75,
+        "note": "A handsome old port half-buried by a 1706 eruption, with lava rock pools."
+      },
+      {
+        "name": "Los Gigantes cliffs",
+        "minutes": 80,
+        "note": "Sea cliffs up to about 600 m high; boat trips for whales and dolphins."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 8,
+        "rationale": "Anaga to 1,000 m on the doorstep and the Teide ridge road to 1,800 m+, but the high caldera is just over the hour"
+      },
+      "coast": {
+        "value": 6,
+        "rationale": "one big sandy beach, wild Anaga coves and sea pools, with the southern beaches at 45-50 min"
+      },
+      "towns": {
+        "value": 9,
+        "rationale": "La Laguna, La Orotava, Puerto de la Cruz, Candelaria and the wine villages"
+      },
+      "nature": {
+        "value": 9,
+        "rationale": "laurel cloud forest, pine ridge, lava coast and the green/dry contrast between north and south"
+      }
     }
   }
 }

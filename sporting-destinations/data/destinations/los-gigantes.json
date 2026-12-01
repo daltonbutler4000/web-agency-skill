@@ -409,6 +409,10 @@
     "swimming": {
       "value": 7,
       "rationale": "Warm calm sea, natural pools and a long-running local sea swim match Palma for open water, but there is no lane pool nearer than Adeje and no swim club in the resort."
+    },
+    "withinHour": {
+      "value": 8,
+      "rationale": "The most dramatic scenery on the island within the hour and access to both coasts, but no city and few easy beaches."
     }
   },
   "communities": [
@@ -759,6 +763,165 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "Los Gigantes is the base for the wild west: Masca is half an hour up the Teno road, the Chinyero lava fields 25 minutes, the Teide cable car about an hour via Chío, and Garachico and Icod on the north coast 45 minutes over the Erjos pass. The southern resort beaches are 30-35 minutes away and the La Gomera ferry is in reach. Mountains, cliffs and old villages are all strong; the gaps are sandy beaches nearby (small black-sand coves only) and any city - Santa Cruz and La Laguna are 75-80 minutes.",
+    "terrain": "Sea cliffs up to about 600 m and the Teno massif (about 1,300 m) immediately behind the town; the TF-38 climbs through pine and lava to the Teide caldera at about 2,050-2,350 m within an hour.",
+    "highestPointM": 2356,
+    "highlights": [
+      {
+        "name": "Los Gigantes cliffs",
+        "type": "nature",
+        "minutes": 0,
+        "estimated": true,
+        "note": "The cliffs are at the harbour; boat trips for whales, dolphins and the Masca bay.",
+        "source": null
+      },
+      {
+        "name": "Playa de la Arena, Alcalá and Playa San Juan",
+        "type": "beach",
+        "minutes": 5,
+        "estimated": true,
+        "note": "Small black-sand beaches and fishing-village seafronts on the sunny west coast.",
+        "source": null
+      },
+      {
+        "name": "Santiago del Teide and Chinyero volcano",
+        "type": "nature",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Almond valleys and the lava field of Tenerife's last eruption (1909).",
+        "source": null
+      },
+      {
+        "name": "Masca and the Teno mountains",
+        "type": "nature",
+        "minutes": 30,
+        "estimated": true,
+        "note": "A hamlet perched in a deep gorge, reached by a famous hairpin road.",
+        "source": null
+      },
+      {
+        "name": "Costa Adeje beaches (El Duque, La Caleta)",
+        "type": "beach",
+        "minutes": 30,
+        "estimated": true,
+        "note": "A chain of sheltered resort beaches plus the old fishing village of La Caleta.",
+        "source": null
+      },
+      {
+        "name": "Barranco del Infierno (Adeje)",
+        "type": "nature",
+        "minutes": 30,
+        "estimated": true,
+        "note": "A permit-controlled gorge walk to a waterfall above Adeje village.",
+        "source": null
+      },
+      {
+        "name": "Los Cristianos",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Harbour town with two beaches and the ferry port for La Gomera.",
+        "source": null
+      },
+      {
+        "name": "Garachico",
+        "type": "town",
+        "minutes": 45,
+        "estimated": true,
+        "note": "A handsome old port half-buried by a 1706 eruption, with lava rock pools.",
+        "source": null
+      },
+      {
+        "name": "Icod de los Vinos (Drago Milenario, Cueva del Viento)",
+        "type": "town",
+        "minutes": 45,
+        "estimated": true,
+        "note": "The ancient dragon tree and one of the longest lava tubes in Europe.",
+        "source": null
+      },
+      {
+        "name": "Los Silos and Buenavista del Norte (Isla Baja)",
+        "type": "town",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Quiet far-north-west villages at the foot of the Teno massif.",
+        "source": null
+      },
+      {
+        "name": "Boca Tauce and the Ucanca plain, Teide National Park (about 2,050 m)",
+        "type": "mountain",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Southern entrance to the caldera with lava fields and the Roques de García just beyond.",
+        "source": null
+      },
+      {
+        "name": "Teide National Park (Roques de García / cable car base, 2,356 m)",
+        "type": "mountain",
+        "minutes": 60,
+        "estimated": false,
+        "note": "Canarias Lovers gives about 1 h from Los Gigantes to the cable car, via Chío and the TF-38.",
+        "source": "https://canarias-lovers.com/en/national-park-teide-tenerife-attractions-tips/"
+      },
+      {
+        "name": "Vilaflor (about 1,400 m) and the Corona Forestal pines",
+        "type": "town",
+        "minutes": 55,
+        "estimated": true,
+        "note": "One of Spain's highest villages, in open Canary pine forest on the Teide road.",
+        "source": null
+      },
+      {
+        "name": "El Médano, Montaña Roja and Playa de La Tejita",
+        "type": "beach",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Natural sandy beaches and a red volcanic cone; the island's wind and kite spot.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "La Gomera by ferry (San Sebastián)",
+        "minutes": 85,
+        "note": "About 35 min to the port at Los Cristianos, then a roughly 50-minute crossing; laurel forest of Garajonay and deep valleys on a second island."
+      },
+      {
+        "name": "Puerto de la Cruz",
+        "minutes": 70,
+        "note": "The old north-coast resort with Lago Martiánez, Playa Jardín and the botanical garden."
+      },
+      {
+        "name": "Santa Cruz de Tenerife",
+        "minutes": 75,
+        "note": "The island capital: Auditorio, markets, parks and the island's main shopping and culture."
+      },
+      {
+        "name": "Punta de Teno lighthouse",
+        "minutes": 65,
+        "note": "The westernmost point of the island; the access road is closed to private cars at busy times and served by bus from Buenavista."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 9,
+        "rationale": "the Teno massif behind the town and the Teide cable car at 2,356 m in an hour"
+      },
+      "coast": {
+        "value": 7,
+        "rationale": "giant cliffs and black-sand coves here, resort beaches at 30 min, the north coast at 45"
+      },
+      "towns": {
+        "value": 6,
+        "rationale": "Garachico, Icod and Masca are fine but small; no city within the hour"
+      },
+      "nature": {
+        "value": 9,
+        "rationale": "cliffs, gorges, recent lava fields, pine forest and the caldera"
+      }
     }
   }
 }
