@@ -149,7 +149,7 @@ export interface Rating {
   rationale: string;
 }
 
-export type RatingKey = "cycling" | "running" | "community" | "beach" | "townLife" | "accessibility" | "transport" | "hiking" | "swimming";
+export type RatingKey = "cycling" | "running" | "community" | "beach" | "townLife" | "accessibility" | "transport" | "hiking" | "swimming" | "withinHour";
 
 export interface Transport {
   summary: string | null;
@@ -234,6 +234,15 @@ export interface Destination {
     pools: (NamedItem & { lengthM?: number | null })[];
     openWater: NamedItem[];
     seaTemp: { winterC: number | null; summerC: number | null; source: string | null } | null;
+  } | null;
+  /** What is reachable in about an hour's drive. */
+  withinHour?: {
+    summary: string | null;
+    terrain: string | null;
+    highestPointM: number | null;
+    highlights: { name: string; type: "mountain" | "beach" | "town" | "city" | "nature" | "culture" | "island"; minutes: number | null; estimated: boolean; note: string | null; source: string | null }[];
+    justBeyond: { name: string; minutes: number | null; note: string | null }[];
+    scores: Partial<Record<"mountains" | "coast" | "towns" | "nature", Rating | null>>;
   } | null;
   /** The nearest proper city, for towns that are not one themselves. */
   nearCity?: { name: string; id: string | null; minutes: number; cityLife: number | null; note: string } | null;

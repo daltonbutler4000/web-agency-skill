@@ -22,6 +22,7 @@ const RATINGS: { key: RatingKey; label: string }[] = [
   { key: "townLife", label: "Town life" },
   { key: "accessibility", label: "Accessibility" },
   { key: "transport", label: "Public transport" },
+  { key: "withinHour", label: "Within an hour" },
 ];
 
 /** Favourite / shortlist / rule-out buttons, reused on the profile hero and the shortlist. */

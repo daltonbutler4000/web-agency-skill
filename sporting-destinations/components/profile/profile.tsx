@@ -18,7 +18,7 @@ import { Delta, ScoreBar, ScoreRing } from "@/components/score";
 import { SourceLink, StatusBadge } from "@/components/source-badge";
 import { CurrencyToggle } from "@/components/site-header";
 
-const SECTIONS = [["overview", "Overview"], ["cycling", "Cycling"], ["running", "Running"], ["hiking", "Hiking & swimming"], ["community", "Community"], ["climate", "Climate"], ["beaches", "Beaches"], ["affordability", "Affordability"], ["town", "Town life"], ["research", "My research"]] as const;
+const SECTIONS = [["overview", "Overview"], ["cycling", "Cycling"], ["running", "Running"], ["hiking", "Hiking & swimming"], ["hour", "Within an hour"], ["community", "Community"], ["climate", "Climate"], ["beaches", "Beaches"], ["affordability", "Affordability"], ["town", "Town life"], ["research", "My research"]] as const;
 const SAND: Record<Beach["sand"], { label: string; swatch: string }> = {
   white: { label: "White sand", swatch: "#f3ead7" }, golden: { label: "Golden sand", swatch: "#dcae5f" }, "black-volcanic": { label: "Black volcanic sand", swatch: "#3a3632" },
   pebble: { label: "Pebble", swatch: "#a9a59c" }, rocky: { label: "Rocky", swatch: "#7c6f62" }, mixed: { label: "Mixed / dark sand", swatch: "#b79c79" }, unknown: { label: "Sand type not confirmed", swatch: "transparent" },
@@ -295,6 +295,55 @@ export function Profile({ destination, others }: { destination: Destination; oth
             </div>
           </div>
           <p className="mt-6 text-xs text-muted-foreground">Hiking and swimming clubs are listed under <a href="#community" className="underline">Community</a>.</p>
+        </Section>
+
+        <Section id="hour" title="Within an hour" kicker="What you can reach by car">
+          {d.withinHour ? (
+            <div className="space-y-6">
+              <RatingNote value={d.ratings?.withinHour?.value} rationale={d.ratings?.withinHour?.rationale} mine={n.myRatings.withinHour} />
+              <div className="grid gap-8 lg:grid-cols-[1fr_1.4fr]">
+                <div className="space-y-4">
+                  <Prose text={d.withinHour.summary} />
+                  <Prose label="Terrain:" text={d.withinHour.terrain} />
+                  <div className="space-y-2.5 rounded-2xl border border-[var(--hairline)] bg-card p-5">
+                    {(["mountains", "coast", "towns", "nature"] as const).map((k) => {
+                      const x = d.withinHour!.scores[k];
+                      const pb = benchmark?.d.withinHour?.scores[k]?.value;
+                      return (
+                        <div key={k}>
+                          <ScoreBar label={{ mountains: "Mountains and climbs", coast: "Coast and beaches", towns: "Towns and a city", nature: "Nature and variety" }[k]} value={x?.value ?? null} benchmark={isBench ? null : pb} />
+                          {x?.rationale && <p className="mt-1 text-[11px] leading-snug text-muted-foreground">{x.rationale}</p>}
+                        </div>
+                      );
+                    })}
+                  </div>
+                  {d.withinHour.justBeyond.length > 0 && (
+                    <div>
+                      <h3 className="mb-2 text-sm font-semibold">Just beyond the hour</h3>
+                      <ul className="space-y-1 text-sm">
+                        {d.withinHour.justBeyond.map((x, i) => <li key={i}><span className="font-medium">{x.name}</span>{x.minutes != null && <span className="tnum text-muted-foreground"> · about {x.minutes} min</span>}{x.note && <span className="text-muted-foreground"> · {x.note}</span>}</li>)}
+                      </ul>
+                    </div>
+                  )}
+                </div>
+                <div className="overflow-x-auto rounded-xl border border-[var(--hairline)] bg-card">
+                  <table className="w-full min-w-[480px] text-sm">
+                    <thead className="text-xs text-muted-foreground"><tr><th className="px-3 py-2.5 text-left font-medium">Place</th><th className="px-3 py-2.5 text-left font-medium">Kind</th><th className="px-3 py-2.5 text-right font-medium">Drive</th></tr></thead>
+                    <tbody>
+                      {[...d.withinHour.highlights].sort((a, b) => (a.minutes ?? 999) - (b.minutes ?? 999)).map((x, i) => (
+                        <tr key={i} className="border-t border-[var(--hairline)] align-top">
+                          <td className="px-3 py-2.5">{x.source ? <a href={x.source} target="_blank" rel="noreferrer" className="font-medium underline decoration-dotted underline-offset-2">{x.name}</a> : <span className="font-medium">{x.name}</span>}{x.note && <p className="mt-0.5 text-xs leading-relaxed text-muted-foreground">{x.note}</p>}</td>
+                          <td className="px-3 py-2.5 text-xs capitalize text-muted-foreground">{x.type}</td>
+                          <td className="tnum px-3 py-2.5 text-right whitespace-nowrap">{x.minutes != null ? `${x.estimated ? "~" : ""}${x.minutes} min` : "—"}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <p className="text-[11px] text-muted-foreground">Drive times marked ~ are estimates, not from a route planner. The scores are judgements against Palma, where the whole island is within about an hour.</p>
+            </div>
+          ) : <Empty>What lies within an hour of this town has not been researched yet.</Empty>}
         </Section>
 
         <Section id="community" title="Sporting community" kicker="Clubs, crews and groups" aside={<AddClubButton destinationId={d.id} />}>

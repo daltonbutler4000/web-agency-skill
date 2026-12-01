@@ -75,6 +75,7 @@ export function DestinationCard({ r, bench }: { r: Ranked; bench: Ranked | null 
           <ScoreBar label="Beach quality" value={scores.beaches} benchmark={b?.beaches} />
           <ScoreBar label="Affordability" value={r.affordability} benchmark={bench && !isBench ? bench.affordability : null} />
           <ScoreBar label="Year-round town life" value={scores.townLife} benchmark={b?.townLife} />
+          <ScoreBar label="Within an hour" value={scores.withinHour} benchmark={b?.withinHour} />
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 gap-y-1 text-xs" title="Days a year with less than 1 mm of rain, 2015–2024 average. Shown instead of sunny days because the modelled sunshine figures read too high to compare towns.">
             <span className="truncate text-muted-foreground">Dry days a year</span>
             <span className={cn("tnum font-medium", !r.sun && "font-normal text-muted-foreground")}>{r.sun ? r.sun.dryDays : "no data"}</span>

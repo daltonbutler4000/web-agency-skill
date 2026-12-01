@@ -14,6 +14,7 @@ export const CATEGORIES = [
   { key: "rentalAffordability", label: "Rental affordability", short: "Rent price", basis: "computed" },
   { key: "townLife", label: "Town and city life", short: "Town life", basis: "subjective" },
   { key: "cityReach", label: "City within reach", short: "City reach", basis: "computed" },
+  { key: "withinHour", label: "Within an hour", short: "Within 1 h", basis: "subjective" },
   { key: "accessibility", label: "Accessibility", short: "Access", basis: "subjective" },
   { key: "transport", label: "Public transport", short: "Transport", basis: "subjective" },
 ] as const;
@@ -34,6 +35,7 @@ const RATING_FOR: Partial<Record<CategoryKey, RatingKey>> = {
   transport: "transport",
   hiking: "hiking",
   swimming: "swimming",
+  withinHour: "withinHour",
 };
 
 const clamp01 = (n: number) => Math.max(0, Math.min(1, n));
@@ -140,6 +142,7 @@ export function getScores(d: Destination, mine?: MyRatings, cityLifeById?: Recor
     transport: rated("transport"),
     hiking: rated("hiking"),
     swimming: rated("swimming"),
+    withinHour: rated("withinHour"),
   };
 }
 
@@ -218,14 +221,14 @@ export interface Profile {
   builtin?: boolean;
 }
 
-const W = (cycling: number, running: number, community: number, winterSun: number, summerClimate: number, beaches: number, propertyAffordability: number, rentalAffordability: number, townLife: number, accessibility: number, transport: number, hiking: number, swimming: number, cityReach: number): Weights => ({
-  cycling, running, community, winterSun, summerClimate, beaches, propertyAffordability, rentalAffordability, townLife, accessibility, transport, hiking, swimming, cityReach,
+const W = (cycling: number, running: number, community: number, winterSun: number, summerClimate: number, beaches: number, propertyAffordability: number, rentalAffordability: number, townLife: number, accessibility: number, transport: number, hiking: number, swimming: number, cityReach: number, withinHour: number): Weights => ({
+  cycling, running, community, winterSun, summerClimate, beaches, propertyAffordability, rentalAffordability, townLife, accessibility, transport, hiking, swimming, cityReach, withinHour,
 });
 
 export const PRESETS: Profile[] = [
-  { id: "relocation", name: "Permanent relocation", description: "Year-round living: community, town life and purchase price matter most.", builtin: true, weights: W(8, 7, 9, 7, 7, 6, 9, 4, 9, 7, 6, 5, 5, 6) },
-  { id: "winter", name: "Winter escape", description: "A few months from November to March: warmth, riding and a fair rent.", builtin: true, weights: W(8, 6, 7, 10, 0, 5, 0, 8, 6, 7, 5, 4, 3, 4) },
-  { id: "holiday", name: "Sporting holiday", description: "A week or two of riding and running with people to join.", builtin: true, weights: W(10, 8, 9, 6, 4, 6, 0, 3, 5, 8, 3, 5, 5, 2) },
+  { id: "relocation", name: "Permanent relocation", description: "Year-round living: community, town life and purchase price matter most.", builtin: true, weights: W(8, 7, 9, 7, 7, 6, 9, 4, 9, 7, 6, 5, 5, 6, 7) },
+  { id: "winter", name: "Winter escape", description: "A few months from November to March: warmth, riding and a fair rent.", builtin: true, weights: W(8, 6, 7, 10, 0, 5, 0, 8, 6, 7, 5, 4, 3, 4, 5) },
+  { id: "holiday", name: "Sporting holiday", description: "A week or two of riding and running with people to join.", builtin: true, weights: W(10, 8, 9, 6, 4, 6, 0, 3, 5, 8, 3, 5, 5, 2, 6) },
 ];
 
 /** Club counts shown on cards. Only researched (sourced) clubs count; my own additions are shown separately. */

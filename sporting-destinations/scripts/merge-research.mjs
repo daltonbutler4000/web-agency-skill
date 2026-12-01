@@ -12,7 +12,7 @@ const TYPES = ["shop", "repair", "rental", "cafe", "running-shop", "outdoor-shop
 const stats = {};
 for (const f of process.argv.slice(2)) {
   const r = JSON.parse(fs.readFileSync(f, "utf8"));
-  const ids = new Set([...[...(r.places ?? []), ...(r.clubs ?? []), ...(r.events ?? []), ...(r.beaches ?? [])].flatMap((p) => p.towns ?? []), ...Object.keys(r.transport ?? {}), ...Object.keys(r.towns ?? {})]);
+  const ids = new Set([...[...(r.places ?? []), ...(r.clubs ?? []), ...(r.events ?? []), ...(r.beaches ?? [])].flatMap((p) => p.towns ?? []), ...Object.keys(r.transport ?? {}), ...Object.keys(r.towns ?? {}), ...Object.keys(r.withinHour ?? {})]);
   for (const id of ids) {
     const file = path.join(DIR, id + ".json");
     if (!fs.existsSync(file)) { console.error("unknown destination", id); continue; }
@@ -47,6 +47,18 @@ for (const f of process.argv.slice(2)) {
       d.swimming = { overview: w.overview ?? null, pools: (w.pools ?? []).filter((x) => x?.name).map((x) => ({ ...item(x), lengthM: x.lengthM ?? null })), openWater: (w.openWater ?? []).filter((x) => x?.name).map(item), seaTemp: w.seaTemp ? { winterC: w.seaTemp.winterC ?? null, summerC: w.seaTemp.summerC ?? null, source: http(w.seaTemp.source) } : null };
       d.ratings.swimming = rate(w.rating);
       st.swimming = d.ratings.swimming?.value ?? "-";
+    }
+    const wh = r.withinHour?.[id];
+    if (wh) {
+      const KINDS = ["mountain", "beach", "town", "city", "nature", "culture", "island"];
+      d.withinHour = {
+        summary: wh.summary ?? null, terrain: wh.terrain ?? null, highestPointM: typeof wh.highestPointM === "number" ? wh.highestPointM : null,
+        highlights: (wh.highlights ?? []).filter((x) => x?.name).map((x) => ({ name: x.name, type: KINDS.includes(x.type) ? x.type : "nature", minutes: typeof x.minutes === "number" ? x.minutes : null, estimated: x.minutesSource !== "source", note: x.note ?? null, source: http(x.source) })),
+        justBeyond: (wh.justBeyond ?? []).filter((x) => x?.name).map((x) => ({ name: x.name, minutes: typeof x.minutes === "number" ? x.minutes : null, note: x.note ?? null })),
+        scores: Object.fromEntries(["mountains", "coast", "towns", "nature"].map((k) => [k, rate(wh.scores?.[k])])),
+      };
+      d.ratings.withinHour = rate(wh.rating);
+      st.withinHour = d.ratings.withinHour?.value ?? "-";
     }
     d.clubs ??= [];
     for (const c of r.clubs ?? []) {

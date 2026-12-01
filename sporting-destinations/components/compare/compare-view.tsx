@@ -229,6 +229,19 @@ export function CompareView({ destinations: base }: { destinations: Destination[
               ))}
             </tr>
             <tr>
+              <th className="px-4 py-3 text-left align-top font-medium">Within an hour<div className="mt-1"><StatusBadge status="subjective" /></div></th>
+              {sel.map((r) => {
+                const w = r.d.withinHour;
+                return (
+                  <ScoreCell key={r.d.id} value={r.scores.withinHour} color={color(r.d.id)}>
+                    {w && <div>{(["mountains", "coast", "towns", "nature"] as const).map((k) => `${k} ${w.scores[k]?.value ?? "–"}`).join(" · ")}</div>}
+                    {w?.highestPointM != null && <div>High ground to {w.highestPointM.toLocaleString("en-GB")} m</div>}
+                    {w && <div>{w.highlights.length} places listed</div>}
+                  </ScoreCell>
+                );
+              })}
+            </tr>
+            <tr>
               <th className="px-4 py-3 text-left align-top font-medium">Public transport<div className="mt-1"><StatusBadge status="subjective" /></div></th>
               {sel.map((r) => (
                 <ScoreCell key={r.d.id} value={r.scores.transport} color={color(r.d.id)}>
