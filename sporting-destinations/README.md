@@ -17,6 +17,7 @@ Geist. No login, no database: personal data lives in the browser's local storage
 |---|---|
 | **Explore** `/` | Cards, table or map of all destinations. Month picker, EUR/GBP, sorting by any score or figure, filters (region, status, sand type, confirmed English-speaking club, price cap, minimum temperature, minimum score per category). Ranking sliders with three presets and your own saved profiles. |
 | **Compare** `/compare` | Up to six destinations side by side (Palma is locked in). Day and night temperature, sunshine, rainfall, wind, price and rent charts, plus a table for cycling, running, facilities, community, beaches, town life and access. |
+| **Weather** `/weather` | A month-by-month heat table for every destination: day and night temperature, rainfall, wet days, wind and modelled sunshine, sortable by any month, with the difference from Palma in each cell. |
 | **Destination** `/destinations/[id]` | Cycling, running, sporting community, climate, beaches, affordability, town life and "My research" (notes, visits, own ratings, saved listings, clubs I found). |
 | **Map** `/map` | Toggleable layers: destinations, beaches, climbs, cycling shops, cafés, running shops, clubs and meeting points, gyms, saved properties. |
 | **Clubs** `/clubs` | Every sourced club in one filterable directory, split by "English confirmed" and "language unknown". |

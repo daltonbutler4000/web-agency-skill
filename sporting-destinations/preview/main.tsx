@@ -13,6 +13,7 @@ import { CompareView } from "@/components/compare/compare-view";
 import { MapExplorer } from "@/components/maps/map-explorer";
 import { ClubDirectory } from "@/components/club-directory";
 import { ShortlistView } from "@/components/shortlist-view";
+import { WeatherView } from "@/components/weather-view";
 import { Profile } from "@/components/profile/profile";
 import { toHash } from "./shims/link";
 import { useRoute } from "./shims/navigation";
@@ -65,6 +66,7 @@ function App({ all }: { all: Destination[] }) {
       <main className="flex-1">
         {dest ? <Profile key={dest.id} destination={dest} others={others} />
           : route === "compare" ? <CompareView destinations={list} />
+          : route === "weather" ? <WeatherView destinations={list} />
           : route === "map" ? <MapExplorer destinations={list} />
           : route === "clubs" ? <ClubDirectory items={clubItems} />
           : route === "shortlist" ? <ShortlistView destinations={list} />
