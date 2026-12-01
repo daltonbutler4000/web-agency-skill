@@ -852,6 +852,10 @@
     "swimming": {
       "value": 5,
       "rationale": "Strong open-water race calendar at Mondello and a similar sea temperature to Palma, but the 50 m municipal pool has been shut since 2024 and no year-round swim group was found."
+    },
+    "withinHour": {
+      "value": 7,
+      "rationale": "Genuinely varied (mountains, forest, two coasts, great monuments) but traffic eats the hour and the headline places of western Sicily fall just outside it."
     }
   },
   "photo": {
@@ -1347,6 +1351,157 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "An hour from Palermo covers a real mix: limestone mountains rising straight from the city (Monte Pellegrino, Monte Cuccio), the hill country of Piana degli Albanesi and the Ficuzza forest under Rocca Busambra, and coast in both directions from Mondello to Castellammare del Golfo and east to Cefalù. It is varied, not samey, but everything is slower than the map suggests because getting out of the city through traffic costs 15-25 minutes. The best-known sights of western Sicily (Zingaro, Scopello, Segesta, Erice) and the high Madonie sit just outside the hour, and the beaches inside it are busy urban-fringe beaches rather than a ring of quiet coves.",
+    "terrain": "A coastal basin (the Conca d'Oro) ringed by steep limestone mountains of 600-1,300 m, with rolling inland hill country behind; the highest ground within about an hour is Rocca Busambra (1,613 m) above the Ficuzza forest.",
+    "highestPointM": 1613,
+    "highlights": [
+      {
+        "name": "Monte Pellegrino",
+        "type": "mountain",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Hairpinned climb and sanctuary above the port; the city's home hill for cycling and walking.",
+        "source": null
+      },
+      {
+        "name": "Mondello and Capo Gallo reserve",
+        "type": "beach",
+        "minutes": 25,
+        "estimated": true,
+        "note": "The city's sandy bay with a cliff-coast nature reserve at its western end.",
+        "source": null
+      },
+      {
+        "name": "Monreale",
+        "type": "culture",
+        "minutes": 30,
+        "estimated": false,
+        "note": "Norman cathedral with gold mosaics on a hill above the Conca d'Oro.",
+        "source": "https://alongdustyroads.com/posts/best-day-trips-from-palermo"
+      },
+      {
+        "name": "Bagheria and Solunto",
+        "type": "culture",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Baroque villas and a Greek-Roman hilltop site above Capo Zafferano.",
+        "source": null
+      },
+      {
+        "name": "San Martino delle Scale and Monte Cuccio",
+        "type": "mountain",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Wooded hills and a 1,050 m limestone summit directly behind the suburbs.",
+        "source": null
+      },
+      {
+        "name": "Isola delle Femmine and Sferracavallo",
+        "type": "beach",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Fishing villages and a sand beach west of the city.",
+        "source": null
+      },
+      {
+        "name": "Terrasini and Cinisi coast",
+        "type": "beach",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Red cliffs, small coves and Magaggiari beach near the airport.",
+        "source": null
+      },
+      {
+        "name": "Piana degli Albanesi",
+        "type": "town",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Arbëreshë hill town with a reservoir lake and mountain scenery.",
+        "source": null
+      },
+      {
+        "name": "Bosco della Ficuzza and Rocca Busambra",
+        "type": "nature",
+        "minutes": 55,
+        "estimated": true,
+        "note": "The largest forest in western Sicily under a 1,613 m limestone wall.",
+        "source": null
+      },
+      {
+        "name": "Castellammare del Golfo",
+        "type": "town",
+        "minutes": 55,
+        "estimated": true,
+        "note": "Harbour town on a wide gulf, gateway to Scopello and Zingaro.",
+        "source": null
+      },
+      {
+        "name": "Cefalù",
+        "type": "town",
+        "minutes": 60,
+        "estimated": false,
+        "note": "Norman cathedral town with a long sand beach under the Rocca.",
+        "source": "https://distancecalculator.himmera.com/distance-palermo-cefalu-6935.html"
+      },
+      {
+        "name": "Caccamo castle",
+        "type": "culture",
+        "minutes": 50,
+        "estimated": true,
+        "note": "One of the largest Norman castles in Sicily, in the hills above Termini Imerese.",
+        "source": null
+      },
+      {
+        "name": "Corleone",
+        "type": "town",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Inland hill town in rolling wheat and rock country.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Segesta",
+        "minutes": 70,
+        "note": "Doric temple and theatre alone in the hills; sources give 60-90 minutes."
+      },
+      {
+        "name": "Scopello and Zingaro reserve",
+        "minutes": 80,
+        "note": "Sea stacks, the tonnara and 7 km of roadless coves; about 1 h 20 by car."
+      },
+      {
+        "name": "Piano Battaglia (Madonie)",
+        "minutes": 90,
+        "note": "Road to about 1,600 m and the walk to Pizzo Carbonara (1,979 m)."
+      },
+      {
+        "name": "Erice and Trapani",
+        "minutes": 85,
+        "note": "Medieval hilltop town at 750 m above the salt pans."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 6,
+        "rationale": "real limestone mountains from the door and 1,613 m at Ficuzza, but the big Madonie climbs are 90 minutes away"
+      },
+      "coast": {
+        "value": 7,
+        "rationale": "two gulfs, sandy bays and rocky reserves, though crowded and the best coves (Zingaro) are just beyond"
+      },
+      "towns": {
+        "value": 8,
+        "rationale": "Palermo itself is the city; Monreale, Cefalù, Bagheria and Castellammare are all in range"
+      },
+      "nature": {
+        "value": 7,
+        "rationale": "Ficuzza forest, Capo Gallo and Pellegrino reserves and varied hill country"
+      }
     }
   }
 }

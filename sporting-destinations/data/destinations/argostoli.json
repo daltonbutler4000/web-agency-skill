@@ -499,6 +499,10 @@
     "swimming": {
       "value": 5,
       "rationale": "A municipal pool of unconfirmed length and one local sea swim, with good beaches but no confirmed 50 m pool or swim community."
+    },
+    "withinHour": {
+      "value": 8,
+      "rationale": "A compact island where an hour covers nearly everything and the scenery is genuinely varied, short only on towns and year-round life."
     }
   },
   "communities": [
@@ -849,6 +853,152 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "From Argostoli an hour covers most of Kefalonia: Mount Ainos national park, Myrtos beach, Assos, the caves and port at Sami, the south-coast beaches to Skala and, by a short ferry, the Lixouri peninsula with Xi and Petani. For an island it is strikingly varied: a 1,628 m fir-covered mountain, white-cliff beaches, red-sand beaches and sea caves. What is missing is any real town or city besides Argostoli itself; Fiskardo at the northern tip is over an hour away, and the island is very quiet out of season.",
+    "terrain": "Mountainous limestone island dominated by Mount Ainos (Megas Soros, 1,628 m), whose fir forest and near-summit road are within the hour; steep cliffs on the west coast and gentler slopes in the south.",
+    "highestPointM": 1628,
+    "highlights": [
+      {
+        "name": "Mount Ainos national park",
+        "type": "mountain",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Fir forest and a road almost to the 1,628 m summit, with views over the Ionian islands.",
+        "source": null
+      },
+      {
+        "name": "Myrtos beach",
+        "type": "beach",
+        "minutes": 30,
+        "estimated": false,
+        "note": "White-pebble bay under huge cliffs, reached on a scenic cliff-edge road.",
+        "source": "https://greektriplanner.me/blog/where-to-stay-in-kefalonia"
+      },
+      {
+        "name": "Assos",
+        "type": "town",
+        "minutes": 45,
+        "estimated": false,
+        "note": "Painted village on a narrow peninsula below a Venetian castle.",
+        "source": "https://greektriplanner.me/blog/where-to-stay-in-kefalonia"
+      },
+      {
+        "name": "Sami, Melissani lake and Drogarati cave",
+        "type": "nature",
+        "minutes": 30,
+        "estimated": false,
+        "note": "Underground lake visited by boat and a large stalactite cave, next to the port town of Sami.",
+        "source": "https://greektriplanner.me/blog/where-to-stay-in-kefalonia"
+      },
+      {
+        "name": "Antisamos beach",
+        "type": "beach",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Green-backed pebble bay beyond Sami with very clear water.",
+        "source": null
+      },
+      {
+        "name": "Makris Gialos and Platis Gialos (Lassi)",
+        "type": "beach",
+        "minutes": 10,
+        "estimated": true,
+        "note": "Golden-sand beaches 2-3 km from town.",
+        "source": null
+      },
+      {
+        "name": "Skala",
+        "type": "beach",
+        "minutes": 40,
+        "estimated": false,
+        "note": "Long sand-and-shingle beach on the south-east corner.",
+        "source": "https://greektriplanner.me/blog/where-to-stay-in-kefalonia"
+      },
+      {
+        "name": "Lourdas (Lourdata)",
+        "type": "beach",
+        "minutes": 25,
+        "estimated": true,
+        "note": "South-coast beach directly under the slopes of Ainos.",
+        "source": null
+      },
+      {
+        "name": "Lixouri and Xi beach",
+        "type": "beach",
+        "minutes": 45,
+        "estimated": true,
+        "note": "20-30 minute ferry across the gulf, then red-sand Xi beach under white clay cliffs.",
+        "source": null
+      },
+      {
+        "name": "Petani beach",
+        "type": "beach",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Cliff-backed west-coast beach on the Paliki peninsula, often compared with Myrtos.",
+        "source": null
+      },
+      {
+        "name": "Agia Efimia",
+        "type": "town",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Small yachting harbour on the east coast.",
+        "source": null
+      },
+      {
+        "name": "St George's Castle (Kastro) and the Livatho villages",
+        "type": "culture",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Venetian hilltop castle with views over the south of the island.",
+        "source": null
+      },
+      {
+        "name": "Katelios and Mounda",
+        "type": "beach",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Quiet fishing village and turtle-nesting sands near Skala.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Fiskardo",
+        "minutes": 75,
+        "note": "Venetian harbour village at the northern tip; guides put it at over an hour from Argostoli."
+      },
+      {
+        "name": "Poros",
+        "minutes": 65,
+        "note": "Small port with ferries to the mainland at Kyllini, reached through a gorge."
+      },
+      {
+        "name": "Ithaca (from Sami)",
+        "minutes": 90,
+        "note": "Ferry from Sami after the 30-minute drive; a separate small island for a day trip."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 7,
+        "rationale": "one big 1,628 m massif with long climbs from three sides, but only one"
+      },
+      "coast": {
+        "value": 9,
+        "rationale": "white-cliff, golden-sand, red-sand and pebble beaches on every side"
+      },
+      "towns": {
+        "value": 5,
+        "rationale": "pretty villages (Assos, Sami, Agia Efimia, Lixouri) but no other real town or city"
+      },
+      "nature": {
+        "value": 8,
+        "rationale": "national-park fir forest, caves, an underground lake and dramatic cliffs"
+      }
     }
   }
 }

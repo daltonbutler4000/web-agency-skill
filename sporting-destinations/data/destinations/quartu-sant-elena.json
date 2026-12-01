@@ -404,6 +404,10 @@
     "swimming": {
       "value": 6,
       "rationale": "Same Poetto open water and race scene as Cagliari, but no pool found in the town itself, so lane swimming means travelling to Cagliari's closure-prone facilities."
+    },
+    "withinHour": {
+      "value": 7,
+      "rationale": "Same varied south-Sardinia catchment as Cagliari with the eastern beaches and mountains closer, held back by modest peaks and few villages."
     }
   },
   "photo": {
@@ -733,6 +737,144 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "Quartu shares Cagliari's catchment but shifted east: the SP17 coast road, Villasimius and the Sette Fratelli mountains are all 10-15 minutes closer, while Chia and Barumini slip just past the hour. Within 60 minutes you get a real city next door, the long Poetto, a run of coves, a marine reserve and granite mountains to 1,069 m. Missing are high mountains, attractive hill villages and any second coastline; inland to the north is flat plain and suburb.",
+    "terrain": "Flat coastal town between the Molentargius lagoons and Poetto, with the granite Sette Fratelli/Serpeddì massif rising directly behind to Punta Serpeddì (1,069 m) and a hilly, indented coast running east to Capo Carbonara.",
+    "highestPointM": 1069,
+    "highlights": [
+      {
+        "name": "Poetto (Quartu end) and Molentargius park",
+        "type": "beach",
+        "minutes": 8,
+        "estimated": true,
+        "note": "Long sandy beach and flamingo lagoons on the doorstep.",
+        "source": null
+      },
+      {
+        "name": "Cagliari old town (Castello, Marina)",
+        "type": "city",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Regional capital with bastions, museums, market and restaurants.",
+        "source": null
+      },
+      {
+        "name": "Mari Pintau and Cala Regina",
+        "type": "beach",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Clear-water pebble coves on the scenic SP17.",
+        "source": "https://sardegnaturismo.it/it/itinerari/tre-giorni-nei-mari-del-sud"
+      },
+      {
+        "name": "Solanas and Torre delle Stelle",
+        "type": "beach",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Sandy bays backed by hills, quieter than Villasimius.",
+        "source": null
+      },
+      {
+        "name": "Villasimius and Capo Carbonara marine area",
+        "type": "beach",
+        "minutes": 55,
+        "estimated": false,
+        "note": "Many white-sand beaches and a small resort town; Wanderlog gives 57 min for 54 km.",
+        "source": "https://wanderlog.com/drive/between/10999/11222/villasimius-to-quartu-santelena-drive"
+      },
+      {
+        "name": "Costa Rei",
+        "type": "beach",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Several kilometres of pale sand, reached via the newer SS125 through the mountains.",
+        "source": null
+      },
+      {
+        "name": "Sette Fratelli park (Maidopis)",
+        "type": "mountain",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Granite ridges, forest and marked trails; SS125 to Arcu 'e Tidu is the classic local climb.",
+        "source": "https://www.sardegnaturismo.it/en/hiking-just-few-steps-city"
+      },
+      {
+        "name": "Punta Serpeddì",
+        "type": "mountain",
+        "minutes": 50,
+        "estimated": true,
+        "note": "1,069 m viewpoint summit above Burcei, hiking loops from Sa Colonia.",
+        "source": "https://www.komoot.com/guide/367424/peaks-in-cagliari"
+      },
+      {
+        "name": "Burcei",
+        "type": "town",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Mountain village at about 650 m known for its cherries, the base for Serpeddì.",
+        "source": null
+      },
+      {
+        "name": "Nora and Pula",
+        "type": "culture",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Phoenician-Roman ruins by the sea on the far side of the gulf.",
+        "source": "https://www.nomadotravel.app/en/guides/day-trips-from-cagliari"
+      },
+      {
+        "name": "Monte Arcosu WWF reserve",
+        "type": "nature",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Forest reserve in the Sulcis mountains with deer and streams.",
+        "source": null
+      },
+      {
+        "name": "San Sperate",
+        "type": "town",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Mural village and the Sciola sound-stone garden.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Chia beaches",
+        "minutes": 70,
+        "note": "Dunes and lagoon beaches south-west of Pula."
+      },
+      {
+        "name": "Su Nuraxi di Barumini",
+        "minutes": 65,
+        "note": "UNESCO nuraghe complex in the Marmilla hills."
+      },
+      {
+        "name": "Iglesias and the mining coast",
+        "minutes": 80,
+        "note": "Old mining town, then Nebida and Masua sea stacks a little further."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 6,
+        "rationale": "Sette Fratelli and Serpeddì (1,069 m) start 30-40 minutes away, but there is one main paved climb and no high ground beyond"
+      },
+      "coast": {
+        "value": 8,
+        "rationale": "Poetto, the SP17 coves, Villasimius and Costa Rei all within the hour; one south-east-facing coast only"
+      },
+      "towns": {
+        "value": 6,
+        "rationale": "Cagliari is 20 minutes away; otherwise Burcei, San Sperate and Pula, few memorable villages"
+      },
+      "nature": {
+        "value": 7,
+        "rationale": "Lagoons, marine reserve and forested granite mountains; flat plain to the north"
+      }
     }
   }
 }

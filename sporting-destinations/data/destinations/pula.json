@@ -335,6 +335,10 @@
     "swimming": {
       "value": 4,
       "rationale": "Good beaches and the same sea as Cagliari, but no pool, swim club, marked swim area or open-water event was found in the town."
+    },
+    "withinHour": {
+      "value": 6,
+      "rationale": "Superb beaches and wild forest close by plus Cagliari, but a one-road corridor with modest mountains and almost no towns to explore."
     }
   },
   "photo": {
@@ -621,6 +625,157 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "From Pula an hour covers the best beaches of the south coast (Nora, Santa Margherita, Chia, Tuerredda, Teulada), the forested Sulcis mountains directly behind the town, and Cagliari. The coast is excellent and the forests are wild and empty, but the mountains are reached mostly on dirt tracks rather than paved climbs, and apart from Cagliari there is very little in the way of towns. Everything lies along one road (the SS195), so it feels like a corridor rather than a region to roam; eastern beaches, Barumini and the mining coast are all beyond the hour.",
+    "terrain": "Narrow coastal plain backed immediately by the granite Sulcis mountains, one of the largest holm-oak forests in the Mediterranean, rising to Punta Sebera (979 m) above Is Cannoneris; rocky headlands and dunes along the coast to the south-west.",
+    "highestPointM": 979,
+    "highlights": [
+      {
+        "name": "Nora archaeological site and beach",
+        "type": "culture",
+        "minutes": 5,
+        "estimated": true,
+        "note": "Phoenician-Roman city on a peninsula with a sheltered beach and lagoon beside it.",
+        "source": null
+      },
+      {
+        "name": "Santa Margherita di Pula beaches",
+        "type": "beach",
+        "minutes": 10,
+        "estimated": true,
+        "note": "Pine-backed sandy coves (Cala Verde, Cala d'Ostia).",
+        "source": null
+      },
+      {
+        "name": "Foresta di Pixinamanna",
+        "type": "nature",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Forest with easy ring trails minutes from town.",
+        "source": null
+      },
+      {
+        "name": "Chia (Su Giudeu, Cala Cipolla, Capo Spartivento)",
+        "type": "beach",
+        "minutes": 20,
+        "estimated": false,
+        "note": "Dunes, lagoon with flamingos and a lighthouse headland walk.",
+        "source": "https://www.travelprofy.com/chia-sardinia-italy/pula-italy"
+      },
+      {
+        "name": "Tuerredda",
+        "type": "beach",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Sheltered turquoise bay with an islet, among the best-known beaches in Sardinia.",
+        "source": null
+      },
+      {
+        "name": "Chia–Teulada coast road (SP71)",
+        "type": "nature",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Cliff-top panoramic road past Capo Malfatano, a favourite scenic drive and ride.",
+        "source": null
+      },
+      {
+        "name": "Is Cannoneris forest and Punta Sebera",
+        "type": "mountain",
+        "minutes": 40,
+        "estimated": true,
+        "note": "High forest at 700 m reached by dirt road, with a hike to the 979 m summit and deer.",
+        "source": null
+      },
+      {
+        "name": "Cagliari",
+        "type": "city",
+        "minutes": 40,
+        "estimated": false,
+        "note": "Regional capital with old town, museums and nightlife; 30-40 minutes on the SS195.",
+        "source": "https://www.rome2rio.com/s/Pula/Cagliari"
+      },
+      {
+        "name": "Teulada and Porto Tramatzu",
+        "type": "town",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Small inland town and a quiet beach facing Isola Rossa.",
+        "source": null
+      },
+      {
+        "name": "Monte Arcosu WWF reserve",
+        "type": "nature",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Deer reserve on the north side of the same Sulcis massif.",
+        "source": null
+      },
+      {
+        "name": "Poetto beach, Cagliari",
+        "type": "beach",
+        "minutes": 50,
+        "estimated": true,
+        "note": "The city's 8 km beach below Sella del Diavolo.",
+        "source": null
+      },
+      {
+        "name": "Porto Pino dunes",
+        "type": "beach",
+        "minutes": 60,
+        "estimated": true,
+        "note": "White dunes and lagoons at the edge of the hour.",
+        "source": null
+      },
+      {
+        "name": "Is Zuddas caves (Santadi)",
+        "type": "nature",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Show cave with rare aragonite formations in the Sulcis interior.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Sant'Antioco island",
+        "minutes": 75,
+        "note": "Island reached by causeway with a Phoenician tophet and fishing town."
+      },
+      {
+        "name": "Iglesias",
+        "minutes": 70,
+        "note": "Medieval mining town, gateway to Nebida and Masua."
+      },
+      {
+        "name": "Su Nuraxi di Barumini",
+        "minutes": 85,
+        "note": "UNESCO nuraghe complex."
+      },
+      {
+        "name": "Sette Fratelli park",
+        "minutes": 80,
+        "note": "Granite mountains east of Cagliari."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 5,
+        "rationale": "Forested mountains to 979 m start behind the town but access is by dirt track; almost no paved climbs"
+      },
+      "coast": {
+        "value": 8,
+        "rationale": "Nora, Chia, Tuerredda, Teulada and Porto Pino are outstanding, all on one stretch of south coast"
+      },
+      "towns": {
+        "value": 5,
+        "rationale": "Cagliari at 40 minutes carries it; otherwise only Teulada and small villages"
+      },
+      "nature": {
+        "value": 7,
+        "rationale": "Huge wild forest, lagoons, dunes and capes, but one landscape type repeated"
+      }
     }
   }
 }

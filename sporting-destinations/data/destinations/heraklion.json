@@ -627,6 +627,10 @@
     "swimming": {
       "value": 6,
       "rationale": "There is a 50 m outdoor pool and a warm summer sea, but no open-water races, swim groups or sheltered swim spots were confirmed."
+    },
+    "withinHour": {
+      "value": 7,
+      "rationale": "Central and well-connected with good cultural and village variety, but the best mountain and coast scenery sits just outside the hour."
     }
   },
   "photo": {
@@ -1042,6 +1046,152 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "From Heraklion an hour reaches the wine villages around Archanes, Knossos, the Psiloritis foothill village of Anogia, the Lasithi plateau, the north-coast resorts and, at the limit, Agios Nikolaos and Rethymno. The central position on Crete gives real variety, and the motorway makes east and west equally easy. But the nearby coast is mostly a built-up resort strip, the proper high mountain (Nida plateau, Skinakas) and the whole south coast (Matala) are 75-90 minutes away, and the city itself is the least attractive base on the island.",
+    "terrain": "Rolling vineyard and olive hills behind the city, with Psiloritis (2,456 m) to the south-west and the Dikti range to the south-east; within the hour you reach Anogia (about 740 m) and the pass onto the Lasithi plateau at about 900 m.",
+    "highestPointM": 900,
+    "highlights": [
+      {
+        "name": "Knossos",
+        "type": "culture",
+        "minutes": 15,
+        "estimated": true,
+        "note": "The main Minoan palace, on the edge of the city.",
+        "source": null
+      },
+      {
+        "name": "Archanes and Mount Youchtas",
+        "type": "town",
+        "minutes": 20,
+        "estimated": false,
+        "note": "Restored wine village under an 811 m hill with a walking trail to the summit.",
+        "source": "https://tyremap.com/city/heraklion/"
+      },
+      {
+        "name": "Lasithi plateau",
+        "type": "nature",
+        "minutes": 60,
+        "estimated": false,
+        "note": "High farming plateau ringed by the Dikti mountains, with the Dikteon cave; about 50 km.",
+        "source": "https://tyremap.com/city/heraklion/"
+      },
+      {
+        "name": "Anogia (Psiloritis foothills)",
+        "type": "mountain",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Mountain village at about 740 m, gateway to the Nida plateau and the Skinakas road.",
+        "source": null
+      },
+      {
+        "name": "Agia Pelagia and Ligaria",
+        "type": "beach",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Sheltered coves west of the city, calmer than the open north coast.",
+        "source": null
+      },
+      {
+        "name": "Ammoudara",
+        "type": "beach",
+        "minutes": 10,
+        "estimated": true,
+        "note": "Long sand beach next to the city; exposed and often windy.",
+        "source": null
+      },
+      {
+        "name": "Hersonissos, Stalis and Malia",
+        "type": "beach",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Resort strip with sandy beaches and the Minoan palace of Malia.",
+        "source": null
+      },
+      {
+        "name": "Agios Nikolaos",
+        "type": "town",
+        "minutes": 60,
+        "estimated": false,
+        "note": "Pretty harbour town on Mirabello Bay, about 65 km east.",
+        "source": null
+      },
+      {
+        "name": "Rethymno",
+        "type": "city",
+        "minutes": 60,
+        "estimated": false,
+        "note": "Venetian old town and fortress; guides give 50 minutes to 1.5 hours for the 70-78 km.",
+        "source": "https://www.wanderlog.com/drive/between/9830/9911/heraklion-to-rethymnon-drive"
+      },
+      {
+        "name": "Zaros and the Rouvas gorge",
+        "type": "nature",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Spring-fed lake on the south side of Psiloritis and a gorge walk to an oak wood.",
+        "source": null
+      },
+      {
+        "name": "Fodele",
+        "type": "town",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Orange-grove village with a small beach, claimed birthplace of El Greco.",
+        "source": null
+      },
+      {
+        "name": "Peza wine country",
+        "type": "culture",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Vineyard villages and wineries in the hills south of the city.",
+        "source": null
+      },
+      {
+        "name": "Gortyna and the Messara plain",
+        "type": "culture",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Roman capital of Crete on the way to the south coast.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Matala and the south coast",
+        "minutes": 85,
+        "note": "Cave-cliff beach on the Libyan Sea, about 70 km and 1.5 hours via Mires; Phaistos is on the way."
+      },
+      {
+        "name": "Nida plateau and Skinakas observatory (Psiloritis)",
+        "minutes": 80,
+        "note": "Road to about 1,400-1,750 m, the island's big cycling climb."
+      },
+      {
+        "name": "Elounda and Spinalonga",
+        "minutes": 75,
+        "note": "Lagoon resort and the fortress island, beyond Agios Nikolaos."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 7,
+        "rationale": "two 2,000 m ranges are close but the high roads are 75-90 minutes; foothills and Lasithi within the hour"
+      },
+      "coast": {
+        "value": 6,
+        "rationale": "plenty of sand but mostly one resort-strip coast type; the south coast is beyond the hour"
+      },
+      "towns": {
+        "value": 7,
+        "rationale": "Archanes, Agios Nikolaos and Rethymno all reachable, plus Knossos-level sights"
+      },
+      "nature": {
+        "value": 7,
+        "rationale": "Lasithi plateau, Rouvas gorge and wine hills, though much of the hinterland is dry and farmed"
+      }
     }
   }
 }

@@ -530,6 +530,10 @@
     "swimming": {
       "value": 5,
       "rationale": "Easy sandy-beach sea swimming and a yearly open-water race, but no pool was found."
+    },
+    "withinHour": {
+      "value": 6,
+      "rationale": "Short drives to the best of south-east Sicily, but no mountains and the scenery does not change much."
     }
   },
   "photo": {
@@ -726,5 +730,148 @@
     "minutes": 30,
     "cityLife": null,
     "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  },
+  "withinHour": {
+    "summary": "Avola is the most central base for the south-east: Noto is 15 minutes, Vendicari 20, Cavagrande directly above the town, Syracuse half an hour and Marzamemi and the island's southern tip within 45 minutes. Modica is just under an hour, which opens the Baroque Val di Noto in a way Syracuse does not. The land is a limestone plateau of almond and citrus groves with gorges, good but all of one kind. Mountains are missing, and Catania and Etna are beyond the hour.",
+    "terrain": "A coastal plain under the edge of the Hyblaean limestone plateau, which rises steeply to Avola Antica and on to about 670 m at Palazzolo Acreide; no summits of note within an hour.",
+    "highestPointM": 670,
+    "highlights": [
+      {
+        "name": "Cavagrande del Cassibile",
+        "type": "nature",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Canyon about 300 m deep reached from the Avola Antica viewpoint; check trail access.",
+        "source": null
+      },
+      {
+        "name": "Noto",
+        "type": "town",
+        "minutes": 15,
+        "estimated": true,
+        "note": "The main Baroque town of the south-east.",
+        "source": null
+      },
+      {
+        "name": "Vendicari reserve and Calamosche",
+        "type": "nature",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Wetland, flamingos and undeveloped beaches.",
+        "source": null
+      },
+      {
+        "name": "Lido di Noto and Eloro",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Sand beach beside a small Greek site.",
+        "source": null
+      },
+      {
+        "name": "Fontane Bianche",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Pale sand bay with shallow water.",
+        "source": null
+      },
+      {
+        "name": "Syracuse and Ortigia",
+        "type": "city",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Greek theatre and the Baroque island old town.",
+        "source": null
+      },
+      {
+        "name": "Marzamemi",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Old tuna-fishing village around a stone square.",
+        "source": null
+      },
+      {
+        "name": "Portopalo and Isola delle Correnti",
+        "type": "beach",
+        "minutes": 45,
+        "estimated": true,
+        "note": "The southern tip of Sicily with wide sand beaches.",
+        "source": null
+      },
+      {
+        "name": "Palazzolo Acreide",
+        "type": "town",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Baroque hill town with the Greek theatre of Akrai.",
+        "source": null
+      },
+      {
+        "name": "Ispica and Cava d'Ispica",
+        "type": "nature",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Baroque town above a long gorge of rock-cut dwellings.",
+        "source": null
+      },
+      {
+        "name": "Modica",
+        "type": "town",
+        "minutes": 55,
+        "estimated": false,
+        "note": "Baroque town in a gorge, known for chocolate.",
+        "source": "https://www.rome2rio.com/s/Avola/Modica"
+      },
+      {
+        "name": "Noto Antica",
+        "type": "culture",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Ruins of the pre-1693 town on a ridge in the hills.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Scicli",
+        "minutes": 65,
+        "note": "Small Baroque town under limestone cliffs."
+      },
+      {
+        "name": "Ragusa Ibla",
+        "minutes": 70,
+        "note": "Baroque hill town on a spur."
+      },
+      {
+        "name": "Catania",
+        "minutes": 70,
+        "note": "Lava-stone city under Etna."
+      },
+      {
+        "name": "Pantalica",
+        "minutes": 65,
+        "note": "Rock-cut necropolis in the Anapo gorge."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 2,
+        "rationale": "the Avola Antica hairpins and plateau roads only"
+      },
+      "coast": {
+        "value": 8,
+        "rationale": "sand beaches, Vendicari and the southern cape; little cliff or cove coast"
+      },
+      "towns": {
+        "value": 8,
+        "rationale": "Noto, Syracuse, Modica, Marzamemi and Palazzolo Acreide"
+      },
+      "nature": {
+        "value": 6,
+        "rationale": "Cavagrande on the doorstep plus Vendicari; one limestone landscape"
+      }
+    }
   }
 }

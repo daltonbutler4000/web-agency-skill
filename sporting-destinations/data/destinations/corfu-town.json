@@ -553,6 +553,10 @@
     "swimming": {
       "value": 5,
       "rationale": "Sea swimming below the old town and a championship-grade open-water venue, but no confirmed public pool yet and a winter sea as cold as Palma's."
+    },
+    "withinHour": {
+      "value": 7,
+      "rationale": "Almost the whole green island and three distinct coasts fit in the hour, but the mountains are small and there is nowhere urban to go besides the town itself."
     }
   },
   "communities": [
@@ -924,6 +928,157 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "Corfu Town is in the middle of the east coast, so an hour reaches almost the whole island: the sandy west-coast beaches, Paleokastritsa's coves, Mount Pantokrator, the north-east pebble coves and Kassiopi, and Sidari on the north coast. The island is unusually green, with olive and cypress hills everywhere, and the beach types differ clearly from coast to coast. But the high ground stops at 906 m, there is no other town of any size, roads are narrow and slow, and the far south (Kavos) and Old Perithia are just over the hour.",
+    "terrain": "Green, hilly island of olive groves and cypress with one real mountain, Pantokrator (906 m), whose summit road is about 50 minutes from town; the south is low and flatter.",
+    "highestPointM": 906,
+    "highlights": [
+      {
+        "name": "Mount Pantokrator",
+        "type": "mountain",
+        "minutes": 50,
+        "estimated": false,
+        "note": "Summit monastery at 906 m with views to Albania, via switchbacks from Strinilas; 32 km.",
+        "source": null
+      },
+      {
+        "name": "Paleokastritsa",
+        "type": "beach",
+        "minutes": 40,
+        "estimated": false,
+        "note": "Cluster of cliff-ringed coves with a monastery above; 24 km, 35-45 minutes.",
+        "source": "https://atcorfu.com/paleokastritsa/"
+      },
+      {
+        "name": "Glyfada and Kontogialos (Pelekas)",
+        "type": "beach",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Golden-sand west-coast beaches about 15 km from town.",
+        "source": null
+      },
+      {
+        "name": "Agios Gordios",
+        "type": "beach",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Sandy bay framed by green cliffs and rock stacks, about 17 km.",
+        "source": null
+      },
+      {
+        "name": "Kassiopi",
+        "type": "town",
+        "minutes": 55,
+        "estimated": false,
+        "note": "Harbour village on the north-east corner facing Albania; 36 km, 50-60 minutes.",
+        "source": "https://atcorfu.com/kassiopi"
+      },
+      {
+        "name": "Kalami, Agni and Kouloura",
+        "type": "beach",
+        "minutes": 45,
+        "estimated": true,
+        "note": "White-pebble coves on the north-east coast with waterside tavernas.",
+        "source": null
+      },
+      {
+        "name": "Sidari and Canal d'Amour",
+        "type": "beach",
+        "minutes": 55,
+        "estimated": true,
+        "note": "Sandstone coves and channels on the north coast; about 35 km.",
+        "source": null
+      },
+      {
+        "name": "Achilleion (Gastouri)",
+        "type": "culture",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Empress Elisabeth's hilltop palace and gardens, 11 km south.",
+        "source": null
+      },
+      {
+        "name": "Pelekas and Kaiser's Throne",
+        "type": "town",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Hill village with a famous sunset viewpoint over the west coast.",
+        "source": null
+      },
+      {
+        "name": "Lakones and Angelokastro",
+        "type": "culture",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Balcony village above Paleokastritsa and a Byzantine clifftop castle.",
+        "source": null
+      },
+      {
+        "name": "Lake Korission and Halikounas",
+        "type": "nature",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Coastal lagoon behind a long, empty dune beach in the south-west.",
+        "source": null
+      },
+      {
+        "name": "Kanoni, Vlacherna and Mon Repos",
+        "type": "culture",
+        "minutes": 10,
+        "estimated": true,
+        "note": "The classic view of Mouse Island, plus a wooded estate with a small beach.",
+        "source": null
+      },
+      {
+        "name": "Agios Georgios Pagon and Porto Timoni",
+        "type": "beach",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Wide sandy bay and a short hike to a twin-sided cove.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Old Perithia",
+        "minutes": 80,
+        "note": "Abandoned Venetian mountain village under Pantokrator; about 1h15-1h30 on winding roads."
+      },
+      {
+        "name": "Kavos and Arkoudilas (southern tip)",
+        "minutes": 70,
+        "note": "46 km south; cliffs and a quiet beach beyond the resort."
+      },
+      {
+        "name": "Paxos (by boat)",
+        "minutes": 60,
+        "note": "Not a drive: hydrofoil from Corfu port to a tiny olive-covered island."
+      },
+      {
+        "name": "Saranda and Butrint, Albania (by ferry)",
+        "minutes": 75,
+        "note": "Not a drive: short ferry crossing to a UNESCO ancient site."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 5,
+        "rationale": "one 906 m mountain with several ways up, nothing higher"
+      },
+      "coast": {
+        "value": 9,
+        "rationale": "sandy west coast, pebble north-east coves and cliff bays, all within the hour"
+      },
+      "towns": {
+        "value": 6,
+        "rationale": "attractive villages (Kassiopi, Pelekas, Lakones) but no second town"
+      },
+      "nature": {
+        "value": 7,
+        "rationale": "very green olive and cypress hills and a lagoon, though no gorges or high country"
+      }
     }
   }
 }

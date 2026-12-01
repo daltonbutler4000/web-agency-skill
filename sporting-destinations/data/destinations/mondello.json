@@ -544,6 +544,10 @@
     "swimming": {
       "value": 6,
       "rationale": "A sheltered gulf with a real open-water race scene on the doorstep, held back by the closed 50 m pool and no confirmed year-round swim group."
+    },
+    "withinHour": {
+      "value": 6,
+      "rationale": "Same ingredients as Palermo with good access west, but the city blocks the way east and inland so the hour reaches less."
     }
   },
   "photo": {
@@ -911,6 +915,149 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "Mondello sits between two limestone headlands, so Monte Pellegrino and the Capo Gallo reserve are on the doorstep and central Palermo is 20-25 minutes away. Westward the motorway is close, so Terrasini, Castellammare del Golfo and even Segesta are about as near as from Palermo or nearer. Everything east and inland (Bagheria, Ficuzza, Cefalù) needs a crossing of the city first, which pushes Cefalù and the Madonie beyond the hour. The mix is the same as Palermo's with a bit less reach.",
+    "terrain": "A sandy bay between Monte Pellegrino (606 m) and Monte Gallo (562 m), backed by Palermo's ring of limestone mountains; the highest ground comfortably within an hour is around Monte Cuccio (1,050 m) and the hills of Piana degli Albanesi (Rocca Busambra, 1,613 m, is about 70 minutes).",
+    "highestPointM": 1050,
+    "highlights": [
+      {
+        "name": "Capo Gallo reserve",
+        "type": "nature",
+        "minutes": 5,
+        "estimated": true,
+        "note": "Cliff paths and clear water starting at the end of the bay.",
+        "source": null
+      },
+      {
+        "name": "Monte Pellegrino",
+        "type": "mountain",
+        "minutes": 15,
+        "estimated": true,
+        "note": "The home climb and viewpoint, reached by the coast road via Addaura.",
+        "source": null
+      },
+      {
+        "name": "Palermo historic centre",
+        "type": "city",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Markets, Norman-Arab monuments and the island's main city.",
+        "source": null
+      },
+      {
+        "name": "Sferracavallo and Isola delle Femmine",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Fishing villages, rock shore and a sand beach just west.",
+        "source": null
+      },
+      {
+        "name": "Monreale",
+        "type": "culture",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Mosaic cathedral above the Conca d'Oro.",
+        "source": null
+      },
+      {
+        "name": "San Martino delle Scale and Monte Cuccio",
+        "type": "mountain",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Wooded hills and a 1,050 m summit behind the city.",
+        "source": null
+      },
+      {
+        "name": "Terrasini and Cinisi coast",
+        "type": "beach",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Red cliffs and coves beyond the airport.",
+        "source": null
+      },
+      {
+        "name": "Bagheria and Solunto",
+        "type": "culture",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Baroque villas and a hilltop ancient town, across the city.",
+        "source": null
+      },
+      {
+        "name": "Castellammare del Golfo",
+        "type": "town",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Harbour town on its gulf, the start of the Scopello coast.",
+        "source": null
+      },
+      {
+        "name": "Piana degli Albanesi",
+        "type": "town",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Arbëreshë hill town and lake.",
+        "source": null
+      },
+      {
+        "name": "Balestrate and Alcamo Marina",
+        "type": "beach",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Long open sand beaches on the Gulf of Castellammare.",
+        "source": null
+      },
+      {
+        "name": "Segesta",
+        "type": "culture",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Doric temple in empty hills, reached by the A29 without crossing Palermo.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Scopello and Zingaro reserve",
+        "minutes": 70,
+        "note": "Sea stacks and roadless coves."
+      },
+      {
+        "name": "Bosco della Ficuzza and Rocca Busambra",
+        "minutes": 70,
+        "note": "Forest and a 1,613 m limestone ridge."
+      },
+      {
+        "name": "Cefalù",
+        "minutes": 75,
+        "note": "Cathedral town and beach; the train from Palermo is easier."
+      },
+      {
+        "name": "Erice",
+        "minutes": 80,
+        "note": "Medieval hilltop town above Trapani."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 5,
+        "rationale": "two headlands and Monte Cuccio close by, but higher ground is over an hour away"
+      },
+      "coast": {
+        "value": 7,
+        "rationale": "own bay, Capo Gallo, Terrasini and the Gulf of Castellammare"
+      },
+      "towns": {
+        "value": 7,
+        "rationale": "Palermo is 25 minutes; Monreale, Bagheria and Castellammare in range, Cefalù not"
+      },
+      "nature": {
+        "value": 6,
+        "rationale": "reserves on both headlands, less inland reach than Palermo"
+      }
     }
   }
 }

@@ -802,6 +802,10 @@
     "swimming": {
       "value": 7,
       "rationale": "A 50 m municipal pool, a real open-water race calendar on Poetto and the same roughly 14 C winter sea as Palma, held back by the documented pool closures and no confirmed year-round swim group."
+    },
+    "withinHour": {
+      "value": 7,
+      "rationale": "Good variety of coast, forest mountains and archaeology within the hour, but the mountains are modest, the villages thin and the best beaches sit at the outer edge."
     }
   },
   "photo": {
@@ -1141,6 +1145,157 @@
       "winterC": 14,
       "summerC": 26,
       "source": "https://seatemperature.info/cagliari-water-temperature.html"
+    }
+  },
+  "withinHour": {
+    "summary": "An hour from Cagliari covers the whole south-east and south-west coast as far as Villasimius and Chia, the granite Sette Fratelli massif, the Sulcis forests at Monte Arcosu and the Campidano plain up to the nuraghe at Barumini. It is genuinely varied: city, lagoons with flamingos, turquoise coves, wooded mountains just over 1,000 m. What is missing is high or dramatic mountain terrain (Gennargentu and the Ogliastra coast are 2 hours or more away) and a string of pretty villages; the hinterland north of the city is a flat agricultural plain, and the best beaches sit right at the 60-minute edge.",
+    "terrain": "City on a gulf with lagoons and a flat plain (Campidano) to the north, flanked by wooded granite mountains on both sides: Sette Fratelli/Serpeddì to the east (Punta Serpeddì 1,069 m) and the Sulcis massif to the west, with Monte Linas (1,236 m) at the edge of the hour.",
+    "highestPointM": 1069,
+    "highlights": [
+      {
+        "name": "Poetto beach and Sella del Diavolo",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "8 km city beach with a headland walk above it; the everyday swim and run spot.",
+        "source": null
+      },
+      {
+        "name": "Molentargius-Saline park",
+        "type": "nature",
+        "minutes": 10,
+        "estimated": true,
+        "note": "Salt pans and lagoons inside the city with resident flamingos, flat paths for walking and cycling.",
+        "source": null
+      },
+      {
+        "name": "Mari Pintau and Cala Regina (SP17 coast road)",
+        "type": "beach",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Pebble coves with very clear water along the scenic road east of Quartu.",
+        "source": "https://sardegnaturismo.it/it/itinerari/tre-giorni-nei-mari-del-sud"
+      },
+      {
+        "name": "Villasimius and Capo Carbonara",
+        "type": "beach",
+        "minutes": 60,
+        "estimated": false,
+        "note": "Marine protected area with a dozen white-sand beaches (Porto Giunco, Punta Molentis); right at the hour mark.",
+        "source": "https://sardegnaturismo.it/it/itinerari/tre-giorni-nei-mari-del-sud"
+      },
+      {
+        "name": "Nora archaeological site (Pula)",
+        "type": "culture",
+        "minutes": 35,
+        "estimated": false,
+        "note": "Phoenician-Roman city on a small peninsula with a beach beside it.",
+        "source": "https://www.nomadotravel.app/en/guides/day-trips-from-cagliari"
+      },
+      {
+        "name": "Chia beaches (Su Giudeu, Cala Cipolla)",
+        "type": "beach",
+        "minutes": 55,
+        "estimated": false,
+        "note": "Dunes, lagoon and some of the best sand in southern Sardinia.",
+        "source": "https://www.kimkim.com/ab/chia-to-cagliari"
+      },
+      {
+        "name": "Sette Fratelli park (Maidopis, Burcei road)",
+        "type": "mountain",
+        "minutes": 50,
+        "estimated": false,
+        "note": "Granite peaks to about 1,000 m, holm-oak forest and marked trails; the SS125 climb is the local cycling ascent.",
+        "source": "https://www.sardegnaturismo.it/en/hiking-just-few-steps-city"
+      },
+      {
+        "name": "Punta Serpeddì",
+        "type": "mountain",
+        "minutes": 60,
+        "estimated": true,
+        "note": "1,069 m summit reached by a rough road above Burcei with views over the whole gulf.",
+        "source": "https://www.komoot.com/guide/367424/peaks-in-cagliari"
+      },
+      {
+        "name": "Monte Arcosu WWF reserve",
+        "type": "nature",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Large Mediterranean forest reserve with Sardinian deer and streamside trails.",
+        "source": null
+      },
+      {
+        "name": "Su Nuraxi di Barumini",
+        "type": "culture",
+        "minutes": 55,
+        "estimated": false,
+        "note": "UNESCO-listed Bronze Age nuraghe complex, the best in Sardinia.",
+        "source": "https://www.nomadotravel.app/en/guides/day-trips-from-cagliari"
+      },
+      {
+        "name": "San Sperate",
+        "type": "town",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Village covered in murals and Pinuccio Sciola's sound-stone sculpture garden.",
+        "source": null
+      },
+      {
+        "name": "Villacidro and Sa Spendula waterfall (Monte Linas foothills)",
+        "type": "nature",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Gateway to the Monte Linas massif with waterfalls and forest walks, best after winter rain.",
+        "source": null
+      },
+      {
+        "name": "Iglesias",
+        "type": "town",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Medieval mining town with a pleasant old centre, the base for the mining coast beyond.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Tuerredda beach and the Chia–Teulada coast road",
+        "minutes": 70,
+        "note": "Caribbean-coloured bay and a spectacular cliff road just past Chia."
+      },
+      {
+        "name": "Nebida, Masua and Pan di Zucchero (mining coast)",
+        "minutes": 75,
+        "note": "Sea stacks, abandoned mines and Porto Flavia; the most dramatic coast in the south-west."
+      },
+      {
+        "name": "Costa Rei",
+        "minutes": 70,
+        "note": "Long white-sand beach north of Villasimius."
+      },
+      {
+        "name": "Giara di Gesturi",
+        "minutes": 75,
+        "note": "Basalt plateau at about 550 m with wild horses and cork oaks."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 6,
+        "rationale": "Real wooded massifs to 1,069 m on both sides and Monte Linas (1,236 m) at the edge, but few paved climbs and nothing alpine"
+      },
+      "coast": {
+        "value": 8,
+        "rationale": "City beach, pebble coves, Villasimius and Chia all in range, though the best are 55-60 minutes away and all on one south-facing coast"
+      },
+      "towns": {
+        "value": 6,
+        "rationale": "Cagliari itself is the city; beyond it Pula, San Sperate and Iglesias are pleasant but there are few standout villages"
+      },
+      "nature": {
+        "value": 7,
+        "rationale": "Flamingo lagoons, two large forest massifs and marine reserves; the central plain is flat and dull"
+      }
     }
   }
 }

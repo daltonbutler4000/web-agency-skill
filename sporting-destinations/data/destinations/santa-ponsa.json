@@ -528,6 +528,10 @@
     "swimming": {
       "value": 6,
       "rationale": "Heated 25 m pool in town, a calm sandy bay and an annual bay-crossing race, but no 50 m pool and no visible open-water swim group; sea about 14 °C in February."
+    },
+    "withinHour": {
+      "value": 8,
+      "rationale": "Palma, the western mountains and three kinds of coast are within the hour, but the island's highest ground and the north are not."
     }
   },
   "communities": [
@@ -938,6 +942,165 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "From Santa Ponsa an hour covers the whole south-west: the Andratx coast, the wild Ma-10 cliff road to Estellencs and Banyalbufar, Valldemossa and (just) Sóller, plus Palma 20-25 minutes away and the south-coast beaches around Es Trenc. That is a real mix of mountains, coves and a city. What is missing is the high central Tramuntana (Lluc, Cúber, Sa Calobra) and the whole north and east, which are 60-90 minutes away because everything routes through Palma's ring road.",
+    "terrain": "South-western end of the Serra de Tramuntana rising straight behind the coast: Puig de Galatzó (1,027 m) is 20 minutes away and the Teix/Alfàbia ridges above Valldemossa and Sóller (about 1,064 m) are the highest ground inside the hour.",
+    "highestPointM": 1064,
+    "highlights": [
+      {
+        "name": "Palma",
+        "type": "city",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Cathedral, old town and year-round city life down the motorway.",
+        "source": null
+      },
+      {
+        "name": "Port d'Andratx",
+        "type": "town",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Sheltered harbour with restaurants and sunset views.",
+        "source": null
+      },
+      {
+        "name": "Andratx",
+        "type": "town",
+        "minutes": 20,
+        "estimated": false,
+        "note": "Market town at the start of the Ma-10 mountain road.",
+        "source": "https://www.imperial-properties.com/en/blog/tramuntana-drives-mallorca-best-routes-southwest"
+      },
+      {
+        "name": "Sant Elm and Sa Dragonera",
+        "type": "island",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Small village facing the uninhabited island nature park (short boat trip); La Trapa walk above.",
+        "source": null
+      },
+      {
+        "name": "Galatzó public estate and Puig de Galatzó",
+        "type": "mountain",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Trails from Es Capdellà up to a 1,027 m summit.",
+        "source": null
+      },
+      {
+        "name": "Galilea and Puigpunyent",
+        "type": "town",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Hill villages on quiet cycling roads.",
+        "source": null
+      },
+      {
+        "name": "Estellencs",
+        "type": "town",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Terraced village under Galatzó on the cliff road.",
+        "source": null
+      },
+      {
+        "name": "Banyalbufar",
+        "type": "town",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Sea-facing terraces and the Torre des Verger watchtower.",
+        "source": null
+      },
+      {
+        "name": "Valldemossa",
+        "type": "town",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Monastery village; quickest via the Palma ring road.",
+        "source": null
+      },
+      {
+        "name": "Sóller and Port de Sóller",
+        "type": "town",
+        "minutes": 55,
+        "estimated": true,
+        "note": "Reachable via Palma and the tunnel, at the edge of the hour.",
+        "source": null
+      },
+      {
+        "name": "Portals Vells and Cala Falcó",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Pine-backed coves on the headland south of Magaluf.",
+        "source": null
+      },
+      {
+        "name": "Illetes",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Small clear-water beaches on the Bay of Palma.",
+        "source": null
+      },
+      {
+        "name": "Es Trenc",
+        "type": "beach",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Long natural white-sand beach; about an hour across the south.",
+        "source": null
+      },
+      {
+        "name": "Cala Pi",
+        "type": "beach",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Narrow cliff-sided south-coast cove.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Santuari de Lluc",
+        "minutes": 70,
+        "note": "High Tramuntana monastery via Inca."
+      },
+      {
+        "name": "Alcúdia and Pollença",
+        "minutes": 65,
+        "note": "Northern bays, motorway almost all the way."
+      },
+      {
+        "name": "Cúber reservoir and Puig Major road",
+        "minutes": 80,
+        "note": "The highest part of the range, via Sóller."
+      },
+      {
+        "name": "Santanyí and the south-east coves",
+        "minutes": 70,
+        "note": "Cala Llombards, Caló des Moro, Mondragó."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 7,
+        "rationale": "Galatzó and the western Tramuntana are close, but the high central peaks are beyond the hour"
+      },
+      "coast": {
+        "value": 8,
+        "rationale": "sandy bays, south-west coves, cliff coast and Es Trenc at the limit"
+      },
+      "towns": {
+        "value": 8,
+        "rationale": "Palma plus Andratx, Valldemossa and the west-coast villages"
+      },
+      "nature": {
+        "value": 7,
+        "rationale": "Dragonera, Galatzó estate and the Ma-10 cliffs; no wetlands or north-coast scenery"
+      }
     }
   }
 }

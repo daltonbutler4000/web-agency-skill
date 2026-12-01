@@ -513,6 +513,10 @@
     "swimming": {
       "value": 5,
       "rationale": "A calm, buoyed bay for casual sea swims, but the only public pool nearby was closed indefinitely in 2025 and no races or swim groups were found."
+    },
+    "withinHour": {
+      "value": 8,
+      "rationale": "Unbeatable mountains and villages plus Palma in 40 minutes, but beach variety is thin and slow roads shrink the hour."
     }
   },
   "photo": {
@@ -841,6 +845,157 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "Port de Sóller is inside the mountains, so the best of the Serra de Tramuntana is within minutes: Sóller, Fornalutx, Deià, Valldemossa, the Cúber and Gorg Blau reservoirs and Lluc. Palma is about 40 minutes through the tunnel. The trade-off is that everything else requires leaving the valley by the tunnel or slow Ma-10 bends: sandy beaches are limited to the port itself and the Bay of Palma, and the south, north and east coasts are over an hour. Spectacular but less varied than Palma, and the roads are slow.",
+    "terrain": "Deep citrus valley ringed by the highest part of the Serra de Tramuntana, with Puig Major (1,436 m) directly above; the Ma-10 climbs to about 890 m at the Monnàber tunnel 30 minutes away.",
+    "highestPointM": 1436,
+    "highlights": [
+      {
+        "name": "Sóller",
+        "type": "town",
+        "minutes": 10,
+        "estimated": true,
+        "note": "Modernist square, Saturday market and the vintage tram.",
+        "source": null
+      },
+      {
+        "name": "Fornalutx and Biniaraix",
+        "type": "town",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Stone villages and the start of the Barranc de Biniaraix gorge path.",
+        "source": null
+      },
+      {
+        "name": "Deià and Cala Deià",
+        "type": "town",
+        "minutes": 20,
+        "estimated": false,
+        "note": "Cliff village and rocky cove; about 15 minutes from Sóller.",
+        "source": "https://appsavvytraveller.com/mallorca-road-trip/"
+      },
+      {
+        "name": "Cúber and Gorg Blau reservoirs",
+        "type": "mountain",
+        "minutes": 35,
+        "estimated": true,
+        "note": "High basin under Puig Major, start for Ofre and Tossals Verds walks.",
+        "source": null
+      },
+      {
+        "name": "Puig Major road (Monnàber tunnel)",
+        "type": "mountain",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Mallorca's longest climb, topping out near 890 m.",
+        "source": null
+      },
+      {
+        "name": "Valldemossa",
+        "type": "town",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Monastery village along the corniche road past Son Marroig.",
+        "source": null
+      },
+      {
+        "name": "Palma",
+        "type": "city",
+        "minutes": 40,
+        "estimated": false,
+        "note": "The island capital through the tunnel.",
+        "source": "https://www.zigzagonearth.com/best-things-port-de-soller-mallorca/"
+      },
+      {
+        "name": "Jardins d'Alfàbia and Bunyola",
+        "type": "culture",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Historic gardens at the tunnel mouth and a quiet mountain village.",
+        "source": null
+      },
+      {
+        "name": "Santuari de Lluc",
+        "type": "mountain",
+        "minutes": 55,
+        "estimated": true,
+        "note": "Monastery along the high Ma-10.",
+        "source": null
+      },
+      {
+        "name": "Sa Calobra and Torrent de Pareis",
+        "type": "nature",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Famous hairpin road down to the gorge mouth; about an hour, more in season.",
+        "source": null
+      },
+      {
+        "name": "Cala Tuent",
+        "type": "beach",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Quiet pebble cove under Puig Major.",
+        "source": null
+      },
+      {
+        "name": "Santa Maria del Camí and Binissalem",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Wine villages on the plain.",
+        "source": null
+      },
+      {
+        "name": "Bay of Palma beaches (Ciutat Jardí, Illetes)",
+        "type": "beach",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Nearest sandy city-side beaches.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Alcúdia and Pollença",
+        "minutes": 70,
+        "note": "Via Inca motorway, or slower along the Ma-10."
+      },
+      {
+        "name": "Es Trenc",
+        "minutes": 80,
+        "note": "South-coast white sand."
+      },
+      {
+        "name": "Port d'Andratx and Sant Elm",
+        "minutes": 65,
+        "note": "South-west corner via Palma."
+      },
+      {
+        "name": "Banyalbufar and Estellencs",
+        "minutes": 65,
+        "note": "West-coast terraces beyond Valldemossa."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 10,
+        "rationale": "in the heart of the Tramuntana with Puig Major, Coll de Sóller and Sa Calobra on the doorstep"
+      },
+      "coast": {
+        "value": 6,
+        "rationale": "dramatic rocky coves but few sandy beaches; other coasts are over an hour"
+      },
+      "towns": {
+        "value": 8,
+        "rationale": "Sóller, Fornalutx, Deià, Valldemossa and Palma"
+      },
+      "nature": {
+        "value": 9,
+        "rationale": "gorges, reservoirs, holm-oak forest and UNESCO terraced landscape"
+      }
     }
   }
 }

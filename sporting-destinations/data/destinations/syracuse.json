@@ -529,6 +529,10 @@
     "swimming": {
       "value": 6,
       "rationale": "An Olympic pool with public lane swimming and regular Ortigia open-water races, offset by an outdoor-only pool with a patchy operating record."
+    },
+    "withinHour": {
+      "value": 6,
+      "rationale": "Excellent coast, Baroque towns and canyons, but no mountains and a single type of countryside."
     }
   },
   "photo": {
@@ -897,6 +901,149 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "An hour from Syracuse reaches a long run of coast (the Plemmirio rock shore, the sands of Arenella and Fontane Bianche, the Vendicari reserve and Marzamemi), the Baroque towns of Noto and Palazzolo Acreide, the limestone canyons of Cavagrande and Pantalica, and Catania to the north. The countryside is a dry limestone plateau of citrus, carob and dry-stone walls cut by deep gorges: attractive, but one kind of landscape. There are no real mountains; the Hyblaean plateau tops out under 1,000 m and Etna is about 1 h 45 away. Strong for coast, towns and archaeology, weak for high ground.",
+    "terrain": "A low coastal plain rising to the Hyblaean limestone plateau, cut by canyons; Palazzolo Acreide sits at about 670 m and the plateau's high point, Monte Lauro (986 m), is just over an hour away.",
+    "highestPointM": 670,
+    "highlights": [
+      {
+        "name": "Plemmirio marine reserve",
+        "type": "nature",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Low rock coast and clear water on the peninsula south of the city.",
+        "source": null
+      },
+      {
+        "name": "Arenella and Fontane Bianche",
+        "type": "beach",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Sandy bays with shallow water south of the city.",
+        "source": null
+      },
+      {
+        "name": "Noto",
+        "type": "town",
+        "minutes": 35,
+        "estimated": false,
+        "note": "The showpiece of Sicilian Baroque in honey-coloured stone.",
+        "source": "https://www.wanderlog.com/drive/between/9800/10348/syracuse-to-noto-drive"
+      },
+      {
+        "name": "Avola",
+        "type": "town",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Hexagonal-plan town with a beach and the road up to Avola Antica.",
+        "source": null
+      },
+      {
+        "name": "Cavagrande del Cassibile",
+        "type": "nature",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Canyon about 300 m deep with river pools; check trail access.",
+        "source": null
+      },
+      {
+        "name": "Vendicari reserve and Calamosche",
+        "type": "nature",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Wetland with flamingos, an old tonnara and undeveloped beaches.",
+        "source": null
+      },
+      {
+        "name": "Marzamemi",
+        "type": "town",
+        "minutes": 55,
+        "estimated": true,
+        "note": "Old tuna-fishing village around a stone square.",
+        "source": null
+      },
+      {
+        "name": "Pantalica and the Anapo valley",
+        "type": "nature",
+        "minutes": 55,
+        "estimated": true,
+        "note": "UNESCO rock-cut necropolis in a deep gorge.",
+        "source": null
+      },
+      {
+        "name": "Palazzolo Acreide",
+        "type": "town",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Baroque hill town with the Greek theatre of Akrai.",
+        "source": null
+      },
+      {
+        "name": "Brucoli and Augusta coast",
+        "type": "beach",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Small fishing harbour on a creek with views to Etna.",
+        "source": null
+      },
+      {
+        "name": "Catania",
+        "type": "city",
+        "minutes": 50,
+        "estimated": false,
+        "note": "Lava-stone Baroque city with a fish market and Etna behind.",
+        "source": "https://www.rome2rio.com/s/Siracusa-Bus-Terminal/Catania"
+      },
+      {
+        "name": "Castello Eurialo and Neapolis",
+        "type": "culture",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Greek fortress and theatre on the edge of the city.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Modica",
+        "minutes": 75,
+        "note": "Baroque town in a gorge, known for chocolate."
+      },
+      {
+        "name": "Ragusa Ibla",
+        "minutes": 85,
+        "note": "Baroque hill town on its own spur."
+      },
+      {
+        "name": "Buccheri and Monte Lauro",
+        "minutes": 70,
+        "note": "Highest village and summit (986 m) of the Hyblaean plateau."
+      },
+      {
+        "name": "Portopalo and Isola delle Correnti",
+        "minutes": 65,
+        "note": "The southern tip of Sicily where two seas meet."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 2,
+        "rationale": "a plateau to about 670 m with moderate climbs; Etna is roughly 1 h 45 away"
+      },
+      "coast": {
+        "value": 8,
+        "rationale": "rock reserve, sandy bays, Vendicari and Marzamemi, all on one east-facing coast"
+      },
+      "towns": {
+        "value": 8,
+        "rationale": "Noto, Palazzolo Acreide, Avola and the city of Catania"
+      },
+      "nature": {
+        "value": 6,
+        "rationale": "two fine canyons and a wetland reserve, but one dry limestone landscape"
+      }
     }
   }
 }

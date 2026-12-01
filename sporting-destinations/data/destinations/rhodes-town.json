@@ -447,6 +447,10 @@
     "swimming": {
       "value": 6,
       "rationale": "The warmest winter sea of the group and a nautical-club pool, but pool length and public access are unconfirmed and no open-water events or groups were found."
+    },
+    "withinHour": {
+      "value": 6,
+      "rationale": "A great beach coast and one outstanding village, but low hills and a position at the island's tip leave the varied south out of reach."
     }
   },
   "communities": [
@@ -826,6 +830,157 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "Rhodes Town sits at the northern tip of a long island, so an hour reaches only the northern half: the east-coast beaches down to Tsambika and Lindos (right at the hour), the pine-covered Profitis Ilias, Butterfly Valley, Seven Springs and the wine village of Embonas under Attavyros. There is decent variety between the sandy sheltered east coast, the windy pebbly west coast and a forested interior. But the hills are modest, the interior is dry scrub for much of the year, the roads near town are heavily touristed in summer, and the wild south (Monolithos, Prasonisi) is 80-100 minutes away.",
+    "terrain": "Low hilly island with a forested spine; the highest road within the hour is Profitis Ilias (798 m), and Embonas at about 52 minutes is the trailhead for Attavyros (1,215 m), the island's bare summit reached on foot.",
+    "highestPointM": 798,
+    "highlights": [
+      {
+        "name": "Lindos",
+        "type": "town",
+        "minutes": 60,
+        "estimated": false,
+        "note": "White village under an ancient acropolis with two bays; guides give about 1 hour to 1h08.",
+        "source": "https://wanderlog.com/drive/between/11769/9819/lindos-to-rhodes-town-drive"
+      },
+      {
+        "name": "Tsambika beach and monastery",
+        "type": "beach",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Wide golden-sand bay below a clifftop chapel with a big view.",
+        "source": null
+      },
+      {
+        "name": "Anthony Quinn Bay and Ladiko",
+        "type": "beach",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Small rocky emerald coves near Faliraki, good for snorkelling.",
+        "source": null
+      },
+      {
+        "name": "Kallithea Springs",
+        "type": "culture",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Restored 1920s Italian spa buildings around a rocky swimming cove.",
+        "source": null
+      },
+      {
+        "name": "Afandou and Kolymbia",
+        "type": "beach",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Long uncrowded pebble-and-sand beaches on the east coast.",
+        "source": null
+      },
+      {
+        "name": "Butterfly Valley (Petaloudes)",
+        "type": "nature",
+        "minutes": 40,
+        "estimated": false,
+        "note": "Shaded stream valley, best June-September when the moths gather.",
+        "source": "https://adventourbegins.com/rhodes-3-day-itinerary/"
+      },
+      {
+        "name": "Seven Springs (Epta Piges)",
+        "type": "nature",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Pine wood with springs, a small lake and a loop walk.",
+        "source": null
+      },
+      {
+        "name": "Profitis Ilias and Salakos",
+        "type": "mountain",
+        "minutes": 55,
+        "estimated": true,
+        "note": "Pine-forested 798 m hill with Italian-era chalets; the island's main road climb.",
+        "source": null
+      },
+      {
+        "name": "Embonas (Attavyros)",
+        "type": "mountain",
+        "minutes": 52,
+        "estimated": false,
+        "note": "Wine village at the foot of 1,215 m Attavyros, the start of the summit trail.",
+        "source": "https://www.rome2rio.com/s/Rhodes/Embonas"
+      },
+      {
+        "name": "Filerimos and Ancient Ialyssos",
+        "type": "culture",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Hilltop monastery and ruins above the west coast, with a short climb.",
+        "source": null
+      },
+      {
+        "name": "Ancient Kamiros",
+        "type": "culture",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Hillside ruins of a Doric city on the quiet west coast.",
+        "source": null
+      },
+      {
+        "name": "Kritinia castle",
+        "type": "culture",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Ruined hilltop castle over the west coast and the islet-dotted sea.",
+        "source": null
+      },
+      {
+        "name": "Archangelos and Stegna",
+        "type": "town",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Large working village with a castle and a small beach below.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Monolithos castle",
+        "minutes": 85,
+        "note": "Castle on a rock pinnacle above the wild south-west coast."
+      },
+      {
+        "name": "Prasonisi",
+        "minutes": 95,
+        "note": "Sand spit at the southern tip, a windsurf and kitesurf centre; about 1.5 hours."
+      },
+      {
+        "name": "Symi (by ferry)",
+        "minutes": 60,
+        "note": "Not a drive: fast boat from Rhodes harbour to a neoclassical harbour town."
+      },
+      {
+        "name": "Pefki, Lardos and Kiotari",
+        "minutes": 70,
+        "note": "Quieter beaches beyond Lindos."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 5,
+        "rationale": "pine hills to 798 m by road and one 1,215 m summit on foot; climbs are modest"
+      },
+      "coast": {
+        "value": 8,
+        "rationale": "a long run of sandy east-coast bays and coves plus a wilder west coast"
+      },
+      "towns": {
+        "value": 6,
+        "rationale": "Lindos at the hour and a few villages; no other town of size on the island"
+      },
+      "nature": {
+        "value": 6,
+        "rationale": "pleasant pine forest and valleys but dry and scrubby overall"
+      }
     }
   }
 }

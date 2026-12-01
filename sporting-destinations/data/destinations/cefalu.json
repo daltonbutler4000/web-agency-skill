@@ -555,6 +555,10 @@
     "swimming": {
       "value": 4,
       "rationale": "Good summer sea swimming and an occasional race, but no pool or swim club was found."
+    },
+    "withinHour": {
+      "value": 7,
+      "rationale": "Sea-to-mountain variety close to Mallorca's in kind, though with a single coastline and fewer towns than Palma's hour."
     }
   },
   "photo": {
@@ -721,5 +725,156 @@
     "minutes": 60,
     "cityLife": null,
     "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  },
+  "withinHour": {
+    "summary": "Cefalù has the best mountain access of the Sicilian towns: the Madonie park starts behind the town, with Castelbuono, Gibilmanna and Isnello within 40 minutes and the road to Piano Battaglia (about 1,600 m, with Pizzo Carbonara at 1,979 m a walk above it) at roughly an hour. Palermo is 50-60 minutes west and the quiet Tyrrhenian coast toward Castel di Tusa runs east. The landscape goes from beach to beech forest and ski slopes in one drive, so it is far from samey. What is missing is coastal variety (one north-facing coast of sand and pebble) and any second sea or island within reach.",
+    "terrain": "A narrow coastal strip under the Madonie massif; the road climbs from sea level to Piano Battaglia at about 1,600 m, below Pizzo Carbonara (1,979 m), the second-highest mountain in Sicily.",
+    "highestPointM": 1600,
+    "highlights": [
+      {
+        "name": "Rocca di Cefalù",
+        "type": "nature",
+        "minutes": 5,
+        "estimated": true,
+        "note": "Steep 268 m crag over the old town with walls and a temple ruin.",
+        "source": null
+      },
+      {
+        "name": "Santuario di Gibilmanna and Pizzo Sant'Angelo",
+        "type": "mountain",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Sanctuary at about 800 m in oak forest; the classic climb from town.",
+        "source": null
+      },
+      {
+        "name": "Castelbuono",
+        "type": "town",
+        "minutes": 35,
+        "estimated": false,
+        "note": "Castle town in the Madonie foothills, known for manna and panettone.",
+        "source": "https://www.daytrip.com/en/day-trips/from-cefalu/castelbuono-pollina"
+      },
+      {
+        "name": "Pollina",
+        "type": "town",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Hilltop village with a stone theatre and wide sea views.",
+        "source": null
+      },
+      {
+        "name": "Mazzaforno and Salinelle beaches",
+        "type": "beach",
+        "minutes": 10,
+        "estimated": true,
+        "note": "Sandy coves and a long open beach west of town.",
+        "source": null
+      },
+      {
+        "name": "Castel di Tusa and Fiumara d'Arte",
+        "type": "culture",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Pebble coast village and an open-air sculpture trail up the valley.",
+        "source": null
+      },
+      {
+        "name": "Isnello and Collesano",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Stone villages at the foot of the high Madonie.",
+        "source": null
+      },
+      {
+        "name": "Himera archaeological site",
+        "type": "culture",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Greek temple and battlefield museum by the coast.",
+        "source": null
+      },
+      {
+        "name": "Gole di Tiberio (San Mauro Castelverde)",
+        "type": "nature",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Limestone gorge on the Pollina river, visited by raft in summer.",
+        "source": null
+      },
+      {
+        "name": "Santo Stefano di Camastra",
+        "type": "town",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Ceramics town on the coast below the Nebrodi.",
+        "source": null
+      },
+      {
+        "name": "Caccamo castle",
+        "type": "culture",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Large Norman castle above Termini Imerese.",
+        "source": null
+      },
+      {
+        "name": "Piano Battaglia and Pizzo Carbonara",
+        "type": "mountain",
+        "minutes": 65,
+        "estimated": true,
+        "note": "Road to about 1,600 m, beech woods, small ski area and the walk to 1,979 m.",
+        "source": null
+      },
+      {
+        "name": "Palermo",
+        "type": "city",
+        "minutes": 55,
+        "estimated": false,
+        "note": "The island's capital with Norman-Arab monuments and markets.",
+        "source": "https://www.wanderlog.com/drive/between/10464/9654/cefalu-to-palermo-drive"
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Petralia Soprana and Petralia Sottana",
+        "minutes": 75,
+        "note": "High Madonie stone villages at 1,000-1,150 m."
+      },
+      {
+        "name": "Polizzi Generosa",
+        "minutes": 65,
+        "note": "Hill town on the south-west edge of the Madonie."
+      },
+      {
+        "name": "Gangi",
+        "minutes": 80,
+        "note": "Often-cited hilltop village with views to Etna."
+      },
+      {
+        "name": "Monreale",
+        "minutes": 75,
+        "note": "Mosaic cathedral above Palermo."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 8,
+        "rationale": "sustained climbs from town and a road to about 1,600 m in the Madonie, with 1,979 m above"
+      },
+      "coast": {
+        "value": 6,
+        "rationale": "good sand beaches and a quiet pebble coast, but one coastline of one character"
+      },
+      "towns": {
+        "value": 7,
+        "rationale": "Castelbuono, Pollina and the Madonie villages plus Palermo at the edge of the hour"
+      },
+      "nature": {
+        "value": 8,
+        "rationale": "Madonie park: beech forest, gorges, high karst plateau"
+      }
+    }
   }
 }

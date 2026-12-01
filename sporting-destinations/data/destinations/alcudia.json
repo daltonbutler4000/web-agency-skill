@@ -699,6 +699,10 @@
     "swimming": {
       "value": 7,
       "rationale": "A 25 m municipal lane pool, a long calm shallow bay and a home 7 km sea crossing offset the lack of a 50 m pool, putting it level with Palma."
+    },
+    "withinHour": {
+      "value": 8,
+      "rationale": "A very varied north (wetland, cliffs, beaches, mountains) with Palma in 45 minutes, but the south and west of the island are out of range."
     }
   },
   "photo": {
@@ -922,5 +926,164 @@
     "minutes": 50,
     "cityLife": null,
     "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  },
+  "withinHour": {
+    "summary": "Alcúdia has the north of the island within the hour: two big sandy bays, the Formentor peninsula, the s'Albufera wetland, Pollença, the Lluc end of the Tramuntana, and eastwards Artà and the wild Llevant coast. Palma is about 45 minutes on the motorway, so the city is in range too. Variety is high: cliffs, marsh, long beaches, hill towns and 1,000 m mountains. Missing are the south and south-west coasts and the Sóller/Valldemossa side of the mountains, which are right at or beyond the hour.",
+    "terrain": "Flat bay shore and marsh between two rocky peninsulas, with the northern Serra de Tramuntana rising 20 km west (Puig Tomir 1,104 m, Massanella 1,364 m; the Puig Major massif, 1,436 m, is at the hour mark) and the lower Serres de Llevant (about 560 m) to the east.",
+    "highestPointM": 1436,
+    "highlights": [
+      {
+        "name": "Pollença",
+        "type": "town",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Old town, Sunday market and the 365 Calvari steps.",
+        "source": null
+      },
+      {
+        "name": "Port de Pollença",
+        "type": "town",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Calm bay and the Pine Walk promenade.",
+        "source": null
+      },
+      {
+        "name": "Platja de Formentor",
+        "type": "beach",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Pine-shaded beach in a sheltered bay.",
+        "source": null
+      },
+      {
+        "name": "Cap de Formentor lighthouse",
+        "type": "nature",
+        "minutes": 50,
+        "estimated": false,
+        "note": "Cliff road to the island's northern tip; about 50 minutes from Port d'Alcúdia, access restricted in summer.",
+        "source": "https://roig.com/en/?p=25786"
+      },
+      {
+        "name": "Parc Natural de s'Albufera",
+        "type": "nature",
+        "minutes": 15,
+        "estimated": true,
+        "note": "The Balearics' largest wetland, flat paths and birdlife.",
+        "source": null
+      },
+      {
+        "name": "Playa de Muro",
+        "type": "beach",
+        "minutes": 10,
+        "estimated": true,
+        "note": "Kilometres of shallow white-sand beach.",
+        "source": null
+      },
+      {
+        "name": "Coll Baix and La Victòria peninsula",
+        "type": "nature",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Short drive then walk to a wild beach under Talaia d'Alcúdia (445 m).",
+        "source": null
+      },
+      {
+        "name": "Cala Sant Vicenç",
+        "type": "beach",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Small turquoise coves under the Cavall Bernat ridge.",
+        "source": null
+      },
+      {
+        "name": "Santuari de Lluc (Coll de Femenia)",
+        "type": "mountain",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Monastery in the mountains and the main northern climb.",
+        "source": null
+      },
+      {
+        "name": "Cúber and Gorg Blau reservoirs",
+        "type": "mountain",
+        "minutes": 60,
+        "estimated": true,
+        "note": "High basin under Puig Major, at the edge of the hour.",
+        "source": null
+      },
+      {
+        "name": "Artà",
+        "type": "town",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Hill town with fortified sanctuary, gateway to the Llevant park.",
+        "source": null
+      },
+      {
+        "name": "Cala Mesquida and Cala Torta",
+        "type": "beach",
+        "minutes": 55,
+        "estimated": true,
+        "note": "Undeveloped dune beaches on the north-east coast.",
+        "source": null
+      },
+      {
+        "name": "Sineu",
+        "type": "town",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Interior market town in the Pla.",
+        "source": null
+      },
+      {
+        "name": "Palma",
+        "type": "city",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Motorway nearly door to door.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Sa Calobra and Torrent de Pareis",
+        "minutes": 75,
+        "note": "Hairpin descent beyond Lluc."
+      },
+      {
+        "name": "Sóller and Port de Sóller",
+        "minutes": 65,
+        "note": "Via Inca and the tunnel."
+      },
+      {
+        "name": "Valldemossa",
+        "minutes": 65,
+        "note": "Via the Palma ring road."
+      },
+      {
+        "name": "Es Trenc",
+        "minutes": 75,
+        "note": "South-coast white sand across the island."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 8,
+        "rationale": "northern Tramuntana climbs and Lluc within 40 minutes; Puig Major only at the limit"
+      },
+      "coast": {
+        "value": 9,
+        "rationale": "long sandy bays, Formentor cliffs, small coves and wild north-east beaches"
+      },
+      "towns": {
+        "value": 8,
+        "rationale": "Pollença, Artà, Sineu, Alcúdia's own walled town, and Palma"
+      },
+      "nature": {
+        "value": 9,
+        "rationale": "s'Albufera wetland, Formentor, La Victòria and the Llevant park"
+      }
+    }
   }
 }

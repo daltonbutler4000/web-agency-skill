@@ -490,6 +490,10 @@
     "swimming": {
       "value": 7,
       "rationale": "An Olympic-sized outdoor pool, a long town beach on a gulf and a historic 30 km marathon swim match Palma, with a slightly warmer winter sea but no confirmed everyday swim group."
+    },
+    "withinHour": {
+      "value": 8,
+      "rationale": "The most varied mainland hour of the six: high mountains, two coasts and major historic sites, lacking only easy sandy beaches and a second city."
     }
   },
   "communities": [
@@ -840,6 +844,157 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "Kalamata has a mainland's worth of variety inside an hour: the Taygetos pass road and gorges straight behind town, the Mani coast villages of Kardamyli and Stoupa, Ancient Messene, the Polylimnio waterfalls, Koroni, and at about the hour Pylos with Voidokilia beach and Mystras/Sparta over the mountain. That is high mountains, two different coasts and several world-class ancient and Byzantine sites. What is missing is another proper city (Sparta is small and plain) and sandy beaches close to home; the nearest coast is mostly pebble, and the mountain roads are slow.",
+    "terrain": "Head of the Messinian Gulf with a flat olive plain to the west and the Taygetos range rising directly to the east (Profitis Ilias, 2,407 m); the Kalamata-Sparta road crosses a pass at about 1,300 m roughly 45 minutes from town.",
+    "highestPointM": 1300,
+    "highlights": [
+      {
+        "name": "Taygetos pass (Kalamata-Sparta road via Artemisia)",
+        "type": "mountain",
+        "minutes": 45,
+        "estimated": true,
+        "note": "32 km climb through a gorge and fir forest to about 1,300 m, one of Greece's great mountain roads.",
+        "source": null
+      },
+      {
+        "name": "Kardamyli",
+        "type": "town",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Stone village under Taygetos with pebble coves and the Viros gorge walk; guides say 35-37 km, up to an hour.",
+        "source": null
+      },
+      {
+        "name": "Stoupa and Kalogria",
+        "type": "beach",
+        "minutes": 55,
+        "estimated": true,
+        "note": "Sandy bays on the Mani coast, the best sand on this side of the gulf.",
+        "source": null
+      },
+      {
+        "name": "Ancient Messene",
+        "type": "culture",
+        "minutes": 35,
+        "estimated": false,
+        "note": "One of the best-preserved ancient cities in Greece, with a stadium and huge walls.",
+        "source": null
+      },
+      {
+        "name": "Polylimnio waterfalls",
+        "type": "nature",
+        "minutes": 45,
+        "estimated": false,
+        "note": "Chain of small lakes and waterfalls in a gorge, with swimming.",
+        "source": null
+      },
+      {
+        "name": "Mystras",
+        "type": "culture",
+        "minutes": 60,
+        "estimated": false,
+        "note": "Byzantine ghost city on the Sparta side of Taygetos (UNESCO).",
+        "source": "https://www.rome2rio.com/s/Kalamata/Mystras"
+      },
+      {
+        "name": "Pylos and Navarino Bay",
+        "type": "town",
+        "minutes": 60,
+        "estimated": false,
+        "note": "Elegant harbour town with a castle on a huge natural bay; about 1 hour west.",
+        "source": null
+      },
+      {
+        "name": "Voidokilia beach and Gialova lagoon",
+        "type": "beach",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Perfect horseshoe sand bay beside a bird-rich lagoon.",
+        "source": null
+      },
+      {
+        "name": "Koroni",
+        "type": "town",
+        "minutes": 55,
+        "estimated": false,
+        "note": "Castle town on the tip of the western gulf with sandy Zaga beach; 50-60 minutes direct.",
+        "source": null
+      },
+      {
+        "name": "Verga, Santova and the Mani corniche",
+        "type": "beach",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Pebble beaches and beach bars just east of town.",
+        "source": null
+      },
+      {
+        "name": "Petalidi and the western gulf beaches",
+        "type": "beach",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Calm, shallow sandy beaches facing Taygetos.",
+        "source": null
+      },
+      {
+        "name": "Rindomo gorge and the Alagonia villages",
+        "type": "nature",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Deep gorge and chestnut-wood villages on the Taygetos slopes.",
+        "source": null
+      },
+      {
+        "name": "Sparta",
+        "type": "city",
+        "minutes": 60,
+        "estimated": true,
+        "note": "Small modern town on the far side of the pass, base for Mystras.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Methoni",
+        "minutes": 75,
+        "note": "Venetian sea castle and sandy beach on the south-west tip."
+      },
+      {
+        "name": "Areopoli and the Diros caves (deep Mani)",
+        "minutes": 90,
+        "note": "Tower-house town and a boat-toured sea cave."
+      },
+      {
+        "name": "Finikounda",
+        "minutes": 75,
+        "note": "Low-key beach village between Koroni and Methoni."
+      },
+      {
+        "name": "Taygetos summit trailhead (refuge at 1,550 m)",
+        "minutes": 90,
+        "note": "Start of the walk to the 2,407 m summit, on the Sparta side."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 9,
+        "rationale": "a 2,400 m range from the door with a 32 km pass climb and mountain trails"
+      },
+      "coast": {
+        "value": 7,
+        "rationale": "two coasts and Voidokilia at the hour, but much of it pebble and the best sand is 50-60 minutes"
+      },
+      "towns": {
+        "value": 7,
+        "rationale": "Kardamyli, Pylos, Koroni and Sparta, plus Messene and Mystras; no larger city"
+      },
+      "nature": {
+        "value": 8,
+        "rationale": "gorges, waterfalls, fir forest, a lagoon and olive country"
+      }
     }
   }
 }

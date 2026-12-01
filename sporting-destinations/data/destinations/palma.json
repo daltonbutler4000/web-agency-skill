@@ -1052,6 +1052,10 @@
     "swimming": {
       "value": 7,
       "rationale": "Benchmark: two 50 m pools at Son Hugo, calm bay beaches and open-water races nearby, but the sea is about 14 °C in winter."
+    },
+    "withinHour": {
+      "value": 9,
+      "rationale": "From the island's road hub an hour covers mountains, every type of coast and most worthwhile towns; only the far north-east is beyond."
     }
   },
   "photo": {
@@ -1565,6 +1569,165 @@
       "label": "Open-Meteo Historical Weather API",
       "verified": "2026-12-01",
       "status": "verified"
+    }
+  },
+  "withinHour": {
+    "summary": "Palma sits at the hub of the island's motorways, so an hour reaches almost everything: the Serra de Tramuntana villages and reservoirs, the south-west coves, the white-sand south coast, the flat interior market towns and the northern bays at Alcúdia and Pollença. The variety is exceptional for such a short radius: 1,000 m-plus mountains, cliffs, dunes, wetlands and a real city. What falls just outside the hour is the far north-east (Cala Rajada, Cap de Formentor lighthouse) and the slow descent to Sa Calobra. The interior plain (Es Pla) is pleasant rather than dramatic.",
+    "terrain": "Limestone Serra de Tramuntana along the whole north-west (Puig Major 1,436 m, summit closed as a military zone; Puig de Massanella 1,364 m is the highest walkable peak), a flat central plain with isolated hills such as Puig de Randa (543 m), and low coast to the south.",
+    "highestPointM": 1436,
+    "highlights": [
+      {
+        "name": "Valldemossa",
+        "type": "town",
+        "minutes": 25,
+        "estimated": true,
+        "note": "Stone mountain village with the Carthusian monastery, the closest Tramuntana outing.",
+        "source": null
+      },
+      {
+        "name": "Sóller and Port de Sóller",
+        "type": "town",
+        "minutes": 40,
+        "estimated": false,
+        "note": "Orange-grove valley, tram and horseshoe bay through the tunnel under the Coll de Sóller.",
+        "source": "https://www.zigzagonearth.com/best-things-port-de-soller-mallorca/"
+      },
+      {
+        "name": "Deià and Cala Deià",
+        "type": "town",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Cliffside artists' village with a rocky cove below.",
+        "source": null
+      },
+      {
+        "name": "Cúber and Gorg Blau reservoirs (below Puig Major)",
+        "type": "mountain",
+        "minutes": 55,
+        "estimated": true,
+        "note": "High mountain basin at about 750 m, start of the Ofre and Massanella-side walks.",
+        "source": null
+      },
+      {
+        "name": "Santuari de Lluc and Coll de sa Batalla",
+        "type": "mountain",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Monastery in the high Tramuntana and the island's classic cycling climb.",
+        "source": null
+      },
+      {
+        "name": "Banyalbufar and Estellencs",
+        "type": "town",
+        "minutes": 40,
+        "estimated": true,
+        "note": "Terraced villages on the wild west coast road (Ma-10).",
+        "source": null
+      },
+      {
+        "name": "Port d'Andratx and Sant Elm",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Smart harbour town; Sant Elm faces Sa Dragonera island.",
+        "source": null
+      },
+      {
+        "name": "Es Trenc",
+        "type": "beach",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Long undeveloped white-sand beach backed by dunes and salt pans.",
+        "source": null
+      },
+      {
+        "name": "Cala Pi",
+        "type": "beach",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Narrow fjord-like cove on the south cliffs.",
+        "source": null
+      },
+      {
+        "name": "Santanyí and Cala Llombards / Caló des Moro",
+        "type": "beach",
+        "minutes": 55,
+        "estimated": true,
+        "note": "Golden-stone market town with the south-east's turquoise coves.",
+        "source": null
+      },
+      {
+        "name": "Alcúdia old town and bay",
+        "type": "town",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Walled medieval town and the long shallow northern beaches.",
+        "source": null
+      },
+      {
+        "name": "Pollença",
+        "type": "town",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Handsome northern town with the Calvari steps, gateway to Formentor.",
+        "source": null
+      },
+      {
+        "name": "Sineu and the Pla villages",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Wednesday market and quiet lanes through the island's farmland interior.",
+        "source": null
+      },
+      {
+        "name": "Puig de Randa (Santuari de Cura)",
+        "type": "nature",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Table mountain in the plain with an island-wide view from 543 m.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Sa Calobra and Torrent de Pareis",
+        "minutes": 80,
+        "note": "Hairpin descent to the gorge mouth; slow road."
+      },
+      {
+        "name": "Cap de Formentor lighthouse",
+        "minutes": 90,
+        "note": "About 1h30 from Palma; road restricted in summer."
+      },
+      {
+        "name": "Cala Rajada, Capdepera and Cala Agulla",
+        "minutes": 75,
+        "note": "North-east corner: castle, coves and pine-backed beaches."
+      },
+      {
+        "name": "Artà and Parc Natural de Llevant",
+        "minutes": 65,
+        "note": "Hill town and wild north-east coast, right on the edge of the hour."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 9,
+        "rationale": "Serra de Tramuntana to 1,436 m and a dozen cycling climbs within the hour"
+      },
+      "coast": {
+        "value": 10,
+        "rationale": "beaches and coves on every side of the island"
+      },
+      "towns": {
+        "value": 8,
+        "rationale": "Sóller, Valldemossa, Alcúdia, Pollença plus the interior market towns"
+      },
+      "nature": {
+        "value": 8,
+        "rationale": "mountains, reservoirs, dunes and salt pans; no large forests or rivers"
+      }
     }
   }
 }

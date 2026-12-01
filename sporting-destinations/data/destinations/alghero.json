@@ -645,6 +645,10 @@
     "swimming": {
       "value": 5,
       "rationale": "A sheltered bay good enough for international open-water events, but no confirmed working indoor pool and no local swim group or recurring amateur race found."
+    },
+    "withinHour": {
+      "value": 7,
+      "rationale": "Varied coast, good towns and rich archaeology within the hour, but the hinterland is hills rather than mountains."
     }
   },
   "photo": {
@@ -894,5 +898,151 @@
     "minutes": 35,
     "cityLife": 6,
     "note": "Approximate driving time, an editorial estimate, not a sourced figure. Sassari is not in this comparison; its city life is taken as 6/10."
+  },
+  "withinHour": {
+    "summary": "An hour from Alghero takes in the limestone cliffs of Capo Caccia and Porto Conte, the wild volcanic coast road to Bosa, Sassari, and the north-west tip at Stintino with La Pelosa. The coast is very varied (town beaches, cliffs, dunes at Porto Ferro, an empty 40 km coast road) and there are good towns and a lot of prehistory. What is missing is real mountains: the hinterland is rolling volcanic hills and plateaux topping out around 600-650 m, with no high ground until Montiferru or Limbara well beyond the hour, and the Nurra plain to the north is flat.",
+    "terrain": "Coastal town on the edge of the flat Nurra plain, with limestone headlands to the west (Capo Caccia cliffs, Monte Timidone 361 m) and volcanic hills and plateaux to the south and east around Villanova Monteleone (567 m) and Monte Minerva (644 m).",
+    "highestPointM": 644,
+    "highlights": [
+      {
+        "name": "Le Bombarde and Lazzaretto beaches",
+        "type": "beach",
+        "minutes": 12,
+        "estimated": true,
+        "note": "Clear-water sandy coves just north of town.",
+        "source": null
+      },
+      {
+        "name": "Nuraghe Palmavera and Anghelu Ruju necropolis",
+        "type": "culture",
+        "minutes": 15,
+        "estimated": true,
+        "note": "Bronze Age nuraghe village and a large Neolithic rock-cut cemetery.",
+        "source": null
+      },
+      {
+        "name": "Porto Conte park, Mugoni and Punta Giglio",
+        "type": "nature",
+        "minutes": 20,
+        "estimated": true,
+        "note": "Sheltered bay with pine-backed beach and headland loop walks.",
+        "source": null
+      },
+      {
+        "name": "Capo Caccia and Grotta di Nettuno",
+        "type": "nature",
+        "minutes": 30,
+        "estimated": false,
+        "note": "300 m sea cliffs and a sea cave reached by 654 steps; guides give 20-45 minutes.",
+        "source": "https://www.itimaker.com/blog/alghero-day-trips-ideas"
+      },
+      {
+        "name": "Lago di Baratz and Porto Ferro",
+        "type": "beach",
+        "minutes": 30,
+        "estimated": true,
+        "note": "Sardinia's only natural lake and a wild red-sand surf beach behind dunes.",
+        "source": null
+      },
+      {
+        "name": "Sassari",
+        "type": "city",
+        "minutes": 35,
+        "estimated": false,
+        "note": "Second city of Sardinia with a lively old centre; about 31 minutes by car.",
+        "source": "https://www.rome2rio.com/s/Alghero/Sassari"
+      },
+      {
+        "name": "Villanova Monteleone",
+        "type": "town",
+        "minutes": 35,
+        "estimated": true,
+        "note": "Hill village at 567 m reached by the area's main cycling climb, with wide views of the coast.",
+        "source": null
+      },
+      {
+        "name": "Argentiera",
+        "type": "culture",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Abandoned silver-mining village on a rocky cove.",
+        "source": null
+      },
+      {
+        "name": "Basilica di Saccargia",
+        "type": "culture",
+        "minutes": 45,
+        "estimated": true,
+        "note": "Striped Pisan-Romanesque church alone in the countryside.",
+        "source": null
+      },
+      {
+        "name": "Bosa via the coast road (SP105/SP49)",
+        "type": "town",
+        "minutes": 50,
+        "estimated": false,
+        "note": "Colourful river town under a castle at the end of a spectacular empty coast road with griffon vultures.",
+        "source": "https://wanderlog.com/list/distance/3316633/distance-from-alghero-to-bosa"
+      },
+      {
+        "name": "Monte Minerva and Monteleone Rocca Doria",
+        "type": "mountain",
+        "minutes": 50,
+        "estimated": true,
+        "note": "Flat-topped 644 m volcanic plateau and a tiny village on a crag above Lake Temo.",
+        "source": null
+      },
+      {
+        "name": "Stintino and La Pelosa",
+        "type": "beach",
+        "minutes": 55,
+        "estimated": false,
+        "note": "Shallow turquoise lagoon beach facing Asinara; 45-58 minutes by route planners (summer booking required).",
+        "source": "https://www.rome2rio.com/s/Stintino/Alghero"
+      },
+      {
+        "name": "Nuraghe Santu Antine (Torralba)",
+        "type": "culture",
+        "minutes": 60,
+        "estimated": true,
+        "note": "One of the largest and best-preserved nuraghi, in the Valley of the Nuraghi.",
+        "source": null
+      }
+    ],
+    "justBeyond": [
+      {
+        "name": "Castelsardo",
+        "minutes": 80,
+        "note": "Medieval citadel village on a rock above the north coast."
+      },
+      {
+        "name": "Asinara national park",
+        "minutes": 90,
+        "note": "Island reserve reached by boat from Stintino."
+      },
+      {
+        "name": "Montiferru (Santu Lussurgiu, Cuglieri)",
+        "minutes": 85,
+        "note": "Volcanic massif to about 1,050 m with forest roads and springs, the nearest real mountain."
+      }
+    ],
+    "scores": {
+      "mountains": {
+        "value": 4,
+        "rationale": "Only hills and plateaux to about 650 m; decent rolling climbs but no real mountains inside the hour"
+      },
+      "coast": {
+        "value": 8,
+        "rationale": "Town beaches, limestone cliffs, dune and surf beaches, the Bosa coast road and La Pelosa; mostly one west-facing coast"
+      },
+      "towns": {
+        "value": 7,
+        "rationale": "Sassari, Bosa, Stintino and hill villages, plus Alghero's own Catalan old town"
+      },
+      "nature": {
+        "value": 7,
+        "rationale": "Porto Conte park, Capo Caccia cliffs, a lake, vulture coast and volcanic plateaux; the Nurra plain is flat"
+      }
+    }
   }
 }
