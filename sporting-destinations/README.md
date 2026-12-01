@@ -62,7 +62,7 @@ Every figure carries one of these, and a source link plus the date it was checke
 - **Climate** – Open-Meteo Historical Weather API (ERA5 reanalysis), monthly means for 2015–2024 at each town's
   own coordinates, so north and south Gran Canaria differ. It is modelled grid data (cells of roughly 10 km), not
   station records. **Only 7 of 26 towns are baked into the JSON** (Alcúdia, Alghero, Almería, Arguineguín, Avola,
-  Cagliari, Cefalù): the free daily quota ran out during the build. For the others the app fetches the same data
+  Cagliari, Cefalù) on the first day; all 44 are stored now. If a new town has none, the app fetches the same data
   in your browser on first visit and caches it (`lib/climate.ts`); run `npm run data:climate` to store them permanently.
 - **Clubs, shops, climbs, events, prices, beaches** – gathered by web search on the date above. The pages
   themselves (idealista, immobiliare.it, Spitogatos, parkrun, club sites) could not be opened from the build

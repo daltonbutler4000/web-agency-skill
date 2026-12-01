@@ -955,5 +955,142 @@
     "minutes": 45,
     "cityLife": null,
     "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  },
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 21.3,
+        "tempNightC": 15.3,
+        "sunshineHoursPerDay": 9.8,
+        "rainfallMm": 20,
+        "rainyDays": 2.1,
+        "windKmh": 14.2,
+        "sunnyDays": 30.1
+      },
+      {
+        "month": 2,
+        "tempDayC": 21.8,
+        "tempNightC": 15.3,
+        "sunshineHoursPerDay": 10.5,
+        "rainfallMm": 24,
+        "rainyDays": 3.1,
+        "windKmh": 14.2,
+        "sunnyDays": 27.8
+      },
+      {
+        "month": 3,
+        "tempDayC": 22.5,
+        "tempNightC": 15.7,
+        "sunshineHoursPerDay": 11.4,
+        "rainfallMm": 24,
+        "rainyDays": 4.9,
+        "windKmh": 12.5,
+        "sunnyDays": 30.5
+      },
+      {
+        "month": 4,
+        "tempDayC": 22.9,
+        "tempNightC": 16.6,
+        "sunshineHoursPerDay": 11.9,
+        "rainfallMm": 24,
+        "rainyDays": 5.8,
+        "windKmh": 11,
+        "sunnyDays": 29.8
+      },
+      {
+        "month": 5,
+        "tempDayC": 24.6,
+        "tempNightC": 17.9,
+        "sunshineHoursPerDay": 12.9,
+        "rainfallMm": 10,
+        "rainyDays": 3.4,
+        "windKmh": 11.1,
+        "sunnyDays": 31
+      },
+      {
+        "month": 6,
+        "tempDayC": 25.8,
+        "tempNightC": 19.5,
+        "sunshineHoursPerDay": 13.3,
+        "rainfallMm": 7,
+        "rainyDays": 1.9,
+        "windKmh": 10.9,
+        "sunnyDays": 29.8
+      },
+      {
+        "month": 7,
+        "tempDayC": 29.6,
+        "tempNightC": 22.1,
+        "sunshineHoursPerDay": 12.8,
+        "rainfallMm": 1,
+        "rainyDays": 0.4,
+        "windKmh": 12.8,
+        "sunnyDays": 31
+      },
+      {
+        "month": 8,
+        "tempDayC": 30.6,
+        "tempNightC": 23.4,
+        "sunshineHoursPerDay": 12,
+        "rainfallMm": 1,
+        "rainyDays": 0.3,
+        "windKmh": 11.8,
+        "sunnyDays": 30.8
+      },
+      {
+        "month": 9,
+        "tempDayC": 28,
+        "tempNightC": 21.6,
+        "sunshineHoursPerDay": 11.5,
+        "rainfallMm": 11,
+        "rainyDays": 2.2,
+        "windKmh": 9.9,
+        "sunnyDays": 29.5
+      },
+      {
+        "month": 10,
+        "tempDayC": 27.1,
+        "tempNightC": 20.9,
+        "sunshineHoursPerDay": 10.6,
+        "rainfallMm": 22,
+        "rainyDays": 4.5,
+        "windKmh": 9.7,
+        "sunnyDays": 30.4
+      },
+      {
+        "month": 11,
+        "tempDayC": 24.7,
+        "tempNightC": 18.7,
+        "sunshineHoursPerDay": 9.7,
+        "rainfallMm": 19,
+        "rainyDays": 3.7,
+        "windKmh": 11.8,
+        "sunnyDays": 28.6
+      },
+      {
+        "month": 12,
+        "tempDayC": 22.5,
+        "tempNightC": 16.6,
+        "sunshineHoursPerDay": 9.6,
+        "rainfallMm": 14,
+        "rainyDays": 2.3,
+        "windKmh": 13.5,
+        "sunnyDays": 29.9
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 27.803162,
+      "lon": -15.590576,
+      "elevationM": 30
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.7606&longitude=-15.586&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-12-01",
+      "status": "verified"
+    }
   }
 }

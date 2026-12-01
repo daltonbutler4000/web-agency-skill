@@ -775,5 +775,142 @@
     "credit": "Berkaysnklf, Jens Steckert, Miguel303xm, Koppchen & User:Piotrus",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puerto_de_la_Cruz_Collage.jpg"
+  },
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 20.7,
+        "tempNightC": 14.6,
+        "sunshineHoursPerDay": 9.4,
+        "rainfallMm": 46,
+        "rainyDays": 8.4,
+        "windKmh": 9.3,
+        "sunnyDays": 29.7
+      },
+      {
+        "month": 2,
+        "tempDayC": 20.8,
+        "tempNightC": 14.5,
+        "sunshineHoursPerDay": 10.2,
+        "rainfallMm": 76,
+        "rainyDays": 9.2,
+        "windKmh": 9.9,
+        "sunnyDays": 27.4
+      },
+      {
+        "month": 3,
+        "tempDayC": 21.2,
+        "tempNightC": 14.8,
+        "sunshineHoursPerDay": 10.9,
+        "rainfallMm": 58,
+        "rainyDays": 10.1,
+        "windKmh": 9.7,
+        "sunnyDays": 30.3
+      },
+      {
+        "month": 4,
+        "tempDayC": 22.1,
+        "tempNightC": 15.9,
+        "sunshineHoursPerDay": 11.7,
+        "rainfallMm": 49,
+        "rainyDays": 9.1,
+        "windKmh": 8.8,
+        "sunnyDays": 29.5
+      },
+      {
+        "month": 5,
+        "tempDayC": 23.2,
+        "tempNightC": 17,
+        "sunshineHoursPerDay": 12.3,
+        "rainfallMm": 40,
+        "rainyDays": 9.6,
+        "windKmh": 8.8,
+        "sunnyDays": 30
+      },
+      {
+        "month": 6,
+        "tempDayC": 24.7,
+        "tempNightC": 18.7,
+        "sunshineHoursPerDay": 12.8,
+        "rainfallMm": 28,
+        "rainyDays": 8.2,
+        "windKmh": 8.4,
+        "sunnyDays": 29.4
+      },
+      {
+        "month": 7,
+        "tempDayC": 27.6,
+        "tempNightC": 20.8,
+        "sunshineHoursPerDay": 12.6,
+        "rainfallMm": 7,
+        "rainyDays": 2.4,
+        "windKmh": 8.4,
+        "sunnyDays": 30.9
+      },
+      {
+        "month": 8,
+        "tempDayC": 29,
+        "tempNightC": 22,
+        "sunshineHoursPerDay": 11.9,
+        "rainfallMm": 14,
+        "rainyDays": 2.7,
+        "windKmh": 8.5,
+        "sunnyDays": 30.3
+      },
+      {
+        "month": 9,
+        "tempDayC": 27.2,
+        "tempNightC": 21,
+        "sunshineHoursPerDay": 11.2,
+        "rainfallMm": 44,
+        "rainyDays": 6.5,
+        "windKmh": 8.4,
+        "sunnyDays": 28.5
+      },
+      {
+        "month": 10,
+        "tempDayC": 26.5,
+        "tempNightC": 20.3,
+        "sunshineHoursPerDay": 10.2,
+        "rainfallMm": 55,
+        "rainyDays": 11.4,
+        "windKmh": 7.3,
+        "sunnyDays": 29
+      },
+      {
+        "month": 11,
+        "tempDayC": 23.9,
+        "tempNightC": 18,
+        "sunshineHoursPerDay": 9.3,
+        "rainfallMm": 55,
+        "rainyDays": 9.7,
+        "windKmh": 8.4,
+        "sunnyDays": 27.7
+      },
+      {
+        "month": 12,
+        "tempDayC": 22.1,
+        "tempNightC": 15.9,
+        "sunshineHoursPerDay": 9.3,
+        "rainfallMm": 47,
+        "rainyDays": 7.4,
+        "windKmh": 8.3,
+        "sunnyDays": 29.1
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 28.435852,
+      "lon": -16.465912,
+      "elevationM": 42
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.414&longitude=-16.549&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-12-01",
+      "status": "verified"
+    }
   }
 }

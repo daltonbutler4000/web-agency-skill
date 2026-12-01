@@ -690,5 +690,142 @@
     "credit": "Bernard Gagnon",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medieval_City_of_Rhodes_03.jpg"
+  },
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 14.8,
+        "tempNightC": 10.6,
+        "sunshineHoursPerDay": 8,
+        "rainfallMm": 120,
+        "rainyDays": 13.6,
+        "windKmh": 17.8,
+        "sunnyDays": 25.8
+      },
+      {
+        "month": 2,
+        "tempDayC": 15.7,
+        "tempNightC": 11.1,
+        "sunshineHoursPerDay": 8.9,
+        "rainfallMm": 76,
+        "rainyDays": 9,
+        "windKmh": 17.7,
+        "sunnyDays": 24.5
+      },
+      {
+        "month": 3,
+        "tempDayC": 17,
+        "tempNightC": 12.1,
+        "sunshineHoursPerDay": 10.1,
+        "rainfallMm": 69,
+        "rainyDays": 8.4,
+        "windKmh": 17.5,
+        "sunnyDays": 26.8
+      },
+      {
+        "month": 4,
+        "tempDayC": 20.6,
+        "tempNightC": 14.6,
+        "sunshineHoursPerDay": 11.4,
+        "rainfallMm": 23,
+        "rainyDays": 5.2,
+        "windKmh": 16.4,
+        "sunnyDays": 28.4
+      },
+      {
+        "month": 5,
+        "tempDayC": 24.9,
+        "tempNightC": 18.2,
+        "sunshineHoursPerDay": 13,
+        "rainfallMm": 18,
+        "rainyDays": 3.7,
+        "windKmh": 15.6,
+        "sunnyDays": 30.2
+      },
+      {
+        "month": 6,
+        "tempDayC": 29.1,
+        "tempNightC": 22.2,
+        "sunshineHoursPerDay": 13.9,
+        "rainfallMm": 5,
+        "rainyDays": 1.2,
+        "windKmh": 16.8,
+        "sunnyDays": 29.8
+      },
+      {
+        "month": 7,
+        "tempDayC": 32.8,
+        "tempNightC": 25.1,
+        "sunshineHoursPerDay": 13.8,
+        "rainfallMm": 3,
+        "rainyDays": 0.4,
+        "windKmh": 16.8,
+        "sunnyDays": 31
+      },
+      {
+        "month": 8,
+        "tempDayC": 32.4,
+        "tempNightC": 25.6,
+        "sunshineHoursPerDay": 12.8,
+        "rainfallMm": 1,
+        "rainyDays": 0.2,
+        "windKmh": 16.8,
+        "sunnyDays": 31
+      },
+      {
+        "month": 9,
+        "tempDayC": 29.7,
+        "tempNightC": 23.6,
+        "sunshineHoursPerDay": 11.8,
+        "rainfallMm": 19,
+        "rainyDays": 1.5,
+        "windKmh": 16.8,
+        "sunnyDays": 29.9
+      },
+      {
+        "month": 10,
+        "tempDayC": 25.5,
+        "tempNightC": 20.1,
+        "sunshineHoursPerDay": 10.2,
+        "rainfallMm": 30,
+        "rainyDays": 3.4,
+        "windKmh": 14.1,
+        "sunnyDays": 29.5
+      },
+      {
+        "month": 11,
+        "tempDayC": 21,
+        "tempNightC": 16,
+        "sunshineHoursPerDay": 8.9,
+        "rainfallMm": 75,
+        "rainyDays": 7.4,
+        "windKmh": 13.5,
+        "sunnyDays": 27.4
+      },
+      {
+        "month": 12,
+        "tempDayC": 16.9,
+        "tempNightC": 12.6,
+        "sunshineHoursPerDay": 8.3,
+        "rainfallMm": 85,
+        "rainyDays": 9.8,
+        "windKmh": 14.6,
+        "sunnyDays": 28
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 36.379612,
+      "lon": 28.161669,
+      "elevationM": 26
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.441&longitude=28.2225&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-12-01",
+      "status": "verified"
+    }
   }
 }

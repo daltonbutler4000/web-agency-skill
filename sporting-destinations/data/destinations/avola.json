@@ -14,7 +14,8 @@
         "sunshineHoursPerDay": 8.5,
         "rainfallMm": 40,
         "rainyDays": 6.2,
-        "windKmh": 11.8
+        "windKmh": 11.8,
+        "sunnyDays": 27.8
       },
       {
         "month": 2,
@@ -23,7 +24,8 @@
         "sunshineHoursPerDay": 9,
         "rainfallMm": 75,
         "rainyDays": 6.6,
-        "windKmh": 11.8
+        "windKmh": 11.8,
+        "sunnyDays": 24.6
       },
       {
         "month": 3,
@@ -32,7 +34,8 @@
         "sunshineHoursPerDay": 10.3,
         "rainfallMm": 59,
         "rainyDays": 7.6,
-        "windKmh": 12
+        "windKmh": 12,
+        "sunnyDays": 27.5
       },
       {
         "month": 4,
@@ -41,7 +44,8 @@
         "sunshineHoursPerDay": 10.8,
         "rainfallMm": 20,
         "rainyDays": 5.1,
-        "windKmh": 11.8
+        "windKmh": 11.8,
+        "sunnyDays": 26.9
       },
       {
         "month": 5,
@@ -50,7 +54,8 @@
         "sunshineHoursPerDay": 12.4,
         "rainfallMm": 26,
         "rainyDays": 5.4,
-        "windKmh": 10.1
+        "windKmh": 10.1,
+        "sunnyDays": 28.6
       },
       {
         "month": 6,
@@ -59,7 +64,8 @@
         "sunshineHoursPerDay": 13.6,
         "rainfallMm": 16,
         "rainyDays": 2.9,
-        "windKmh": 8.8
+        "windKmh": 8.8,
+        "sunnyDays": 29.6
       },
       {
         "month": 7,
@@ -68,7 +74,8 @@
         "sunshineHoursPerDay": 13.9,
         "rainfallMm": 8,
         "rainyDays": 1.8,
-        "windKmh": 8.4
+        "windKmh": 8.4,
+        "sunnyDays": 31
       },
       {
         "month": 8,
@@ -77,7 +84,8 @@
         "sunshineHoursPerDay": 12.6,
         "rainfallMm": 17,
         "rainyDays": 4.7,
-        "windKmh": 8.2
+        "windKmh": 8.2,
+        "sunnyDays": 30.9
       },
       {
         "month": 9,
@@ -86,7 +94,8 @@
         "sunshineHoursPerDay": 11,
         "rainfallMm": 53,
         "rainyDays": 8.2,
-        "windKmh": 9.4
+        "windKmh": 9.4,
+        "sunnyDays": 28
       },
       {
         "month": 10,
@@ -95,7 +104,8 @@
         "sunshineHoursPerDay": 9.5,
         "rainfallMm": 110,
         "rainyDays": 9.2,
-        "windKmh": 9.5
+        "windKmh": 9.5,
+        "sunnyDays": 27.9
       },
       {
         "month": 11,
@@ -104,7 +114,8 @@
         "sunshineHoursPerDay": 8.1,
         "rainfallMm": 92,
         "rainyDays": 10.4,
-        "windKmh": 10.7
+        "windKmh": 10.7,
+        "sunnyDays": 24.7
       },
       {
         "month": 12,
@@ -113,7 +124,8 @@
         "sunshineHoursPerDay": 8.1,
         "rainfallMm": 36,
         "rainyDays": 7.2,
-        "windKmh": 11.2
+        "windKmh": 11.2,
+        "sunnyDays": 27
       }
     ],
     "period": "2015–2024",
@@ -124,9 +136,9 @@
     },
     "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
     "source": {
-      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.909&longitude=15.135&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean&timezone=auto",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.909&longitude=15.135&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto",
       "label": "Open-Meteo Historical Weather API",
-      "verified": "2026-11-30",
+      "verified": "2026-12-01",
       "status": "verified"
     }
   },

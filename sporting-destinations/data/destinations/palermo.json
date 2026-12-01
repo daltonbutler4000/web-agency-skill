@@ -1211,5 +1211,142 @@
       "summerC": 27,
       "source": "https://www.weather2travel.com/sicily/palermo/climate/?Units=0"
     }
+  },
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 14.4,
+        "tempNightC": 8.6,
+        "sunshineHoursPerDay": 8,
+        "rainfallMm": 83,
+        "rainyDays": 11.8,
+        "windKmh": 11,
+        "sunnyDays": 26.3
+      },
+      {
+        "month": 2,
+        "tempDayC": 15.1,
+        "tempNightC": 8.7,
+        "sunshineHoursPerDay": 8.8,
+        "rainfallMm": 83,
+        "rainyDays": 9.3,
+        "windKmh": 10.4,
+        "sunnyDays": 24.2
+      },
+      {
+        "month": 3,
+        "tempDayC": 16.4,
+        "tempNightC": 9.7,
+        "sunshineHoursPerDay": 9.9,
+        "rainfallMm": 94,
+        "rainyDays": 12.2,
+        "windKmh": 10.3,
+        "sunnyDays": 26.6
+      },
+      {
+        "month": 4,
+        "tempDayC": 18.9,
+        "tempNightC": 11.7,
+        "sunshineHoursPerDay": 10.7,
+        "rainfallMm": 38,
+        "rainyDays": 7.1,
+        "windKmh": 8.9,
+        "sunnyDays": 26.1
+      },
+      {
+        "month": 5,
+        "tempDayC": 22.4,
+        "tempNightC": 15,
+        "sunshineHoursPerDay": 12.2,
+        "rainfallMm": 60,
+        "rainyDays": 8.1,
+        "windKmh": 7.7,
+        "sunnyDays": 27.8
+      },
+      {
+        "month": 6,
+        "tempDayC": 27.1,
+        "tempNightC": 19.7,
+        "sunshineHoursPerDay": 13.3,
+        "rainfallMm": 20,
+        "rainyDays": 3.7,
+        "windKmh": 7.1,
+        "sunnyDays": 29
+      },
+      {
+        "month": 7,
+        "tempDayC": 30.5,
+        "tempNightC": 22.7,
+        "sunshineHoursPerDay": 13.8,
+        "rainfallMm": 9,
+        "rainyDays": 2.3,
+        "windKmh": 7.2,
+        "sunnyDays": 31
+      },
+      {
+        "month": 8,
+        "tempDayC": 30.5,
+        "tempNightC": 23.2,
+        "sunshineHoursPerDay": 12.6,
+        "rainfallMm": 28,
+        "rainyDays": 4.9,
+        "windKmh": 7,
+        "sunnyDays": 30.6
+      },
+      {
+        "month": 9,
+        "tempDayC": 27.3,
+        "tempNightC": 20.7,
+        "sunshineHoursPerDay": 11,
+        "rainfallMm": 66,
+        "rainyDays": 10.4,
+        "windKmh": 7.6,
+        "sunnyDays": 28.3
+      },
+      {
+        "month": 10,
+        "tempDayC": 23.7,
+        "tempNightC": 17.2,
+        "sunshineHoursPerDay": 9.4,
+        "rainfallMm": 96,
+        "rainyDays": 11.1,
+        "windKmh": 7.9,
+        "sunnyDays": 28.3
+      },
+      {
+        "month": 11,
+        "tempDayC": 19.5,
+        "tempNightC": 13.6,
+        "sunshineHoursPerDay": 8.1,
+        "rainfallMm": 112,
+        "rainyDays": 13.3,
+        "windKmh": 9.2,
+        "sunnyDays": 25.3
+      },
+      {
+        "month": 12,
+        "tempDayC": 16.1,
+        "tempNightC": 10.6,
+        "sunshineHoursPerDay": 7.7,
+        "rainfallMm": 84,
+        "rainyDays": 10.3,
+        "windKmh": 10.2,
+        "sunnyDays": 27.1
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 38.13708,
+      "lon": 13.342318,
+      "elevationM": 32
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.1157&longitude=13.3615&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-12-01",
+      "status": "verified"
+    }
   }
 }

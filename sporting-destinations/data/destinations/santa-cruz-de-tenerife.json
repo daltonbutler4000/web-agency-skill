@@ -942,5 +942,142 @@
     "credit": "Photograph by Mike Peel (www.mikepeel.net).",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:At_Palmetum_de_Santa_Cruz_de_Tenerife_2022_028.jpg"
+  },
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 20.4,
+        "tempNightC": 15.1,
+        "sunshineHoursPerDay": 9.5,
+        "rainfallMm": 26,
+        "rainyDays": 6,
+        "windKmh": 13,
+        "sunnyDays": 29.8
+      },
+      {
+        "month": 2,
+        "tempDayC": 20.4,
+        "tempNightC": 14.7,
+        "sunshineHoursPerDay": 10.3,
+        "rainfallMm": 39,
+        "rainyDays": 8.4,
+        "windKmh": 13.7,
+        "sunnyDays": 27.6
+      },
+      {
+        "month": 3,
+        "tempDayC": 20.7,
+        "tempNightC": 15.1,
+        "sunshineHoursPerDay": 11,
+        "rainfallMm": 26,
+        "rainyDays": 7.4,
+        "windKmh": 13.7,
+        "sunnyDays": 30.6
+      },
+      {
+        "month": 4,
+        "tempDayC": 21.9,
+        "tempNightC": 16,
+        "sunshineHoursPerDay": 11.7,
+        "rainfallMm": 21,
+        "rainyDays": 6.3,
+        "windKmh": 12.6,
+        "sunnyDays": 29.8
+      },
+      {
+        "month": 5,
+        "tempDayC": 22.8,
+        "tempNightC": 17.3,
+        "sunshineHoursPerDay": 12.4,
+        "rainfallMm": 14,
+        "rainyDays": 4.9,
+        "windKmh": 13.8,
+        "sunnyDays": 30.9
+      },
+      {
+        "month": 6,
+        "tempDayC": 24.2,
+        "tempNightC": 18.9,
+        "sunshineHoursPerDay": 12.9,
+        "rainfallMm": 16,
+        "rainyDays": 5.3,
+        "windKmh": 13.5,
+        "sunnyDays": 29.8
+      },
+      {
+        "month": 7,
+        "tempDayC": 25.4,
+        "tempNightC": 20.1,
+        "sunshineHoursPerDay": 12.4,
+        "rainfallMm": 8,
+        "rainyDays": 2.3,
+        "windKmh": 15,
+        "sunnyDays": 30.8
+      },
+      {
+        "month": 8,
+        "tempDayC": 26.6,
+        "tempNightC": 21,
+        "sunshineHoursPerDay": 11.8,
+        "rainfallMm": 12,
+        "rainyDays": 3,
+        "windKmh": 13.4,
+        "sunnyDays": 30.4
+      },
+      {
+        "month": 9,
+        "tempDayC": 26.3,
+        "tempNightC": 20.9,
+        "sunshineHoursPerDay": 11.3,
+        "rainfallMm": 27,
+        "rainyDays": 5,
+        "windKmh": 12.1,
+        "sunnyDays": 28.9
+      },
+      {
+        "month": 10,
+        "tempDayC": 25.9,
+        "tempNightC": 20,
+        "sunshineHoursPerDay": 10.3,
+        "rainfallMm": 29,
+        "rainyDays": 7.2,
+        "windKmh": 10.4,
+        "sunnyDays": 29.9
+      },
+      {
+        "month": 11,
+        "tempDayC": 23.5,
+        "tempNightC": 18.1,
+        "sunshineHoursPerDay": 9.4,
+        "rainfallMm": 33,
+        "rainyDays": 8.5,
+        "windKmh": 11.4,
+        "sunnyDays": 28.2
+      },
+      {
+        "month": 12,
+        "tempDayC": 21.7,
+        "tempNightC": 16.3,
+        "sunshineHoursPerDay": 9.4,
+        "rainfallMm": 25,
+        "rainyDays": 6.2,
+        "windKmh": 11.8,
+        "sunnyDays": 29.6
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 28.50615,
+      "lon": -16.279877,
+      "elevationM": 17
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.4636&longitude=-16.2518&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-12-01",
+      "status": "verified"
+    }
   }
 }

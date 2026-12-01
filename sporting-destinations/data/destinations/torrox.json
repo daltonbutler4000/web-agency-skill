@@ -635,5 +635,142 @@
     "minutes": 45,
     "cityLife": 9,
     "note": "Approximate driving time, an editorial estimate, not a sourced figure. Málaga is not in this comparison; its city life is taken as 9/10."
+  },
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 16.6,
+        "tempNightC": 9.8,
+        "sunshineHoursPerDay": 8.4,
+        "rainfallMm": 37,
+        "rainyDays": 5.2,
+        "windKmh": 9.3,
+        "sunnyDays": 28
+      },
+      {
+        "month": 2,
+        "tempDayC": 17.4,
+        "tempNightC": 10.6,
+        "sunshineHoursPerDay": 9.6,
+        "rainfallMm": 35,
+        "rainyDays": 4.7,
+        "windKmh": 10.5,
+        "sunnyDays": 25.8
+      },
+      {
+        "month": 3,
+        "tempDayC": 19,
+        "tempNightC": 11.8,
+        "sunshineHoursPerDay": 9.9,
+        "rainfallMm": 102,
+        "rainyDays": 9.6,
+        "windKmh": 9.8,
+        "sunnyDays": 26.6
+      },
+      {
+        "month": 4,
+        "tempDayC": 20.4,
+        "tempNightC": 13.6,
+        "sunshineHoursPerDay": 11.2,
+        "rainfallMm": 49,
+        "rainyDays": 6.1,
+        "windKmh": 8.8,
+        "sunnyDays": 27.2
+      },
+      {
+        "month": 5,
+        "tempDayC": 24,
+        "tempNightC": 16.8,
+        "sunshineHoursPerDay": 12.6,
+        "rainfallMm": 25,
+        "rainyDays": 3.8,
+        "windKmh": 8,
+        "sunnyDays": 29.5
+      },
+      {
+        "month": 6,
+        "tempDayC": 27.6,
+        "tempNightC": 20.6,
+        "sunshineHoursPerDay": 13.6,
+        "rainfallMm": 7,
+        "rainyDays": 1.5,
+        "windKmh": 7.9,
+        "sunnyDays": 29.6
+      },
+      {
+        "month": 7,
+        "tempDayC": 31.2,
+        "tempNightC": 23.8,
+        "sunshineHoursPerDay": 13.3,
+        "rainfallMm": 1,
+        "rainyDays": 0.1,
+        "windKmh": 6.9,
+        "sunnyDays": 31
+      },
+      {
+        "month": 8,
+        "tempDayC": 31,
+        "tempNightC": 24.1,
+        "sunshineHoursPerDay": 12.6,
+        "rainfallMm": 5,
+        "rainyDays": 0.9,
+        "windKmh": 7.1,
+        "sunnyDays": 30.7
+      },
+      {
+        "month": 9,
+        "tempDayC": 27.8,
+        "tempNightC": 21.1,
+        "sunshineHoursPerDay": 11.3,
+        "rainfallMm": 30,
+        "rainyDays": 3.6,
+        "windKmh": 7.4,
+        "sunnyDays": 28.9
+      },
+      {
+        "month": 10,
+        "tempDayC": 24.1,
+        "tempNightC": 17.5,
+        "sunshineHoursPerDay": 9.6,
+        "rainfallMm": 51,
+        "rainyDays": 5.9,
+        "windKmh": 7,
+        "sunnyDays": 28.1
+      },
+      {
+        "month": 11,
+        "tempDayC": 20.2,
+        "tempNightC": 13.4,
+        "sunshineHoursPerDay": 8.9,
+        "rainfallMm": 58,
+        "rainyDays": 5.3,
+        "windKmh": 9.1,
+        "sunnyDays": 26.3
+      },
+      {
+        "month": 12,
+        "tempDayC": 18,
+        "tempNightC": 11.4,
+        "sunshineHoursPerDay": 8.3,
+        "rainfallMm": 54,
+        "rainyDays": 4.5,
+        "windKmh": 8.6,
+        "sunnyDays": 27.8
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 36.801403,
+      "lon": -4.0210266,
+      "elevationM": 18
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.729&longitude=-3.953&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-12-01",
+      "status": "verified"
+    }
   }
 }

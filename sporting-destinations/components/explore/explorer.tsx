@@ -36,7 +36,7 @@ const SORTS: { key: SortKey; label: string }[] = [
   { key: "shops", label: "Sports shops found" },
   { key: "rentals", label: "Bike hire shops found" },
   { key: "cafes", label: "Cycling cafés found" },
-  { key: "sun", label: "Sunshine per year" },
+  { key: "sun", label: "Dry days per year" },
   { key: "name", label: "Name" },
 ];
 /** Keys where a smaller number is better, so "best first" means ascending. */
@@ -67,7 +67,7 @@ function sortValue(r: Ranked, k: SortKey, month: number): number | string | null
     case "shops": return r.places.shops;
     case "rentals": return r.places.rentals;
     case "cafes": return r.places.cafes;
-    case "sun": return r.sun?.hours ?? null;
+    case "sun": return r.sun?.dryDays ?? null;
     case "name": return r.d.name;
     default: return r.scores[k];
   }

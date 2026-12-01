@@ -245,12 +245,14 @@ export function placeCounts(d: Destination) {
 
 const DAYS_IN_MONTH = [31, 28.25, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 /** Yearly sunshine: sunny days where the data has them, and total hours. Null without climate data. */
-export function sunshinePerYear(d: Destination): { sunnyDays: number | null; hours: number } | null {
+export function sunshinePerYear(d: Destination): { sunnyDays: number | null; hours: number; dryDays: number } | null {
   const m = d.climate?.monthly;
   if (!m || m.length !== 12) return null;
   const hours = Math.round(m.reduce((s, x, i) => s + x.sunshineHoursPerDay * DAYS_IN_MONTH[i], 0));
   const sunnyDays = m.every((x) => x.sunnyDays != null) ? Math.round(m.reduce((s, x) => s + x.sunnyDays!, 0)) : null;
-  return { sunnyDays, hours };
+  // Days with under 1 mm of rain. Rainfall is modelled far more reliably than sunshine, which reads high.
+  const dryDays = Math.round(365 - m.reduce((s, x) => s + x.rainyDays, 0));
+  return { sunnyDays, hours, dryDays };
 }
 
 export const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];

@@ -75,10 +75,10 @@ export function DestinationCard({ r, bench }: { r: Ranked; bench: Ranked | null 
           <ScoreBar label="Beach quality" value={scores.beaches} benchmark={b?.beaches} />
           <ScoreBar label="Affordability" value={r.affordability} benchmark={bench && !isBench ? bench.affordability : null} />
           <ScoreBar label="Year-round town life" value={scores.townLife} benchmark={b?.townLife} />
-          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 gap-y-1 text-xs" title="Days with sunshine for at least 60% of daylight, 2015–2024 average (modelled). Hours shown where day counts are not loaded yet.">
-            <span className="truncate text-muted-foreground">{r.sun?.sunnyDays != null || !r.sun ? "Sunny days a year" : "Sunshine a year"}</span>
-            <span className={cn("tnum font-medium", !r.sun && "font-normal text-muted-foreground")}>{!r.sun ? "no data" : r.sun.sunnyDays != null ? r.sun.sunnyDays : `${r.sun.hours.toLocaleString("en-GB")} h`}</span>
-            <div className="relative col-span-2 h-1 rounded-full bg-muted">{r.sun && <div className="absolute inset-y-0 left-0 rounded-full bg-[#e0a82e]" style={{ width: `${Math.min(100, r.sun.sunnyDays != null ? (r.sun.sunnyDays / 365) * 100 : (r.sun.hours / 4400) * 100)}%` }} />}</div>
+          <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 gap-y-1 text-xs" title="Days a year with less than 1 mm of rain, 2015–2024 average. Shown instead of sunny days because the modelled sunshine figures read too high to compare towns.">
+            <span className="truncate text-muted-foreground">Dry days a year</span>
+            <span className={cn("tnum font-medium", !r.sun && "font-normal text-muted-foreground")}>{r.sun ? r.sun.dryDays : "no data"}</span>
+            <div className="relative col-span-2 h-1 rounded-full bg-muted">{r.sun && <div className="absolute inset-y-0 left-0 rounded-full bg-[#e0a82e]" style={{ width: `${Math.max(0, Math.min(100, ((r.sun.dryDays - 250) / 115) * 100))}%` }} />}</div>
           </div>
         </div>
         {r.why.text && <p className="line-clamp-3 text-xs leading-relaxed text-muted-foreground">{r.why.text}</p>}

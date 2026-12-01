@@ -87,7 +87,7 @@ export function CompareView({ destinations: base }: { destinations: Destination[
         <ClimateChart title="Wind" subtitle="Average daily mean wind speed at 10 m, km/h" metric="windKmh" unit=" km/h" series={series} zeroBased />
         <div className="rounded-2xl border border-dashed border-[var(--hairline)] p-5 text-xs leading-relaxed text-muted-foreground">
           <p className="mb-2 font-medium text-foreground">About these figures <StatusBadge status="verified" className="ml-1" /></p>
-          Monthly means for 2015–2024 from the Open-Meteo Historical Weather API (ERA5 reanalysis), taken at each town&apos;s own coordinates, so the north and south of an island differ. It is modelled grid data (cells of roughly 10 km), not a weather-station record: steep coasts and valleys can be a degree or two off, and modelled sunshine hours tend to read higher than station records.
+          Monthly means for 2015–2024 from the Open-Meteo Historical Weather API (ERA5 reanalysis), taken at each town&apos;s own coordinates, so the north and south of an island differ. It is modelled grid data (cells of roughly 10 km), not a weather-station record: steep coasts and valleys can be a degree or two off. Modelled sunshine reads well above station records and under-states local cloud, so compare its shape through the year, not its totals; temperature and rainfall are more dependable.
         </div>
       </div>
 
