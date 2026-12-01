@@ -2,11 +2,12 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { ArrowDown, ArrowUp } from "lucide-react";
+import { ArrowDown, ArrowUp, Check, LineChart as LineIcon, Lock, Plus, Table2 } from "lucide-react";
+import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import type { Destination, MonthClimate } from "@/lib/types";
 import { MONTHS, MONTHS_LONG } from "@/lib/scoring";
 import { useWithClimate } from "@/lib/climate";
-import { BENCHMARK_ID, useStore } from "@/lib/store";
+import { BENCHMARK_ID, MAX_COMPARE, useStore } from "@/lib/store";
 import { cn } from "@/lib/utils";
 import { StatusBadge } from "@/components/source-badge";
 
@@ -29,7 +30,9 @@ type SortCol = "name" | "year" | number; // number = month index
 
 export function WeatherView({ destinations: base }: { destinations: Destination[] }) {
   const destinations = useWithClimate(base);
-  const { state, update } = useStore();
+  const { state, update, slotOf, toggleCompare, compareIds } = useStore();
+  const [view, setView] = useState<"table" | "chart">("table");
+  const [hover, setHover] = useState<string | null>(null);
   const [metric, setMetric] = useState<MetricKey>("tempDayC");
   const [regions, setRegions] = useState<string[]>([]);
   const [sort, setSort] = useState<SortCol>(state.month);
@@ -76,6 +79,13 @@ export function WeatherView({ destinations: base }: { destinations: Destination[
         </p>
       </section>
 
+      <div className="mb-3 inline-flex rounded-lg border bg-card p-0.5" role="group" aria-label="View">
+        {([["table", Table2, "Table"], ["chart", LineIcon, "Line graph"]] as const).map(([v, Icon, label]) => (
+          <button key={v} onClick={() => setView(v)} aria-pressed={view === v} className={cn("inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium", view === v ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground")}>
+            <Icon className="size-3.5" /> {label}
+          </button>
+        ))}
+      </div>
       <div className="mb-3 flex flex-wrap gap-1.5" role="group" aria-label="Measure">
         {METRICS.map((x) => (
           <button key={x.key} onClick={() => setMetric(x.key)} aria-pressed={metric === x.key} className={cn("rounded-full border px-3 py-1.5 text-xs font-medium transition-colors", metric === x.key ? "border-primary bg-primary text-primary-foreground" : "bg-card text-muted-foreground hover:text-foreground")}>
@@ -95,6 +105,10 @@ export function WeatherView({ destinations: base }: { destinations: Destination[
 
       {M.note && <p className="mb-3 flex flex-wrap items-center gap-2 text-xs text-muted-foreground"><StatusBadge status="estimate" /> {M.note}</p>}
 
+      {view === "chart" ? (
+        <WeatherChart rows={rows} metric={metric} unit={M.unit} digits={M.digits} label={M.label} hover={hover} setHover={setHover} slotOf={slotOf} toggleCompare={toggleCompare} full={compareIds.length >= MAX_COMPARE} />
+      ) : (
+        <>
       <div className="overflow-x-auto rounded-2xl border border-[var(--hairline)] bg-card">
         <table className="tnum w-full min-w-[980px] border-separate border-spacing-0 text-sm">
           <caption className="sr-only">{M.label} by month for each destination</caption>
@@ -156,9 +170,95 @@ export function WeatherView({ destinations: base }: { destinations: Destination[
         <span>One colour scale for the whole table. Units: {M.label.toLowerCase()} in{M.unit.trim() ? ` ${M.unit.trim()}` : " days per month"}.</span>
         {missing.length > 0 && <span>No weather stored yet for: {missing.map((d) => d.name).join(", ")}.</span>}
       </div>
+        </>
+      )}
       <p className="mt-4 max-w-3xl text-xs leading-relaxed text-muted-foreground">
         Source: Open-Meteo Historical Weather API (ERA5 reanalysis). These are modelled values for a grid square of roughly 10 km around each town, not weather-station readings, so steep coasts and valleys can be a degree or two off. Temperature and rainfall are the most dependable; sunshine is the least.
       </p>
+    </div>
+  );
+}
+
+const axis = { tick: { fill: "var(--muted-foreground)", fontSize: 11 }, axisLine: false, tickLine: false } as const;
+
+/** Every town as a faint line for context; Palma and the towns picked for comparison in their own colours. */
+function WeatherChart({ rows, metric, unit, digits, label, hover, setHover, slotOf, toggleCompare, full }: { rows: Destination[]; metric: MetricKey; unit: string; digits: number; label: string; hover: string | null; setHover: (id: string | null) => void; slotOf: (id: string) => number | null; toggleCompare: (id: string) => void; full: boolean }) {
+  const data = MONTHS.map((m, i) => ({ month: m, ...Object.fromEntries(rows.map((d) => [d.id, d.climate!.monthly[i][metric]])) }));
+  const picked = rows.filter((d) => slotOf(d.id) != null);
+  const rest = rows.filter((d) => slotOf(d.id) == null);
+  const name = (id: string) => rows.find((d) => d.id === id)?.name ?? id;
+  return (
+    <div>
+      <figure className="rounded-2xl border border-[var(--hairline)] bg-card p-4 sm:p-5">
+        <figcaption className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+          <h2 className="text-sm font-semibold">{label} through the year</h2>
+          <span className="text-xs text-muted-foreground">{hover && slotOf(hover) == null ? `Pointing at: ${name(hover)}` : "Grey lines are every other town; point at one to name it, or pick towns below."}</span>
+        </figcaption>
+        <div className="mb-3 flex flex-wrap gap-x-4 gap-y-1 text-xs">
+          {picked.map((d) => (
+            <span key={d.id} className="inline-flex items-center gap-1.5"><span className="h-0.5 w-3.5 rounded-full" style={{ background: `var(--series-${slotOf(d.id)})` }} />{d.name}</span>
+          ))}
+        </div>
+        <div className="h-[420px]">
+          <ResponsiveContainer width="100%" height="100%">
+            <LineChart data={data} margin={{ top: 6, right: 12, bottom: 0, left: -14 }} onMouseLeave={() => setHover(null)}>
+              <CartesianGrid stroke="var(--hairline)" vertical={false} />
+              <XAxis dataKey="month" {...axis} interval={0} />
+              <YAxis {...axis} width={48} domain={["auto", "auto"]} />
+              <Tooltip
+                cursor={{ stroke: "var(--muted-foreground)", strokeDasharray: "3 3" }}
+                content={({ active, payload, label: month }) => {
+                  if (!active || !payload?.length) return null;
+                  const show = payload.filter((p) => slotOf(String(p.dataKey)) != null || p.dataKey === hover).sort((a, b) => Number(b.value) - Number(a.value));
+                  return (
+                    <div className="rounded-lg border bg-popover px-3 py-2 text-xs shadow-lg">
+                      <div className="mb-1 font-medium">{month}</div>
+                      {show.map((p) => {
+                        const slot = slotOf(String(p.dataKey));
+                        return (
+                          <div key={String(p.dataKey)} className="flex items-center gap-2">
+                            <span className="size-2 rounded-full" style={{ background: slot != null ? `var(--series-${slot})` : "var(--muted-foreground)" }} />
+                            <span className="text-muted-foreground">{name(String(p.dataKey))}</span>
+                            <span className="tnum ml-auto pl-3 font-medium">{Number(p.value).toFixed(Math.max(digits, 1))}{unit}</span>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  );
+                }}
+              />
+              {rest.map((d) => (
+                <Line key={d.id} type="monotone" dataKey={d.id} stroke={hover === d.id ? "var(--foreground)" : "var(--input)"} strokeWidth={hover === d.id ? 2 : 1} dot={false} activeDot={false} isAnimationActive={false} onMouseEnter={() => setHover(d.id)} />
+              ))}
+              {picked.map((d) => (
+                <Line key={d.id} type="monotone" dataKey={d.id} stroke={`var(--series-${slotOf(d.id)})`} strokeWidth={d.id === BENCHMARK_ID ? 3 : 2.5} dot={false} activeDot={{ r: 4, stroke: "var(--card)", strokeWidth: 2 }} isAnimationActive={false} />
+              ))}
+            </LineChart>
+          </ResponsiveContainer>
+        </div>
+      </figure>
+      <div className="mt-4 flex flex-wrap gap-1.5">
+        {rows.map((d) => {
+          const slot = slotOf(d.id);
+          const locked = d.id === BENCHMARK_ID;
+          return (
+            <button
+              key={d.id}
+              onClick={() => toggleCompare(d.id)}
+              onMouseEnter={() => setHover(d.id)}
+              onMouseLeave={() => setHover(null)}
+              disabled={locked || (full && slot == null)}
+              aria-pressed={slot != null}
+              className={cn("inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-medium transition-colors", slot != null ? "border-transparent text-white" : "text-muted-foreground hover:text-foreground disabled:opacity-40")}
+              style={slot != null ? { background: `var(--series-${slot})` } : undefined}
+            >
+              {locked ? <Lock className="size-3" /> : slot != null ? <Check className="size-3" /> : <Plus className="size-3" />}
+              {d.name}
+            </button>
+          );
+        })}
+      </div>
+      <p className="mt-2 text-xs text-muted-foreground">Pick up to {MAX_COMPARE - 1} towns to colour. They are the same selection as on the Compare page, and each keeps its colour everywhere.</p>
     </div>
   );
 }
