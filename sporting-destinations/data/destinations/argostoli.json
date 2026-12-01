@@ -704,5 +704,14 @@
       "summerC": 26.4,
       "source": "https://seatemperature.net/monthly/argostoli-sea-temperature-in-february-8195"
     }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/20140410_drapano163.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/20140410_drapano163.JPG/960px-20140410_drapano163.JPG",
+    "width": 3872,
+    "height": 2592,
+    "credit": "Jean Housen",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140410_drapano163.JPG"
   }
 }

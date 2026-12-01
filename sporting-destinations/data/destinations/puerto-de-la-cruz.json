@@ -766,5 +766,14 @@
     "minutes": 35,
     "cityLife": null,
     "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Puerto_de_la_Cruz_Collage.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/71/Puerto_de_la_Cruz_Collage.jpg",
+    "width": 531,
+    "height": 546,
+    "credit": "Berkaysnklf, Jens Steckert, Miguel303xm, Koppchen & User:Piotrus",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puerto_de_la_Cruz_Collage.jpg"
   }
 }

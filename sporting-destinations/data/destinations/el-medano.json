@@ -654,5 +654,14 @@
     "minutes": 45,
     "cityLife": null,
     "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/El_M%C3%A9dano_BW_3.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/El_M%C3%A9dano_BW_3.JPG/960px-El_M%C3%A9dano_BW_3.JPG",
+    "width": 3579,
+    "height": 2470,
+    "credit": "Berthold Werner",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_M%C3%A9dano_BW_3.JPG"
   }
 }

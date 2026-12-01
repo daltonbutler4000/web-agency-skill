@@ -476,5 +476,14 @@
       "summerC": 23,
       "source": "https://www.weather2travel.com/gran-canaria/climate"
     }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Panorama_of_Ag%C3%BCimes%2C_May_2018.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Panorama_of_Ag%C3%BCimes%2C_May_2018.jpg/960px-Panorama_of_Ag%C3%BCimes%2C_May_2018.jpg",
+    "width": 5085,
+    "height": 2631,
+    "credit": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_of_Ag%C3%BCimes,_May_2018.jpg"
   }
 }

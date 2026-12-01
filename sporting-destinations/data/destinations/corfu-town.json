@@ -779,5 +779,14 @@
       "summerC": 25.8,
       "source": "https://en.climate-data.org/europe/greece/corfu/corfu-714977/"
     }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Corfu_Montage_L.png",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Corfu_Montage_L.png/960px-Corfu_Montage_L.png",
+    "width": 1005,
+    "height": 1371,
+    "credit": "SilentResident (compilation, sources to attribute see above; if any of the sourc",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corfu_Montage_L.png"
   }
 }

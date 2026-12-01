@@ -933,5 +933,14 @@
       "summerC": 23,
       "source": "https://www.weather2travel.com/tenerife/santa-cruz-de-tenerife/climate/?Units=1"
     }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/At_Palmetum_de_Santa_Cruz_de_Tenerife_2022_028.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/At_Palmetum_de_Santa_Cruz_de_Tenerife_2022_028.jpg/960px-At_Palmetum_de_Santa_Cruz_de_Tenerife_2022_028.jpg",
+    "width": 6960,
+    "height": 4640,
+    "credit": "Photograph by Mike Peel (www.mikepeel.net).",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:At_Palmetum_de_Santa_Cruz_de_Tenerife_2022_028.jpg"
   }
 }

@@ -681,5 +681,14 @@
       "summerC": 27,
       "source": "https://www.weather2travel.com/climate-guides/greece/rhodes/"
     }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Medieval_City_of_Rhodes_03.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Medieval_City_of_Rhodes_03.jpg/960px-Medieval_City_of_Rhodes_03.jpg",
+    "width": 3456,
+    "height": 2215,
+    "credit": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medieval_City_of_Rhodes_03.jpg"
   }
 }

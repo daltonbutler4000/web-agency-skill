@@ -661,5 +661,14 @@
       "summerC": 23,
       "source": "https://www.weather2travel.com/tenerife/santa-cruz-de-tenerife/climate/?Units=1"
     }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Collage_San_Crist%C3%B3bal_de_La_Laguna.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Collage_San_Crist%C3%B3bal_de_La_Laguna.jpg",
+    "width": 404,
+    "height": 404,
+    "credit": "La_Laguna.jpg: Jens Steckert La_Laguna_BW_1.JPG: Berthold Werner UniversityLaLag",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collage_San_Crist%C3%B3bal_de_La_Laguna.jpg"
   }
 }

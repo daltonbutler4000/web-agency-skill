@@ -695,5 +695,14 @@
       "summerC": 27,
       "source": "https://seatemperature.info/kalamata-water-temperature.html"
     }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Kalamata%2C_Peloponnese%2C_Greece.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Kalamata%2C_Peloponnese%2C_Greece.jpg",
+    "width": 560,
+    "height": 365,
+    "credit": "Pfloros at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalamata,_Peloponnese,_Greece.jpg"
   }
 }

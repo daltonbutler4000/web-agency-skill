@@ -528,5 +528,14 @@
       "summerC": 23,
       "source": "https://en.tripmydream.com/spain/santa-cruz-de-tenerife/sea-temperature"
     }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Villa_de_La_Orotava_panorama.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/02/Villa_de_La_Orotava_panorama.jpg",
+    "width": 721,
+    "height": 1000,
+    "credit": "JosuHdez",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_de_La_Orotava_panorama.jpg"
   }
 }

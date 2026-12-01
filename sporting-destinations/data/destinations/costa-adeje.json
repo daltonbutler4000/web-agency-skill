@@ -933,5 +933,14 @@
     "minutes": 60,
     "cityLife": null,
     "note": "Approximate driving time, an editorial estimate, not a sourced figure."
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Costa_Adeje._Vista.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Costa_Adeje._Vista.jpg/960px-Costa_Adeje._Vista.jpg",
+    "width": 1024,
+    "height": 683,
+    "credit": "Javier Lastras",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costa_Adeje._Vista.jpg"
   }
 }

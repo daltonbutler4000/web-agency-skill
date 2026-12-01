@@ -364,5 +364,14 @@
       "summerC": 23,
       "source": "https://www.weather2travel.com/gran-canaria/climate"
     }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Santa_Brigida_General_View.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Santa_Brigida_General_View.JPG/960px-Santa_Brigida_General_View.JPG",
+    "width": 1280,
+    "height": 960,
+    "credit": "Marianne Perdomo",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Brigida_General_View.JPG"
   }
 }

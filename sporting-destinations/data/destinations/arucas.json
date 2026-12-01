@@ -463,5 +463,14 @@
       "summerC": 23,
       "source": "https://www.weather2travel.com/gran-canaria/climate"
     }
+  },
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Panor%C3%A1mica_de_Arucas.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Panor%C3%A1mica_de_Arucas.jpg/960px-Panor%C3%A1mica_de_Arucas.jpg",
+    "width": 3024,
+    "height": 1056,
+    "credit": "Bheatcoker",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Arucas.jpg"
   }
 }
