@@ -9,7 +9,3 @@ git clone https://github.com/<you>/web-agency-skill && bash web-agency-skill/ins
 
 Contents: `web-agency/` (the skill: process, default stack, motion technique selection, specialist routing), `vendor/visual-direction-research/` (unmodified MIT copy
 from superhero-tech/superhero-skills, see its SOURCE.md), `install.sh`.
-
-## Also in this repository
-
-`sporting-destinations/` — a personal Next.js app for comparing southern European sporting destinations. See [its README](sporting-destinations/README.md).
