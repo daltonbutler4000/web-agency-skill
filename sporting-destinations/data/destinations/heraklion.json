@@ -906,5 +906,142 @@
       "summerC": 27,
       "source": "https://www.seatemperatu.re/europe/crete/heraklion/month/august/"
     }
+  },
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 15.2,
+        "tempNightC": 8.6,
+        "sunshineHoursPerDay": 7.8,
+        "rainfallMm": 69,
+        "rainyDays": 12.2,
+        "windKmh": 14,
+        "sunnyDays": 26
+      },
+      {
+        "month": 2,
+        "tempDayC": 16.2,
+        "tempNightC": 8.9,
+        "sunshineHoursPerDay": 9,
+        "rainfallMm": 66,
+        "rainyDays": 9.7,
+        "windKmh": 13.4,
+        "sunnyDays": 24.7
+      },
+      {
+        "month": 3,
+        "tempDayC": 17.7,
+        "tempNightC": 9.6,
+        "sunshineHoursPerDay": 9.9,
+        "rainfallMm": 70,
+        "rainyDays": 9.7,
+        "windKmh": 12.5,
+        "sunnyDays": 28.1
+      },
+      {
+        "month": 4,
+        "tempDayC": 21.5,
+        "tempNightC": 12.3,
+        "sunshineHoursPerDay": 11.4,
+        "rainfallMm": 23,
+        "rainyDays": 4.3,
+        "windKmh": 11.4,
+        "sunnyDays": 28
+      },
+      {
+        "month": 5,
+        "tempDayC": 25.1,
+        "tempNightC": 15.8,
+        "sunshineHoursPerDay": 12.3,
+        "rainfallMm": 27,
+        "rainyDays": 5.5,
+        "windKmh": 9.9,
+        "sunnyDays": 29.1
+      },
+      {
+        "month": 6,
+        "tempDayC": 28.9,
+        "tempNightC": 20.1,
+        "sunshineHoursPerDay": 13.6,
+        "rainfallMm": 17,
+        "rainyDays": 2.6,
+        "windKmh": 10.5,
+        "sunnyDays": 29.9
+      },
+      {
+        "month": 7,
+        "tempDayC": 31,
+        "tempNightC": 23,
+        "sunshineHoursPerDay": 13.4,
+        "rainfallMm": 4,
+        "rainyDays": 1.5,
+        "windKmh": 12.9,
+        "sunnyDays": 31
+      },
+      {
+        "month": 8,
+        "tempDayC": 30.9,
+        "tempNightC": 23.1,
+        "sunshineHoursPerDay": 12.9,
+        "rainfallMm": 14,
+        "rainyDays": 1.9,
+        "windKmh": 12.2,
+        "sunnyDays": 31
+      },
+      {
+        "month": 9,
+        "tempDayC": 28.6,
+        "tempNightC": 20.5,
+        "sunshineHoursPerDay": 11.7,
+        "rainfallMm": 21,
+        "rainyDays": 4.7,
+        "windKmh": 10.9,
+        "sunnyDays": 29.7
+      },
+      {
+        "month": 10,
+        "tempDayC": 24.6,
+        "tempNightC": 17.1,
+        "sunshineHoursPerDay": 9.8,
+        "rainfallMm": 29,
+        "rainyDays": 5.3,
+        "windKmh": 10.3,
+        "sunnyDays": 29.1
+      },
+      {
+        "month": 11,
+        "tempDayC": 21.1,
+        "tempNightC": 13.8,
+        "sunshineHoursPerDay": 9.1,
+        "rainfallMm": 43,
+        "rainyDays": 7.9,
+        "windKmh": 11.6,
+        "sunnyDays": 28.3
+      },
+      {
+        "month": 12,
+        "tempDayC": 17,
+        "tempNightC": 10.5,
+        "sunshineHoursPerDay": 7.9,
+        "rainfallMm": 68,
+        "rainyDays": 10.8,
+        "windKmh": 12.9,
+        "sunnyDays": 26.7
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 35.32513,
+      "lon": 25.204603,
+      "elevationM": 17
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.3387&longitude=25.1442&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-12-01",
+      "status": "verified"
+    }
   }
 }

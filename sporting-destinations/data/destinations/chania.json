@@ -922,5 +922,142 @@
       "summerC": 25.2,
       "source": "https://en.climate-data.org/europe/greece/chania/chania-716/"
     }
+  },
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 14.7,
+        "tempNightC": 9.8,
+        "sunshineHoursPerDay": 7.7,
+        "rainfallMm": 108,
+        "rainyDays": 12.8,
+        "windKmh": 15.2,
+        "sunnyDays": 25.4
+      },
+      {
+        "month": 2,
+        "tempDayC": 15.3,
+        "tempNightC": 10.3,
+        "sunshineHoursPerDay": 8.7,
+        "rainfallMm": 78,
+        "rainyDays": 10.4,
+        "windKmh": 15.5,
+        "sunnyDays": 23.2
+      },
+      {
+        "month": 3,
+        "tempDayC": 16.4,
+        "tempNightC": 11.3,
+        "sunshineHoursPerDay": 9.8,
+        "rainfallMm": 78,
+        "rainyDays": 10.4,
+        "windKmh": 15.8,
+        "sunnyDays": 27.5
+      },
+      {
+        "month": 4,
+        "tempDayC": 19.2,
+        "tempNightC": 13.3,
+        "sunshineHoursPerDay": 11.4,
+        "rainfallMm": 29,
+        "rainyDays": 4.4,
+        "windKmh": 14,
+        "sunnyDays": 27.9
+      },
+      {
+        "month": 5,
+        "tempDayC": 22.3,
+        "tempNightC": 16.8,
+        "sunshineHoursPerDay": 12.1,
+        "rainfallMm": 29,
+        "rainyDays": 5.4,
+        "windKmh": 13.7,
+        "sunnyDays": 28.6
+      },
+      {
+        "month": 6,
+        "tempDayC": 26.8,
+        "tempNightC": 21,
+        "sunshineHoursPerDay": 13.4,
+        "rainfallMm": 11,
+        "rainyDays": 2.5,
+        "windKmh": 12.3,
+        "sunnyDays": 29.9
+      },
+      {
+        "month": 7,
+        "tempDayC": 29.4,
+        "tempNightC": 23.6,
+        "sunshineHoursPerDay": 13.3,
+        "rainfallMm": 6,
+        "rainyDays": 1.6,
+        "windKmh": 10.8,
+        "sunnyDays": 31
+      },
+      {
+        "month": 8,
+        "tempDayC": 29.2,
+        "tempNightC": 24,
+        "sunshineHoursPerDay": 12.9,
+        "rainfallMm": 12,
+        "rainyDays": 2.4,
+        "windKmh": 11.4,
+        "sunnyDays": 31
+      },
+      {
+        "month": 9,
+        "tempDayC": 26.9,
+        "tempNightC": 21.5,
+        "sunshineHoursPerDay": 11.5,
+        "rainfallMm": 34,
+        "rainyDays": 5.6,
+        "windKmh": 11.8,
+        "sunnyDays": 29.6
+      },
+      {
+        "month": 10,
+        "tempDayC": 23.1,
+        "tempNightC": 18.3,
+        "sunshineHoursPerDay": 9.6,
+        "rainfallMm": 58,
+        "rainyDays": 7.1,
+        "windKmh": 11.4,
+        "sunnyDays": 28.5
+      },
+      {
+        "month": 11,
+        "tempDayC": 20.1,
+        "tempNightC": 15.3,
+        "sunshineHoursPerDay": 8.7,
+        "rainfallMm": 58,
+        "rainyDays": 8.8,
+        "windKmh": 12,
+        "sunnyDays": 26.8
+      },
+      {
+        "month": 12,
+        "tempDayC": 16.5,
+        "tempNightC": 11.8,
+        "sunshineHoursPerDay": 7.7,
+        "rainfallMm": 110,
+        "rainyDays": 12,
+        "windKmh": 13.3,
+        "sunnyDays": 25.7
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 35.536026,
+      "lon": 24.146341,
+      "elevationM": 10
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=35.5138&longitude=24.018&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-12-01",
+      "status": "verified"
+    }
   }
 }

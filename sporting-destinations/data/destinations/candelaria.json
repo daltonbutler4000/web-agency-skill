@@ -491,5 +491,142 @@
     "credit": "José Mesa",
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_de_Candelaria.jpg"
+  },
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 20.4,
+        "tempNightC": 14.6,
+        "sunshineHoursPerDay": 9.6,
+        "rainfallMm": 32,
+        "rainyDays": 8.1,
+        "windKmh": 10.6,
+        "sunnyDays": 29.9
+      },
+      {
+        "month": 2,
+        "tempDayC": 20.6,
+        "tempNightC": 14.6,
+        "sunshineHoursPerDay": 10.3,
+        "rainfallMm": 44,
+        "rainyDays": 7.5,
+        "windKmh": 12.1,
+        "sunnyDays": 27.8
+      },
+      {
+        "month": 3,
+        "tempDayC": 21.2,
+        "tempNightC": 15,
+        "sunshineHoursPerDay": 11.1,
+        "rainfallMm": 33,
+        "rainyDays": 7.5,
+        "windKmh": 11.7,
+        "sunnyDays": 30.6
+      },
+      {
+        "month": 4,
+        "tempDayC": 22.4,
+        "tempNightC": 16.1,
+        "sunshineHoursPerDay": 11.7,
+        "rainfallMm": 33,
+        "rainyDays": 8,
+        "windKmh": 10.8,
+        "sunnyDays": 29.7
+      },
+      {
+        "month": 5,
+        "tempDayC": 23.6,
+        "tempNightC": 17.3,
+        "sunshineHoursPerDay": 12.5,
+        "rainfallMm": 23,
+        "rainyDays": 5.9,
+        "windKmh": 12.1,
+        "sunnyDays": 30.5
+      },
+      {
+        "month": 6,
+        "tempDayC": 25.2,
+        "tempNightC": 19,
+        "sunshineHoursPerDay": 13,
+        "rainfallMm": 16,
+        "rainyDays": 5.1,
+        "windKmh": 12.7,
+        "sunnyDays": 29.5
+      },
+      {
+        "month": 7,
+        "tempDayC": 27.5,
+        "tempNightC": 20.6,
+        "sunshineHoursPerDay": 12.7,
+        "rainfallMm": 4,
+        "rainyDays": 1.1,
+        "windKmh": 15.4,
+        "sunnyDays": 30.9
+      },
+      {
+        "month": 8,
+        "tempDayC": 28.8,
+        "tempNightC": 21.7,
+        "sunshineHoursPerDay": 11.9,
+        "rainfallMm": 8,
+        "rainyDays": 1.7,
+        "windKmh": 13.3,
+        "sunnyDays": 30.4
+      },
+      {
+        "month": 9,
+        "tempDayC": 27.1,
+        "tempNightC": 21,
+        "sunshineHoursPerDay": 11.3,
+        "rainfallMm": 28,
+        "rainyDays": 5,
+        "windKmh": 11,
+        "sunnyDays": 28.5
+      },
+      {
+        "month": 10,
+        "tempDayC": 26.4,
+        "tempNightC": 20.2,
+        "sunshineHoursPerDay": 10.3,
+        "rainfallMm": 41,
+        "rainyDays": 8.7,
+        "windKmh": 8.5,
+        "sunnyDays": 29.1
+      },
+      {
+        "month": 11,
+        "tempDayC": 23.7,
+        "tempNightC": 17.9,
+        "sunshineHoursPerDay": 9.4,
+        "rainfallMm": 46,
+        "rainyDays": 9.8,
+        "windKmh": 9.1,
+        "sunnyDays": 28
+      },
+      {
+        "month": 12,
+        "tempDayC": 21.7,
+        "tempNightC": 15.8,
+        "sunshineHoursPerDay": 9.5,
+        "rainfallMm": 39,
+        "rainyDays": 8.5,
+        "windKmh": 8.6,
+        "sunnyDays": 29.3
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 28.435852,
+      "lon": -16.363647,
+      "elevationM": 48
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.354&longitude=-16.372&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-12-01",
+      "status": "verified"
+    }
   }
 }

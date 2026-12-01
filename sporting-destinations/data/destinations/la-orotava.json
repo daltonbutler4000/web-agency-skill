@@ -537,5 +537,142 @@
     "credit": "JosuHdez",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_de_La_Orotava_panorama.jpg"
+  },
+  "climate": {
+    "monthly": [
+      {
+        "month": 1,
+        "tempDayC": 18.7,
+        "tempNightC": 12.5,
+        "sunshineHoursPerDay": 9.5,
+        "rainfallMm": 45,
+        "rainyDays": 8.4,
+        "windKmh": 7.8,
+        "sunnyDays": 29.8
+      },
+      {
+        "month": 2,
+        "tempDayC": 18.7,
+        "tempNightC": 12.5,
+        "sunshineHoursPerDay": 10.2,
+        "rainfallMm": 70,
+        "rainyDays": 8.9,
+        "windKmh": 8.5,
+        "sunnyDays": 27.4
+      },
+      {
+        "month": 3,
+        "tempDayC": 19.1,
+        "tempNightC": 12.8,
+        "sunshineHoursPerDay": 11,
+        "rainfallMm": 56,
+        "rainyDays": 10,
+        "windKmh": 8.3,
+        "sunnyDays": 30.3
+      },
+      {
+        "month": 4,
+        "tempDayC": 20,
+        "tempNightC": 13.8,
+        "sunshineHoursPerDay": 11.7,
+        "rainfallMm": 47,
+        "rainyDays": 8.6,
+        "windKmh": 7.5,
+        "sunnyDays": 29.5
+      },
+      {
+        "month": 5,
+        "tempDayC": 21.1,
+        "tempNightC": 15,
+        "sunshineHoursPerDay": 12.3,
+        "rainfallMm": 39,
+        "rainyDays": 9.2,
+        "windKmh": 7.6,
+        "sunnyDays": 30
+      },
+      {
+        "month": 6,
+        "tempDayC": 22.7,
+        "tempNightC": 16.7,
+        "sunshineHoursPerDay": 12.8,
+        "rainfallMm": 27,
+        "rainyDays": 7.9,
+        "windKmh": 7.7,
+        "sunnyDays": 29.4
+      },
+      {
+        "month": 7,
+        "tempDayC": 25.5,
+        "tempNightC": 18.7,
+        "sunshineHoursPerDay": 12.6,
+        "rainfallMm": 7,
+        "rainyDays": 2.1,
+        "windKmh": 8.4,
+        "sunnyDays": 30.9
+      },
+      {
+        "month": 8,
+        "tempDayC": 27,
+        "tempNightC": 19.9,
+        "sunshineHoursPerDay": 11.9,
+        "rainfallMm": 17,
+        "rainyDays": 2.8,
+        "windKmh": 7.9,
+        "sunnyDays": 30.3
+      },
+      {
+        "month": 9,
+        "tempDayC": 25.2,
+        "tempNightC": 19,
+        "sunshineHoursPerDay": 11.2,
+        "rainfallMm": 47,
+        "rainyDays": 6.8,
+        "windKmh": 7.2,
+        "sunnyDays": 28.5
+      },
+      {
+        "month": 10,
+        "tempDayC": 24.4,
+        "tempNightC": 18.2,
+        "sunshineHoursPerDay": 10.2,
+        "rainfallMm": 59,
+        "rainyDays": 11.4,
+        "windKmh": 6.3,
+        "sunnyDays": 29
+      },
+      {
+        "month": 11,
+        "tempDayC": 21.8,
+        "tempNightC": 15.9,
+        "sunshineHoursPerDay": 9.3,
+        "rainfallMm": 57,
+        "rainyDays": 10.2,
+        "windKmh": 6.9,
+        "sunnyDays": 27.7
+      },
+      {
+        "month": 12,
+        "tempDayC": 20.1,
+        "tempNightC": 13.9,
+        "sunshineHoursPerDay": 9.4,
+        "rainfallMm": 49,
+        "rainyDays": 7.5,
+        "windKmh": 7,
+        "sunnyDays": 29.1
+      }
+    ],
+    "period": "2015–2024",
+    "gridPoint": {
+      "lat": 28.435852,
+      "lon": -16.465912,
+      "elevationM": 356
+    },
+    "method": "Monthly means of daily values from the Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis) at the town's own coordinates. Modelled grid data (~9–11 km cells), not a weather-station record.",
+    "source": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.39&longitude=-16.523&start_date=2015-01-01&end_date=2024-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration,wind_speed_10m_mean,daylight_duration&timezone=auto",
+      "label": "Open-Meteo Historical Weather API",
+      "verified": "2026-12-01",
+      "status": "verified"
+    }
   }
 }
