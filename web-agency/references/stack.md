@@ -6,7 +6,8 @@ default, not a required dependency. A project's existing stack and the brief out
 ## Order of decisions
 
 1. **Existing project:** inspect first (below) and stay on what it runs. Do not migrate to another
-   framework, CMS or host without a stated reason and the designer's approval.
+   framework, CMS or host without a stated reason and the designer's approval. For a WordPress
+   site moving to Astro, use `wordpress-to-astro` and follow [seo.md](seo.md).
 2. **New project:** pick the profile that fits, drop every part the project does not need, and
    record the choice and reason in `agency/decisions.md`.
 3. **Anything outside these profiles** (e-commerce platform, a client-mandated CMS, native app):

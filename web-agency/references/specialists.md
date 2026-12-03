@@ -27,6 +27,8 @@ instructions take over once invoked; follow them, within the standing rules in S
 | Responsive behaviour | `impeccable adapt` | [build.md](build.md) |
 | Implementing or syncing a Figma design | Figma connector and the skill it names; on a Lumos project, with its Figma-import skill | [build.md](build.md) |
 | Final pass before review | `impeccable polish` | [quality-launch.md](quality-launch.md) |
+| SEO audit, technical SEO, schema, sitemap, hreflang, local SEO, content/E-E-A-T, AI-search (GEO/AEO) visibility, SEO plan | `seo` (Claude SEO: `/seo audit`, `technical`, `schema`, `geo`, `plan`, …) | [seo.md](seo.md) |
+| Moving an existing WordPress site to Astro | `wordpress-to-astro` (like-for-like rebuild; the redesign is a separate later job) | [seo.md](seo.md) |
 
 One lead per task. Bring in a second specialist only for a different job (a builder, then a
 critic), not for a second opinion on the same job, unless the designer asks.
@@ -57,6 +59,8 @@ same section three ways, one per skill".
 | General visual direction guidance | `frontend-design` | Skill | Proceed from the approved direction |
 | Motion craft: timing, easing, choreography, motion review | `impeccable animate` (its motion reviewer runs on captured motion) | Skill `impeccable` with args `animate [target]` | The rules in [motion.md](motion.md); on a Taste-led build, Taste Skill's own motion reference |
 | Component and interaction animation craft | Emil Kowalski's skills (table below) | Skill, by name | `impeccable animate` alone |
+| SEO audits, schema, GEO/AEO, SEO planning | `seo` and its `seo-*` sub-skills (Claude SEO) | Skill `seo` with args `<command> <url>`, e.g. `audit https://example.com` | The SEO checks in [quality-launch.md](quality-launch.md) and [build.md](build.md); say that no audit tooling was run |
+| WordPress to Astro migration | `wordpress-to-astro` | Skill, with the live domain, after the approvals in [seo.md](seo.md) | Do not hand-roll a migration; offer a manual crawl and content map, and say it is not zero-SEO-impact verified |
 | Accessibility and performance audit | `impeccable audit`; no separate audit skill is bundled | Skill `impeccable` with args `audit [target]` | Manual checks in [quality-launch.md](quality-launch.md); an automated scan (axe, Lighthouse) run through the pre-installed browser is a floor, not proof |
 | Read Figma designs, variables, screenshots | Figma connector (`mcp__Figma__*`) | Follow the connector's own instructions and load the skill it names before reading a design | Ask for exported frames (PNG/PDF) and a token list |
 | Browser capture and testing | Playwright (`require('playwright')`), or an in-app / Chrome browser tool | `node <skill>/scripts/capture.cjs`, or the browser tool | Ask the designer for screenshots; say that visual verification was not done |
