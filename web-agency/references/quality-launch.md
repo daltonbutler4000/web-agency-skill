@@ -41,7 +41,10 @@ Mark anything not tested as *not tested*, with the reason. Never report a pass y
   JavaScript each page ships: no unused library, no island hydrated without need, scroll scenes
   smooth on a mid-range phone profile.
 - **Content and SEO:** no placeholder text, titles and descriptions unique, Open Graph image,
-  favicon, sitemap, robots, canonical URLs, structured data where relevant.
+  favicon, sitemap, robots, canonical URLs, structured data where relevant. Where Claude SEO is
+  installed, run its `technical` and `schema` checks on the built site and `geo` if AI-search
+  visibility matters to the client ([seo.md](seo.md)). On a migration, compare against the
+  pre-cutover `drift baseline`.
 - **Cross-browser:** Chromium is tested here; say plainly that Safari and Firefox need a manual
   check unless you actually ran them.
 - **CMS:** an editor can create and publish each content type; preview works.

@@ -87,6 +87,8 @@ The source of truth is the Git repository. `bash install.sh` copies the skill in
 |---|---|---|
 | `impeccable` | Installed separately (`npx impeccable install`) | Its own installer |
 | `visual-direction-research` | Copied into `vendor/`, pinned to a reviewed commit | Re-copy from upstream, review the diff, update `SOURCE.md` |
+| `wordpress-to-astro` | Copied into `vendor/`, pinned to a reviewed commit | Re-copy from upstream, review the diff, update `SOURCE.md` |
+| `seo` and the `seo-*` skills and subagents (Claude SEO) | Fetched by `install.sh` from `AgriciDaniel/claude-seo`, pinned to tag v2.7.1 and its commit; installs its own Python runtime and Chromium (`--no-seo` skips it) | Review the new release, then change `SEO_TAG` and `SEO_COMMIT` in `install.sh` |
 | `design-taste-frontend` (Taste Skill) | Cloned by `install.sh`, pinned to tag v2.5.1 and its commit | Review the new release, then change `TASTE_TAG` and `TASTE_COMMIT` in `install.sh` |
 
 | Emil Kowalski's animation skills (`animate`, `choreograph`, `gestures` and eight more) | Fetched by `install.sh` from `emilkowalski/skills`, pinned to a reviewed commit | Review upstream changes, then change `EMIL_COMMIT` in `install.sh` |
