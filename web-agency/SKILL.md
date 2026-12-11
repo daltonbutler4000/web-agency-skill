@@ -1,7 +1,7 @@
 ---
 name: web-agency
 description: Personal digital-agency workflow and coordinator for client websites. Use to start, redesign, or build a website end to end (discovery, visual research, strategy, art direction, design, development, content, motion, critique, QA, launch), to resume one that has an `agency/` folder, and for any design, motion or front-end request on a website project described in plain language ("add subtle parallax to the hero", "make the navigation feel more luxurious", "reveal the headline as I scroll"). Chooses the technology (Astro, GSAP, Motion, Sanity, Vercel; Next.js, Tailwind, shadcn/ui and Supabase for apps) and the specialist skill (impeccable, design-taste-frontend, visual-direction-research, frontend-design, Emil Kowalski's animation skills, Figma, Claude SEO, wordpress-to-astro) automatically instead of duplicating them.
-argument-hint: "[new | redesign | figma | resume | status | <stage>] [brief, URL or Figma link]"
+argument-hint: "[new | redesign | figma | inspire | resume | status | <stage>] [brief, URL or Figma link]"
 allowed-tools: Read(~/.claude/skills/web-agency/**)
 ---
 
@@ -162,7 +162,8 @@ finishes or is blocked: current stage, mode, design lead, last approval, next ac
 ## Arguments
 
 `new <brief>` start at Discovery · `redesign <url or path>` audit first, then Discovery ·
-`figma <link>` Mode B · `resume` / `status` read STATUS.md · a stage name (`research`, `qa`, …)
+`figma <link>` Mode B · `inspire <topic>` quick ideas from
+[references/inspiration-sources.md](references/inspiration-sources.md), no stages · `resume` / `status` read STATUS.md · a stage name (`research`, `qa`, …)
 jumps to that stage if its inputs exist, otherwise say what is missing · anything else is a
 direct request (above). With no argument, check for `agency/STATUS.md`, then ask what the
 project is.

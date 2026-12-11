@@ -67,6 +67,8 @@ without checking what is already there. Details in `references/stack.md`.
 | `references/motion.md` | Which technique answers which described experience; motion rules | You want a different default for an effect |
 | `references/preferences.md` | Your global preferences, confirmed vs unconfirmed | Your taste or defaults change. No client data here. |
 | `references/specialists.md` | Which skill is applied to which task, explicit requests, fallbacks | You add, remove or rename a specialist |
+| `references/bookmarks.md` | Your bookmarked sites, visited and tagged on 2026-11-24, plus bookmarked typefaces and tools | You export new bookmarks, or a tag is wrong |
+| `references/inspiration-sources.md` | Refero, UI Skills design.md, designmd.app: what each is for and how to reach it | You add or drop an inspiration source |
 | `references/workflow.md`, `discovery.md`, `research.md`, `art-direction.md`, `build.md`, `quality-launch.md` | One stage each | That stage needs different steps or checklists |
 | `scripts/capture.cjs`, `scripts/build-board.cjs`, `assets/reference-board.html` | Screenshot capture and the board | The board needs to look or behave differently |
 
