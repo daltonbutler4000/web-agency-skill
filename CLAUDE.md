@@ -26,3 +26,7 @@ There is no website. A change goes live for new sessions once it is pushed to `m
 
 - The specialists table in `web-agency/README.md` has a stray blank line before the Emil Kowalski row, which splits it in two when shown on GitHub.
 - No automated check that `install.sh` still works against the pinned versions: try it in a fresh cloud session after changing a pin.
+
+## Branches
+
+- **Branch names (Dalton, 11 December 2026):** give every git branch a plain English name that says what it is for (e.g. `notes-calendar`), never a random one like `claude/xyz`. If a session starts on an auto-named branch, rename it before pushing.
