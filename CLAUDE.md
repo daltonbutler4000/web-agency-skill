@@ -17,9 +17,9 @@ A personal Claude Code skill, `/web-agency`, that runs a website project from br
 
 There is no website. A change goes live for new sessions once it is pushed to `main`: cloud environments run `install.sh` in their setup script (which is why the repository is public), and a computer needs `git pull` and `bash install.sh` again. To update a pinned specialist, review the upstream change first, then change its tag and commit in `install.sh` (or re-copy into `vendor/` and update `SOURCE.md`).
 
-## Where it stands (11 December 2026)
+## Where it stands (18 December 2026)
 
-- Latest: the bookmarked-sites index and inspiration sources with an "inspire" mode (11 December), Claude SEO and WordPress-to-Astro as specialists (3 December), plain CSS with design tokens as the default for Astro sites, Lumos as an option (25 November).
+- Latest: a fourth DESIGN.md source (awesome-design-md) and a `DESIGN.md` lint step in QA (18 December), the bookmarked-sites index and inspiration sources with an "inspire" mode (11 December), Claude SEO and WordPress-to-Astro as specialists (3 December), plain CSS with design tokens as the default for Astro sites, Lumos as an option (25 November).
 - Only `main` remains on GitHub. Older working branches, including a separate concept website and the old published portfolio copy, are no longer here; the portfolio now lives in its own private repository.
 
 ## Open

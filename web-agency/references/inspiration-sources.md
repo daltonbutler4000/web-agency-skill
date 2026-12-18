@@ -1,17 +1,18 @@
 # Inspiration sources: pattern libraries and DESIGN.md collections
 
-Three sources the designer uses for inspiration, in addition to the galleries in
+Four sources the designer uses for inspiration, in addition to the galleries in
 [research.md](research.md). Load this file when the designer asks for inspiration, when research
 needs product-UI patterns, or when art direction needs style vocabulary. Checked 2026-11-24;
-sites change, so confirm anything below that a decision depends on.
+sites change, so confirm anything below that a decision depends on. (The fourth source, awesome-design-md, was added 2026-12-18.)
 
-They answer different questions. Pick by the question, do not consult all three by habit.
+They answer different questions. Pick by the question, do not consult all four by habit.
 
 | Question | Source |
 |---|---|
 | "How do real products handle this screen, flow or pattern?" | Refero |
 | "How does a specific company document its design system for agents?" | UI Skills design.md |
 | "What does this named style consist of, in tokens and rules?" | designmd.app |
+| "What would a DESIGN.md for a well-known company's site look like?" (many more than UI Skills lists) | awesome-design-md |
 
 ## Refero · https://refero.design/
 
@@ -67,7 +68,27 @@ don'ts. Much of the descriptive text is in Portuguese.
   works. They do not replace inspected references on the board. No reuse licence was stated on
   the entries, so treat the files as reading material.
 
-## Rules for all three
+## awesome-design-md · https://github.com/VoltAgent/awesome-design-md
+
+A community collection of 134 DESIGN.md files (when checked), one per well-known website or
+product (Airbnb, Apple, Airtable, Anthropic and so on), described as analyses of those sites'
+visual language. MIT licensed. Each folder in the repository's `design-md/` holds a short README
+that points to the full file and previews on getdesign.md; open that page, not the repository
+folder, to read an entry.
+
+- **What an entry is:** someone's extracted description of a real brand (colours, type, spacing,
+  components), written for an agent. It is an analysis of a live site, not that company's own
+  guidance, so it can be wrong or out of date. Check it against the live site.
+- **Use it for:** the same jobs as UI Skills design.md, with far more coverage: seeing how a
+  familiar brand's look is broken into tokens and rules, and borrowing the structure for the
+  project's own DESIGN.md. Reading two or three contrasting entries widens a direction's spread.
+- **Do not** apply a company's DESIGN.md to a client site. That is copying a brand.
+- Requesting a new entry (including private ones) is a feature of the getdesign.md site; do not
+  use it without the designer asking, and never send client details to it.
+- The MIT licence covers the repository's files, not the brands they describe, which is one more
+  reason not to vendor them.
+
+## Rules for all four
 
 - **Do not vendor.** Never copy these sites' DESIGN.md files, screenshots or text into this skill
   or commit them to a client repository. Read them in the session; keep any downloaded copy in

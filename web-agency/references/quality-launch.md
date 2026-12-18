@@ -40,6 +40,15 @@ Mark anything not tested as *not tested*, with the reason. Never report a pass y
   and request count. Fix oversized images, render-blocking assets and layout shift. Check what
   JavaScript each page ships: no unused library, no island hydrated without need, scroll scenes
   smooth on a mid-range phone profile.
+- **Design file check:** if the project has a `DESIGN.md`, run `npx @google/design.md lint
+  DESIGN.md` (the format's own checker, from `google-labs-code/design.md`; it runs on demand and
+  is not added to the project). It reports broken token references and text and background
+  pairs that fail WCAG contrast, as errors, warnings and notes. Treat errors as problems, fix
+  contrast pairs that the site really uses, and record the result in `agency/08-qa.md`. If the
+  tool cannot run (no network, no Node), say it was not run. Impeccable writes its own
+  `DESIGN.md`, so a reported error may be a format mismatch rather than a design fault: say so,
+  and do not rewrite the file only to satisfy the checker. After changing tokens, `diff` compares
+  two versions and shows what was added, removed or changed.
 - **Content and SEO:** no placeholder text, titles and descriptions unique, Open Graph image,
   favicon, sitemap, robots, canonical URLs, structured data where relevant. Where Claude SEO is
   installed, run its `technical` and `schema` checks on the built site and `geo` if AI-search
