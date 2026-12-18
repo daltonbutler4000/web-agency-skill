@@ -74,7 +74,7 @@ versions, so trust the installed skill over this table.
 | Stage | Commands |
 |---|---|
 | Existing-site audit | `document` (derive DESIGN.md from code), `extract` (tokens and components) |
-| Discovery | `init` (writes PRODUCT.md from the approved brief; do not re-interview) |
+| Discovery | `init` (writes PRODUCT.md, the one brief, from the interview answers; do not re-interview or keep a second brief) |
 | Design | `shape` (plan UX before code), then an ordinary build request; `live` / `generate` for variants |
 | Content | `clarify` |
 | Motion | `animate`; `delight` only if the direction calls for it |

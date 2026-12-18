@@ -7,7 +7,7 @@ agency/
 ├── STATUS.md            current stage, mode, design lead, last approval, next action
 ├── decisions.md         dated log: approvals, mode switches, overrides, notable choices
 ├── 00-audit.md          existing sites only: stack, CMS, tokens, components, problems
-├── 01-brief.md          approved project brief
+├── interviews/          dated client interviews and questionnaires (the brief's sources)
 ├── 02-research/
 │   ├── findings.md      competitors, audience, what the references teach
 │   ├── board.html       visual reference board (round 1; board-r2.html for round 2)
@@ -22,12 +22,13 @@ agency/
 └── 09-launch.md         release checklist and sign-off
 ```
 
-Create files as their stage is reached, not all up front. If the project already has an
+The brief is not in this folder: it is `PRODUCT.md` at the project root (one brief, which
+Impeccable also reads). Create files as their stage is reached, not all up front. If the project already has an
 equivalent (`PRODUCT.md`, `DESIGN.md`, a docs folder), point to it instead of duplicating it.
 Keep each file short enough that the designer will read it.
 
 ## 1 · Discovery
-See [discovery.md](discovery.md). **Out:** `01-brief.md`. **Gate: approval.**
+See [discovery.md](discovery.md). **Out:** `PRODUCT.md` (the brief) and `interviews/`. **Gate: approval.**
 
 ## 2 · Research
 See [research.md](research.md). **In:** approved brief. **Out:** `02-research/`. The designer
