@@ -69,7 +69,7 @@ the stage you are entering. Load the other references only when their stage star
 
 | # | Stage | Lead specialist | Reference | Gate |
 |---|---|---|---|---|
-| 1 | Discovery | none (interview) | [discovery.md](references/discovery.md) | **Approval: brief** |
+| 1 | Discovery | none (interview); `impeccable init` writes the brief | [discovery.md](references/discovery.md) | **Approval: brief (`PRODUCT.md`)** |
 | 2 | Research | `visual-direction-research`, `deep-research`, `seo` audit of an existing site or competitors | [research.md](references/research.md) | Designer picks favourites |
 | 3 | Strategy | none | [workflow.md](references/workflow.md) | Review |
 | 4 | Art direction | design lead (below) | [art-direction.md](references/art-direction.md) | **Approval: direction** |

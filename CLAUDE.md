@@ -19,7 +19,7 @@ There is no website. A change goes live for new sessions once it is pushed to `m
 
 ## Where it stands (18 December 2026)
 
-- Latest: a fourth DESIGN.md source (awesome-design-md) and a `DESIGN.md` lint step in QA (18 December), the bookmarked-sites index and inspiration sources with an "inspire" mode (11 December), Claude SEO and WordPress-to-Astro as specialists (3 December), plain CSS with design tokens as the default for Astro sites, Lumos as an option (25 November).
+- Latest: one brief only (18 December): Discovery writes the brief straight into `PRODUCT.md`, the file Impeccable reads, from dated interviews in `agency/interviews/`; there is no `01-brief.md` any more. Before that: a fourth DESIGN.md source (awesome-design-md) and a `DESIGN.md` lint step in QA (18 December), the bookmarked-sites index and inspiration sources with an "inspire" mode (11 December), Claude SEO and WordPress-to-Astro as specialists (3 December), plain CSS with design tokens as the default for Astro sites, Lumos as an option (25 November).
 - Only `main` remains on GitHub. Older working branches, including a separate concept website and the old published portfolio copy, are no longer here; the portfolio now lives in its own private repository.
 
 ## Open
