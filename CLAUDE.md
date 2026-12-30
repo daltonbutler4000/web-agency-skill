@@ -30,3 +30,7 @@ There is no website. A change goes live for new sessions once it is pushed to `m
 ## Branches
 
 - **Branch names (Dalton, 11 December 2026):** give every git branch a plain English name that says what it is for (e.g. `notes-calendar`), never a random one like `claude/xyz`. If a session starts on an auto-named branch, rename it before pushing.
+
+## 30 December 2026
+
+- Handover check: `one-brief-product-md` has one change already contained in `main`. Nothing is waiting.
